@@ -38,7 +38,14 @@ Decided by the director, see [`docs/DECISIONS.md`](docs/DECISIONS.md):
 - **Nothing that looks like Earth.** No scrolls, telescopes, hammers, helmets or bottles. Each tool shows its owner's work in an Akhu way.
 - **Other worlds** use the same shadows and edges, with other materials, colours and shapes. The body of a people shapes its buildings.
 
-**What to look at,** in `devkit/`: plates A74 to A76 for masks, clothing and tools, A70 for how a tool is held, A26 and A53 for the city, and `Docs/People.md`.
+**What to look at,** in `devkit/`: the newest plates first. When two disagree, the higher number counts (decision 22).
+
+| For | Newest | Also useful |
+|---|---|---|
+| The Akhu: masks, clothing, tools | A74, A75, A76, and `Source/Akhu-F/` for the small figures | A70 for how a tool is held, `Docs/People.md` |
+| The city and its parts | A54 to A57, A60, A61 | A53 for the full size of the late city |
+| The Grand Void | A59 | `Film/Grand-Void-Fixed.mp4` |
+| Other worlds | A58, A62 | A36 to A46 |
 
 **What not to use:** the ships (plates A01 to A24, which are not in this copy), and the four body shapes of the Vey (A48, A49).
 
