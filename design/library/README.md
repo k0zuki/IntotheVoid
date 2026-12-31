@@ -38,14 +38,18 @@ ChatGPT's most important correction: players do not notice that a wish comes bac
 5. **Not every expedition asks for a sacrifice.** Some reward a clever idea.
 6. **If two pieces do not work together, drop the pairing, not the piece.**
 7. **Nothing dangerous comes without a warning on the choice** (46).
-8. Numbers are first guesses. Harm raises the Danger by 5 ([C-002](../ideas/C-002-the-danger.md)).
+8. **An old promise needs a beginning.** A piece in which a debt falls due names the piece in which it was made. *(New, after round two)*
+9. **The clever solution never stands ready on the list.** Offer the steps, not the answer. *(New)*
+10. **The opening is understood at first reading.** It may be strange, never unclear. *(New)*
+11. **A piece can have a second truth.** It says under which condition, such as "if one of the party has lost somebody, they are not mistaken". *(New)*
+12. Numbers are first guesses. Harm raises the Danger by 5 ([C-002](../ideas/C-002-the-danger.md)).
 
 ## Who writes, who checks
 
 | File | Written by | Checked by |
 |---|---|---|
 | [claude.md](claude.md) | Claude | ChatGPT |
-| `chatgpt.md` | ChatGPT, job [J-006](../../coordination/jobs/J-006-library.md) | Claude |
-| `expeditions/` | Each ties three expeditions from the *other's* pieces | The director reads all six |
+| [chatgpt.md](chatgpt.md) | ChatGPT, job [J-006](../../coordination/jobs/J-006-library.md) | Claude |
+| [expeditions/](expeditions/README.md) | Each ties three expeditions from the *other's* pieces | The director reads all six |
 
 The checker marks each piece **alive**, **dead** or **nonsense**, names the first choice where it stopped caring, and says where the words promise something that the rules cannot keep.
