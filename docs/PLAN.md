@@ -10,8 +10,9 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 
 | | Question | Claude recommends |
 |---|---|---|
-| 1 | [MECHANICS.md](MECHANICS.md): the five questions of round three, 11 to 15 | 11A 12A 13A 14B 15A |
-| 2 | Round four on the same page | After round three, because the answers may change it |
+| 1 | [MECHANICS.md](MECHANICS.md): the five questions of round four, 16 to 20 | 16A 17A 18A 19A 20A |
+| 2 | The proposals C-001 to C-007, listed on the same page: is anything in them wrong? | They hold together. The numbers are adjusted once the game can be played |
+| 3 | Does [the example expedition](../design/ideas/C-004-new-worlds.md) feel right? | Important before the stock is written |
 
 Nothing is built or tested until the mechanics are complete (35).
 

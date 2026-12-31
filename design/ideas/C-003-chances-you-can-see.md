@@ -18,6 +18,7 @@ How decision 29 could work. Every number is a first guess.
 | A second specialty they have learned | +15 |
 | They know this kind of place | +10 |
 | Cracked mask, or shaken | −10 |
+| A harsh place (51) | −5 for every scene there |
 | A bad name, when meeting a people that speaks | −10 |
 | The Danger at home ([C-002](C-002-the-danger.md)) | −1 for every 5 |
 

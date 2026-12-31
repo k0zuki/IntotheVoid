@@ -32,7 +32,7 @@ Each part says what it needs. "The tide" needs a shore, "a vote" needs a people.
 
 ### 3. The scenes
 
-Five to eight, in an order that changes: threshold, first step, meeting, a turn when something hidden comes out, turn back or go deeper, the end. Not every expedition has a meeting, and not every one has a turn.
+Five to eight, or two to four in a small or empty world (47), in an order that changes: threshold, first step, meeting, a turn when something hidden comes out, turn back or go deeper, the end. Not every expedition has a meeting, and not every one has a turn.
 
 ### 4. The options
 
@@ -55,7 +55,7 @@ It depends on the place and on what happened there (45):
 
 | How often | What |
 |---|---|
-| **Usually** | Materials that this place has |
+| **Usually** | Food, iron or lore, and special materials that only such places have (48) |
 | **Often** | A trace, a remedy, something learned, a friend, a wound |
 | **Rarely** | A special building, something unlocked, or a new ability for a building you already have |
 
@@ -65,13 +65,14 @@ It depends on the place and on what happened there (45):
 - A single part rests for ten expeditions after it was used.
 - **Each larger search (38) brings new parts into play** that could not appear before.
 - Every world has one thing that exists nowhere else.
-- Sentences are assembled too, and no sentence is shown twice while others fit.
+- Sentences come from a large stock, and an AI may phrase them anew (49, [C-006](C-006-the-words.md)).
 
 ## So that a blind choice is fair
 
 You send people without knowing where (42). Therefore:
 
-- **Each world has something for at least five of the six specialties.** Two different specialists always find at least one extra option.
+- **Each world has something for at least five of the six specialties.** Two different specialists always find at least one extra option, a single one nearly always. Whoever goes alone risks less, and also sees less (50).
+- **Harsh places wear people down (51).** Every scene there lowers all chances by 5, and afterwards they rest one turn longer. The threshold shows that a place is harsh.
 - The world never changes because of whom you sent. Only what they notice changes.
 - There is always a way on without the right specialist. It is dearer or riskier.
 

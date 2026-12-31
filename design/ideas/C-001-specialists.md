@@ -35,7 +35,7 @@ It builds on decisions 23 to 25. Since every world is new (40), knowledge and co
 
 **Death never comes from a hidden danger.** The crack is shown before departure. A risky choice shows its chance, and says when failing would kill. A few choices can kill at once, and they are clearly marked (46).
 
-**When somebody dies,** the companion brings the mask home. It hangs in the Archive with their name, their journeys and 2 lore. What they knew and whom they knew is gone. If both die, nothing comes home from that trip.
+**When somebody dies,** a companion brings the mask home. It hangs in the Archive with their name, their journeys and 2 lore. What they knew and whom they knew is gone. If nobody returns, nothing comes home, not even the masks. That is the price of going alone (50).
 
 ## Later, not now
 

@@ -47,7 +47,7 @@ Two small ones besides: **sound** as a clue, noted now and made later (17), and 
 | Dominant material | follows | From Biome |
 | Gravity | **draw** | Three words, not five numbers: light, like home, heavy. Light: longer ways, heavy: carrying costs more |
 | Gravity variation | merge | Into the new Signature |
-| Atmosphere | **draw** | Three steps: safe, wearing, deadly without protection |
+| Atmosphere | **draw** | Two steps: mild or harsh. The mask protects from the rest, and deadly places are never drawn (51) |
 | Atmospheric pressure | merge | Into Atmosphere. No player can see 3 or 10 bar |
 | Temperature | follows | From Biome. As a danger it belongs under Hazards. 700 °C is not walkable for anybody |
 | Liquid composition | follows | From Biome |
