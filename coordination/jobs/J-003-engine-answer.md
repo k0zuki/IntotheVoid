@@ -1,0 +1,12 @@
+# J-003 · ChatGPT's answer to T-001
+
+- **Seat:** GPT 1
+- **Why:** the engine decides which kind of art is worth making, so it comes before stage 1.
+- **What:** write your own answer under `## ChatGPT` in [`T-001`](../../design/ideas/T-001-engine.md), one page at most. Do not look for Claude's answer first.
+- **Look at first,** in `devkit/`: `Docs/Production.md`, `Source/Grand-Void/`, and the playable game
+- **May change:** `design/ideas/T-001-engine.md` under your heading, and `## Result` below
+- **Finished when** the branch `chatgpt/J-003-engine` is on GitHub.
+
+## Result
+
+## Answer

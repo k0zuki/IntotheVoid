@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# The handover keeps its exact content.
+devkit/** -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.glb binary
+*.ogg binary
+*.wav binary

@@ -1,0 +1,16 @@
+# Into the Void
+
+**A colony management game about a city that can open a passage to other worlds.**
+Made by a director, Claude (code) and ChatGPT (art).
+
+On Lif Khuf, thousands of Akhu live and work in each district of the Weighhouse, a city built on both sides of the Grand Void. The player builds the city, feeds it, and sends two delegates through. What they do on the other side comes home with them: food, iron, knowledge, an ally, a wound, or nothing. The next visit remembers it.
+
+| | |
+|---|---|
+| **Where are we, and what waits for the director?** | [docs/PLAN.md](docs/PLAN.md) |
+| **What is decided?** | [docs/DECISIONS.md](docs/DECISIONS.md) |
+| **Who is doing what right now?** | [coordination/BOARD.md](coordination/BOARD.md) |
+| **What ideas are being discussed?** | [design/ideas/](design/ideas/README.md) |
+| **How do we work?** | [AI_WORKFLOW.md](AI_WORKFLOW.md) |
+
+The art, balance and engine are not final.

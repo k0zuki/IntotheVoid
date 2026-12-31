@@ -1,0 +1,35 @@
+# Decisions
+
+Only the director decides. The newest entry wins. If the director gave no reason, that is said. **Claude's reading** marks anything the director did not say in those words.
+
+| No. | Date | Decision | Reason or words |
+|---|---|---|---|
+| 1 | 2026-12-31 | The ships, and the space game around them, are not part of this project. | The director: "antiques from a different project". |
+| 2 | 2026-12-31 | We work through GitHub, Claude together with ChatGPT, with a workflow and roles similar to the ARPG. | The director's request. |
+| 3 | 2026-12-31 | One Claude and one GPT for now. The roles are prepared for one more of each. | The director: "firstly just 1 claude and 1 gpt". |
+
+## From the devkit
+
+The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates of the single messages are not recorded.
+
+| No. | Decision | Words |
+|---|---|---|
+| 4 | A colony management game about a monolithic building around a gate. A delegation goes through and meets a small story adventure. | "a colony management sim with simple rpg adventure that is not simple in sense of possible options" |
+| 5 | Choices matter a lot. A crossing can bring home resources, knowledge, a conflict or nothing, depending also on who was sent. | "your choices matter a lot" |
+| 6 | First an overview of the world one arrives in, then a meeting or a discovery. | "1st an overview of the world we arrive in, 2nd the meeting/encounter (if there is one), or discovery" |
+| 7 | Worlds are generated in great variety, but choices and consequences feel made by hand, in the same art style. | "the choices and consequences still make sense and feel handcrafted" |
+| 8 | The home city is modular and grows into new space. | "not just building in pre-made empty spaces, but expanding and building new spaces" |
+| 9 | Style: a mix of the first and the third style study, with more of the first. *Claude's reading, from the devkit:* fine pixel art with the shadows and outlines of the ink study. | "hybrid of first and third, with more first in the mix" |
+| 10 | The same sets of parts, turned and coloured differently, make different buildings and worlds. | "different sets of the elements that could rotate in the procedural building, also varying in color too" |
+| 11 | The body of a foreign people shapes its architecture and technology, through four eras. | "their anatomy influencing what their architecture and technology look like" |
+| 12 | Names: the game is Into the Void, the people are the Akhu, the world is Lif Khuf, the gap is the Grand Void. | The director's list |
+| 13 | The main stair connects both sides of the city. | "so it doesn't look disconnected" |
+| 14 | Nothing flies in the Grand Void. | "no flying things in the big gate gap" |
+| 15 | Before the passage, the whole structure is seen to pulse at full size. Dust rises when the gap closes. | "to showcase the scale" |
+| 16 | The Grand Void never opens wider than it stands at rest. | "that wouldn't work once we build all around it" |
+| 17 | Sound comes later, and should be grand and monolithic. | "sound design will come later" |
+| 18 | The Akhu share one humanoid body. Size, build and mask differ, anatomy does not. | "only differently built, not anatomically different" |
+| 19 | They wear outfits and carry tools for their role, but nothing that recalls Earth. | "let's try not to associate them with human/earth things" |
+| 20 | Masks have personalities and a great variety of shapes. The clothing keeps the black gap. | "bringing back the big variety of masks and shapes ... but keeping the "void gap" feature in clothing" |
+
+**Not decided, although it can be played:** every number, the five named delegates and the sending of exactly two, the six destinations, the twelve districts, a sixth role (Envoy), and that body, mask, outfit and colour change with every expedition. The director said they "could".
