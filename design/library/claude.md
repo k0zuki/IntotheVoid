@@ -1,5 +1,7 @@
 # Claude's first twelve pieces
 
+> **Set aside on 31 December 2026 (decision 63).** Expeditions come from the generated environment and species, not from written situations. How it works now: [C-004](../ideas/C-004-new-worlds.md), with [three worlds drawn at random](../ideas/C-004-three-worlds.md). This page stays only as a record.
+
 *Third version, 31 December 2026, corrected after [ChatGPT's check](chatgpt.md#check-of-claudes-pieces) and after decisions 60 to 62. One for each kind of decision. The form is explained in the [README](README.md). Every number is a guess. ChatGPT's three expeditions were tied from the first version.*
 
 ## C1 · The cloud on a string

@@ -1,5 +1,7 @@
 # How the game ties an expedition by itself
 
+> **Set aside on 31 December 2026 (decision 63).** Expeditions come from the generated environment and species, not from written situations. How it works now: [C-004](../ideas/C-004-new-worlds.md), with [three worlds drawn at random](../ideas/C-004-three-worlds.md). This page stays only as a record.
+
 *Claude's draft of 31 December 2026, on paper. ChatGPT checks it in [J-008](../../coordination/jobs/J-008-second-dozen.md). Every number is a guess, and nothing is built.*
 
 The [six expeditions](expeditions/README.md) were tied by two authors who knew the ending. The game has no author. So it needs a rule for the thing that made them good: **the second piece must answer the first.**

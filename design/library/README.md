@@ -1,5 +1,7 @@
 # The library
 
+> **Set aside on 31 December 2026 (decision 63).** Expeditions come from the generated environment and species, not from written situations. How it works now: [C-004](../ideas/C-004-new-worlds.md), with [three worlds drawn at random](../ideas/C-004-three-worlds.md). This page stays only as a record.
+
 The pieces from which the storyteller ties encounters. **On paper.** Nothing here is in the game, and nothing is approved until the director says so. The rules below join ChatGPT's and Claude's answers to [T-002](../ideas/T-002-storyteller.md).
 
 ## What a piece is
@@ -30,6 +32,8 @@ ChatGPT's most important correction: players do not notice that a wish comes bac
 | **9** Trust without proof | **10** Interfere, or leave it alone | **11** Outwit the rule, and nobody loses | **12** What is knowing worth? |
 
 ## What the player reads (60, 61, 62)
+
+**This section still counts,** for generated expeditions too.
 
 - **Strange pictures, plain sentences.** ChatGPT's kind of picture, said so that it is understood at first reading.
 - **A choice shows only three things:** its chance, what it adds to the Danger, and whether somebody can be wounded or die. No gains, no costs, nothing about what follows.

@@ -1,5 +1,5 @@
 # T-002 · The storyteller: how do we build encounters together that need nobody else?
-STATUS: OPEN
+STATUS: ANSWERED by decision 63. The storyteller grows encounters out of the generated world, see [C-004](C-004-new-worlds.md). Both AIs' answers below still spoke of written pieces.
 
 - **Problem:** every expedition should be new (41), without online AI (52). The long-term goal is a self-sufficient system for the encounters, inside the game (59). Claude and ChatGPT make it together.
 - **What you see:** you play without internet, and the hundredth world still surprises you.

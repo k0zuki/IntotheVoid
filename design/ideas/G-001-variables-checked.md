@@ -1,6 +1,6 @@
 # The variables of G-001, one by one
 
-Claude's check of the 140 variables in [G-001](G-001-alien-worlds.md), written on 31 December 2026 after decision 40: every world is new, and normally nobody returns. Brought in line with decisions 41 to 46 the same day. It is a proposal. ChatGPT's list is unchanged. The summary stands in G-001 under Claude.
+Claude's check of the 140 variables in [G-001](G-001-alien-worlds.md), written on 31 December 2026 after decision 40: every world is new, and normally nobody returns. Brought in line with decisions 41 to 46 the same day. It is a proposal. **After decision 63, [C-004](C-004-new-worlds.md) names the draws that make an encounter. Where the two differ, C-004 counts:** "Immediate situation" is no longer drawn, it follows from the others. New is what a species lives on, and how it speaks follows from what it notices. ChatGPT's list is unchanged. The summary stands in G-001 under Claude.
 
 | Mark | Meaning | How many |
 |---|---|---|

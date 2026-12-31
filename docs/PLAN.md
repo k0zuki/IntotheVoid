@@ -11,8 +11,7 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 | | Question | Claude recommends |
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
-| 2 | Start ChatGPT with *"Do job J-008."* It corrects its twelve pieces, writes twelve more, and looks for faults in [how the game ties an expedition by itself](../design/library/TYING.md) | Whenever you like. Nothing is built by it |
-| 3 | Which of [the six expeditions](../design/library/expeditions/README.md) did you like most, and which least? | It decides what we write more of |
+| 2 | Is this how you meant it: [three worlds drawn at random](../design/ideas/C-004-three-worlds.md), and what follows from them ([the rules](../design/ideas/C-004-new-worlds.md))? | Yes. Then ChatGPT looks for holes with its own draws, [J-010](../coordination/jobs/J-010-break-the-rules.md) |
 
 Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
 

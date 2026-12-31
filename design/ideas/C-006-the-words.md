@@ -1,5 +1,5 @@
 # C-006 · Where the words come from
-STATUS: DECIDED in the main point (49, 52). The work continues in [T-002](T-002-storyteller.md)
+STATUS: DECIDED in the main point (49, 52). The work continues in [C-004](C-004-new-worlds.md). We write only small fragments, never situations (63)
 
 Decided: a stock written beforehand decides what happens. An AI may only phrase it (49), and online AI is to be avoided (52). **The rest is Claude's proposal.**
 
