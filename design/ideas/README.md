@@ -11,5 +11,6 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-003](C-003-chances-you-can-see.md) | How do visible chances work? | Open | The director. ChatGPT's view is welcome |
 | [G-001](G-001-alien-worlds.md) | Which variables make a world, its people and its buildings? | Open | The director, and ChatGPT's answer to [Claude's check](G-001-variables-checked.md) |
 | [C-005](C-005-building.md) | How does free building work? | Open | The director. ChatGPT's view is welcome |
-| [C-006](C-006-the-words.md) | How does the text work without online AI? | Open | The director. ChatGPT's view is welcome |
+| [C-006](C-006-the-words.md) | How does the text work without online AI? | Decided | Nothing. It continues in T-002 |
 | [C-007](C-007-buildings.md) | What does each building do now? | Open | The director. ChatGPT's view is welcome |
+| [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Open | ChatGPT's answer, [J-005](../../coordination/jobs/J-005-storyteller.md) |
