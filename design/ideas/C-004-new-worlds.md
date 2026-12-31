@@ -32,7 +32,7 @@ Each value says what it **does**, not what it means. Exactly what, is in the [ta
 
 | Draw | Values, and what each one does |
 |---|---|
-| **Who is here** | Nobody · animals · a people · what a people left behind |
+| **Who is here** | Of nine worlds, two have nobody living in them (65): one is bare, one holds what a people left behind. The other seven: five a people, two animals *(this split is a guess)* |
 | **Place** | *Tidal reach:* liquid and food, little firm ground. *Basalt vault:* warmth, iron, a ceiling, no light. *Cloud shelf:* light and height, edges, no liquid. *Salt flat:* light, a thin crust, liquid below, no shelter, no iron. *Ice basin:* frozen liquid, stillness, no warmth. *Fungal forest:* food, shelter, a ceiling of caps, soft ground |
 | **What moves here** | *Flood:* lifts what is light, covers what is low. *Cold:* makes stiff, hardens liquid. *Dark:* ends what needs light. *Wind:* carries off what is light, swallows smell and sound. *Shaking:* breaks what is joined, opens and shuts ways. *Spores:* settle and grow on what stands still. **It returns, so it is also the clock** |
 | **Gravity · Air** | Light, like home, heavy · mild, harsh |
