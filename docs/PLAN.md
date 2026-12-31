@@ -12,7 +12,7 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | May the three quick rule checks run without asking? | Yes. Under two seconds, and they find broken story links |
 | 2 | May ChatGPT draw the sample in [J-004](../coordination/jobs/J-004-portrait-parts.md)? Two figures and two masks that make four people | Yes. The generated Akhu have small figures, but no large portraits yet |
-| 3 | Does a generated Akhu keep their look for good, or is everyone new on each expedition? | They keep it. Otherwise nobody can be recognised, by the player or by the people they met |
+| 3 | [C-001](../design/ideas/C-001-specialists.md), specialists who live, learn and can die: is the first version right, and may it be built? | Yes, for Red Thread only |
 | 4 | [T-001](../design/ideas/T-001-engine.md): which engine? | After both AIs have answered separately |
 
 ## Stages
@@ -20,13 +20,13 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 | Stage | What happens | Finished when |
 |---|---|---|
 | **0. Foundation** ← now | The devkit is in the repository, the game builds from it, ChatGPT can deliver, the engine is chosen | Both AIs have delivered one job, and T-001 is decided |
-| **1. One complete trip** | Found the city, open the Grand Void, visit Red Thread, build what was earned, return and be remembered. With generated Akhu (23) instead of the five fixed portraits | The director wants to go back to Red Thread to see what changed |
+| **1. One complete trip** | Found the city, open the Grand Void, visit Red Thread, build what was earned, return and be remembered. With generated specialists who can learn, be hurt and die (23, 24) instead of five fixed ones | The director wants to go back to Red Thread to see what changed |
 | **2. A city of one's own** | Building into new space, with supports and a way to the stair, joined to food, iron and shifts | Two players' cities look different, and both work |
-| **3. People worth keeping** | The generated Akhu gain a history: wounds, repairs, promises, people who know them | The director remembers a delegate by name |
+| **3. People worth keeping** | The specialists of stage 1 in all six worlds, with the Envoy, and ties between them | The director remembers a delegate by name |
 | **4. New worlds** | Generated places with a past, first one, then many | A generated visit cannot be told from a written one |
 
 Sound follows when stage 1 is right. Nothing from a later stage is built early.
 
 ## Biggest risk
 
-**Size.** The devkit already holds sixteen playable versions and 192 written scenes. Adding is easy, joining is hard. Stage 1 therefore uses one destination and nothing new.
+**Size.** The devkit already holds sixteen playable versions and 192 written scenes. Adding is easy, joining is hard. Stage 1 therefore uses one destination, and the specialists are the only new system in it.
