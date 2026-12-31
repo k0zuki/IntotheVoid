@@ -25,7 +25,7 @@ How decision 29 could work. Every number is a first guess.
 - **Never below 10, never above 90.** Something can always go wrong, and there is always hope.
 - **The kind of harm is named before you choose:** a wound, a debt, a closed door. A cracked mask shows that a wound would kill.
 - **Failure goes on with the story.** It leads to another scene, not to an empty ending.
-- **Loading an old save does not change the result.** It is fixed by the city and the moment.
+- **You may load whenever you like (56), but the same choice then has the same result.** Whoever loads can choose differently, not roll again.
 - **A specialist does one of two things** (41): reveal an option that nobody else would see, or improve the chance of one that everybody sees.
 
 - **Cost:** Code S · Story M, because each risky choice needs a good failure

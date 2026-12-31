@@ -10,9 +10,8 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 
 | | Question | Claude recommends |
 |---|---|---|
-| 1 | [MECHANICS.md](MECHANICS.md): the five questions of round four, 16 to 20 | 16A 17A 18A 19A 20A |
-| 2 | The proposals C-001 to C-007, listed on the same page: is anything in them wrong? | They hold together. The numbers are adjusted once the game can be played |
-| 3 | Does [the example expedition](../design/ideas/C-004-new-worlds.md) feel right? | Important before the stock is written |
+| 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? | Yes, as the first version. Numbers are adjusted once the game can be played |
+| 2 | May building begin, with step 1 below? | Yes |
 
 Nothing is built or tested until the mechanics are complete (35).
 
@@ -25,6 +24,20 @@ Nothing is built or tested until the mechanics are complete (35).
 | **2. A city of one's own** | Free building with fixed spaces, supports and ways to the ground floor (43), joined to food, materials and shifts | Two players' cities look different, and both work |
 | **3. People worth keeping** | The full life of specialists, with the Envoy, contacts, and ties between them | The director remembers a delegate by name |
 | **4. The larger search** | Many more kinds of worlds and situations, the story, and ways back to certain worlds (38, 40) | A generated visit cannot be told from a written one |
+
+### Stage 1 in five steps
+
+Each step ends with something the director can open and judge. The next one begins only after that.
+
+| Step | What is built | What the director can do then |
+|---|---|---|
+| **1. The expedition** | The generator from place to homecoming: environment, alien species, choices, all in the salt flat's tone. One picture for each world, assembled from parts (57). Few parts at first | Go through one expedition after another, and say where it is dull, wrong or good |
+| **2. The people** | Generated specialists, chances, wounds, death, experience | Lose somebody, and mind it |
+| **3. The city** | Free building, with stairs, lifts and bridges to the ground floor, and the first buildings | Build a city of their own |
+| **4. The pressure** | Danger, Purpose, turns, the fall, saving and loading | Win or lose a city |
+| **5. What comes back** | Special materials, the Workshop, special buildings, rumours in other worlds | See at a city where its people have been |
+
+The expedition comes first, because it is the hardest part and the heart of the game.
 
 Sound follows when stage 1 is right. Nothing from a later stage is built early.
 

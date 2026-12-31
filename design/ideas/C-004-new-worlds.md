@@ -7,7 +7,7 @@ Decided: every world is unknown and new (40). An expedition is a small role-play
 - **What you see:** the gap opens. You know who stands beside you, and nothing else.
 - **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 46.
 
-**The game knows everything before the first choice. The player knows nothing.** The truth is fixed at the start, so clues never lie, and loading a saved game changes nothing.
+**The game knows everything before the first choice. The player knows nothing.** The truth is fixed at the start, so clues never lie. You may load whenever you like (56), but the same gap then opens on the same world. Nobody can fish for a kinder one.
 
 ## The six steps
 
@@ -78,6 +78,8 @@ You send people without knowing where (42). Therefore:
 
 ## One example, tied by hand
 
+The director finds it fine (57). It sets the tone.
+
 *You sent a Mason and a Medic.*
 
 | Drawn | |
@@ -112,6 +114,6 @@ You send people without knowing where (42). Therefore:
 
 - **Correct but lifeless.** Generated adventures easily read like filled-in forms. The parts must be strange and concrete, and somebody must read many finished expeditions and throw out what is weak.
 - **Nonsense.** Parts that contradict each other. Every part must say what it needs and what it excludes.
-- **Pictures.** If the text is always new, the picture must be able to follow. It has to be assembled from parts as well.
+- **Pictures.** One picture for each world is enough for now, not one for each step (57). It shows the place and its people, and it is assembled from parts as well.
 
 ## Director

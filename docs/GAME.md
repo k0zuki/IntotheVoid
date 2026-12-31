@@ -58,7 +58,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - ✔ **Why go through:** a danger at home grows, and the answer lies out there (27).
 - ✔ **Losing:** one long city, and it can fall (28).
 - ✔ **Risk:** a risky choice has a chance that you see first, better with the right people (29).
-- ✔ **Time:** in turns. A crossing costs one (30).
+- ✔ **Time:** in turns. A crossing costs one (30). Save and load whenever you like (56).
 
 - ✔ **What the Akhu want:** something or someone that they desperately need for their purpose (33).
 - ✔ **Pressure:** what the city does feeds the danger. The higher it is, the worse everything slowly gets (37). Staying at home without exploring is bad too, because the purpose sinks (32, 36).
