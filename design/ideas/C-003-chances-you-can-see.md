@@ -23,7 +23,7 @@ How decision 29 could work. Every number is a first guess.
 | The Danger at home ([C-002](C-002-the-danger.md)) | −1 for every 5 |
 
 - **Never below 10, never above 90.** Something can always go wrong, and there is always hope.
-- **The kind of harm is named before you choose:** a wound, a debt, a closed door. A cracked mask shows that a wound would kill.
+- **A choice shows its chance, its Danger, and whether somebody can be wounded or die (61).** Nothing else. A cracked mask shows that a wound would kill.
 - **Failure goes on with the story.** It leads to another scene, not to an empty ending.
 - **You may load whenever you like (56), but the same choice then has the same result.** Whoever loads can choose differently, not roll again.
 - **A specialist does one of two things** (41): reveal an option that nobody else would see, or improve the chance of one that everybody sees.

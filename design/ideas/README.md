@@ -13,4 +13,12 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-005](C-005-building.md) | How does free building work? | Open | The director. ChatGPT's view is welcome |
 | [C-006](C-006-the-words.md) | How does the text work without online AI? | Decided | Nothing. It continues in T-002 |
 | [C-007](C-007-buildings.md) | What does each building do now? | Open | The director. ChatGPT's view is welcome |
-| [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Open | The director: [six expeditions to read](../library/expeditions/README.md), questions 21 to 24 |
+| [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Open | ChatGPT, [J-008](../../coordination/jobs/J-008-second-dozen.md): more pieces, and a check of [how they are tied](../library/TYING.md) |
+
+## Kept for later
+
+The director wants to keep these. They are not open questions, and nothing is built for them.
+
+| Idea | From | What it needs |
+|---|---|---|
+| **Lasting losses.** Rarely, and always marked on the choice, somebody loses something for good without dying, such as the Envoy's voice in [Bring one of ours back](../library/expeditions/chatgpt-3.md) | 62, question 23A | Buildings, text and chances that know about such a loss |

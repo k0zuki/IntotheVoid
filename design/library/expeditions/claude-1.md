@@ -12,12 +12,12 @@ On the left cliff, throats unfold and sound one long note. The near lip of a sea
 
 Behind the seam lies food, so much that it bulges. Neither side can hear the other. For a moment two notes overlap, and one portion slips out. Everybody on both cliffs leans forward.
 
-- **◆ Stand in the middle and sound the left note again, from the right.** The seam opens. They give you **2 food**. Next time they will need you again.
-- Show both sides with your hands when to begin. They need the whole flow to learn it. **Nothing for you.**
-- **Envoy** · Hang up the two chimes where both sides can see them swing. They learn before the flow ends · **1 food**.
+- **◆ Stand in the middle and sound the left note again, from the right.** You have the reach for it. They do not.
+- Show both sides with your hands when to begin. It will take the whole flow.
+- **Envoy** · Hang up the two chimes where both sides can see them swing.
 - Go home.
 
-The seam opens wide. Both cliffs eat. Two portions are laid at your feet, one from the left, one from the right, and nobody sees that the other side has done it too.
+The seam opens wide. Both cliffs eat. Two portions are laid at your feet, one from the left, one from the right, and nobody sees that the other side has done it too. **2 food.**
 
 ## 2 · Two are missing
 
@@ -29,10 +29,10 @@ The two portions are in your bag.
 
 Between the cliffs hangs a tall, clear throat, as high as a house. Both sides turn to it and wait. When the last spine is still, it will speak.
 
-- Put both portions down where everyone can see them · **−2 food**. The quarrel ends before it begins.
+- Put both portions down where everyone can see them.
 - **◆ Climb down behind the throat,** while everybody looks at its front.
 - Wait for the ruling and keep the food.
-- Go home with **2 food**.
+- Go home with the food.
 
 ## 3 · What nobody can see from the edge
 
@@ -42,10 +42,10 @@ The great throat turns its back to the depth. From neither cliff could anyone ev
 
 It has seen you. Around its feet lie peeled cores. Some are fresh, and some are so old that they crumble.
 
-- Turn the throat, until the light falls through its back. Everybody will see who has been speaking.
+- Turn the throat, until the light falls through its back.
 - Stand before the light, so that nobody sees it.
 - **◆ Envoy** · Strike one chime, and hold the other one still.
-- Go home with **2 food**.
+- Go home with the food.
 
 One note. The small one listens. Then, very softly, it sounds the one you left out.
 
@@ -57,10 +57,10 @@ Now the last spine is still. In front, two peoples are waiting. Behind, the smal
 
 It knows exactly who has the food.
 
-- Let it speak. One side is found guilty and will not eat at the next flow · **+5 Danger**. You keep **2 food**.
-- **◆ Climb up and lay both portions on the rib** · **−2 food**. Everybody will know your mask.
-- Take the small one with you, before it has to choose. The throat falls silent for good. **+5 Danger**.
-- Go home with **2 food**. It has to decide alone.
+- Let it speak, and say nothing · **+5 Danger**.
+- **◆ Climb up and lay both portions on the rib,** where everybody can see your mask.
+- Take the small one with you, before it has to choose. **+5 Danger.**
+- Go home with the food. It has to decide alone.
 
 First they look at the food. Then at you. The spines go down slowly, row after row.
 
@@ -72,9 +72,9 @@ Below, the seam bulges again. The left side sounds. It ends. The right side soun
 
 You could do it again. You could do it every day.
 
-- Sound the note again for them · **2 food**. They will never need to learn it.
-- Show both sides with your hands. It takes the whole flow, and they go hungry until the next one.
-- **◆ Hold one chime against the great throat, so that the small one gives the beat · 70%.** On failure they hear a ruling instead of a beat, and nobody dares to sound again today.
+- Sound the note again for them.
+- Show both sides with your hands. It will take the whole flow.
+- **◆ Hold one chime against the great throat, so that the small one gives the beat · 70%.**
 - Go home.
 
 The small one waits. Then the great throat speaks, for the first time to both cliffs at once, and it says only: *now.*

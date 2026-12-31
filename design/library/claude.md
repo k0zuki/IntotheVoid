@@ -1,6 +1,6 @@
 # Claude's first twelve pieces
 
-*Second version, 31 December 2026, corrected after [ChatGPT's check](chatgpt.md#check-of-claudes-pieces). One for each kind of decision. The form is explained in the [README](README.md). Every number is a guess. ChatGPT's three expeditions were tied from the first version.*
+*Third version, 31 December 2026, corrected after [ChatGPT's check](chatgpt.md#check-of-claudes-pieces) and after decisions 60 to 62. One for each kind of decision. The form is explained in the [README](README.md). Every number is a guess. ChatGPT's three expeditions were tied from the first version.*
 
 ## C1 · The cloud on a string
 **Decision 1** · one thing, two who need it
@@ -18,7 +18,7 @@
 - **Needs · Excludes:** a harsh, cold place · heat
 - **Picture:** travellers in light clothes in the snow, each with a fist closed. *None of them ever opens it.*
 - **Signs:** a traveller lifts one finger from the stone, and it turns white and stiff → *who lets go pays at once* · notches on a staff, more than a life has days → *they have been postponing it for very long*
-- **Deeds:** take one for the way · the cold does not wear you down for two scenes, then it counts double for two scenes. Whoever holds it pays, also on the way home. Take one home · −15 Danger now, +20 five turns later, shown on the choice. Hold a traveller's hand while they let go · 60%, failure is a wound for the one who holds the hand. Leave
+- **Deeds:** take one for the way · the cold does not wear you down for two scenes, then it counts double for two scenes. Whoever holds it pays, also on the way home. Take one home · −15 Danger now, +20 five turns later. The choice shows only the −15, the frozen finger shows the rest. Hold a traveller's hand while they let go · 60%, failure is a wound for the one who holds the hand. Leave
 - **Specialist:** Medic, 90% for letting go, a little at a time
 - **Stays:** a freed traveller knows this land and shows where the trace is
 
@@ -50,7 +50,7 @@
 - **Signs:** one of them drinks, and greets you for the first time again → *it takes everything since the last morning* · the one who pours paints over the fading words → *they renew the warning, and do not remember it* · everybody walks around the same door without looking → *their feet remember what they do not*
 - **Deeds:** drink · that Akhu forgets this expedition, and gains no experience. Say what is written there · one hears you, the others do not want to. Open the door · 70%, what is behind it belongs to the secret of this world, on failure it seals, and only a gap for food remains. Pour the drink away before the others lift their cups · all but the first remember, +5 Danger, someone will hate you for it. Ask for a closed cup to take home. Leave
 - **Specialist:** Reader sees that the writing is done anew every evening. Medic can thin the drink, so that memory comes back slowly
-- **Stays:** the closed cup can take away what haunts a specialist, together with one thing they learned
+- **Stays:** the closed cup calms a specialist who is shaken, and they no longer know why they were
 
 ## C6 · The bridge of debts
 **Decision 6** · a promise falls due
@@ -58,7 +58,7 @@
 - **Needs · Excludes:** a chasm, something wanted on the other side · a second way
 - **Picture:** strangers press small things into each other's hands before they step out. *An old one sits beside it, with empty hands.*
 - **Signs:** somebody gives the borrowed thing back in the middle, and the ground under both feet fades → *a debt that is paid carries nobody* · everybody looks away from the old one's open hand → *nobody wants to be owed by them, or to owe them*, not why
-- **Deeds:** borrow something small, to be returned on the far side of the way back · carries one of you. Promise something large · carries all of you. Lend the old one something, so that they can go home · safe. Break the promise on the far side · you can still return, but only under a new and larger debt to a witness, shown before you break the first. Leave
+- **Deeds:** borrow something small, to be returned on the far side of the way back · carries one of you. Promise something large · carries all of you. Lend the old one something, so that they can go home · safe. Break the promise on the far side · you can still return, but only under a new and larger debt to a witness. The witness holds it out to you before you break the first. Leave
 - **Specialist:** Envoy finds out what the promise really means before it is made. Warden notices who is watching whom
 - **Stays:** an open promise comes with you. In another world its witness may ask for it
 
@@ -68,9 +68,9 @@
 - **Needs · Excludes:** a people that speaks with sounds, a gate that knows how each of them shapes a call · a people of gestures
 - **Picture:** a gate of throats. Before it, somebody shapes a call, and nothing is heard. *There is a child on the other side.*
 - **Signs:** the light dims, the shells fall silent one by one, and one goes on whispering → *not every voice is given back* · somebody calls with a borrowed voice, and the gate opens → *it knows the shape of the call, not the voice*
-- **Deeds:** one of you lends the voice, and the silent one shapes it · the gate opens. That Akhu cannot speak for the rest of the expedition. **80%** that the voice comes back, otherwise it is lost for good. Climb the gate · 45%, failure is a wound. Take the whispering shell · its owner never gets the voice back, +5 Danger. Leave
+- **Deeds:** one of you lends the voice, and the silent one shapes it · the gate opens. That Akhu cannot speak until you are home, and everything that needs words is closed to them. **80%**, on failure the shell bites when it gives the voice back, a wound. Climb the gate · 45%, failure is a wound. Take the whispering shell · its owner never gets the voice back, +5 Danger. Leave
 - **Specialist:** Scout, climbing 75%. Reader finds the one part of the call that can be knocked instead of sung, so that nobody needs a voice
-- **Stays:** a voice that did not come back can be heard in another world
+- **Stays:** the shell keeps an echo. In another world somebody may call with this voice
 
 ## C8 · The judge's chair
 **Decision 8** · they take us for somebody else
@@ -84,11 +84,11 @@
 
 ## C9 · What knocks back
 **Decision 9** · trust without proof
-- **Fact:** a running station without anybody in it. Every hour a door asks, by knocking. *Something answers from inside.* What comes out may follow you home, and both ways of opening say so.
+- **Fact:** a running station without anybody in it. Every hour a door asks, by knocking. *Something answers from inside.*
 - **Needs · Excludes:** a ruin that still works · inhabitants outside
 - **Picture:** a corridor with lights that go on before you, and a door with the bolt on your side
 - **Truth, drawn beforehand:** **(a)** the last one of them, locked in by mistake, or **(b)** what they locked in on purpose
-- **Signs:** with (a): the knocking grows tired · the food hatch is worn from inside → *somebody eats here*. With (b): the knocking never tires · the scratches are on the outside, at the height of the bolt → *somebody was busy with this bolt from here*, not whether they opened or closed it
+- **Signs:** with (a): the knocking grows tired · the food hatch is worn from inside → *somebody eats here*. With (b): the knocking never tires · the scratches are on the outside, at the height of the bolt → *somebody was busy with this bolt from here*, not whether they opened or closed it · a track in the dust leads from the door to the place where your gap has opened → *whatever came out once went that way*
 - **Deeds:** open · what happens follows from the truth. Answer with the same knock · it changes, one more sign. Pass something through the hatch · safe, one more sign. Take the machine's heart, the lights go out and the bolt springs open · much iron. Leave it closed, and never know
 - **Specialist:** Warden stands beside the door, so that nobody is hurt there. It can still follow you. Medic hears whether something is breathing
 - **Stays:** (a) comes to live in the Guest Court. (b) follows you home, if you opened: one district makes nothing until someone finds out how to live with it
@@ -119,7 +119,7 @@
 - **Needs · Excludes:** something in this world that is hidden · a world without a secret
 - **Picture:** a wall full of hand prints, the lowest very small. *Somebody stands there and asks the same thing again and again.*
 - **Signs:** two of them greet each other, one lays a hand on the wall and asks, and turns around to a stranger → *the wall keeps what it takes* · one hand print goes dark while it answers → *each answer has its price beside it*
-- **Deeds:** ask where the trace is · an Akhu loses 2 experience, their choice of memory is shown. Ask with a memory of the city · 1 lore, and one friend of the city, named on the choice, will not be recognised when they come. Answer the asker yourself, if you have understood it · safe, and it costs nothing. Listen to what others were told · 50%, a true answer, but to an unknown question. If you miss it, you still learn which print went dark. Leave
+- **Deeds:** ask where the trace is, and pay with today · that Akhu gains no experience from this expedition. Pay with something from the Archive · −1 lore. Answer the asker yourself, if you have understood it · safe, and it costs nothing. Listen to what others were told · 50%, a true answer, but to an unknown question. If you miss it, you still learn which print went dark. Leave
 - **Specialist:** Reader reads which hand print belongs to which answer, listening 80%. Envoy brings the two of them together
 - **Stays:** what the wall took, it knows. Whoever comes after you can ask about you
 
