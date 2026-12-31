@@ -24,4 +24,4 @@ GitHub shows these pages as text. Download the repository and open them from you
 
 `game/` is the version we work on. `devkit/` stays as it was delivered.
 
-The art, balance and engine are not final.
+The art and balance are not final.

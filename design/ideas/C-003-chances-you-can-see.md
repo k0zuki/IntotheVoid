@@ -19,7 +19,7 @@ How decision 29 could work. Every number is a first guess.
 | They know this world | +10 |
 | The Watch is staffed, for a fight | +10 |
 | Cracked mask, or shaken | −10 |
-| This world blames them, or the city took its quick remedy ([C-002](C-002-the-danger.md)) | −20 |
+| This world blames them, or the city took its remedy by force ([C-002](C-002-the-danger.md)) | −20 |
 
 - **Never below 10, never above 90.** Something can always go wrong, and there is always hope.
 - **The kind of harm is named before you choose:** a wound, a debt, a closed door. A cracked mask shows that a wound would kill.
@@ -27,7 +27,6 @@ How decision 29 could work. Every number is a first guess.
 - **Loading an old save does not change the result.** It is fixed by the city and the moment.
 - **A few choices stay locked** without the right specialist, where nobody else could even try, such as reading a script.
 
-- **Smallest test:** the risky choices of Red Thread.
 - **Cost:** Code S · Story M, because each risky choice needs a good failure
 - **Cuts:** the fixed comparison of strength
 

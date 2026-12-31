@@ -8,7 +8,7 @@ Read @AI_WORKFLOW.md first, then `docs/GAME.md`, `docs/PLAN.md`, `coordination/B
 
 ## Ask the director first
 
-Ask, and wait for a yes, before you: send an art order, build something large, choose or change the engine, settle a game rule, run tests beyond the quick rule checks, add an agent, or schedule anything. Recording decisions, merging checked work and correcting mistakes need no question.
+Ask, and wait for a yes, before you: send an art order, build something large, choose or change the engine, settle a game rule, run any test, add an agent, or schedule anything. Recording decisions, merging checked work and correcting mistakes need no question.
 
 ## Claude 1
 
@@ -30,7 +30,8 @@ You program the expeditions. You push `claude/*` branches and fill in `## Result
 - **Rules, story and pictures stay separate.** The rules run without graphics and always give the same result from the same start. Story and numbers are data.
 - **A choice must be remembered truthfully.** The city, the journal, the picture and the next visit must agree about what happened.
 - Do not break saved games without saying so first.
-- The engine is not decided (`T-001`). Until then `game/` stays the browser version. Do not start a port.
+- **Mechanics first (35).** Until `docs/MECHANICS.md` has no open question left: no tests, no trial builds, no port, and do not propose small tests.
+- The engine is Godot 4 (34). `game/` stays the browser version, as a reference.
 
 ## The live game
 
