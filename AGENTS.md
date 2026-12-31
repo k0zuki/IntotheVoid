@@ -20,6 +20,7 @@ If you were given no job, take the first `ready` one for your seat on [`coordina
 | `art/source/<job>/` | Finished art and its `manifest.json` |
 | `art/concepts/` | Sketches and concept pictures. Never replace an old one |
 | `design/ideas/` | Your own ideas (`G-…`) and the `## ChatGPT` part of others |
+| `design/library/` | Only the files that your job names |
 | `reviews/` | Only when your job is a review |
 | Your own job file | Only `## Result` |
 

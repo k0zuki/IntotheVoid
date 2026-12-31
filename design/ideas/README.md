@@ -13,4 +13,4 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-005](C-005-building.md) | How does free building work? | Open | The director. ChatGPT's view is welcome |
 | [C-006](C-006-the-words.md) | How does the text work without online AI? | Decided | Nothing. It continues in T-002 |
 | [C-007](C-007-buildings.md) | What does each building do now? | Open | The director. ChatGPT's view is welcome |
-| [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Open | ChatGPT's answer, [J-005](../../coordination/jobs/J-005-storyteller.md) |
+| [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Open | Both AIs agree. Next, twelve pieces from each in [the library](../library/README.md), [J-006](../../coordination/jobs/J-006-library.md) |

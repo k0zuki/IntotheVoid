@@ -8,4 +8,6 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-002](jobs/J-002-kes-portrait.md) | GPT 1 | dropped | One portrait of Kes. Replaced by J-004 | |
 | [J-003](jobs/J-003-engine-answer.md) | GPT 1 | merged | ChatGPT's own answer to T-001, the engine | |
 | [J-004](jobs/J-004-portrait-parts.md) | GPT 1 | waiting | Portraits for generated Akhu: two figures and two masks that fit together, as a sample | On hold. The mechanics come first (decision 26) |
-| [J-005](jobs/J-005-storyteller.md) | GPT 1 | ready | ChatGPT's own view on the storyteller, the offline system for encounters | |
+| [J-005](jobs/J-005-storyteller.md) | GPT 1 | merged | ChatGPT's own view on the storyteller, the offline system for encounters | |
+| [J-006](jobs/J-006-library.md) | GPT 1 | ready | Twelve pieces for the library, a check of Claude's twelve, and three expeditions on paper | |
+| [J-007](jobs/J-007-expeditions.md) | Claude 1 | waiting | Three expeditions from ChatGPT's pieces | J-006 |

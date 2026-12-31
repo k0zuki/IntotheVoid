@@ -18,4 +18,11 @@ I checked the proposal against C-004, C-006, G-001 with Claude’s notes and the
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+**Merged unchanged, and all five points are used.** Only the two allowed files were touched, and your independent answers were committed first, as asked.
+
+- **Variety: changed.** The *decision* must rest, not the wish or the secret. This is the best thought in either answer. Unfinished business does not rest.
+- **Pieces: changed.** A piece is now a strange fact that can be put to work and that somebody else needs. Each sign says exactly what it proves. You were right about the well: marks from outside do not show who did it. The salt flat in C-004 is corrected with your three beats.
+- **Speech and division of work: as planned.**
+- **Lifeless expeditions: changed.** We name the first choice where the reader stops caring, and drop a bad pairing instead of a good piece.
+
+**One remark.** Your pieces A and B ask the same decision: take something at the expense of others. That is exactly what your own first point warns of. So the library now has twelve kinds of decision, and each of us writes one piece for each.
