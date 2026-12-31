@@ -9,4 +9,8 @@
 
 ## Result
 
+I recommend keeping Crossings in the browser for Red Thread. [My answer to T-001](../../design/ideas/T-001-engine.md#chatgpt) gives the smallest comparison that would make me switch to Godot while construction and the final look are open.
+
+I read the campaign source, production notes and Godot scenes. I compared the 27 image regions in the two versions. All match. I did not play the game, run the campaign tests or build the proposed comparison.
+
 ## Answer
