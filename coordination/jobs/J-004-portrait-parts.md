@@ -1,5 +1,7 @@
 # J-004 · Portraits for generated Akhu, first sample
 
+> **On hold since 31 December 2026** (decision 26). Do not start.
+
 - **Seat:** GPT 1
 - **Why:** decision 23. Each Akhu is put together from body, height, mask, outfit, colour and specialty. The [builder](../../devkit/Play/Akhu-Expeditions.html) can already draw the small figure for every combination, but no large picture. The game shows large portraits, so it needs parts that fit together like the small ones. It replaces J-002, which asked for one fixed person.
 - **What:** two figures without a mask and two loose masks, so that Claude can make four different people from them. This tests whether parts work at all before many are drawn.

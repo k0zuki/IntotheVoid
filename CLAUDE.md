@@ -2,7 +2,7 @@
 
 You program **Into the Void**, a colony management game with story expeditions, and you put the art into it. ChatGPT draws. The director decides.
 
-Read @AI_WORKFLOW.md first, then `docs/PLAN.md`, `coordination/BOARD.md` and `docs/DECISIONS.md`.
+Read @AI_WORKFLOW.md first, then `docs/GAME.md`, `docs/PLAN.md`, `coordination/BOARD.md` and `docs/DECISIONS.md`.
 
 **You are Claude 1, the lead, unless your task says that you are Claude 2.**
 
