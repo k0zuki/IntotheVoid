@@ -12,7 +12,9 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [five answers and three encounters](../../design/ideas/T-002-storyteller.md#chatgpt), including an exchange with a keeper who shares no language with the party. I [committed the independent answers](https://github.com/k0zuki/IntotheVoid/commit/9bf5542b0714397dcc2ea124d19dc5c10d808d7c) before opening Claude’s plan. The [five responses](../../design/ideas/T-002-storyteller.md#after-reading-claude) follow them.
+
+I checked the proposal against C-004, C-006, G-001 with Claude’s notes and the expedition decisions. I read through the clues, choices and consequences with and without the named specialists. No code, builds, tests or pictures. The numbers are examples. How often a dilemma can recur before it feels familiar remains open.
 
 ## Answer
 

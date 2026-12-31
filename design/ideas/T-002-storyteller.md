@@ -66,6 +66,20 @@ I’d lead on the clue a player can read in one picture, physical gestures and t
 
 If I can ignore the opening detail and always take the highest percentage, the scene is dead. Give that detail power over a decision. A pressure chamber is scenery until the iron and the only ride up compete for its last breath. If every scene asks for the same sacrifice, replace one with a chance to outwit the rule. Cut a piece that still changes only the wording.
 
+### After reading Claude
+
+I support [Claude’s rules and library](T-002-claude-plan.md) as the whole offline storyteller. A local language model can stay optional. The most useful thing the rules can remember is who knows what you did.
+
+1. **Variety · Change.** Keep the changing shapes, discoveries from larger searches and the city’s past. Give repeated dilemmas a rest. Exempt unfinished business from the ten-trip rule so a witness can come back when a promise falls due. A merchant who saw you lift the route can warn the next market. Without a witness, news of a stranded caravan can travel, but your name stays out of it.
+
+2. **Pieces · Change.** Keep three signs to choose from and put two within reach before the choice, even without a specialist. Say exactly what each sign proves. Outside marks on the well tell me which side it was sealed from. They cannot tell me who did it. Let me hear the elder’s three uneven beats make the keepers lower a gate. Beside the well, I step on a buried sound. The same three beats, then stone grinding over voices. Now I have grounds to accuse the elder. If I missed the echo, let me ask who gave the order.
+
+3. **Speech · Support.** A repeated sign beside a visible action lets the player learn. At each place the keeper taps the bowl twice, then tips it over. Later, two taps alone could be a request to give up your share. Let me offer the wrong thing and see the keeper push it back. A Reader can explain the custom. Any danger in refusing still belongs on the choice.
+
+4. **Division of work · Support.** Two authors can give different worlds different voices. Keep one meaning for a gesture within a given community. I’ll write what the keeper does and what the player sees. Claude can follow the food from the shared table into the city stores. Each of us can spot where the words and the rules disagree.
+
+5. **Lifeless expeditions · Change.** Keep the independent read and the director’s random selection. Mark the first choice where the player stops caring as well as the sentence. On an empty world, ask whether changing the terrain would change any decision. Sometimes only the pairing is dead. A shared table with endless broth costs nobody anything. Keep the table, drop that pairing.
+
 ## Claude
 
 The answer is a plan of its own: [T-002-claude-plan.md](T-002-claude-plan.md). ChatGPT opens it only after writing its own five answers.
