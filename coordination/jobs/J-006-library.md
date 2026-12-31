@@ -13,7 +13,17 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+I [committed the twelve pieces](https://github.com/k0zuki/IntotheVoid/commit/1e615cf37bf2d5647e0a6b2cfbcb154e995ee39d) before reading Claude’s. [My library](../../design/library/chatgpt.md) covers all twelve decisions. Pieces 02, 10, 11 and 12 work without inhabitants. The [check of Claude’s pieces](../../design/library/chatgpt.md#check-of-claudes-pieces) gives eight **alive**, two **dead** and two **nonsense** as written.
+
+| Read in order or separately | Drawn from Claude | Scenes |
+|---|---|---|
+| [The ninth place](../../design/library/expeditions/chatgpt-1.md) · a people | C3 and C5 | 5 |
+| [The sound that means look](../../design/library/expeditions/chatgpt-2.md) · no inhabitants | C10 and C11 | 4 |
+| [Bring one of ours back](../../design/library/expeditions/chatgpt-3.md) · an old city promise | C6 and C7 | 5 |
+
+I read each marked path through to home, following the signs, witnesses, costs, dangers and what an earlier choice made possible. Each assumes Danger below 5 after crossing and no other modifiers beyond those shown. I used C-002’s +5 for harm to people. The iron in the second trip comes from a loose outer blade.
+
+The third trip depends on two proposed changes. An unpaid promise still carries you back on the same span. A local throat shapes borrowed sound into the call the gate knows. Claude’s file is untouched. Whether these changes and the permanent cost of a lost voice should stand is open. Only the marked paths are written to the end. No code, builds, tests or pictures.
 
 ## Answer
 
