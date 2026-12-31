@@ -1,11 +1,11 @@
 # C-001 · Specialists who live, learn and can die
 STATUS: OPEN
 
-It builds on decisions 23 and 24. What the director said is in decision 24. **Everything below it is Claude's proposal, and every number is a first guess.**
+It builds on decisions 23 to 25. What the director said is in decision 24. **Everything below it is Claude's proposal, and every number is a first guess.**
 
 - **Problem:** today five fixed delegates exist for ever. They learn nothing, and the worst that can happen to them is two cycles of rest. Only 9 of the 103 endings hurt anyone.
 - **What you see:** before a crossing you look at up to six masks. One is a veteran the waders know by name, but her mask is cracked. Do you send her once more, or somebody new whom nobody will recognise?
-- **Touches:** 5, 18, 20, 23, 24. It changes saved games.
+- **Touches:** 5, 18, 20, 23, 24, 25. It changes saved games.
 
 ## The first version
 
@@ -15,7 +15,7 @@ It builds on decisions 23 and 24. What the director said is in decision 24. **Ev
 - It has 4 places, then 5 and 6 as it grows. A new city begins with three Akhu.
 - If nobody is left, the next one costs nothing, so the game cannot get stuck.
 
-**A person stays the same person.** Name, body, height, mask, outfit, colour and specialty are drawn once and kept.
+**A person stays the same person.** Name, body, height, mask, outfit, colour and specialty are drawn once and kept. The look is random for each newcomer, and only the tool shows the specialty (decision 25). No mask appears twice among the living.
 
 **What a survivor gains**
 
