@@ -67,5 +67,11 @@ The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates
 | 49 | 2026-12-31 | A stock written beforehand decides what happens in an expedition. An AI may phrase the text while the game runs, but decides nothing. | The director chose 12C of three. Claude had recommended the stock alone, 12A. |
 | 50 | 2026-12-31 | One to three specialists go. | The director chose 14B of three. No separate reason was given. |
 | 51 | 2026-12-31 | The mask protects an Akhu from almost everything. Harsh places wear them down. Deadly places are never drawn. | The director chose 15A of three. No separate reason was given. |
+| 52 | 2026-12-31 | Online AI is to be avoided. If an AI phrases text, it runs on the player's computer. Refines 49. | The director chose 16A, and asked: "how feasible is it to build a system that works around the generated variables so that we avoid online AI?" The answer is in [C-006](../design/ideas/C-006-the-words.md). |
+| 53 | 2026-12-31 | Every functional building brings its own people. There are no separate homes. | The director chose 17B of three. Claude had recommended homes, 17A. No separate reason was given. |
+| 54 | 2026-12-31 | Specialists carry their tool, and later one thing each from the Workshop, which gives an extra option. The Workshop is unlocked only later in the game. | The director: "18A with workshop being unlockable later in the game". |
+| 55 | 2026-12-31 | A fight works like every risky choice, with a chance that you can see. | The director chose 19A of three. No separate reason was given. |
+| 56 | 2026-12-31 | Save and load whenever you like. | The director chose 20C of three. Claude had recommended one automatic save, 20A. No separate reason was given. |
+| 57 | 2026-12-31 | The example expedition with the salt flat is fine. A new picture for each step is not needed for now. First the environment, the alien species and the choice system must work. | The director: "the salt flat example is ok, maybe we don't need a new picture for each step for now, as long as we have everything else working - the environment, alien species and choice system". |
 
 **Not decided, although it can be played:** every number, the six destinations, the twelve districts, what the Envoy can do on a journey, and how specialists are made, learn, are hurt and die.

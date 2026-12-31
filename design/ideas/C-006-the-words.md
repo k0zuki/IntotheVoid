@@ -1,11 +1,37 @@
 # C-006 · Where the words come from
 STATUS: OPEN
 
-Decided: a stock written beforehand decides what happens. An AI may only phrase it (49). **The rest is Claude's proposal.**
+Decided: a stock written beforehand decides what happens. An AI may only phrase it (49), and online AI is to be avoided (52). **The rest is Claude's proposal.**
 
 - **Problem:** the text should read freshly every time, without the AI inventing things that are not true in the game.
 - **What you see:** the same salt flat, but nobody has ever described it to you in these words.
-- **Touches:** 7, 40, 41, 49.
+- **Touches:** 7, 40, 41, 49, 52.
+
+## Can it work without any online AI? Yes
+
+**Rules decide, a stock of sentences speaks.** The game already knows every fact of the world. So it does not have to invent anything. It only has to find sentences that fit the facts. This technique is old and reliable, it costs nothing to run, and it can be checked.
+
+Every sentence in the stock says when it fits. An example from the salt flat, assembled by hand:
+
+| Fact | Sentence from the stock | Fits when |
+|---|---|---|
+| Salt flat, dark | White ground, black sky, and no line between them | place = salt, light = dark |
+| Sounds stay on the ground | You step on a voice. It says a name and is gone | signature = lying sounds |
+| Broad shell, speaks by trembling | A row of shells. The nearest one begins to tremble | body = shell, speech = trembling |
+| They see their dead in the masks | It does not look at you. It looks at your mask | sees in us = their dead |
+
+Another world takes other sentences. The same facts can choose among several.
+
+| | |
+|---|---|
+| **What it does well** | Places, bodies, gestures, choices, consequences. Always true, always instant, no internet |
+| **What it does badly** | Long, free conversations. So people speak in short sentences, gestures and signs. That suits this world, where hardly anybody shares our language |
+| **What it needs** | Many good sentences. A first version perhaps 500, a full game several thousand. This is a guess. ChatGPT and Claude can write them, and the director judges samples |
+| **When it feels repetitive** | When the same sentence comes back. So the game remembers what it has shown, and we add where it runs thin |
+
+**Two examples from others,** read as summaries, not in full. *Caves of Qud* generates its histories with rules and replaceable sentences, without a language model ([paper](https://pcgworkshop.com/archive/grinblat2017subverting.pdf)). A study with a small model trained for one game needed 1.32 gigabytes and about 2.5 seconds for each text on a good graphics card, and one in five texts did not pass ([study](https://arxiv.org/html/2601.23206)).
+
+**So the game does not depend on an AI at all.** A small one on the player's computer (52) can be added at the end, if it really makes the text better. If not, it is left out.
 
 ## Who does what
 
@@ -24,7 +50,9 @@ Decided: a stock written beforehand decides what happens. An AI may only phrase 
 
 While you read one scene, the game already prepares the next.
 
-## Where does the AI run?
+## If an AI is added: where does it run?
+
+Decided: on the player's computer (52). The comparison stays here as the reason.
 
 | | On the player's computer | On the internet, we pay | With the player's own access |
 |---|---|---|---|
@@ -45,6 +73,6 @@ While you read one scene, the game already prepares the next.
 
 ## Claude
 
-**Support**, on the player's computer. **The risk:** a small model may write worse than our own stock. Then the AI makes the game poorer. So the stock must never be treated as a stopgap.
+**Support** the stock as the real solution, and the small AI only as a possible last polish. **The risk:** a small model may write worse than our own sentences. Then it stays out.
 
 ## Director
