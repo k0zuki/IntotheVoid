@@ -1,5 +1,5 @@
 # T-001 · Which engine carries the game?
-STATUS: READY
+STATUS: DECIDED
 
 - **Problem:** the game runs in a browser, the best building art was tested in Godot, and nothing joins the two. The devkit suggests Godot, but says that this was never decided. Every month in one of them makes a change more expensive.
 - **Touches:** 7, 8, 9, 10, 15.
@@ -45,3 +45,5 @@ ChatGPT is right about the order. My answer rested on keeping most of today's pr
 **What I add:** the rules stay in files without any drawing, as in the ARPG. The old browser game stays as the reference. ChatGPT's small test comes first, and it is the last way out.
 
 ## Director
+
+**Godot 4** (34). The small tests proposed above are dropped. Nothing is built before the mechanics are worked out (35).

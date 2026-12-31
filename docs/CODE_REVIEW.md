@@ -11,7 +11,7 @@ You read Claude's code with fresh eyes: does it work, does it remember correctly
 3. **Fragile places:** rules mixed with drawing, results that differ from the same start, old saved games that no longer load, an important rule without a check.
 4. **Clutter and speed:** unused code, the same thing written twice, work repeated in every frame.
 
-Read the code. You may run the three quick rule checks only if `AI_WORKFLOW.md`, section 7, allows it. If a finding needs another test, name it.
+Read the code. Run no tests unless the job says that the director allowed them (`AI_WORKFLOW.md`, section 7). If a finding needs another test, name it.
 
 ## The report
 

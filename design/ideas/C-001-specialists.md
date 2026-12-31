@@ -41,10 +41,6 @@ It builds on decisions 23 to 25. It changes with [C-003](C-003-chances-you-can-s
 
 The Envoy, who has no choices in the stories yet. Old age, friendships and quarrels, inherited masks, training, contacts who visit the city.
 
-## Smallest test
-
-Red Thread only, in the engine chosen in T-001, with the small figures as pictures. The rules go into a file of their own without any drawing, so they can be checked on their own. **The question:** do you hesitate before you send a cracked veteran?
-
 - **Cost:** Code M · Art S at first: a picture of the Mask House, a crack and a golden seam that fit on every mask
 - **Cuts:** the five fixed delegates and their portraits. Old saved games are carried over: the five keep their names and become ordinary Akhu.
 

@@ -1,6 +1,6 @@
 # How we work
 
-> Approved by the director on 31 December 2026 (decision 21). It follows the ARPG workflow. Section 9 lists what is different, and why. Anything marked PROPOSED still waits for a yes.
+> Approved by the director on 31 December 2026 (decision 21). It follows the ARPG workflow. Section 9 lists what is different, and why.
 
 The common rules for everyone. Claude also reads [`CLAUDE.md`](CLAUDE.md), ChatGPT also reads [`AGENTS.md`](AGENTS.md). If one of them disagrees with this file, this file wins.
 
@@ -28,6 +28,7 @@ There are four seats. **Two are filled now, two are only prepared.**
 | What is the whole game? | [`docs/GAME.md`](docs/GAME.md). Only ✔ is decided |
 | What are we building now, and what waits for the director? | [`docs/PLAN.md`](docs/PLAN.md), one page |
 | Who does what next? | [`coordination/BOARD.md`](coordination/BOARD.md), with one file per job in `coordination/jobs/` |
+| Which rules are still open? | [`docs/MECHANICS.md`](docs/MECHANICS.md) |
 | Which ideas are open? | [`design/ideas/`](design/ideas/README.md) |
 | What happened? | The merged pull requests. There is no separate log |
 | What does the live game do? | `game/`. The code and its data win over any description |
@@ -94,8 +95,7 @@ The director answers in one line, such as `T-001 A · G-002 no`. Claude records 
 
 ## 7. Checks and reviews
 
-- **Tests need the director's yes first**, as in the ARPG. That covers automated players, trial builds and long test runs.
-- **PROPOSED exception:** the game's three rule checks may run at any time. They take under two seconds together and find broken story links and broken city rules.
+- **No tests before the game mechanics are worked out** (decision 35). That covers automated players, trial builds and the game's rule checks. Do not propose small tests either. Afterwards, every test needs the director's yes first, as in the ARPG.
 - Say what was checked, how, and what was not. Never call untested work tested. Passing checks do not mean that the game is fun or looks right.
 - **After each bigger feature** Claude 1 writes a review job for ChatGPT, which follows [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md). **The next bigger feature starts only when that review is answered.** Nobody reviews their own work.
 - A change to saved games is reviewed before it is merged.

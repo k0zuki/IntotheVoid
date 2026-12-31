@@ -47,5 +47,9 @@ The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates
 | 29 | 2026-12-31 | A risky choice has a chance. The player sees it before choosing, and it gets better with the right people. | The director chose 3B of two. No separate reason was given. |
 | 30 | 2026-12-31 | Time at home passes in turns. A crossing costs a turn. | The director chose 4A of two. No separate reason was given. |
 | 31 | 2026-12-31 | Mechanics first. Lore and story are worked out later. Until then the danger has only a working name. | "we will work out the lore/story later, focus on game mechanics first" |
+| 32 | 2026-12-31 | The danger grows through what the city does: crossing, building, harming others. Staying at home and not exploring must be bad as well. Refines 27. | "C, but staying at home and not exploring = bad." Claude had recommended blows at fixed times |
+| 33 | 2026-12-31 | The lore for now, very short: the Akhu are looking for something or someone that they desperately need for their "purpose". | "for now very short lore should be that the akhu are looking for something/someone that they desperately need for their "purpose"" |
+| 34 | 2026-12-31 | The engine is Godot 4. Building in it starts when the mechanics are settled (35). | "gpt recommends godot". Claude reads this as a yes to T-001, which both AIs recommend |
+| 35 | 2026-12-31 | No tests and no trial builds before the game mechanics are worked out completely. The AIs do not propose small tests until then. | "no tests before we figure out all the kinks and everything of the game mechanics, so stop pushing the "little tests"" |
 
 **Not decided, although it can be played:** every number, the sending of exactly two, the six destinations, the twelve districts, what the Envoy can do on a journey, and how specialists are made, learn, are hurt and die.

@@ -57,9 +57,9 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - ✔ **Risk:** a risky choice has a chance that you see first, better with the right people (29).
 - ✔ **Time:** in turns. A crossing costs one (30).
 
+- ✔ **What the Akhu want:** something or someone that they desperately need for their purpose (33).
+- ✔ **Pressure:** what the city does feeds the danger. Staying at home without exploring is bad too (32).
+
 ## ? What must be settled next
 
-1. **How does the danger grow, what does it cost, what pushes it back?** Proposed in [C-002](../design/ideas/C-002-the-danger.md). What it is in the story comes later (31).
-2. **How do chances work?** Proposed in [C-003](../design/ideas/C-003-chances-you-can-see.md).
-3. **How do specialists learn, suffer and die?** Proposed in [C-001](../design/ideas/C-001-specialists.md).
-4. **Can the danger be beaten for good, and what then?**
+Every open rule, with a proposal for each, is in [MECHANICS.md](MECHANICS.md).
