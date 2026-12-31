@@ -59,7 +59,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 
 ## ? What must be settled next
 
-1. **What is the danger?** Claude proposes that [the Grand Void itself is closing](../design/ideas/C-002-the-gap-is-closing.md).
+1. **How does the danger grow, what does it cost, what pushes it back?** Proposed in [C-002](../design/ideas/C-002-the-danger.md). What it is in the story comes later (31).
 2. **How do chances work?** Proposed in [C-003](../design/ideas/C-003-chances-you-can-see.md).
 3. **How do specialists learn, suffer and die?** Proposed in [C-001](../design/ideas/C-001-specialists.md).
 4. **Can the danger be beaten for good, and what then?**
