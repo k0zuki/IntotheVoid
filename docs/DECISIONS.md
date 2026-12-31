@@ -46,5 +46,6 @@ The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates
 | 28 | 2026-12-31 | The game is one long city, and it can fall. | The director chose 2A of three. No separate reason was given. |
 | 29 | 2026-12-31 | A risky choice has a chance. The player sees it before choosing, and it gets better with the right people. | The director chose 3B of two. No separate reason was given. |
 | 30 | 2026-12-31 | Time at home passes in turns. A crossing costs a turn. | The director chose 4A of two. No separate reason was given. |
+| 31 | 2026-12-31 | Mechanics first. Lore and story are worked out later. Until then the danger has only a working name. | "we will work out the lore/story later, focus on game mechanics first" |
 
 **Not decided, although it can be played:** every number, the sending of exactly two, the six destinations, the twelve districts, what the Envoy can do on a journey, and how specialists are made, learn, are hurt and die.

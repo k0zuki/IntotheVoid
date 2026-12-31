@@ -10,7 +10,7 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 
 | | Question | Claude recommends |
 |---|---|---|
-| 1 | [C-002](../design/ideas/C-002-the-gap-is-closing.md): what is the danger at home? | The Grand Void is closing |
+| 1 | [C-002](../design/ideas/C-002-the-danger.md): how does the danger work? Its story comes later (31) | In blows every fourth turn, each stronger, always announced |
 | 2 | [T-001](../design/ideas/T-001-engine.md): which engine? | Godot now, after one small test. Both AIs agree |
 | 3 | May the three quick rule checks run without asking? | Yes. Under two seconds, and they find broken story links |
 | 4 | [C-001](../design/ideas/C-001-specialists.md), specialists, and [C-003](../design/ideas/C-003-chances-you-can-see.md), chances: are they right? | Yes, as a first version for Red Thread |
@@ -29,4 +29,4 @@ Sound follows when stage 1 is right. Nothing from a later stage is built early.
 
 ## Biggest risk
 
-**Size.** The devkit already holds sixteen playable versions and 192 written scenes. Adding is easy, joining is hard. Stage 1 therefore uses one destination, and the specialists are the only new system in it.
+**Size.** The devkit already holds sixteen playable versions and 192 written scenes. Adding is easy, joining is hard. Stage 1 therefore uses one destination, and three new systems are the limit: specialists, the danger and visible chances.
