@@ -345,8 +345,8 @@ Keep a basalt overhang, a three-metre tide and a narrow dry ledge fixed. Where b
 
 **What I would change**
 
-1. **Draw 25 of the 140.** 41 more follow from those, 21 are only a look, 9 belong to the written situation. 30 merge with a neighbour, 7 wait and 7 can go. Seven of them, for example, all ask what somebody does with a stranger.
-2. **Choose the situation first, then the world around it.** G-001 creates the place first, looks for a situation that fits, and takes "a simpler discovery" if there is none. With few situations, many worlds would then be dull. The other way round, every world has a strong centre, and everything the situation does not need is still free.
+1. **Draw 25 of the 140.** 41 more follow from those, 21 are only a look, 9 belong to the situation itself. 30 merge with a neighbour, 7 wait and 7 can go. Seven of them, for example, all ask what somebody does with a stranger.
+2. **Generate the situation as well.** G-001 picks one from written situations and takes "a simpler discovery" if none fits. The director wants expeditions that almost never come back (41), and a list cannot do that. In [C-004](C-004-new-worlds.md) the situation is tied from six parts. ChatGPT's order, first the place and then the situation, is right. I had first proposed the opposite and take it back.
 3. **Words instead of measurements.** Light, like home, heavy. No player sees the difference between 3 and 10 bar.
 4. **Playable for the Akhu.** 700 °C or no air at all would end every journey at the threshold. First we must settle what an Akhu can endure.
 5. **The seven fields of technology become three:** the era, one thing they are far ahead in, and one they lack.
@@ -361,6 +361,6 @@ G-001 describes worlds well, but hardly what they mean for our game. I would add
 - **What happened here,** one event that marks land, houses and people alike.
 - **What is only here,** one thing per world that exists nowhere else.
 
-**The risk in my version:** with fewer variables, more depends on well-written situations. They are the real work.
+**The risk in my version:** with fewer variables, more depends on the parts of the situation. Writing many good ones is the real work.
 
 ## Director

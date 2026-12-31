@@ -29,17 +29,17 @@ It builds on decisions 23 to 25. Since every world is new (40), knowledge and co
 
 | | How | What it does |
 |---|---|---|
-| **Cracked mask** | An ending that hurts them | They rest as today. **If they are hurt again while the mask is cracked, they die.** The Infirmary can mend it for 1 lore. A golden seam stays visible for good |
+| **Cracked mask** | An ending that hurts them | They rest as today. **If they are hurt again while the mask is cracked, they die** (46). The Infirmary can mend it for 1 lore. A golden seam stays visible for good |
 | **Bad name** | They harmed people out there | Word travels. Meeting a people that speaks is harder for them, until they have helped somebody |
 | **Shaken** | Their companion died | 1 less force until they come home safely once |
 
-**Death never comes from a hidden danger.** The crack is shown before departure. A risky choice shows its chance, and says when failing would kill.
+**Death never comes from a hidden danger.** The crack is shown before departure. A risky choice shows its chance, and says when failing would kill. A few choices can kill at once, and they are clearly marked (46).
 
 **When somebody dies,** the companion brings the mask home. It hangs in the Archive with their name, their journeys and 2 lore. What they knew and whom they knew is gone. If both die, nothing comes home from that trip.
 
 ## Later, not now
 
-The Envoy, who has no choices in the stories yet. Old age, friendships and quarrels, inherited masks, training, contacts who visit the city.
+Old age, friendships and quarrels, inherited masks, training, contacts who visit the city.
 
 - **Cost:** Code M · Art S at first: a picture of the Mask House, a crack and a golden seam that fit on every mask
 - **Cuts:** the five fixed delegates and their portraits. Old saved games are carried over: the five keep their names and become ordinary Akhu.

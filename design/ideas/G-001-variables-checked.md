@@ -1,13 +1,13 @@
 # The variables of G-001, one by one
 
-Claude's check of the 140 variables in [G-001](G-001-alien-worlds.md), written on 31 December 2026 after decision 40: every world is new, and normally nobody returns. It is a proposal. ChatGPT's list is unchanged. The summary stands in G-001 under Claude.
+Claude's check of the 140 variables in [G-001](G-001-alien-worlds.md), written on 31 December 2026 after decision 40: every world is new, and normally nobody returns. Brought in line with decisions 41 to 46 the same day. It is a proposal. ChatGPT's list is unchanged. The summary stands in G-001 under Claude.
 
 | Mark | Meaning | How many |
 |---|---|---|
 | **draw** | Drawn for a world, because it changes what the player can do or understand | 25 |
 | follows | Not drawn. It follows from something that is, so that the world fits together | 41 |
 | look | Free, but only a look. It never changes a rule | 21 |
-| situation | Written by hand as part of a situation | 9 |
+| situation | Part of the generated knot or its options ([C-004](C-004-new-worlds.md)), not drawn by itself | 9 |
 | merge | Merged into another one, because both answer the same question | 30 |
 | later | Later, mostly for story worlds with a way back | 7 |
 | drop | Dropped, because nobody can notice it in one visit | 7 |
@@ -42,7 +42,7 @@ Two small ones besides: **sound** as a clue, noted now and made later (17), and 
 | Variable | | What Claude would do |
 |---|---|---|
 | Occupation | **draw** | Nobody, animals, a people, or what a people left behind. Barren and abandoned stay, seasonal goes to the situation |
-| Biome | **draw** | Stays the main draw. A specialist can learn it as a "kind of place" (C-001). Six is right for a start |
+| Biome | **draw** | Stays the main draw. A specialist can learn it as a "kind of place" (C-001). Six is a start, but far too few for worlds that hardly ever come back (41) |
 | Geography | merge | Into Biome. Mountain or canyon is a look of the same biome |
 | Dominant material | follows | From Biome |
 | Gravity | **draw** | Three words, not five numbers: light, like home, heavy. Light: longer ways, heavy: carrying costs more |
@@ -61,7 +61,7 @@ Two small ones besides: **sound** as a clue, noted now and made later (17), and 
 | Colour palette | look | Keep. Contrast only for clues is a good rule |
 | Ecological richness | follows | From Biome and Occupation |
 | Dominant life | follows | From Biome |
-| Resource type | **draw** | Only our own goods: food, iron, lore. The six types are how they look |
+| Resource type | **draw** | What this place has. It decides what comes home (45) |
 | Resource abundance | **draw** | Three steps: little, enough, much. Shown before the party goes deeper |
 | Hazards | **draw** | One main hazard, seldom two. Each needs a visible warning, as ChatGPT says |
 | Anomalies | merge | Into the new Signature, and then every world has one |
@@ -111,15 +111,15 @@ Two small ones besides: **sound** as a clue, noted now and made later (17), and 
 | Operational state | **draw** | Dead, asleep, running, failing. Decides whether an empty world is tense |
 | Original purpose | **draw** | What a ruin was for. The riddle of the visit |
 | Remaining machinery | follows | From Original purpose |
-| Remaining intelligence | situation | A situation of its own, and a good one |
+| Remaining intelligence | situation | A side in the knot, and a good one |
 | Natural phenomenon | merge | Into the new Signature |
 | Biological feature | merge | Into the new Signature |
 | Resource deposit | merge | Into Resource type, or it is counted twice |
-| Discoverable knowledge | merge | Into Resource type, as lore |
+| Discoverable knowledge | merge | Into what comes home (45) |
 | Interactions | situation | This is the situation itself. Always being able to leave stays a rule |
 | Site hazard | merge | Into Hazards |
-| Hidden properties | situation | Must be written, or the clue will not fit |
-| Consequences | situation | Written, and then recorded |
+| Hidden properties | situation | One of the secrets in the knot. Its clue comes with it |
+| Consequences | situation | Follow from the option, and are then recorded |
 | Historical evidence | follows | From What happened here |
 | Connection to other worlds | **draw** | Up from a detail to a main draw: this is the Echo (C-004) |
 
@@ -128,7 +128,7 @@ Two small ones besides: **sound** as a clue, noted now and made later (17), and 
 | Variable | | What Claude would do |
 |---|---|---|
 | Intelligence · observable capacities | merge | Into Occupation: animals or a people. Finer steps cannot be seen in one meeting |
-| Consciousness | later | A hive mind is too good for a dice roll. Better a written situation |
+| Consciousness | later | A strong part for a later search (38) |
 | Reasoning style | drop | Cannot be seen or used |
 | Memory | drop | Matters only on a return |
 | Perception of time and planning horizon | drop | Cannot be seen in one visit |
@@ -163,7 +163,7 @@ Two small ones besides: **sound** as a clue, noted now and made later (17), and 
 
 | Variable | | What Claude would do |
 |---|---|---|
-| Immediate situation | **draw** | **The most important row of all 140.** It should be drawn first |
+| Immediate situation | **draw** | **The most important row of all 140.** Not one draw but six, tied into a knot ([C-004](C-004-new-worlds.md)) |
 | Resource security | merge | Into the new What they want |
 | Political stability | merge | Into the new How many sides |
 | External threats | situation | Part of the situation |
