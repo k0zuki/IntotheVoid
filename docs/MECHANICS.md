@@ -33,6 +33,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 | Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md) |
 | How building works | [C-005](../design/ideas/C-005-building.md) |
 | What each building does | [C-007](../design/ideas/C-007-buildings.md) |
+| How the base is laid out, its parts and its look | [T-003](../design/ideas/T-003-home-world.md), by both AIs |
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md) |
 | Danger and Purpose | [C-002](../design/ideas/C-002-the-danger.md) |
