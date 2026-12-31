@@ -15,11 +15,18 @@ Decided: every world is unknown and new (40). An expedition is a small role-play
 
 Every encounter is that sentence, with drawn values in it. The need comes from the species, the change from the environment, the obstacle from the two together, and the way out from what Akhu are and carry.
 
-**Three worlds drawn at random, followed step by step: [C-004-three-worlds.md](C-004-three-worlds.md).** That page is the best way to judge this idea.
+**A drawn world with a people in it, followed step by step: [the one on the ice](C-004-second-round.md#d--a-new-world-with-a-people).** That is the best way to judge this idea.
+
+| Page | What it holds |
+|---|---|
+| [Tables](C-004-tables.md) | What every thing, body, force and verb does. **The storyteller itself** |
+| [Second round](C-004-second-round.md) | Four random worlds, followed with these rules |
+| [ChatGPT's three draws](C-004-gpt-worlds.md) | How the first rules failed |
+| [Claude's first three draws](C-004-three-worlds.md) | How the idea began |
 
 ## 1. What is drawn
 
-Each value says what it **does**, not what it means. A few examples of each. The full game needs more values, never more stories.
+Each value says what it **does**, not what it means. Exactly what, is in the [tables](C-004-tables.md). The full game needs more values, never more stories.
 
 **The place**
 
@@ -29,7 +36,9 @@ Each value says what it **does**, not what it means. A few examples of each. The
 | **Place** | *Tidal reach:* liquid and food, little firm ground. *Basalt vault:* warmth, iron, a ceiling, no light. *Cloud shelf:* light and height, edges, no liquid. *Salt flat:* light, a thin crust, liquid below, no shelter, no iron. *Ice basin:* frozen liquid, stillness, no warmth. *Fungal forest:* food, shelter, a ceiling of caps, soft ground |
 | **What moves here** | *Flood:* lifts what is light, covers what is low. *Cold:* makes stiff, hardens liquid. *Dark:* ends what needs light. *Wind:* carries off what is light, swallows smell and sound. *Shaking:* breaks what is joined, opens and shuts ways. *Spores:* settle and grow on what stands still. **It returns, so it is also the clock** |
 | **Gravity · Air** | Light, like home, heavy · mild, harsh |
-| **What is only here** | Drawn as well, from two halves: *sound, light, weight, warmth, shadow* or *liquid* · *stays where it was left, arrives late, passes over by touch, gathers around iron, turns round from time to time* or *leaves whatever stands still*. That gives 36, and no city meets the same one twice |
+| **What is only here** | Drawn as well, from two halves: *sound, light, weight, warmth, shadow* or *liquid* · *stays where it was left, arrives late, passes over by touch, gathers around iron, turns round from time to time* or *leaves whatever stands still*. That gives 36. What each makes possible is in [table 5](C-004-tables.md#5-only-here-what-each-strange-rule-makes-possible) |
+| **Three things** | One on the way, one in the middle, one beyond, from [table 1](C-004-tables.md#1-things-every-place-has-three) |
+| **The bond** | The middle holds the way · keeps shut what lies beyond · feeds a growth that reaches there |
 | **What can be found · Trace** | Food, iron, lore, a special material · yes, no |
 
 **The species**
@@ -44,7 +53,7 @@ Each value says what it **does**, not what it means. A few examples of each. The
 | **Notices** | Light, sound, smell, trembling, warmth, iron. *It knows nothing of the others.* **It speaks in the way it notices** |
 | **Meets us** | Curious, friendly, wary, demanding, hostile |
 | **Sacred · Decides** | What the dead left, giving back, knowing, obeying, being free, the guest, strength · nobody, all, the eldest, one, a machine, the dead. *Animals have neither* |
-| **Custom** | *Forbids* or *demands* one of the verbs from section 3, on what is sacred to them. *Only for a people* |
+| **Custom** | *Forbids* or *demands* one of the verbs from section 3, on one of the three things. *Only for a people, or what a people left* |
 | **Sides** | One, or two. A second side lives on something else |
 
 **The past**
@@ -55,29 +64,31 @@ Each value says what it **does**, not what it means. A few examples of each. The
 | **It hit** | The source of what they live on · the way there · somebody on the way |
 | **Where they are now** | Whoever went away or took something: close by · far away · dead |
 
-## 2. The eleven rules
+## 2. The ten rules
 
-They are always asked in this order. Each answer uses only what was drawn and the answers before it.
+Always asked in this order. Each answer uses only what was drawn, the tables, and the answers before it.
 
-1. **The source.** Where does this place have what they live on? If it has none, the source is a single thing, and it is guarded.
-2. **The break.** What happened, and what it hit: the source, the way, or somebody.
-3. **Why they cannot mend it.** Go through how they move, grip, how large they are, what they notice. The first that fails is the reason. If nothing fails, what is sacred or whoever decides forbids it.
-4. **Too late.** What moves here comes back. What does it do to the break, to them, to the way home?
-5. **Only here.** Apply the one strange rule to the source, the break and the clock. **It must make possible at least one deed that would be impossible anywhere else.** If it does not, it is drawn again.
-6. **The price.** Whatever could mend the break is taken from somewhere. Who or what depended on that? With two sides, it is the other side.
-7. **Us.** What of us do they notice, and what do they not notice at all? What of us disturbs what they live on? Then comes how they meet strangers.
-8. **The trace** lies where no body from here can reach. That is why it is still there. In an empty world it lies where whoever came last could not reach.
-9. **What they may not do.** The custom forbids or demands one verb. If it touches the break, there is a second reason why they have not mended it, and helping them can offend them.
-10. **Whoever is not here.** If somebody went away or took something, they are a side too. They live on what was drawn for the second side, and they have left one sign of their body on the way.
-11. **What we can do.** See the next section.
+1. **Lay out the place.** Three things, the bond between them, and whatever the strange rule brings along. What can be found, and the trace, get their spots.
+2. **What happened.** Change one thing: before, after, and the sign it left.
+3. **Who is here now?** This decides how the rest is asked.
+   - **Animals or a people:** what they live on is in the middle. If this place cannot give it, the middle is replaced by a small store of it. If they live on nearness, the middle is where they gather.
+   - **What a people left behind:** their body explains marks, sizes and what they could never reach. Their custom is still to be seen. They want nothing.
+   - **Nobody:** whoever was here once left at most one mark. "Close by" then means "not long ago".
+4. **Why has nobody mended it?** Only for the living. Go through [table 6](C-004-tables.md#6-bodies-can-it-or-can-it-not) and stop at the first "no".
+5. **Too late.** What does the thing that moves here do to each of the three things, to them, and to us?
+6. **Only here.** Which deed does the strange rule make possible, and on which of the three things?
+7. **The price.** Follow the bond. Who or what else changes, if you do it? If nothing does, it is free.
+8. **Us.** Only for the living. What of us do they notice? **What do we notice that they do not?** How do they meet strangers?
+9. **The custom.** Which fact does it tell? Is that still true after what happened?
+10. **The deeds.** At least three that change different things, besides leaving. If there are fewer, the three things are drawn again, not the world.
 
-*Rules 9 and 10 are new. They close two holes that showed in the three worlds.*
+*Rewritten after ChatGPT's check. The first rules asked what goes wrong before anything had been put in place. So its three worlds had nothing to act upon, and in Claude's own three the missing things had been filled in without saying so.*
 
 Then the truth is fixed. It never changes again, except by what you do, so signs never lie. You may load whenever you like (56), but the same gap opens on the same world.
 
 ## 3. The deeds
 
-There is no list for each scene. There are about twenty verbs, and each works on a property:
+There is no list for each scene. There are twenty verbs, and each works on a property ([table 8](C-004-tables.md#8-verbs-what-they-work-on)):
 
 *give · take · carry · hold · push · open · shut · join · cut · wake · stop · warm · cool · call · keep silent · stand still · show · lead · wait · leave*
 
@@ -116,7 +127,7 @@ It depends on the place and on what happened there (45):
 
 ## 7. So that nothing comes back
 
-- "What is only here" never comes twice in one city.
+- "What is only here" rests for twenty expeditions, and never returns with the same place.
 - **The same need with the same reason why they cannot** rests for ten expeditions. That is what one would recognise, more than a landscape.
 - Each larger search (38) opens new values: new places, bodies, needs.
 - **The city remembers up to five open facts:** a witness, a promise, somebody who left, a thing that is missing, such as a hole with the exact shape of what was taken. A later world may take one of them as a drawn value (44). So the past enters like any other value, and nobody writes a sequel.
@@ -172,7 +183,7 @@ For rule 5, name the exact deed that becomes impossible if we remove only the st
 
 - **Correct but cold.** A problem that follows from the facts is always logical. It is not always moving. The nearness between bodies, what is sacred, and what happened must weigh as much as physics.
 - **Too much physics.** The player must understand the strange rule after one scene.
-- **Rules with holes.** Where the rules say nothing, the game would be silent. The three examples name each hole.
+- **Rules with holes.** Where the rules say nothing, the game would be silent. ChatGPT found the largest one: values without things. What is still missing stands at the end of [the second round](C-004-second-round.md#what-holds-and-what-does-not).
 - **Pictures.** One picture for each world (57), assembled from the same values.
 
 ## Director
