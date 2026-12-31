@@ -1,7 +1,7 @@
 # C-001 · Specialists who live, learn and can die
 STATUS: OPEN
 
-It builds on decisions 23 to 25. What the director said is in decision 24. **Everything below it is Claude's proposal, and every number is a first guess.**
+It builds on decisions 23 to 25. It changes with [C-003](C-003-chances-you-can-see.md), because risky choices now have a visible chance (29). What the director said is in decision 24. **Everything below it is Claude's proposal, and every number is a first guess.**
 
 - **Problem:** today five fixed delegates exist for ever. They learn nothing, and the worst that can happen to them is two cycles of rest. Only 9 of the 103 endings hurt anyone.
 - **What you see:** before a crossing you look at up to six masks. One is a veteran the waders know by name, but her mask is cracked. Do you send her once more, or somebody new whom nobody will recognise?
@@ -33,7 +33,7 @@ It builds on decisions 23 to 25. What the director said is in decision 24. **Eve
 | **Blamed** | They were there when the city was shut out | That world recognises them. No friendly welcome while they are in the party, until somebody makes amends |
 | **Shaken** | Their companion died | 1 less force until they come home safely once |
 
-**Death is never a hidden roll of the dice.** The crack is shown before departure, and choices that can hurt say so.
+**Death never comes from a hidden danger.** The crack is shown before departure. A risky choice shows its chance, and says when failing would kill.
 
 **When somebody dies,** the companion brings the mask home. It hangs in the Archive with their name, their journeys and 2 lore. What they knew and whom they knew is gone. If both die, nothing comes home from that trip.
 
@@ -43,7 +43,7 @@ The Envoy, who has no choices in the stories yet. Old age, friendships and quarr
 
 ## Smallest test
 
-Red Thread only, in today's browser game, with the small figures as pictures. The rules go into a file of their own without any drawing, so they survive a change of engine (T-001). **The question:** do you hesitate before you send a cracked veteran?
+Red Thread only, in the engine chosen in T-001, with the small figures as pictures. The rules go into a file of their own without any drawing, so they can be checked on their own. **The question:** do you hesitate before you send a cracked veteran?
 
 - **Cost:** Code M · Art S at first: a picture of the Mask House, a crack and a golden seam that fit on every mask
 - **Cuts:** the five fixed delegates and their portraits. Old saved games are carried over: the five keep their names and become ordinary Akhu.

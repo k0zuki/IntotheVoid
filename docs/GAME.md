@@ -37,7 +37,7 @@
 | ◇ People, and the building that makes them ready | ✔ The same people, changed |
 | ◇ Food and iron for the passage | ✔ Resources, or nothing |
 | ◇ Knowledge about where to go and what to expect | ✔ Knowledge that opens new buildings and new answers |
-| ◇ A reason to go | ◇ A reason to build differently |
+| ✔ A reason to go: the danger at home (27) | ◇ A reason to build differently |
 
 ## What is thin in today's version
 
@@ -50,9 +50,16 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - **Who goes matters as a key.** 62 choices open only for one specialty. A person has nothing else that counts.
 - **The best part already works:** a world remembers what you did, and the next visit begins differently.
 
-## ? What must be settled first
+## The core, since 31 December 2026
 
-1. **Why does the city have to go through?** Need, ambition, or a danger that grows?
-2. **Can you lose, and does the game end?** One long city, or separate attempts with an end?
-3. **How does a risky choice turn out?** Always certain if you have the right person, or with a chance that you can see?
-4. **How does time pass at home?** In turns, as today, or running, with a pause?
+- ✔ **Why go through:** a danger at home grows, and the answer lies out there (27).
+- ✔ **Losing:** one long city, and it can fall (28).
+- ✔ **Risk:** a risky choice has a chance that you see first, better with the right people (29).
+- ✔ **Time:** in turns. A crossing costs one (30).
+
+## ? What must be settled next
+
+1. **What is the danger?** Claude proposes that [the Grand Void itself is closing](../design/ideas/C-002-the-gap-is-closing.md).
+2. **How do chances work?** Proposed in [C-003](../design/ideas/C-003-chances-you-can-see.md).
+3. **How do specialists learn, suffer and die?** Proposed in [C-001](../design/ideas/C-001-specialists.md).
+4. **Can the danger be beaten for good, and what then?**
