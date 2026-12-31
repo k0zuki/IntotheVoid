@@ -38,9 +38,9 @@ Decided by the director, see [`docs/DECISIONS.md`](docs/DECISIONS.md):
 - **Nothing that looks like Earth.** No scrolls, telescopes, hammers, helmets or bottles. Each tool shows its owner's work in an Akhu way.
 - **Other worlds** use the same shadows and edges, with other materials, colours and shapes. The body of a people shapes its buildings.
 
-**What to look at,** once `devkit/` is here: plates A74 to A76 for masks, clothing and tools, A70 for how a tool is held, A26 and A53 for the city, and `Docs/People.md`.
+**What to look at,** in `devkit/`: plates A74 to A76 for masks, clothing and tools, A70 for how a tool is held, A26 and A53 for the city, and `Docs/People.md`.
 
-**What not to use:** the ships (plates A01 to A24 and everything around them), and the four body shapes of the Vey (A48, A49).
+**What not to use:** the ships (plates A01 to A24, which are not in this copy), and the four body shapes of the Vey (A48, A49).
 
 No picture is final until the director approves it in the game.
 

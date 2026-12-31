@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Ilo",
+    "body": 0,
+    "mask": 0,
+    "outfit": 0,
+    "tool": 0,
+    "dye": 0,
+    "mood": 0
+  },
+  {
+    "name": "Kes",
+    "body": 1,
+    "mask": 1,
+    "outfit": 1,
+    "tool": 1,
+    "dye": 0,
+    "mood": 0
+  },
+  {
+    "name": "Orra",
+    "body": 2,
+    "mask": 2,
+    "outfit": 2,
+    "tool": 2,
+    "dye": 0,
+    "mood": 0
+  },
+  {
+    "name": "Ven",
+    "body": 3,
+    "mask": 3,
+    "outfit": 3,
+    "tool": 3,
+    "dye": 0,
+    "mood": 0
+  },
+  {
+    "name": "Tal",
+    "body": 4,
+    "mask": 4,
+    "outfit": 4,
+    "tool": 4,
+    "dye": 0,
+    "mood": 0
+  },
+  {
+    "name": "Siv",
+    "body": 3,
+    "mask": 4,
+    "outfit": 0,
+    "tool": 1,
+    "dye": 1,
+    "mood": 1
+  },
+  {
+    "name": "Oru",
+    "body": 4,
+    "mask": 0,
+    "outfit": 2,
+    "tool": 3,
+    "dye": 4,
+    "mood": 0
+  },
+  {
+    "name": "Keth",
+    "body": 1,
+    "mask": 3,
+    "outfit": 1,
+    "tool": 0,
+    "dye": 2,
+    "mood": 0
+  },
+  {
+    "name": "Aru",
+    "body": 2,
+    "mask": 1,
+    "outfit": 4,
+    "tool": 2,
+    "dye": 5,
+    "mood": 1
+  },
+  {
+    "name": "Neli",
+    "body": 0,
+    "mask": 2,
+    "outfit": 3,
+    "tool": 4,
+    "dye": 3,
+    "mood": 0
+  }
+]

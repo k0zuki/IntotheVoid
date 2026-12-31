@@ -1,0 +1,5 @@
+const fs = require('node:fs')
+const path = require('node:path')
+const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8')
+const script = ['model','sky','folk','kit','art','ui'].map(name=>read(name+'.js')).join('\n')
+fs.writeFileSync(path.join(__dirname,'..','Weighhouse-Workshop.html'),read('page.tpl').replace('APP_SOURCE',()=>script))

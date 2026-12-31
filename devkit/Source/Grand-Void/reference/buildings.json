@@ -1,0 +1,86 @@
+[
+  {
+    "id": "glasshouse",
+    "name": "Glasshouse",
+    "stage": "Founding",
+    "description": "Water from the Foundry runs beneath beds of barley. On cold mornings the glass steams over before the first shift.",
+    "effect": "Produces 2 food per cycle while staffed."
+  },
+  {
+    "id": "orchard",
+    "name": "Orchard",
+    "stage": "Founding",
+    "description": "Dwarf pears grow along retired lift cables. The growers sleep in the warm vaults behind the fruit cellars.",
+    "effect": "Produces 2 food per cycle while staffed. The Sun Garden adds 1."
+  },
+  {
+    "id": "foundry",
+    "name": "Foundry",
+    "stage": "Founding",
+    "description": "Smelters cast rails, lifelines and the iron weights that balance the Stair whenever one wing grows faster than the other.",
+    "effect": "Produces 2 iron per cycle while staffed."
+  },
+  {
+    "id": "watch",
+    "name": "Watch",
+    "stage": "Founding",
+    "description": "The lookout starts empty. To send a fire team with the first delegation, pull a shift off the furnaces or the terraces.",
+    "effect": "Adds 1 force per crossing while staffed."
+  },
+  {
+    "id": "archive",
+    "name": "Archive",
+    "stage": "First expansion",
+    "description": "Copyists lay recovered maps beside accounts from earlier crossings. The oldest records cover the backs of spent masks.",
+    "effect": "Costs 3 iron. Produces 1 lore per cycle while staffed."
+  },
+  {
+    "id": "infirmary",
+    "name": "Infirmary",
+    "stage": "First expansion",
+    "description": "Quarantine crews meet returning delegates on a side stair. Behind the canvas shades, mask makers repair fractured faces.",
+    "effect": "Costs 3 iron. Prevents 1 injury per crossing while staffed."
+  },
+  {
+    "id": "granary",
+    "name": "Granary",
+    "stage": "Beyond the gate",
+    "description": "A storm reaches Lif Khuf every fourth cycle. Seal grain in the towers before the passes close.",
+    "effect": "Reserve up to 3 food to cover the next storm’s extra demand."
+  },
+  {
+    "id": "ballast",
+    "name": "Ballast House",
+    "stage": "Beyond the gate",
+    "description": "A double drum hauls trial weights back out of the mist. The Foundry can melt them down or the city can reuse them.",
+    "effect": "Spend a shift to recover 1 iron from the last crossing’s ballast."
+  },
+  {
+    "id": "listening",
+    "name": "Listening House",
+    "stage": "Beyond the gate",
+    "description": "The brass horn turns toward the Grand Void. A regular tapping beneath the surf might be the only warning a party gets.",
+    "effect": "Spend 1 lore to hear an extra clue before choosing delegates."
+  },
+  {
+    "id": "guest",
+    "name": "Guest Court",
+    "stage": "Beyond the gate",
+    "description": "A shared table stands on the landing. The first delegation to return with an ally earns the right to set a place here.",
+    "effect": "Host one ally to arrange a visit with a specific request."
+  },
+  {
+    "id": "graft",
+    "name": "Graft Nursery",
+    "stage": "Beyond the gate",
+    "description": "A living fan from Honeydark takes root under glass. Its first orange bud becomes the centre of a new growing district.",
+    "effect": "The Honeydark graft supplies 1 food per cycle while planted."
+  },
+  {
+    "id": "tide",
+    "name": "Tide Nursery",
+    "stage": "Beyond the gate",
+    "description": "After an alliance at Red Thread, the waders teach the Akhu to rear iron-shelled mussels in knotted baskets.",
+    "effect": "The alliance supplies 1 food every second cycle. The baskets show when it arrives."
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "name": "Neli",
+  "body": 0,
+  "mask": 2,
+  "outfit": 3,
+  "tool": 4,
+  "dye": 3,
+  "mood": 0,
+  "version": 1,
+  "source": "Into the Void / Akhu Generator",
+  "sprite": {
+    "file": "sprites.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "framesPerRow": 8,
+    "baselineY": 60,
+    "facing": "right",
+    "loop": true,
+    "animations": [
+      {
+        "name": "idle",
+        "row": 0,
+        "fps": 4
+      },
+      {
+        "name": "walk",
+        "row": 1,
+        "fps": 10
+      }
+    ]
+  }
+}

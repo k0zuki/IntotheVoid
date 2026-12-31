@@ -32,7 +32,7 @@ There are four seats. **Two are filled now, two are only prepared.**
 | What does the live game do? | `game/`. The code and its data win over any description |
 | Where does the design come from? | `devkit/`, the handover of 31 December 2026, never changed |
 
-`game/` and `devkit/` arrive with job J-001.
+What the devkit copy leaves out is listed in [`devkit/LEFT-OUT.md`](devkit/LEFT-OUT.md).
 
 **Reading the devkit.** It holds several versions of the project side by side. Only these parts describe today's direction: `Docs/Direction.md`, `Docs/People.md`, `Docs/Generation.md`, `Docs/Production.md` and `Docs/Crossings/`. Everything in `Docs/Explorations/` is an earlier study: useful to look at, not a rule. The devkit calls many things "proposed". Those are not decisions.
 

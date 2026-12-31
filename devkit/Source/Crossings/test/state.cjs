@@ -1,0 +1,6 @@
+const vm=require('vm'),fs=require('fs'),assert=require('node:assert/strict');
+process.chdir(__dirname);
+const src=f=>fs.readFileSync('../'+f+'.js','utf8');
+const env=()=>{const store=new Map(),localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)}, document={querySelector(q){return {}},querySelectorAll(q){return []}};const ctx=vm.createContext({window:{},document,localStorage,console});let bindings=['W','D','partyList','routes','goods','prizes','memory','seed','save','switchTo','row','level','rate','rank','heads','has','hand','countSide','height','shifts','staffed','storm','upkeep','hunger','ballast','force','fees','cover','contacts','leftTillGuest','availableSide','output','prod','lock','cost','canBuild','note','build','toggle','storeGrain','host','listen','block','depart','node','test','choose','haul','advance','relief'];const instructions='window.g={' + bindings.join(',')+',get s(){return s},set s(x){s=x},get sandbox(){return sandbox},restore(){return JSON.parse(localStorage.getItem(STORE))},get home(){return home}}';for(let name of ['story','buildings','game'])vm.runInContext(src(name),ctx);vm.runInContext(instructions,ctx);return ctx.window.g};
+const g=env(),copy=s=>JSON.parse(JSON.stringify(s)), eq=(a,b,n='')=>assert.deepEqual(copy(a),copy(b),n); 
+module.exports={g,copy,eq,assert};

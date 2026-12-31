@@ -1,0 +1,1214 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Into the Void · Akhu expeditions</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--ink:#18161e;--text:#fff0d6;--warm:#f6bf72;--dim:#c7bbb4;--line:#46383a}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;background:radial-gradient(ellipse at 48% 35%,#332537,#15141b 78%);font:15px system-ui,Arial,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+main{width:min(1536px,100%,max(900px, calc(220svh - 478px)));background:var(--ink);box-shadow:0 12px 60px #08070872;overflow:hidden}
+header,footer,.group,.play,.buttons,.mobile{display:flex;align-items:center}
+header,footer{padding:0 1.65%;justify-content:space-between;gap:12px}
+header{height:67px;border-bottom:2px solid #e29b48}
+.group{gap:15px}
+.brand{font-family:Georgia,'Times New Roman',serif;letter-spacing:.13em;font-weight:600;white-space:nowrap;display:flex;gap:12px;align-items:center;font-size:clamp(16px,1.4vw,22px)}
+.brand svg{height:28px;width:32px;color:#edaa4e}
+h1{font:normal clamp(17px,1.4vw,23px) Georgia,serif;margin:0;padding:0 0 0 16px;border-left:1px solid #645041;color:#f5d6b1}
+button{color:inherit;font:inherit;cursor:pointer;background:#27232c;border:1px solid #584747;border-radius:4px;padding:0 14px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;touch-action:manipulation}
+button:hover:enabled{background-color:#40343a;border-color:#bf9768}
+button:focus-visible{outline:2px solid var(--warm);outline-offset:-2px}
+button:disabled{opacity:.42;cursor:default}
+button svg,.notice svg{width:17px;height:17px;flex-shrink:0}
+.buttons{gap:12px;font-size:14px}
+.play,.mobile{gap:0}
+.play button,.mobile button{border-radius:0;color:#daccc3;min-width:60px;font-size:14px;padding:0 12px}
+.play button+button,.mobile button+button{border-left:none}
+.play button:first-child,.mobile button:first-child{border-radius:4px 0 0 4px}
+.play button:last-child,.mobile button:last-child{border-radius:0 4px 4px 0}
+.play button[aria-pressed=true],.mobile button[aria-pressed=true]{color:#ffdc9c;background:#513924;box-shadow:inset 0 0 0 1px #8b5a2a}
+#pause{min-width:37px;padding:0 9px}
+#download{color:var(--warm)}
+.view{position:relative}
+.scene{position:relative;isolation:isolate}
+canvas{display:block;width:100%;image-rendering:pixelated}
+.flag{position:absolute;top:3.5%;left:1.6%;font:600 clamp(12px,1.10vw,16px) Georgia,serif;letter-spacing:.1em;background:#1f1822ef;color:#ffe0ac;padding:.3em .92em .28em .8em;clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%,0 5px);pointer-events:none}
+#roles,#hits{display:grid;grid-template-columns:repeat(6,1fr)}
+#roles{padding:11px 0 13px;background:linear-gradient(180deg,#211f28,#1c1a23);border-bottom:1px solid #c08050}
+#roles div{text-align:center;font:clamp(17px,1.55vw,24px) Georgia,serif}
+#roles div+div{border-left:1px solid var(--line)}
+#roles small{display:block;font:clamp(12px,1vw,15px) system-ui,Arial,sans-serif;color:var(--warm);margin-top:3px}
+#hits{position:absolute;inset:0}
+#hits button{height:100%;min-height:0;border:none;border-radius:0;padding:0;position:relative;background:transparent}
+#hits span{position:absolute;bottom:.6%;font-size:13px;font-weight:500;line-height:1;letter-spacing:.025em;display:flex;align-items:center;gap:7px;min-height:9%;padding:0 8px;opacity:0}
+#hits span svg{width:14px;height:14px}
+#hits button[aria-pressed=true]{background:linear-gradient(0deg,#ffcc6545,transparent 58%);box-shadow:inset 0 -3px var(--warm)}
+#hits button[aria-pressed=true] span,#hits button:focus-visible span{opacity:1;background:var(--warm);color:#311d0e}
+@media (hover:hover){#hits button:hover{background-color:#fff1d513}#hits button:hover span{opacity:1;color:#291c12;background:#ffdea5}}
+footer{min-height:77px;border-bottom:1px solid var(--line)}
+.notice{display:flex;gap:9px;align-items:center;font-size:clamp(13px,1vw,15px);color:var(--dim)}
+.notice svg{color:#d8aa70}
+#new{border:1px solid #f8ce90;border-radius:4px;background:linear-gradient(#ffda98,#e9a558);font-weight:620;color:#312011;padding:0 22px;min-height:42px}
+#new:hover:enabled{filter:brightness(1.09)}
+#back,#next,#reset{background:transparent;padding:0 10px}
+#back:hover:enabled,#next:hover:enabled,#reset:hover:enabled{background:#33292c}
+#actions{gap:7px}#new{margin-left:5px}
+.mobile{display:none}
+#msg{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--ink);border-radius:4px;padding:.7em 1em;text-align:center;max-width:90%}
+#msg:empty{display:none}
+@media(max-width:900px){h1{display:none}.buttons{gap:7px}header{height:56px}footer{min-height:64px}#roles{padding:9px 0}.notice{max-width:44%}.brand{gap:6px;letter-spacing:.06em}#new{padding:0 15px}}
+@media(max-width:680px){
+ main{width:100%}header{height:54px}.brand{font-size:15px}.brand svg{width:23px}
+ #download{padding:0 9px;font-size:13px}#download span{display:none}
+ .play button,.mobile button{font-size:13px;min-width:42px;min-height:32px;padding:0 9px}
+ #pause{min-width:32px}button#download{min-height:32px}
+ .mobile{display:flex;padding:7px 10px;background:#1f1b24}
+ .mobile b{margin-right:auto;letter-spacing:.03em;font:normal 16px Georgia,serif;color:#f7d8ac}
+ .mobile button{min-height:29px;font-size:12px;min-width:60px}
+ .view{width:200%;transition:transform .28s}
+ .view.later{transform:translateX(-50%)}
+ #roles div{font-size:17px}#roles small{font-size:12px;margin-top:3px}
+ .flag{font-size:10px;left:1.1%;padding:.28em .75em;background:#211a22fa}
+ .later .flag{left:51.1%}
+ #hits span{font-size:11px;padding:2px 6px}
+ #hits span svg{width:11px;height:11px}
+ footer{flex-direction:column;justify-content:center;padding:11px 8px 15px;gap:11px}
+ .notice{max-width:100%;font-size:12px}.notice svg{width:14px}
+ #actions{width:100%;justify-content:center;max-width:425px}
+ #back,#next,#reset{min-height:39px;padding:0 10px}
+ #new{min-height:39px;padding:0 10px;flex:1}
+}
+@media(max-width:365px){.brand{font-size:13px}.brand svg{width:19px}.play button{padding:0 7px}.notice{font-size:11px}#new{padding:0 6px;font-size:13px}#roles div{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.view{transition:none}}
+</style></head>
+<body><main>
+<header>
+<div class="group"><div class="brand"><svg viewBox="0 0 32 28" aria-hidden="true"><path fill="currentColor" d="M5 26H1v-3h3l4-16V2h6v17l-2 7ZM27 26h4v-3h-3L24 7V2h-6v17l2 7Z"/></svg>INTO THE VOID</div><h1>Akhu expeditions</h1></div>
+<div class="buttons"><div class="play"><button id="idle" aria-pressed="true">Idle</button><button id="walk" aria-pressed="false">Walk</button><button id="pause" aria-label="Pause"></button></div>
+<button id="download" title="Export both parties as PNG sheets, JSON and Godot 4 animations" aria-label="Export sprites"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20"><path d="M10 1v12m-5-5 5 5 5-5M2 12v5h16v-5"/></svg><span>Export sprites</span></button></div>
+</header>
+<div class="mobile"><b>Akhu expeditions</b><button id="first" aria-pressed="true">1 – 3</button><button id="second" aria-pressed="false">4 – 6</button></div>
+<div class="view">
+<section class="scene"><canvas width="384" height="87" id="day" role="img" aria-label="The original Akhu expedition at dawn"></canvas><div class="flag">EXPEDITION 01</div></section>
+<div id="roles"></div>
+<section class="scene"><canvas width="384" height="87" id="night" role="img" aria-label="The new Akhu expedition at dusk"></canvas>
+<div id="hits"></div><div class="flag" id="number">EXPEDITION 02</div></section>
+</div>
+<footer><div class="notice"><i id="pin"></i><span id="hint" aria-live="polite"></span></div>
+<div class="buttons" id="actions"><button id="reset" title="Restore original expeditions" aria-label="Restore original expeditions"></button>
+<button id="back" title="Previous expedition" aria-label="Previous expedition"></button>
+<button id="next" title="Next expedition" aria-label="Next expedition"></button>
+<button id="new"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h3q2 0 4 3l4 6q2 3 4 3h3m-4-4 4 4-4 4M1 16h3q2 0 4-3m4-6q2-3 4-3h3m-4-4 4 4-4 4"/></svg>New expedition</button></div>
+</footer></main>
+<div id="msg" role="status"></div>
+<script>
+/* The Archive · hand-placed ceramic face tiles in head-space.
+   Offsets are measured from the crown of the wrapped head. */
+(function(host){
+'use strict';
+const glaze={
+ w:'#fff9e8',h:'#ffedc5',p:'#f9d29f',c:'#deaa7a',t:'#bb7956',d:'#84433b',v:'#492537',
+ a:'#ffda66',g:'#f69827',r:'#a44a25',x:'#0d0a15',o:'#54201b'
+};
+const archive=[
+ // A · Slender drop with a mended crown
+ [-1,-1,[
+ '      whhw',
+ '    whhhagh',
+ '   whhpgrph',
+ '  whhpgpppht',
+ ' whhpgppppct',
+ ' whphaargpcc',
+ ' hhpppppcrpc',
+ ' hppxxppccxt',
+ ' cpccxopcxxc',
+ '  cpcpxccxh',
+ '  tcccpctct',
+ '   tccpccc',
+ '    ccpct',
+ '    ccpct',
+ '     cht',
+ '     ct',
+ '     d']],
+ // B · Four eyes in a rounded square
+ [-1,0,[
+ '     whhhh',
+ '   whhpppph',
+ '  whpppppppc',
+ ' whppppppppt',
+ ' hpppccppccc',
+ ' hppxxxpcxxt',
+ ' cpchwpcchcd',
+ ' tppccccccct',
+ ' tcpoxxccxxc',
+ '  grphpccct',
+ '  rgtcccct',
+ '    rdttd']],
+ // C · Upswept horns of one flared plate
+ [-7,-2,[
+ ' w                 h',
+ ' wh               ph',
+ ' whh             hpt',
+ '  hpww         whpc',
+ '  whpphwwhhhwhhppct',
+ '   hpccppphpppcctd',
+ '    cppttpphccctc',
+ '     hhppcphttpc',
+ '      hxxphphxxc',
+ '      tcxoxpcxot',
+ '       dtxchcxt',
+ '         cpccc',
+ '         ctpt',
+ '          cct',
+ '          ct',
+ '           t']],
+ // D · Six shallow apertures
+ [-1,-1,[
+ '     whhha',
+ '   whhpppgg',
+ '  whhpppgrpp',
+ ' whhppppppppt',
+ ' hppxxxppxxpc',
+ ' hpphhppcppct',
+ ' hpppccppccct',
+ ' cppxxxppxxct',
+ ' ccphpppcppct',
+ '  cppccppcct',
+ '  cpxxxccxxt',
+ '   tchpccpt',
+ '    tccccc',
+ '     tttd']],
+ // E · Broad arch with recessed four-eye keystone
+ [-8,0,[
+ '       whwhwhhh',
+ '     whhhppppppwh',
+ '   whhppcccrhppppp',
+ '  whppccchhhaahhpcct',
+ ' whppchhphtppggphppcc',
+ ' hppchpctthhpppppttcc',
+ 'whpctcpcttxxpcxxptdpct',
+ 'hpcctcdvdtxophxoptvdtc',
+ 'hctdcv   thppppcpt  dt',
+ 'cttd     thxxpcxxt   d',
+ 'ct        cxocpxoc',
+ 'd         cchppccd',
+ '          dtttttd']],
+ // F · A long swept-back porcelain crest
+ [-9,-1,[
+ '   whhwwhhhh',
+ ' whhpphpppppph',
+ 'whpppppagppppph',
+ ' dddtcprhcppppph',
+ '     dtpprhpppppc',
+ '       dccrppxxppc',
+ '         dcppoxxpc',
+ '          tcpcpxppc',
+ '           tpcxxppc',
+ '            tcpxxpc',
+ '             tcpxtc',
+ '               tccc',
+ '                tct',
+ '                 td',
+ '                  d']],
+ // G · Round, tilted, deliberately off-axis
+ [0,1,[
+ '    whhhh',
+ '  whhpppph',
+ ' whhpppppcc',
+ ' hhpppppxxc',
+ 'whpppppcoxc',
+ 'hpppccccpct',
+ 'cpppcxxccct',
+ 'tpppcoxccct',
+ ' cccccccct',
+ '  gacccct',
+ '   grdtt']],
+ // H · Long uneven drops, divided at the brow
+ [-1,-1,[
+ '     whh wh',
+ '   whhpp phh',
+ '  whhppp ppc',
+ ' whhpppc ppc',
+ ' hhpchpc ppct',
+ ' hpppxpc pcct',
+ ' hppxxpc cxc',
+ ' cppxxpc cxc',
+ ' tcpoxpc coc',
+ '  cpccpc cct',
+ '  tcpccc ct',
+ '   cccpc t',
+ '    agct',
+ '    grct',
+ '    rtct',
+ '     tct',
+ '     td']],
+ // I · A low horizontal span
+ [-10,2,[
+ '        whwhwhhhhh',
+ '     whhhppppppppphh',
+ '   whhhppppppppppppph',
+ '  whppppppccccpccpppphc',
+ ' whppxxxcxxxcxxxcxxxcpct',
+ 'whpppccccccpcccccccpcpct',
+ 'hcpcccttctcccccccttccctt',
+ 'tctdd   dttcccttd    dtd',
+ 'dd         dttd        d',
+ '             d']],
+ // J · Asymmetric eclipse
+ [-1,0,[
+ '     whhh',
+ '   whhphhh',
+ '  whppppagph',
+ ' whhppppprpc',
+ ' hpttcpcpcxxc',
+ ' td  tcpcpoxt',
+ '      cppccct',
+ '      tpcpcxx',
+ '      cpxppxo',
+ '     dtpxxcct',
+ '    dpcpxcct',
+ '    ragccct',
+ '     gdctt',
+ '       dd']],
+ // K · Float three terraced fragments over a shadow
+ [-4,0,[
+ '       whhwhhh',
+ '     whhppppppg',
+ '   whhpppppcctgg',
+ '  whppppccxxxxrpt',
+ ' hpppccxxxxpphppc',
+ ' cpctxxxphhhppctd',
+ ' dtxxphhppccxxxx',
+ '  hhhppccxxxpppt',
+ ' whpccxxxphhpctd',
+ ' hcxxxxphpcttd',
+ ' txxphpcctd',
+ '   tpcctd',
+ '    ttd']],
+ // L · A fork split high above the eyes
+ [-2,-2,[
+ '   w      hp',
+ '  wh      ph',
+ '  wp      ppc',
+ ' whp     hppt',
+ ' hpch    cpct',
+ ' ahppcccpppct',
+ ' gghppcpccpcc',
+ ' rppxxppccxpt',
+ '  tpcxcpccxct',
+ '  tcccppcpct',
+ '   cpxxpcxct',
+ '   tccxccxt',
+ '    cpcccct',
+ '     cpcct',
+ '      cct',
+ '       t']],
+ // M · Plate F, sixth delegate, asymmetric unfurling petals
+ [-2,-1,[
+ '           hh',
+ '   whh   whpph',
+ '  whhp  whppxp',
+ ' whpxp  hppxxc',
+ ' hpoxp whppxpc',
+ ' hppxp hppppct',
+ ' cpccp cpppcc',
+ '  tccp tpcct',
+ '  tccp cccc',
+ '   tcc ccct',
+ '    cp cct',
+ '    tc ct',
+ '     c t',
+ '     t']]
+];
+const tiles=archive.map(([dx,dy,pattern])=>{
+ const points=[],bevel=[];
+ const used=new Set();
+ pattern.forEach((row,j)=>{
+  for(let i=0;i<row.length;i++){
+   const k=row[i]; if(k===' ') continue;
+   const x=i+dx,y=j+dy;
+   points.push([x,y,glaze[k]]); used.add(x+64*y);
+  }
+ });
+ for(const [x,y] of points){
+  for(const [xx,yy] of [[x-1,y],[x+1,y],[x,y-1],[x,y+1]]){
+   const id=xx+64*yy;
+   if(!used.has(id)) { bevel.push([xx,yy]); used.add(id) }
+  }
+ }
+ return [points,bevel]
+});
+host.drawArchiveMask=function({pix,ink,headX,headY,mask=0}){
+ const [tile,rim]=tiles[mask]||tiles[0];
+ for(const [x,y] of rim)pix(headX+x,headY+y,ink);
+ for(const [x,y,c] of tile)pix(headX+x,headY+y,c)
+};
+})(globalThis);
+
+;
+/* Lif Khuf • mantles. Draw the body below the arms, then the far end of
+   the shoulder folds over the nearer sleeve. Integer surface ridges carry
+   the same thin honey-coloured reflected light as the mask ceramics. */
+globalThis.drawGarment=function drawGarment(o){
+ const {front,pix,rect,line,path,poly,x,sy,waist,hip,sh,chest,l,r,top,left,right,bottom,hem,sw,ww,hw,trail,outfit,A,K,F}=o;
+ const {round}=Math,d=outfit,y=sy,q=bottom,m=waist,p=hip;
+ const back=left-[1,2,2,0,1,3][d],t=top,e=chest-2;
+ const a=x+round(hw*.32),b=a+round(trail*.45);
+ const Z=d===3?K:A;
+ // Fold the cloth over the near arm. The fall is short for the light mantle
+ // and broader with a second layer over the heavy work garment.
+ if(front){
+   const u=back,v=y+[5,4,5,3,7,5][d];
+   if(d===2){
+    poly(A[1],u-1,v+2,u+1,v-3,t+4,y,t+5,y+5,t+3,v+4,u+2,v+3);
+    poly(A[4],u-1,v+2,u+2,v-2,t+4,y+1,t+3,v+2);
+    path(A[6],u-1,v+2,u+1,v-1,t+4,y+1);
+    line(u,v+2,t+3,v+2,A[5]);pix(u,v+1,A[8]);
+   }
+   if(d===4){
+    poly(A[1],u-1,v+4,u-1,v+2,t,v-1,t+4,y+1,t+4,v-1);
+    poly(A[4],u-1,v+3,u+2,v-1,t+3,y+3,t+2,v-1);
+    path(A[7],u-1,v+3,t,v-1,t+2,v-2);
+   }
+   const peak=y-2-(d===1?1:0), nose=d===3?e-3:e-1;
+   const lip=t+Math.floor(sw*.49), k=d===5?y+2:v-2;
+   poly(A[0],u-1,v+1,u,y+1,t+2,peak,nose,y+2,lip,k+1,t-1,v+1);
+   poly(A[3],u-1,v,u,y,t+2,peak,nose,y+1,lip,k,t-1,v);
+   poly(A[5],u-1,v,t-1,y,t+2,peak,nose-1,y,lip,y+1,t-2,y+2);
+   path(A[6],u-1,v,t-1,y,t+2,peak,nose-1,y+1);
+   path(A[7],u-1,v,u,y+1,t,peak+1,t+2,peak);
+   path(A[5],t-1,v,lip,k,nose,y+1);
+   if(d===2||d===3||d===5){
+    path(A[6],u,v,t-1,v,lip,k);
+    if(d===5)path(A[5],t-1,y+1,lip,y,nose,y+1);
+    if(d===2)line(t-1,v-1,lip-1,k-1,A[4]);
+   }
+   if(d===4||d===1)path(A[6],u-1,v,lip,k,nose,y+1);
+   pix(u,y+1,A[8]);pix(t,peak+1,A[8]);
+   return;
+ }
+ const w=x-ww;
+ const stop=q-[3,3,1,3,4,2][d];
+ const rightEdge=r+(d===2?2:1);
+ // Underwoven core. A second panel on the far side catches the reflected sky.
+ poly(A[1],left,y,sh,y-3,right,y,rightEdge,p,a,p+2,l,p+1,w,m);
+ poly(A[3],left,y-1,chest,y,a,p-3,b,q-3,hem,q-1,l,p-1,w,m);
+ poly(A[2],chest,y-1,right,y-1,rightEdge,p-1,rightEdge,q-4,b+1,stop,a,m);
+ poly(Z[d===3?4:3],chest,y-1,right-1,y,rightEdge-1,p,rightEdge,q-5,b+2,stop);
+ line(right,y+1,rightEdge,p,A[1]);
+ line(b+2,stop,rightEdge,q-4,Z[d===3?6:5]);
+ // A narrow tapered fabric facet with an undercut shadow.
+ function fold(u,v,h,k,i,j,c=3){
+   poly(A[1],u,v+1,h,k+1,i,j+1);
+   poly(A[c],u,v,h,k,i,j);
+   path(A[c+2],u,v,h,k);
+   line(u,v,i,j,A[c+1]);pix(u,v,A[c+3]);
+ }
+ switch(d){
+ case 0:{
+   // Long stole, flaring open at one side, with a folded warm lining.
+   poly(A[2],w,m,a-1,y+3,b-1,q-4,hem,q+1,l-1,p);
+   poly(A[4],w,m+1,x-1,y+5,l,p+3,hem,q+1,l-1,p);
+   path(A[7],l-1,p,hem,q+1,hem+1,q+1);
+   poly(A[1],hem,q,hem+2,q-3,b-1,q-7,b-1,q-4);
+   path(A[6],hem,q+1,hem+2,q-2,b-2,q-6);
+   poly(K[3],hem,q+1,hem+2,q-2,hem+4,q-3,hem+3,q+3);
+   path(K[6],hem,q+1,hem+2,q-2,hem+4,q-3);
+   path(A[5],b-3,q-6,a-3,m-3,x,m);
+   fold(l-2,p+2,a-2,m+1,l,p-3);
+   path(A[4],rightEdge-1,p-2,rightEdge-1,q-6,b+2,q-4);
+   break;
+ }
+ case 1:{
+   // Short, wind-pulled ridges leave both legs free.
+   poly(A[2],l,p-4,b,p-5,b,stop,hem,q,hem-2,q-2);
+   poly(A[4],hem-2,q-2,l,p-5,a-1,m-1,b-2,q-4,l+1,q-4);
+   path(A[7],hem-2,q-2,l,q-4,b-2,q-4);
+   line(l+1,q-5,a-3,m-1,A[3]);
+   line(l+1,q-5,x-1,p-2,A[5]);
+   fold(hem-2,p,a-2,m-2,w,m-1,4);
+   fold(w-2,m,a-2,y+4,w,y+4,3);
+   path(A[5],right,m+1,r+2,q-2,b+2,p);
+   break;
+ }
+ case 2:{
+   // Dense blunt apron, stepped at the hip with a warm reverse.
+   poly(A[2],l-2,m+1,a-2,y+5,b,q,l-2,q-2);
+   poly(A[4],l-2,m+1,a-3,m-2,a-3,p-1,l-3,p+2);
+   path(A[6],l-3,p+2,a-3,p-1,a-3,m-3);
+   poly(A[4],l-2,p+4,a-3,p,a-3,q-1,l-3,q-2);
+   line(l-2,p+4,l-3,q-2,A[7]);
+   path(A[5],l-3,q-2,x-3,q-2,a-3,q-1);
+   line(x-3,p+3,x-3,q-3,A[3]);
+   line(l-1,p+4,l+2,p+3,A[5]);
+   line(a-4,p+1,a-4,q-2,A[3]);
+   poly(A[2],b+1,p-1,r+1,p,r+1,q-2,b+1,q);
+   path(A[5],r+1,p,r+1,q-2,b+1,q);
+   path(K[4],rightEdge-1,p-2,b+2,p-1,b+2,m+2);
+   fold(l-2,p-2,a-2,m-3,w,m);
+   break;
+ }
+ case 3:{
+   // Double-turned mantle with a cream inside edge.
+   poly(A[2],w,m-1,a,p-6,b,q,l-1,q-2,hem,p+6);
+   for(let j=l+1;j<a-2;j+=3)line(j-1,p+4,j-2,q-2,A[4]);
+   poly(A[5],w,m+1,a-2,m-2,b-1,q-5,l-1,q-3,hem,p+6);
+   poly(A[2],w,m-3,a-2,m-2,x-2,p,l,p+4,hem,p+3);
+   path(A[7],w,m-1,hem,p+3,l,p+4,x-2,p,a-2,m-2);
+   line(hem,p+4,l-1,q-3,A[6]);line(l-1,q-3,b-2,q-5,A[7]);
+   poly(K[4],chest,y+2,right,m,rightEdge,p+4,b+2,q-2);
+   poly(K[6],chest+2,m-1,r-2,p+5,b+2,q-3);
+   path(K[7],b+2,q-2,rightEdge,p+4,rightEdge,p);
+   break;
+ }
+ case 4:{
+   // Asymmetrical, cascading long panels.
+   poly(A[2],w,m,a-1,m-2,b,q-3,hem,q,l-1,p);
+   poly(F[2],hem-1,q-3,l,p+1,l+3,p,l+1,q-1);
+   line(hem-1,q-3,l,p+1,F[4]);
+   fold(hem,q-3,b-1,q-6,a-3,p-3);
+   fold(hem-1,q-6,a-2,p-3,w,m+1,4);
+   fold(hem-1,p,a-2,m-4,w,m-2,3);
+   fold(w-2,m,a-1,y+3,w,y+2,4);
+   path(K[4],rightEdge,q-5,b+2,q-4,b+2,p);
+   break;
+ }
+ case 5:{
+   // Wide pavilion shoulders above upright, pleated front panels.
+   poly(A[2],w,m,a-1,m-2,b,q-1,l-1,q,hem,q-4);
+   for(let i=l;i<a-3;i+=4)line(i,p,i-1,q-2,A[3]);
+   path(A[5],l-1,q,b-1,q-1,b-1,p+1);
+   poly(A[3],w,m-1,a-2,y+3,a-2,p-1,hem,q-5,l-2,p);
+   poly(A[1],l,p+1,a-2,m-3,a-2,m,l,p+4);
+   path(A[6],hem,q-5,l-1,p+3,a-2,m);
+   path(A[4],hem,q-5,a-2,p-1,a-2,m+2);
+   path(A[4],l,p,w,m,x,m-4);
+   line(x,m-2,a-3,m-3,A[5]);
+   line(l-2,p,hem,q-5,A[5]);
+   path(A[5],rightEdge,p+2,b+2,p-1,b+2,m);
+   line(r,q-4,r-1,p+3,A[4]);
+   break;
+ }
+ }
+ // Rear raised fold catches the last strip of daylight.
+ const crest=y-[6,4,5,4,5,7][d];
+ poly(A[1],back,y+1,top-1,crest,sh,crest+2,right-1,y-4,right+1,y+3,chest,y+5);
+ poly(A[4],back,y,top-1,crest,top+3,crest+1,chest,y+1,top+2,y+3);
+ path(A[6],back,y,top-1,crest,top+3,crest+1,chest,y+1);
+ path(A[7],back,y-1,top-1,crest,top+1,crest+1);
+ path(Z[d===3?7:5],chest+1,y+2,right-1,y-3,right+1,y+2);
+ if(d===5)path(A[5],top,y-2,top,y-4,sh,crest+1);
+ if(d===2)path(A[7],top,y-2,sh,y-4,chest,y-1);
+ // Recessed void. Edges close slightly at the waist, then drift with the hem.
+ const dark='#080610';
+ for(let j=y-2;j<=stop;j++){
+    const c=round(j<=m?chest+(a-chest)*(j-y)/(m-y):a+(b-a)*(j-m)/(stop-m));
+    const wid=(j===stop||j<y?1:j<m-2||j>=p&&d!==1?3:2);
+    const i=c-(wid===3?1:0);
+    rect(i,j,wid,1,dark);
+    pix(i-1,j,j<=y+2||j===p?F[6]:j<m?F[5]:j<=p?F[4]:K[3]);
+    pix(i+wid,j,j<=y+3?F[5]:j<m?F[3]:j<=p?F[2]:K[2]);
+ }
+};
+
+;
+/* Into the Void • Expedition sprites. Build, height, face, mantle and fabric
+   are independent. The assigned instrument controls reach and stance. */
+(function(host){
+'use strict';
+const S=64, palette=words=>words.split(' ').map(v=>'#'+v);
+const ink='#100F18',shadow='#211b28',
+  cloth=palette('17151e 231e27 302832 403139 543e3b 725243 906347 c28a56 f4b96c'),
+  cream=palette('4b3336 795340 9c6d50 be8b5a dba66c e9be86 f4d3a0 ffe6b4 fff3d3'),
+  amber=palette('532632 732c1d 984322 b66421 d6852d f1a735 ffc95b ffe192 fff2b7'),
+  dyed=[
+   '181722 222337 2c3047 404565 545a79 717496 9898ab c6a787 fcc778',
+   '271320 421d20 632521 893221 aa4523 c95b26 e68132 f5a549 ffd590',
+   '24161d 39202a 523125 6e422b 895831 b77539 dd9952 f9bc72 ffdb9a',
+   '15191f 21232a 323532 434934 62653f 7d8057 a6a474 d5bf89 f7d99d',
+   '211521 311831 43213e 5d3150 804561 a56374 c58383 eaa37a ffd394',
+   '111420 15202c 1a313b 23484d 356268 527f7c 82a293 bfb887 f7d99d',
+   '24191d 442220 6b3924 995222 ba7121 da8c2c f8b645 ffc966 ffe394',
+   '1b1321 2b1624 441d27 63242a 80312c a04631 c36940 e5965a f4bb81'
+  ].map(palette);
+const builds=[
+ // Shoulder half-width, waist, hip, stance, limb radius, stride, lean.
+ [6,5,6,3,2,9,0], [6,5,6,3,2,8,3], [11,10,11,6,3,8,0],
+ [7,7,9,4,2,7,0], [10,7,8,4,3,10,0], [7,5,6,4,2,10,1]
+];
+const round=Math.round,abs=Math.abs,max=Math.max,min=Math.min;
+const gaitX=[1,.52,0,-.55,-1,-.67,-.05,.66],gaitY=[0,0,0,0,1,4,5,2],sway=[0,1,2,1,0,-1,-2,-1];
+function drawAkhuSprite(ctx,s,motion='idle',frame=0){
+ const f=(Math.floor(frame)%8+8)%8,walk=motion==='walk';
+ const {body=0,height=2,outfit=0,mask=0,tool=0,dye=0,seed=0}=s;
+ const [sw,ww,hw,stance,lr,stride,lean]=builds[body];
+ const H=[45,48,51,54,55][height];
+ const A=dyed[dye],B=cloth,K=cream,F=amber;
+ const cells=new Array(S*S).fill(null);
+ function pix(x,y,c){x=round(x);y=round(y);if(x>=0&&x<S&&y>=0&&y<S)cells[y*S+x]=c}
+ function rect(x,y,w,h,c){x=round(x);y=round(y);w=round(w);h=round(h);
+  for(let i=0;i<h;i++)for(let j=0;j<w;j++)pix(x+j,y+i,c)
+ }
+ function line(x,y,a,b,c){
+  x=round(x);y=round(y);a=round(a);b=round(b);let n=max(abs(a-x),abs(b-y));
+  if(!n)return pix(x,y,c);
+  for(let i=0;i<=n;i++)pix(x+(a-x)*i/n,y+(b-y)*i/n,c)
+ }
+ function path(c,...p){for(let i=2;i<p.length;i+=2)line(p[i-2],p[i-1],p[i],p[i+1],c)}
+ function poly(c,...p){
+  let y0=S,y1=-1,xs=[];
+  for(let i=0;i<p.length;i+=2){p[i]=round(p[i]);p[i+1]=round(p[i+1]);y0=min(y0,p[i+1]);y1=max(y1,p[i+1])}
+  for(let y=y0;y<y1;y++){
+   xs.length=0;
+   for(let i=0,j=p.length-2;i<p.length;j=i,i+=2){
+    let a=p[i+1],b=p[j+1];
+    if((a<=y&&b>y)||(b<=y&&a>y))xs.push(p[i]+(y-a)*(p[j]-p[i])/(b-a))
+   }
+   xs.sort((a,b)=>a-b);
+   for(let i=0;i<xs.length-1;i+=2)for(let x=round(xs[i]);x<=round(xs[i+1]);x++)pix(x,y,c)
+  }
+  path(c,...p,p[0],p[1])
+ }
+ // Distinct loading and passing poses for each leg, plus a quieter breath cycle.
+ const bob=walk?[0,1,0,-1,0,1,0,-1][f]:[0,0,-1,-1,-1,0,0,0][f];
+ const trail=walk?[-2,-1,0,0,-1,-2,-3,-3][f]:f>4?-1:0;
+ const x=[26,25,26,27,25,26][tool], y=60-H+bob;
+ const hx=x+lean+(walk?1:0), hy=y+1;
+ const sy=y+15, waist=60-round(H*.49)+bob, hip=60-round(H*.37)+bob;
+ const sh=x+round(lean*.65), chest=sh+round(sw*.45);
+ const l=x-hw,r=x+hw,top=sh-sw,left=sh-sw-1,right=sh+sw;
+ const bottom=hip+[11,5,8,11,9,12][outfit];
+ const hem=l+trail-[4,1,2,2,3,2][outfit];
+ function leg(near){
+  const k=near?f:(f+4)%8,dir=near?-1:1,step=walk?round(stride*gaitX[k]):dir*(stance+1);
+  const footX=x+step,footY=57-(walk?gaitY[k]:near?0:1);
+  const sx=x+dir*round(stance*.65),sxY=hip-3;
+  const kneeX=x+(walk?round(step*.48)+[2,2,1,0,0,2,5,4][k]:dir*stance);
+  const kneeY=round((hip+footY)*.5)-round((57-footY)*.4);
+  const u=lr+(outfit===1||outfit===2?1:0),v=lr,w=lr+1;
+  const c=near?2:1;
+  poly(ink,sx-u-1,sxY,sx+u+1,sxY,kneeX+w,kneeY,footX+v,footY,footX-v,footY,kneeX-w,kneeY+1);
+  poly(B[c],sx-u,sxY,sx+u,sxY,kneeX+w-1,kneeY,footX+v-1,footY,footX-v,footY,kneeX-w,kneeY);
+  poly(B[c+1],sx-u,sxY,sx+1,sxY,kneeX-1,kneeY+1,footX-v+1,footY-3,kneeX-w,kneeY);
+  path(B[c+2],sx-u,sxY+1,kneeX-u,kneeY,kneeX-1,kneeY-1);
+  path(B[0],kneeX+w-1,kneeY-1,kneeX+1,kneeY+1,footX-1,footY-2);
+  if(near){
+   line(kneeX-u,kneeY-1,kneeX-w+1,kneeY+1,B[6]);
+   pix(kneeX-w,kneeY,B[7]);line(kneeX+1,kneeY+1,footX-v+1,footY-2,B[4]);
+  }
+  const b=footX,q=footY,tip=walk&&k===4?1:0;
+  rect(b-v,q-3,v*2+1,4,B[0]);line(b-v,q-3,b+v-1,q-3,B[c+2]);pix(b-v,q-3,B[c+4]);
+  poly(ink,b-v,q-1,b+v,q-1,b+v+2,q+1+tip,b+v+2,q+2+tip,b-v,q+2);
+  poly(B[c],b-v,q,b+1,q-1,b+v+1,q+1+tip,b-v,q+1);
+  line(b-v,q+1,b-1,q+1,B[c+1]);pix(b-v,q,B[c+3]);
+  if(near){line(b+1,q,b+2,q,B[5]);pix(b+3,q+1,B[6]);pix(b-v,q,B[7]);line(b-v+1,q-2,b-1,q-2,B[5]);line(b-v,q+1,b+v,q+1,B[4])}
+  else line(b+1,q,b+2,q,B[4]);
+ }
+ // Reach positions are driven by the instrument, independent of the outfit.
+ const handBeat=walk?0:sway[f]>1?-1:0,carry=waist+handBeat;
+ const high=tool===0||tool===5;
+ const tx=x+max(sw,7)+[11,10,6,6,7,14][tool]+(high?lean:0),ty=carry+(high?[5,4,2,0,0][height]:0);
+ const swing=walk?round(-gaitX[f]*6):0;
+ let near=[left+swing-1,sy+16-round(abs(swing)/3)],far=[right+1-swing,sy+15-round(abs(swing)/3)];
+ if(tool===0){near=[left-1+round(swing*.8),sy+16-round(abs(swing)/3)];far=[tx-1,ty+1]}
+  if(tool===1){near=[left-2+round(swing*.7),sy+15-round(abs(swing)/3)];far=[tx+3,ty-5]}
+ if(tool===2){near=[tx-6,ty+1];far=[tx+7,ty+1]}
+ if(tool===3){near=[tx-7,ty-1];far=[tx+6,ty-1]}
+ if(tool===4)far=[tx-1,ty+1];
+ if(tool===5)far=[tx-1,ty-4];
+ function arm(front){
+  const [a,b]=front?near:far;
+  const shoulder=front?left+1:right-1,reach=front?near[0]>x+1:true;
+  const e=reach?round((shoulder+a)*.5)-(front?2:0):round((shoulder+a)*.5)-1;
+  const j=reach?max(sy+6,min(sy+12,b+3)):sy+8;
+  const u=lr+1,v=lr;
+  const P=outfit===3?K:outfit===2||outfit===5?A:B;
+  const d=outfit===3?4:front?2:1;
+  function sleeve(x0,y0,x1,y1,w0,w1,d){
+   const dx=x1-x0,dy=y1-y0,len=Math.hypot(dx,dy)||1;
+   let nx=-dy/len,ny=dx/len;
+   if(ny>0){nx=-nx;ny=-ny}
+   function band(u,v,c){
+    poly(c,x0+nx*w0*u,y0+ny*w0*u,x1+nx*w1*u,y1+ny*w1*u,x1+nx*w1*v,y1+ny*w1*v,x0+nx*w0*v,y0+ny*w0*v)
+   }
+   band(-1.15,1.15,ink);band(-.85,.85,P[d]);band(-.1,.85,P[d+1]);
+   line(x0+nx*w0*.8,y0+ny*w0*.8,x1+nx*w1*.8,y1+ny*w1*.8,P[d+2]);
+   if(front){
+    line(x0+nx*w0,y0+ny*w0,x0+dx*.38+nx*w0,y0+dy*.38+ny*w0,P[d+3]);
+    pix(x0+dx*.35+nx*w0,y0+dy*.35+ny*w0,A[7]);
+   }
+   const t=.69,m=x0+t*dx,n=y0+t*dy;
+   line(m+nx*w1,n+ny*w1,m-nx*w1,n-ny*w1,P[d-1]);
+   line(m+nx*w1-dx/len,n+ny*w1-dy/len,m-dx/len,n-dy/len,P[d+2]);
+  }
+  sleeve(shoulder,sy+1,e,j,u,u,d);
+  rect(e-u+1,j-u+1,2*u-1,2*u-1,P[d]);
+  sleeve(e,j,a,b,u+(outfit===3?1:0),v,d);
+  if(front){pix(e-u,j,A[7]);pix(e-u,j-1,A[6]);if(!reach){line(e-u,j,e-u+1,j+3,A[6]);line(e-u+1,j+1,e,j,P[d+2])}}
+ }
+ function hand([a,b],front){
+  const d=front?3:2;
+  rect(a-2,b-1,4,4,ink);rect(a-1,b-1,3,3,B[d]);line(a-1,b-1,a+1,b-1,B[d+2]);
+  pix(a-1,b,B[d+2]);pix(a+1,b+1,shadow);pix(a-1,b+2,B[d-1]);
+  if(front){pix(a-1,b-1,B[d+3]);pix(a-1,b,B[d+2]);pix(a,b+1,B[4])}
+ }
+ arm(false);hand(far,false);
+ if(outfit===0||outfit===4||outfit===5){
+  poly(A[0],l,waist,r,waist,r+1,bottom+1,x,bottom-1,hem,bottom+3);
+  poly(outfit===4?dyed[1][3]:K[3],hem+1,bottom-1,l+3,hip-5,l+2,bottom+1);
+ }
+ leg(false);leg(true);
+ const gar={front:false,pix,rect,line,path,poly,ink,shadow,x,y,hx,hy,sy,waist,hip,sh,chest,l,r,top,left,right,bottom,hem,sw,ww,hw,lean,stance,lr,stride,H,f,walk,sway,trail,outfit,tool,A,B,K,F,near,far};
+ host.drawGarment(gar);
+ // Rear cowl with reflected light.
+ const headX=hx+(walk&&f===2?1:0),headY=hy;
+ poly(ink,headX-6,headY+3,headX-3,headY,headX+1,headY,headX+5,headY+2,headX+5,headY+9,headX+2,sy-1,headX-5,sy-4);
+ poly(B[2],headX-6,headY+4,headX-3,headY,headX+2,headY,headX-1,headY+5,headX,sy-3,headX-4,sy-5);
+ path(B[4],headX-5,headY+4,headX-2,headY+1,headX+1,headY);
+ path(B[6],headX-6,headY+6,headX-6,headY+4,headX-4,headY+1,headX-2,headY);
+ line(headX-4,headY+1,headX-2,headY,B[8]);
+ line(headX-4,headY+4,headX-3,headY+8,B[3]);
+ if(outfit===0||outfit===1){
+  line(top,sy-3,chest-3,sy-1,outfit===0?K[4]:A[5]);line(top,sy-4,chest-3,sy-2,A[2]);
+ }
+ host.drawArchiveMask({pix,line,rect,path,poly,ink,headX,headY,mask,f,walk,seed});
+ // Each item is drawn in the same tiny palette as its owner.
+ function implement(){
+  const X=tx,Y=ty;
+  if(tool===0){
+   // The pane stand nests into the raised palm. Light passes along each plate.
+   for(let j=0;j<3;j++){
+    const a=X-6+4*j,b=Y-12+j;
+    poly(ink,a-1,b+3,a+5,b-2,a+5,b+6,a-1,b+11);
+    poly(F[3],a,b+3,a+4,b-1,a+4,b+5,a,b+10);
+    poly(F[4],a,b+3,a+4,b-1,a+3,b+4,a,b+7);
+    path(F[7],a,b+9,a,b+3,a+4,b-1);
+    line(a+1,b+7,a+4,b+4,F[6]);
+    pix(a+3,b+4,F[8]);pix(a+2,b+6,F[7]);line(a+4,b-1,a+4,b+5,F[5]);
+    if((f+j)%4===1)line(a+1,b+4,a+3,b+2,F[7]);
+   }
+   rect(X-7,Y,15,3,ink);rect(X-6,Y,13,2,B[4]);
+   line(X-6,Y,X+6,Y,F[6]);hand(far,false);pix(X-1,Y,B[7]);
+  }else if(tool===1){
+   const b=Y-5,drift=walk?[1,0,-1,-3,-5,-6,-5,-2][f]:round(sway[f]*.57)-3;
+   rect(X-2,b,14,4,ink);rect(X-1,b,12,3,K[4]);line(X-1,b,X+9,b,K[7]);
+   for(let j=0;j<3;j++){
+    const a=X+j*5,y1=b+9+3*j,x1=a+drift;
+    pix(a,b+1,B[2]);line(a,b+3,x1,y1,B[6]);
+    rect(x1-1,y1,3,3,B[1]);pix(x1,y1-1,B[3]);pix(x1-1,y1,B[7]);pix(x1,y1+1,B[5]);pix(x1,y1+2,F[6]);
+   }
+   line(X+1,b-1,X+4,b-1,B[5]);pix(X+3,b,shadow);
+  }else if(tool===2){
+   rect(X-8,Y-3,17,8,ink);
+   for(let j=0;j<3;j++){
+    const y=Y-2+j*3;
+    line(X-4,y,X+4,y,F[6]);line(X-4,y+1,X+4,y+1,F[3]);pix(X+1,y,F[8])
+   }
+   for(let q of [-1,1]){
+    const a=X+q*7;
+    rect(a-1,Y-3,3,8,B[2]);line(a-1,Y-3,a+1,Y-3,B[5]);
+    line(a-q*2,Y-4,a+q,Y-4,K[3]);line(a+q,Y-2,a+q,Y+2,B[4]);pix(a,Y-3,K[5]);
+    line(a,Y-3,a-q*3,Y-3,K[5]);line(a-q*3,Y-3,a-q*3,Y+5,K[4]);
+    line(a-q*2,Y-3,a-q*2,Y+4,K[6]);pix(a-q*3,Y-2,K[8]);line(a-q*2,Y+5,a,Y+5,B[2]);line(a-q*3,Y-3,a-q*3,Y+1,K[7]);
+   }
+  }else if(tool===3){
+   poly(ink,X-7,Y-3,X,Y-1,X+6,Y-3,X+6,Y+3,X,Y+5,X-7,Y+3);
+   poly(K[4],X-6,Y-2,X,Y,X+5,Y-2,X+5,Y+2,X,Y+4,X-6,Y+2);
+   path(K[8],X-5,Y-2,X-1,Y,X+2,Y,X+5,Y-2);
+   path(K[6],X-5,Y+2,X,Y+3,X+5,Y+2);path(K[7],X-3,Y,X-1,Y+2,X+3,Y);
+   for(let a of [X-7,X+5]){
+    rect(a,Y-3,2,7,K[4]);line(a,Y-3,a,Y+2,K[7]);pix(a,Y-3,K[8]);pix(a+1,Y+2,K[2]);
+   }
+  }else if(tool===4){
+   const a=X-2,b=walk?Y+18:58;
+   for(let j=0;j<5;j++){
+    const u=a+3*j,v=Y+1+(walk?2:3)*j;
+    rect(u-1,v,4,b-v,ink);rect(u,v+1,2,b-v-2,B[2]);
+    line(u,v+1,u,b-2,j>0?F[3]:B[5]);line(u,v,u+1,v+1,K[5]);pix(u,v,K[7]);
+    if(j>0)line(u,v+3,u,b-6,F[5]);pix(u+1,v+2,B[5]);
+    if(v+8<b)line(u+1,v+4,u+1,v+7,B[3]);
+   }
+   rect(a-2,b-2,18,4,ink);
+   for(let j=0;j<5;j++){
+    rect(a-1+j*3,b-2,3,3,K[3]);rect(a-1+j*3,b-2,2,2,K[5]);line(a-1+j*3,b-2,a+j*3,b-2,K[7]);
+   }
+   hand(far,false)
+  }else if(tool===5){
+   // Separate sling lengths make the two resonators fall out of phase.
+   const a=X-1,b=Y-7;
+   for(let j=0;j<2;j++){
+    const phase=(f+j)%8;
+    const u=a+(j?5:-4),v=u+(walk?round(-3+1.6*sway[phase]):round(.58*sway[phase]));
+    const yb=b+(j?11:16)-(walk&&f===1?1:0);
+    line(u,b,v,yb,ink);line(u,b+1,v,yb-1,B[6]);pix(u,b+4,K[5]);
+    rect(v-2,yb-1,5,3,ink);rect(v-1,yb-2,3,5,ink);
+    rect(v-1,yb-1,3,2,B[3]);line(v-1,yb-1,v,yb-1,K[5]);pix(v+1,yb,B[5]);
+    pix(v,yb+1,F[5]);pix(v,yb-3,F[6]);
+   }
+   poly(ink,a-6,b-5,a-3,b-2,a+2,b-2,a+6,b-5,a+5,b-1,a+2,b+2,a-3,b+2,a-6,b-1);
+   poly(F[4],a-6,b-5,a-3,b-2,a+2,b-2,a+6,b-5,a+5,b-1,a+2,b+1,a-2,b+1,a-5,b-1);
+   path(F[6],a-6,b-5,a-3,b-2,a+2,b-2,a+6,b-5);
+   path(F[7],a-5,b-5,a-3,b-3,a+2,b-3,a+5,b-5);
+   line(a-2,b,a+2,b,F[6]);rect(a-1,b+1,3,4,K[3]);
+   hand(far,false);
+  }
+ }
+ implement();arm(true);hand(near,true);
+ gar.front=true;
+ host.drawGarment(gar);
+ // One native pixel of outline. Filling horizontal runs keeps output sharp
+ // under integer transforms and works on browsers and Node canvases alike.
+ for(let v=0;v<S;v++){
+  let previous=null,start=0;
+  for(let u=0;u<=S;u++){
+   const j=v*S+u;
+   const c=u===S?null:cells[j]||((u>0&&cells[j-1])||(u<S-1&&cells[j+1])||cells[j-S]||cells[j+S]?ink:null);
+   if(c!==previous){
+    if(previous){ctx.fillStyle=previous;ctx.fillRect(start,v,u-start,1)}
+    previous=c;start=u
+   }
+  }
+ }
+}
+host.drawAkhuSprite=drawAkhuSprite;
+})(typeof window==='undefined'?globalThis:window);
+
+;
+/* A seeded draw uses the same skill slots on every crossing. Names and
+   appearance belong to individuals and are stored with them. */
+globalThis.Parties=(()=>{
+ const fields={
+  body:['Slender','Wiry','Heavy','Rounded','Broad','Lithe'],
+  height:['Very short','Short','Medium','Tall','Very tall'],
+  mask:['A · Drop','B · Fourfold','C · Flare','D · Sixfold','E · Arch','F · Crest','G · Disc','H · Pendants','I · Span','J · Notch','K · Strata','L · Fork','M · Petals'],
+  outfit:['Stole','Ridges','Mantle','Double fold','Cascade','Pleats'],
+  dye:['Slate','Cinder','Ochre','Lichen','Plum','Verdigris','Saffron','Oxblood']
+ };
+ const roles=['Reader','Scout','Mason','Medic','Warden','Envoy'];
+ const implementsList=['Echo panes','Drift weights','Seam clamp','Living veil','Anchor fins','Paired chimes'];
+ const tools=[0,1,2,3,5,4];
+ const assemble=(name,body,height,mask,outfit,dye,i,seed)=>({name,body,height,mask,outfit,dye,tool:tools[i],seed});
+ const examples=[
+ [['Ilo',0,4,0,0,0],['Kes',1,0,2,1,1],['Orra',2,3,4,2,2],['Ven',3,1,3,3,3],['Siv',5,2,5,4,4],['Tal',4,4,12,5,7]],
+ [['Neli',2,1,4,2,4],['Ulo',5,3,6,0,3],['Keth',0,4,7,5,0],['Oru',4,3,8,4,1],['Tevu',1,0,9,1,6],['Aru',3,2,10,3,5]]
+ ].map((team,n)=>team.map((a,i)=>assemble(...a,i,17*(n+1)+i)));
+ const names='Iri Tesh Sen Arni Oti Lum Eso Suvi Len Niru Dos Ruun Enna Iku Tuu Akur Hen Ossa Lio Asha Tana Enu Ushi Im Veth Yru Soh Sesh Seki Ril Khu Oshi Uri Tur Isha Ul Ushe Ne Vora Uzu Erra Orin Ish Tha Iro Veya Evi Um Tol Iru Em Uhe'.split(' ');
+ function random(seed){
+  let x=seed>>>0;
+  return ()=>((x=Math.imul(x,1664525)+1013904223>>>0)/4294967296)
+ }
+ function roll(previous,locked,seed){
+  const next=random(seed), take=list=>list.splice(Math.floor(next()*list.length),1)[0];
+  const fresh=previous.map((p,i)=>locked.has(i)?{...p}:{tool:tools[i],seed:seed+i});
+  const free=previous.map((_,i)=>i).filter(i=>!locked.has(i));
+  const options=names.filter(name=>!previous.some(p=>p.name===name));
+  for(const i of free)fresh[i].name=take(options);
+  // Weight low-frequency traits higher. Avoid a collision of masks and avoid
+  // repeating an unlocked recruit's last set of physical attributes.
+  for(const [key,values] of Object.entries(fields)){
+   const count=values.map(()=>0);
+   previous.forEach((p,i)=>{if(locked.has(i))count[p[key]]++});
+   for(const i of free){
+    let best=-1,choice;
+    values.forEach((v,n)=>{
+     if(n===previous[i][key] || (key==='mask' && count[n]))return;
+     const score=next()/(1+count[n]*(key==='dye'?7:2.4));
+     if(score>best){best=score;choice=n}
+    });
+    fresh[i][key]=choice;count[choice]++;
+   }
+  }
+  return fresh
+ }
+ return {fields,tools,roles,implementsList,examples,roll,random}
+})();
+
+;
+/* Into the Void • backgrounds at the same native resolution as the party.
+   Cached layer tiles let us move the near causeway without moving the peaks. */
+globalThis.Passages=(()=>{
+ const width=384,height=87,foot=77;
+ const {abs,round,min,max,sqrt,floor,sin}=Math;
+ function surroundings(night,make){
+  const blank=()=>make(width,height);
+  const sky=blank(),fore=blank(),pave=blank();
+  let ctx=sky.getContext('2d');
+  const rand=Parties.random(night?11693:46),rn=n=>floor(rand()*n);
+  function paint(x,y,w,h,col){
+   ctx.fillStyle=col; ctx.fillRect(round(x),round(y),round(w),round(h))
+  }
+  function dot(x,y,c){paint(x,y,1,1,c)}
+  function mix(a,b,bias){
+   const f=[0,2,4].map(i=>round(parseInt(a.slice(i+1,i+3),16)*(1-bias)+parseInt(b.slice(i+1,i+3),16)*bias));
+   return 'rgb('+f.join(',')+')'
+  }
+  const bank=night?['#676ca6','#9c91c5','#f5c0ba']:['#f5a570','#ffcf98','#ffe9b8'];
+  const veil=night?'#ffd9cb':'#ffedbc';
+  const xc=night?274:193,yc=night?12:19;
+  const atmos=night?
+   ['#cdabc4','#bc9ec0','#a491b7','#9687af','#837ca9','#66669a','#a49bc3','#e5b47c']:
+   ['#ffd5ac','#f2bf9e','#e7ac91','#d99580','#ba7675','#a36768','#f8be8b','#ffe3aa'];
+  for(let y=0;y<height;y++){
+   const k=y/30;
+   paint(0,y,width,1,k<1?mix(bank[0],bank[1],floor(k*19)/19):mix(bank[1],bank[2],min(1,(k-1)/1.2)));
+  }
+  const haze=night?'#e7cbff':'#fff7b2';
+  for(let k=0;k<8;k++){
+   const r=(night?19:45)-k*(night?2:4);
+   ctx.globalAlpha=night?.035:.065;
+   for(let j=-r;j<=r;j++){
+    const dx=floor(sqrt(r*r-j*j));paint(xc-dx,yc+j,dx*2+1,1,haze)
+   }
+  }
+  ctx.globalAlpha=1;
+  if(night)for(let k=0;k<140;k++){
+   const x=rn(width),y=rn(34);
+   ctx.globalAlpha=.2+rand()*.65;dot(x,y,'#fff0c9');
+   if(k%34===0){ctx.globalAlpha=.27;paint(x-1,y,3,1,haze);paint(x,y-1,1,3,haze)}
+  }
+  ctx.globalAlpha=1;
+  const radius=night?6:9;
+  for(let y=-radius;y<=radius;y++)for(let x=-radius;x<=radius;x++){
+   if(x*x+y*y>radius*radius+2||night&&((x+3)**2+(y+2)**2<45))continue;
+   dot(xc+x,yc+y,night?'#fff1c8':'#fff6b8')
+  }
+  for(let i=0;i<32;i++){
+   const x=rn(width),y=rn(32)+3;
+   ctx.globalAlpha=.115+rand()*.175;
+   const shade=night?'#dbabd2':i%3===0?'#eb8d80':veil;
+   for(let j=0;j<7;j++)paint(x+rn(35)-17,y+rn(3),rn(19)+2,1,shade);
+   paint(x-10,y+3,rn(75),1,shade)
+  }
+  ctx.globalAlpha=1;
+  function mountain(i,level,b){
+   let ridge=level;
+   for(let x=0;x<width;x++){
+    let slope=level+3*sin(.033*x+i*2)+7*sin(.071*x+i*1.6)+2.5*sin(.25*x+i)+1.2*sin(x*.53);
+    ridge+=.41*(slope-ridge)+rand()*2-1;
+    const h=round(ridge);
+    paint(x,h,1,height-h,atmos[b]);if(rand()<.42)paint(x,h,1,rn(5)+1,atmos[b-1]);
+   }
+  }
+  mountain(1,37,1);mountain(2,47,2);
+  function cluster(x,y,n,base,shade){
+   for(let k=0;k<n;k++){
+    const w=rn(7)+2,u=x+rn(30)-15,h=rn(12)+3,v=y-h;
+    paint(u,v,w,h+2,base);
+    if(k%4===0)paint(u+1,v-3,1,5,base);
+    paint(u+w-1,v+2,1,h-2,shade);
+    if(k%2===0)paint(u,v,w,1,shade);
+    if(k%3===0)for(let j=2;j<h;j+=3)dot(u+1,v+j,shade)
+   }
+   paint(x-13,y-1,27,17,base);
+  }
+  function arch(x,y,size,n,long,base,shade){
+   paint(x,y,size*n+1,4,base);paint(x,y+1,size*n,1,shade);
+   for(let k=0;k<n;k++)for(let j=0;j<size;j++){
+    const u=x+size*k+j,dx=j-size/2;
+    const h=abs(dx)>size/2-2?long:round(size/2-sqrt((size/2-2)**2-dx**2))+1;
+    paint(u,y+4,1,h,base);
+    if(j===0)paint(u,y+2,1,long+2,shade);
+    if(j===0||j===1)paint(u,y-1,1,2,base);
+    if(j===0)dot(u,y-1,shade)
+   }
+  }
+  const [v0,v1,v2,v3,v4,v5,v6,v7]=atmos;
+  if(!night){
+   arch(-4,35,16,25,48,v2,v1);
+   for(const [x,y] of [[5,35],[74,36],[129,33],[247,35],[319,34],[383,36]])cluster(x,y,17,v2,v1);
+   for(let x of [130]){
+    const y=3;
+    for(let i=0;i<2;i++){
+     const a=x-2+i*4;
+     for(let j=0;j<10;j++){
+      const t=y+floor(j*.78)+(j>6?4:0);
+      paint(a+(i?j:-j),t,1,36-t,j>6?v2:v3)
+     }
+     paint(a,y+2,1,18,v6);
+     for(let j=0;j<3;j++)paint(a+(i?1:-2),y+9+4*j,2,1,v2)
+    }
+    paint(x,y+3,1,20,'#fff8cb');paint(x-1,y+11,3,4,'#ffe68b')
+   }
+   arch(218,27,17,9,25,v2,v1);cluster(267,27,14,v2,v1);cluster(69,29,14,v2,v1);cluster(323,32,12,v3,v6);
+  }else{
+   for(let x of [16,59,110,195,231,342,385]){
+    const y=30+rn(15);cluster(x,y,7,v3,v2);
+    paint(x-1,y-18,3,26,v3);paint(x+1,y-13,1,17,v2)
+   }
+   arch(-5,47,18,23,37,v3,v2);
+   for(let x of [3,128,321,377]){
+    const y=rn(8)+15,half=6+rn(2);
+    paint(x-half,y+2,half*2,53,v4);paint(x-half+1,y,half*2-2,4,v4);paint(x+half-2,y+2,2,50,v5);
+    paint(x-half,y+4,1,35,v6);paint(x-half,y+19,2,1,v7);
+    for(let j=0;j<4;j++){dot(x-3+j,y+6+j,v7);dot(x+3-j,y+6+j,v7)}
+    paint(x,y+9,1,7,v7);paint(x-1,y+12,3,1,v7)
+   }
+  }
+  for(let j=0;j<24;j++){
+   ctx.globalAlpha=.04+j/80; paint(0,30+2*j,width,2,veil);
+  }
+  ctx.globalAlpha=1;
+  ctx=fore.getContext('2d');
+  for(let i=-1;i<13;i++)cluster(i*32+4,rn(11)+61,10,v3,v2);
+  arch(-2,59,24,17,16,v4,v3);
+  for(let i=0;i<180;i++)paint(rn(width),rn(9)+60,1,1,i%4?v3:v7);
+  for(let j=0;j<18;j++){ctx.globalAlpha=.06+j/37;paint(0,60+j,width,1,veil)}
+  ctx.globalAlpha=.23;
+  for(let j=0;j<60;j++)paint(rn(width),rn(20)+48,rn(45)+1,1,veil);
+  ctx.globalAlpha=1;
+  ctx=pave.getContext('2d');
+  const stone=night?['#d09268','#ffd591','#835365','#46334d','#302944','#181826']:['#ffa64d','#ffdc91','#9f5d48','#543747','#392839','#1f1825'];
+  const y=foot;paint(0,y,width,10,stone[5]);paint(0,y,width,1,stone[1]);paint(0,y+1,width,1,stone[0]);
+  for(let x=0;x<width;x+=16){
+   paint(x,y,1,2,stone[3]);paint(x+1,y+2,15,4,stone[4]);paint(x+1,y+3,14,2,stone[3]);
+   paint(x+1,y+2,15,1,stone[2]);paint(x+2+rn(3),y+3,1,3,stone[4]);paint(x+1,y+4,rn(4),1,stone[4]);
+   paint(x+8,y+7,15,1,stone[4]);paint(x+rn(8),y+1,rn(6),1,stone[1]);dot(x+rn(16),y+3,stone[2]);
+   if(x%64===0){paint(x-1,y+2,3,5,stone[5]);paint(x,y+2,1,3,stone[2]);dot(x,y+2,stone[1])}
+  }
+  return {sky,fore,pave,night}
+ }
+ function pose(party,make){
+  return party.map(s=>{
+   const strip=make(512,128),c=strip.getContext('2d');
+   for(let r=0;r<2;r++)for(let i=0;i<8;i++){
+    c.setTransform(1,0,0,1,64*i,64*r);drawAkhuSprite(c,s,r?'walk':'idle',i);
+   }
+   c.resetTransform();return strip
+  })
+ }
+ function show(g,bg,actors,t,walk=false,distance=0){
+  g.imageSmoothingEnabled=false;
+  g.drawImage(bg.sky,0,0);
+  function along(tile,f){
+   const off=floor(distance*f)%width;
+   g.drawImage(tile,-off,0);if(off)g.drawImage(tile,width-off,0)
+  }
+  along(bg.fore,.19);along(bg.pave,1);
+  for(let j=0;j<6;j++){
+    const sx=64*j;
+    g.fillStyle=bg.night?'#472c4e':'#8a484c';g.fillRect(sx+7,foot,41,1);
+    g.fillStyle='#321e31';g.fillRect(sx+13,foot,27,1);
+    const frame=(floor(t*(walk?10:4))+(walk?[1,4,0,6,3,5]:[0,2,6,4,3,7])[j])%8;
+    g.drawImage(actors[j],frame*64,walk?64:0,64,64,sx,foot-60,64,64)
+  }
+ }
+ return {width,height,foot,surroundings,pose,show}
+})();
+
+;
+/* Into the Void · offline expedition export */
+globalThis.saveParties=(()=>{
+ const anims=[{name:'idle',row:0,fps:4},{name:'walk',row:1,fps:10}];
+ const canvas=(w,h)=>Object.assign(document.createElement("canvas"),{width:w,height:h});
+ const png=c=>new Promise((resolve,reject)=>c.toBlob(blob=>blob?resolve(blob):reject(new Error('PNG export failed')),'image/png'));
+ function sheet(s){
+  const out=canvas(512,128),c=out.getContext('2d');
+  for(const a of anims)for(let f=0;f<8;f++){
+   c.setTransform(1,0,0,1,64*f,64*a.row);
+   globalThis.drawAkhuSprite(c,s,a.name,f);
+  }
+  c.resetTransform();return out
+ }
+ function godot(){
+  const resource=['[gd_resource type="SpriteFrames" load_steps=18 format=3]',
+   '[ext_resource type="Texture2D" path="sprites.png" id="1_sheet"]'];
+  const loops=anims.map(({name,row,fps})=>{
+   const frames=[];
+   for(let f=0;f<8;f++){
+    const id='AtlasTexture_'+name+f;
+    resource.push('[sub_resource type="AtlasTexture" id="'+id+'"]\natlas = ExtResource("1_sheet")\nregion = Rect2('+64*f+', '+64*row+', 64, 64)');
+    frames.push('{"duration": 1.0, "texture": SubResource("'+id+'")}');
+   }
+   return '{"frames": ['+frames.join(',\n')+'], "loop": true, "name": &"'+name+'", "speed": '+fps+'.0}'
+  });
+  resource.push('[resource]\nanimations = ['+loops.join(',\n')+']\n');
+  return resource.join('\n\n')
+ }
+
+ // ZIP store mode keeps the PNGs intact, with no external compressor or service.
+ const crcTable=Uint32Array.from({length:256},(_,c)=>{
+  for(let n=0;n<8;n++)c=c&1?0xedb88320^(c>>>1):c>>>1;
+  return c
+ });
+ function header(len,signature){
+  const v=new DataView(new ArrayBuffer(len));v.setUint32(0,signature,true);
+  return v
+ }
+ async function zip(files){
+  const body=[],index=[],encoder=new TextEncoder();let offset=0,size=0;
+  for(const [name,file] of Object.entries(files)){
+   const path=encoder.encode(name);
+   const data=typeof file==='string'?encoder.encode(file):new Uint8Array(await file.arrayBuffer());
+   let crc=0xffffffff;
+   for(const b of data)crc=crcTable[(crc^b)&255]^(crc>>>8);
+   const local=header(30,0x04034b50),central=header(46,0x02014b50);
+   local.setUint16(4,20,true);local.setUint16(12,33,true);
+   local.setUint32(14,~crc,true);local.setUint32(18,data.length,true);local.setUint32(22,data.length,true);
+   local.setUint16(26,path.length,true);
+   central.setUint16(4,20,true);central.setUint32(42,offset,true);
+   new Uint8Array(central.buffer).set(new Uint8Array(local.buffer,4,26),6);
+   body.push(local,path,data);index.push(central,path);
+   offset+=30+path.length+data.length;size+=46+path.length;
+  }
+  const end=header(22,0x06054b50);
+  end.setUint16(8,index.length/2,true);end.setUint16(10,index.length/2,true);
+  end.setUint32(12,size,true);end.setUint32(16,offset,true);
+  return new Blob([...body,...index,end],{type:'application/zip'})
+ }
+ function save(blob,filename){
+  const a=document.createElement('a');a.download=filename;a.href=URL.createObjectURL(blob);
+  a.hidden=true;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+ }
+ const readme=`Into the Void · Akhu expeditions
+
+Expedition-01 contains the upper row. Expedition-02 contains the lower row.
+Each folder holds six characters in the order shown, from left to right.
+The parties.json manifest records their names, traits, numerical selections,
+tools and folder paths. Indices start at zero.
+
+Each transparent sprites.png is 512 × 128 pixels. Read each row left to right.
+The top row has eight 64 × 64 idle frames at 4 fps.
+The lower row has eight 64 × 64 walking frames at 10 fps.
+Each loop faces right. Mirror each frame horizontally to face left.
+
+Godot 4
+Copy each character folder into your project with Akhu.tres beside sprites.png.
+After import, assign Akhu.tres to the Sprite Frames property of AnimatedSprite2D.
+Set Texture Filter to Nearest and use integer scaling. Play idle or walk.
+`;
+ return async function saveParties(top,bottom){
+  const {fields,roles,implementsList}=globalThis.Parties;
+  // Freeze both rows before the first asynchronous PNG encode.
+  const parties=[top,bottom].map((row,r)=>row.map((s,i)=>{
+   const role=roles[s.tool],toolName=implementsList[s.tool];
+   const safe=String(s.name).replace(/[^a-zA-Z0-9_-]+/g,'-');
+   const folder='Expedition-0'+(r+1)+'/0'+(i+1)+'-'+safe+'-'+role;
+   const traits=Object.fromEntries(Object.entries(fields).map(([field,values])=>[field,values[s[field]]]));
+   return {...s,role,toolName,traits,folder}
+  }));
+  const manifest={version:1,source:'Into the Void / Akhu Expeditions',
+   sprite:{file:'sprites.png',resource:'Akhu.tres',frameWidth:64,frameHeight:64,
+    framesPerRow:8,baselineY:60,facing:'right',loop:true,animations:anims},parties};
+  const files={'README.txt':readme,'parties.json':JSON.stringify(manifest,null,2)+'\n'};
+  const resource=godot();
+  for(const row of parties)for(const person of row){
+   files[person.folder+'/sprites.png']=await png(sheet(person));
+   files[person.folder+'/Akhu.tres']=resource;
+  }
+  save(await zip(files),'Akhu-Expeditions.zip')
+ };
+})();
+
+;
+(()=>{
+'use strict';
+const q=id=>document.getElementById(id);
+const make=(width,height)=>Object.assign(document.createElement('canvas'),{width,height});
+const lineup=Parties.examples[0],backs=[false,true].map(n=>Passages.surroundings(n,make));
+const icons={
+ pause:'M7 4v12 M13 4v12', resume:'M5 3l11 7-11 7Z',
+ back:'M12 4l-6 6 6 6', next:'M8 4l6 6-6 6',reset:'M2.5 8A7.5 7.5 0 1 1 4 15M2.5 2v6h6',
+ pin:'M4 8h12v10H4zM6 8V5a4 4 0 1 1 8 0v3M10 12v2',unpin:'M4 8h12v10H4zM6 8V5a4 4 0 0 1 8 0M10 12v2'
+};
+function ic(sym){return '<svg viewBox="0 0 20 20" fill="'+(['pause','resume'].includes(sym)?'currentColor':'none')+'" stroke="currentColor" stroke-width="'+(sym==='pause'?3:1.6)+'" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+icons[sym]+'"/></svg>'}
+const actors=[Passages.pose(lineup,make)],contexts=['day','night'].map(k=>q(k).getContext('2d'));
+const original={party:Parties.examples[1],locks:[],num:2};
+let list=[original],pos=0;
+const key='lifkhuf.expedition.spriteF.v1';
+function valid(g){
+ return g && Number.isInteger(g.num) && Array.isArray(g.locks) && g.locks.every(i=>Number.isInteger(i)&&i>=0&&i<6) && g.party.length===6 && g.party.every((s,i)=>s.tool===Parties.tools[i]&&/^[A-Za-z]{1,14}$/.test(s.name)&&Object.entries(Parties.fields).every(([f,v])=>Number.isInteger(s[f])&&!!v[s[f]]))
+}
+try{
+ const memory=JSON.parse(localStorage.getItem(key));
+ if(memory.list.length<=40&&memory.list.every(valid)&&memory.list[memory.pos]){list=memory.list;pos=memory.pos}
+}catch{}
+let walking=false,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,time=0,dist=0,last=0;
+const btn=(id,fn)=>q(id).onclick=fn;
+const press=(el,on)=>el.setAttribute('aria-pressed',String(on));
+const update=()=>{for(const r of [0,1])Passages.show(contexts[r],backs[r],actors[r],time,walking,dist)};
+const small=matchMedia('(max-width:680px)');
+let second=false;
+function page(showSecond){
+ second=showSecond;
+ document.querySelector('.view').classList.toggle('later',second&&small.matches);
+ press(q('first'),!second);press(q('second'),second);
+ Array.from(q('hits').children).forEach((el,i)=>{el.inert=small.matches&&((i>=3)!==second)});
+}
+btn('first',()=>page(false));btn('second',()=>page(true));
+small.addEventListener('change',()=>page(second));
+let swipe=null;
+const view=document.querySelector('.view');
+view.addEventListener('touchstart',e=>{swipe=e.touches[0].clientX},{passive:true});
+view.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-swipe;if(small.matches&&Math.abs(d)>45)page(d<0);swipe=null},{passive:true});
+function toast(txt){
+ clearTimeout(toast.timer);q('msg').textContent=txt;
+ toast.timer=setTimeout(()=>q('msg').textContent='',2500)
+}
+for(const k of ['reset','next','back'])q(k).innerHTML=ic(k);
+q('pin').innerHTML=ic('pin');
+const {roles,implementsList:tools,fields}=Parties;
+q('roles').innerHTML=lineup.map(s=>'<div>'+roles[s.tool]+'<small>'+tools[s.tool]+'</small></div>').join('');
+const choices=lineup.map((_,i)=>{
+ const b=document.createElement('button');
+ b.onclick=()=>{
+  const entry=list[pos],locks=new Set(entry.locks);
+  if(locks.has(i))locks.delete(i);else locks.add(i);
+  list[pos]={...entry,locks:[...locks]};populate(false)
+ };
+ q('hits').appendChild(b);return b
+});
+function populate(changed=true){
+ const {party,locks,num}=list[pos];
+ const id=String(num).padStart(2,'0');
+ q('number').textContent='EXPEDITION '+id;
+ choices.forEach((b,i)=>{
+  const keep=locks.includes(i),s=party[i];
+  press(b,keep);
+  b.title=(keep?'Release ':'Keep ')+s.name+' · '+roles[s.tool]+'\n'+[fields.body[s.body],fields.height[s.height],fields.mask[s.mask],fields.outfit[s.outfit],fields.dye[s.dye]].join('  ·  ');
+  b.setAttribute('aria-label',b.title);
+  b.innerHTML='<span>'+ic(keep?'pin':'unpin')+s.name+'</span>';
+ });
+ q('back').disabled=pos<=0;q('next').disabled=pos>=list.length-1;
+ q('reset').disabled=list.length===1&&num===2&&!locks.length;
+ q('new').disabled=locks.length===6;
+ q('hint').textContent=locks.length===6?'All six kept. Tap one to release them.':locks.length?locks.length+' of 6 kept for the next expedition.':'Tap an Akhu in the lower row to keep them.';
+ if(changed)actors[1]=Passages.pose(party,make);
+ update();
+ try{localStorage.setItem(key,JSON.stringify({list,pos}))}catch{}
+}
+btn('new',()=>{
+ const {locks,num,party}=list[pos];
+ const seed=Math.floor(Math.random()*4294967296);
+ list.length=pos+1;
+ list.push({party:Parties.roll(party,new Set(locks),seed),locks:locks.slice(),num:num+1});
+ if(list.length>40)list.shift();pos=list.length-1;populate();
+});
+btn('back',()=>{if(pos>0){pos--;populate()}});
+btn('next',()=>{if(pos<list.length-1){pos++;populate()}});
+btn('reset',()=>{list=[original];pos=0;page(false);populate()});
+btn('download',async()=>{
+ q('download').disabled=true;
+ try{await saveParties(lineup,list[pos].party);toast('12 sprite sheets prepared for export.')}
+ catch{toast('Unable to export. Open the file in a full browser.')}
+ finally{q('download').disabled=false}
+});
+function controls(){
+ q('pause').innerHTML=ic(paused?'resume':'pause');
+ q('pause').title=paused?'Play':'Pause';
+ q('pause').setAttribute('aria-label',q('pause').title);
+ press(q('idle'),!walking);press(q('walk'),walking);update()
+}
+btn('pause',()=>{paused=!paused;controls()});
+btn('idle',()=>{walking=false;paused=false;controls()});
+btn('walk',()=>{walking=true;paused=false;controls()});
+function loop(t){
+ let dt=Math.min(.09,(t-last)*.001);
+ if(dt>=.031){
+  last=t;
+  if(!paused){ time+=dt;if(walking)dist=(dist+dt*42)%38400;update() }
+ }
+ requestAnimationFrame(loop)
+}
+populate();page(false);controls();requestAnimationFrame(loop)
+})();
+
+</script>
+</body></html>

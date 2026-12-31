@@ -13,4 +13,15 @@ On Lif Khuf, thousands of Akhu live and work in each district of the Weighhouse,
 | **What ideas are being discussed?** | [design/ideas/](design/ideas/README.md) |
 | **How do we work?** | [AI_WORKFLOW.md](AI_WORKFLOW.md) |
 
+## Play and look
+
+GitHub shows these pages as text. Download the repository and open them from your computer.
+
+- **The game:** `devkit/Play/Into-the-Void-Crossings.html`, then choose *My city*
+- **The Akhu:** `devkit/Play/Akhu-Expeditions.html`
+- **All pictures:** [the art register](devkit/Art/README.md)
+- **The whole handover:** [devkit/START-HERE.md](devkit/START-HERE.md)
+
+`game/` is the version we work on. `devkit/` stays as it was delivered.
+
 The art, balance and engine are not final.

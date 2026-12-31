@@ -1,0 +1,62 @@
+const fittings=[
+ {id:'wheel',name:'Wheel',effect:'A pair of grooved wheels guides one cable over the top of the shaft.'},
+ {id:'weight',name:'Counterweight',effect:'The weight drops by the same distance the cage climbs.'},
+ {id:'cage',name:'Lift cage',effect:'The gate stays latched between landings.'},
+ {id:'stair',name:'Stair',effect:'A second route keeps foot traffic moving while the cage carries goods.'},
+ {id:'bridge',name:'Pedestrian bridge',effect:'A narrow span links the upper landing to the next district.'},
+ {id:'shaft',name:'Lift shaft',effect:'The braced uprights guide the cage and carry both wheels.'}
+];
+$('#fittings').innerHTML=fittings.map(({id,name},i)=>
+ '<button class="fitting" aria-label="Enlarge '+name+'" data-item="'+i+'"><span>'+sprite(id)+'</span>'+name+'</button>'
+).join('');
+$('#fittings').onclick=e=>{
+ const b=e.target.closest('.fitting');
+ if(b)show(+b.dataset.item,fittings);
+};
+const liftScene=$('#assembly'), liftButton=$('#liftButton');
+liftScene.innerHTML='<svg viewBox="-4 0 612 532" role="img" aria-label="A working cable lift next to a stair and upper bridge">'+
+ piece('shaft',240,58,.72,1)+
+ '<path d="M75 52H229V67H75Z" fill="#936028" stroke="#18131a" stroke-width="3"/>'+
+ '<path d="M77 55H227" stroke="#f3bf60" stroke-width="3"/>'+
+ '<path d="M160 146V472M320 146V472" stroke="#72625c" stroke-width="5"/>'+
+ '<path d="M161 146V472M319 146V472" stroke="#dda54f" stroke-width="1.5"/>'+
+ '<path d="M123 498H587" stroke="#21191b" stroke-width="16"/>'+
+ '<path d="M123 492H586" stroke="#ad8054" stroke-width="3"/>'+
+ '<g id="cable"><path id="rope" stroke="#18151a" stroke-width="7" stroke-linejoin="round" fill="none"/></g>'+
+ '<path id="shine" stroke="#cda257" stroke-width="3" stroke-linejoin="round" fill="none"/>'+
+ '<g id="leftWheel">'+piece('wheel',89,23,72/380,72/391)+'</g>'+
+ '<g id="rightWheel">'+piece('wheel',204,23,72/380,72/391)+'</g>'+
+ '<g id="weight"><path d="M33 8L53 -22 73 8" stroke="#191619" stroke-width="6" fill="none"/><path d="M33 8L53 -22 73 8" stroke="#d6b073" stroke-width="2.5" fill="none"/>'+piece('weight',53,0,.24,.24)+'</g>'+
+ '<g id="cage">'+piece('cage',240,0,.44,.44)+'</g>'+
+ piece('bridge',450,279,.56,.56)+piece('stair',446,269,.65,.65)+'</svg>';
+const cage=$('#cage'),weight=$('#weight'),rightWheel=$('#rightWheel'),leftWheel=$('#leftWheel');
+function translateLift(t){
+ const offset=156*t,angle=-offset*180/Math.PI/36,
+ rope='M53 '+(128+offset)+'V59A36 36 0 0 1 89 23H204A36 36 0 0 1 240 59V'+(316-offset);
+ $('#rope').setAttribute('d',rope);$('#shine').setAttribute('d',rope);
+ cage.setAttribute('transform','translate(0 '+(310-offset)+')');
+ weight.setAttribute('transform','translate(0 '+(150+offset)+')');
+ rightWheel.setAttribute('transform','rotate('+angle+' 204 59)');
+ leftWheel.setAttribute('transform','rotate('+angle+' 89 59)');
+}
+translateLift(0);
+let raised=false,busy=false;
+liftButton.onclick=()=>{
+ if(busy)return;
+ busy=true;
+ liftButton.setAttribute('aria-disabled','true');
+ liftButton.textContent=raised?'Descending…':'Ascending…';
+ const start=performance.now(),duration=matchMedia('(prefers-reduced-motion:reduce)').matches?1:2450;
+ function moveLift(now){
+  const u=Math.max(0,Math.min(1,(now-start)/duration));
+  const eased=u*u*(3-2*u);
+  translateLift(raised?1-eased:eased);
+  if(u<1)requestAnimationFrame(moveLift);
+  else{
+   busy=false;raised=!raised;
+   liftButton.removeAttribute('aria-disabled');
+   liftButton.textContent=raised?'Lower the lift ↓':'Raise the lift ↑';
+  }
+ }
+ requestAnimationFrame(moveLift);
+};

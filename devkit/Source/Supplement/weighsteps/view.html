@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Weighhouse · Growth study</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--brass:#e9b875;--line:#4e4539;--cream:#f6ead7;--mono:ui-monospace,Consolas,monospace;--gutter:clamp(6px,1vw,18px)}
+body{margin:0;background:#0a0b0d;color:var(--cream);font:16px Georgia,'Times New Roman',serif}
+main{width:100%;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:var(--gutter);background:radial-gradient(ellipse at 50% 30%,#22222300,#08090b 89%)}
+.viewer{--room:calc(100vh - var(--bar,74px) - 2*var(--gutter) - 2px);width:min(100%,1600px, max(500px,calc(var(--room)*16/9)));box-shadow:0 12px 50px #000b}
+@supports(height:100dvh){.viewer{--room:calc(100dvh - var(--bar,74px) - 2*var(--gutter) - 2px)}}
+main:fullscreen{--gutter:0px;background:#070809}
+main:fullscreen .viewer{max-width:none;width:min(100%,max(500px,calc(var(--room)*16/9)))}
+.frame{--pct:50%;position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#0b0b0b;isolation:isolate;user-select:none;-webkit-user-select:none}
+img{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0;pointer-events:none}
+#leftImage{clip-path:inset(0 calc(100% - var(--pct)) 0 0)}
+[hidden]{display:none!important}
+#handle{position:absolute;top:0;bottom:0;left:var(--pct);width:2px;transform:translateX(-1px);background:#ffe5a7;box-shadow:0 0 0 1px #171313cd,0 1px 5px #140b00;pointer-events:none}
+#handle i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;border:1px solid var(--brass);display:grid;place-items:center;color:#ffdc9c;background:#171819;box-shadow:0 0 0 1px #110d07,0 2px 6px #0008}
+#handle i svg{width:24px;height:24px}
+#wipe{position:absolute;margin:0;left:-22px;top:0;border:0;padding:0;width:calc(100% + 44px);height:100%;appearance:none;-webkit-appearance:none;background:transparent;cursor:ew-resize;opacity:0;touch-action:pan-y pinch-zoom}
+#wipe::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;cursor:ew-resize}
+#wipe::-moz-range-thumb{width:44px;height:44px;border:0;cursor:ew-resize}
+#wipe:focus-visible+#handle i{outline:2px solid #fff4bc;outline-offset:3px}
+#wipe:active+#handle i{color:#281b0d;background:var(--brass)}
+.bar,.group,.pair,label,.tools,button{display:flex;align-items:center}
+.bar{justify-content:space-between;gap:12px;padding:12px;background:#191a1c;border:1px solid #403d38;border-top-color:#6e5739}
+.group,.tools,.pair{gap:7px;min-width:0}
+button,select{cursor:pointer;min-height:40px;border-radius:2px;border:1px solid var(--line);font:inherit;background:#222325;color:var(--cream);padding:0 15px;touch-action:manipulation}
+button{gap:10px;justify-content:center;white-space:nowrap}
+:is(button,select):hover{background:#302d28;border-color:#b99460}
+:is(button,select):focus-visible{outline:2px solid #ffe7aa;outline-offset:2px}
+button[aria-pressed=true]{background:#3d3021;color:#ffdc9c;border-color:#d6a461}
+b,label{font:11px var(--mono);letter-spacing:.1em;color:var(--brass);text-transform:uppercase}
+label{gap:10px}
+.pair{gap:22px}
+select{text-transform:none;font:16px Georgia,serif;letter-spacing:normal;padding:0 8px;max-width:180px}
+svg{fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;width:18px;height:18px;flex:none}
+button svg{color:var(--brass)}
+#screen{width:42px;padding:0}
+@media(min-width:1040px){.bar{padding:14px 18px}.group{gap:10px}.group button{min-width:130px}}
+@media(max-width:850px),(max-height:500px){
+ .bar{padding:7px;gap:7px}.group,.tools{gap:5px}.pair{gap:9px}label{gap:5px}
+ button,select{padding:0 10px;font-size:14px;min-height:38px}button{gap:6px}
+}
+@media(max-width:695px),(max-height:460px){
+ b{display:none}.bar{padding:6px}.group button{padding:0 9px}label{font-size:10px;letter-spacing:.03em}
+ select{font-size:14px;padding:0 3px}#screen{width:36px}
+}
+@media(max-width:569px){
+ main{--gutter:0px}
+ .bar{flex-wrap:wrap;gap:6px;padding:9px}
+ .group,.pair,.tools{width:100%;display:grid}
+ .group{grid-template-columns:1.25fr 1fr 1fr}
+ .pair{grid-template-columns:1fr 1fr}
+ label{flex-direction:column;align-items:start;gap:5px}
+ select{width:100%;max-width:none}
+ .tools{grid-template-columns:1fr auto}.tools:has(#screen[hidden]){grid-template-columns:1fr}
+ .group button,button{min-height:41px;padding:0 2px}#screen{width:44px}
+ #handle i{width:30px;height:30px}#handle i svg{width:18px;height:18px}
+}
+@media(max-width:355px){.group button{font-size:13px}}
+@media(min-width:570px) and (max-height:405px){main{--gutter:0px}.bar{padding:4px;gap:4px}.group,.tools,.pair{gap:4px}.group button,button,select{font-size:13px;padding:0 6px;min-height:34px}.pair label{font-size:9px;gap:3px}}
+</style></head>
+<body>
+<main id="viewer">
+<div class="viewer">
+<div class="frame" id="frame">
+<img id="rightImage" alt="">
+<img id="leftImage" hidden alt="">
+<input type="range" min="0" max="100" step="0.5" id="wipe" value="50" hidden aria-label="Comparison divider">
+<span id="handle" hidden aria-hidden="true"><i><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4m8-8 4 4-4 4M12 5v14"/></svg></i></span>
+</div>
+<nav class="bar" id="bar" aria-label="Weighhouse growth study">
+<div class="group" id="stages" role="group" aria-label="Growth stage">
+<button type="button" aria-pressed="true"><b aria-hidden="true">01</b>First settlement</button>
+<button type="button" aria-pressed="false"><b aria-hidden="true">02</b>Expansion</button>
+<button type="button" aria-pressed="false"><b aria-hidden="true">03</b>Late game</button>
+</div>
+<div class="pair" id="pair" hidden>
+<label>Before<select id="before"><option value="0">First settlement</option><option value="1">Expansion</option></select></label>
+<label>After<select id="after"><option value="1">Expansion</option><option value="2" selected>Late game</option></select></label>
+</div>
+<div class="tools">
+<button id="compare" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H2v16h7V4Zm6 0h7v16h-7V4ZM12 2v20"/></svg><span>Compare</span></button>
+<button id="screen" type="button" title="Enter fullscreen" aria-label="Enter fullscreen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+</div>
+</nav>
+</div>
+</main>
+<script>
+const frames=['%%77e8d839%%','%%990aa937%%','%%2ae98eb2%%'];
+const info=['Cycle 1, 8,000 Vey. The new glasshouse and forge share a street with the landing of the Stair.','Cycle 125, 36,000 Vey. A second glasshouse, the archive and lift stand above the original street.','Cycle 482, 126,400 Vey. The expanded districts reach to the great balance arms on either side of the Stair.'];
+const labels=['First settlement','Expansion','Late game'];
+const byId=id=>document.getElementById(id);
+const viewer=byId('viewer'),bar=byId('bar'),frame=byId('frame'),stages=byId('stages'),pair=byId('pair'),before=byId('before'),after=byId('after'),leftImage=byId('leftImage'),rightImage=byId('rightImage'),compare=byId('compare'),wipe=byId('wipe'),handle=byId('handle'),fs=byId('screen');
+const choices=Array.from(stages.children);
+let index=0,comparing=false;
+function resize(){viewer.style.setProperty('--bar',bar.offsetHeight+'px')}
+function position(){
+ frame.style.setProperty('--pct',wipe.value+'%');
+ wipe.setAttribute('aria-valuetext',labels[+before.value]+' on the left, '+wipe.value+' percent. '+labels[+after.value]+' on the right, '+(100-Number(wipe.value))+' percent.');
+}
+function show(image,j){
+ if(image.dataset.frame===String(j))return;
+ image.dataset.frame=j;
+ image.alt='The Weighhouse · '+labels[j]+'. '+info[j];
+ image.src=frames[j];
+}
+function draw(){
+ choices.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===index)));
+ compare.setAttribute('aria-pressed',String(comparing));
+ compare.querySelector('span').textContent=comparing?'Single view':'Compare';
+ stages.hidden=comparing;
+ for(const n of [leftImage,wipe,handle,pair])n.hidden=!comparing;
+ if(comparing){
+   show(leftImage,+before.value);show(rightImage,+after.value);position()
+ }else show(rightImage,index);
+ resize()
+}
+choices.forEach((b,j)=>b.onclick=()=>{index=j;draw()});
+wipe.oninput=position;
+before.onchange=()=>{if(+after.value<=+before.value)after.value='2';draw()};
+after.onchange=()=>{if(+before.value>=+after.value)before.value='0';draw()};
+compare.onclick=()=>{
+ comparing=!comparing;
+ if(comparing){
+  if(index===1&&+before.value!==1&&+after.value!==1)after.value='1';
+  if(index===2)after.value='2';
+  if(index===0)before.value='0';
+  wipe.value='50'
+ }else if(![+before.value,+after.value].includes(index))index=+after.value;
+ draw();
+ if(comparing)wipe.focus({preventScroll:true})
+};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(comparing){if(e.key==='Escape'&&!document.fullscreenElement){compare.click();compare.focus()}return}
+ if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ e.preventDefault();index=(index+(e.key==='ArrowRight'?1:2))%3;
+ draw();if(choices.includes(document.activeElement))choices[index].focus({preventScroll:true})
+});
+if(document.fullscreenEnabled&&viewer.requestFullscreen){
+ fs.hidden=false;
+ fs.onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await viewer.requestFullscreen()}catch{fs.hidden=true;resize()}};
+ document.addEventListener('fullscreenchange',()=>{
+   fs.title=document.fullscreenElement?'Exit fullscreen':'Enter fullscreen';
+   fs.setAttribute('aria-label',fs.title);
+   fs.querySelector('path').setAttribute('d',document.fullscreenElement?'M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6':'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6');
+   resize()
+ })
+}
+draw();
+window.addEventListener('resize',resize);
+</script>
+</body></html>

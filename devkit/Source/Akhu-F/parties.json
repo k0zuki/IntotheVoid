@@ -1,0 +1,394 @@
+{
+  "version": 1,
+  "source": "Into the Void / Akhu Expeditions",
+  "sprite": {
+    "file": "sprites.png",
+    "resource": "Akhu.tres",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "framesPerRow": 8,
+    "baselineY": 60,
+    "facing": "right",
+    "loop": true,
+    "animations": [
+      {
+        "name": "idle",
+        "row": 0,
+        "fps": 4
+      },
+      {
+        "name": "walk",
+        "row": 1,
+        "fps": 10
+      }
+    ]
+  },
+  "parties": [
+    [
+      {
+        "name": "Ilo",
+        "body": 0,
+        "height": 4,
+        "mask": 0,
+        "outfit": 0,
+        "dye": 0,
+        "tool": 0,
+        "seed": 17,
+        "role": "Reader",
+        "toolName": "Echo panes",
+        "traits": {
+          "body": "Slender",
+          "height": "Very tall",
+          "mask": "A · Drop",
+          "outfit": "Stole",
+          "dye": "Slate"
+        },
+        "folder": "Expedition-01/01-Ilo-Reader"
+      },
+      {
+        "name": "Kes",
+        "body": 1,
+        "height": 0,
+        "mask": 2,
+        "outfit": 1,
+        "dye": 1,
+        "tool": 1,
+        "seed": 18,
+        "role": "Scout",
+        "toolName": "Drift weights",
+        "traits": {
+          "body": "Wiry",
+          "height": "Very short",
+          "mask": "C · Flare",
+          "outfit": "Ridges",
+          "dye": "Cinder"
+        },
+        "folder": "Expedition-01/02-Kes-Scout"
+      },
+      {
+        "name": "Orra",
+        "body": 2,
+        "height": 3,
+        "mask": 4,
+        "outfit": 2,
+        "dye": 2,
+        "tool": 2,
+        "seed": 19,
+        "role": "Mason",
+        "toolName": "Seam clamp",
+        "traits": {
+          "body": "Heavy",
+          "height": "Tall",
+          "mask": "E · Arch",
+          "outfit": "Mantle",
+          "dye": "Ochre"
+        },
+        "folder": "Expedition-01/03-Orra-Mason"
+      },
+      {
+        "name": "Ven",
+        "body": 3,
+        "height": 1,
+        "mask": 3,
+        "outfit": 3,
+        "dye": 3,
+        "tool": 3,
+        "seed": 20,
+        "role": "Medic",
+        "toolName": "Living veil",
+        "traits": {
+          "body": "Rounded",
+          "height": "Short",
+          "mask": "D · Sixfold",
+          "outfit": "Double fold",
+          "dye": "Lichen"
+        },
+        "folder": "Expedition-01/04-Ven-Medic"
+      },
+      {
+        "name": "Siv",
+        "body": 5,
+        "height": 2,
+        "mask": 5,
+        "outfit": 4,
+        "dye": 4,
+        "tool": 5,
+        "seed": 21,
+        "role": "Envoy",
+        "toolName": "Paired chimes",
+        "traits": {
+          "body": "Lithe",
+          "height": "Medium",
+          "mask": "F · Crest",
+          "outfit": "Cascade",
+          "dye": "Plum"
+        },
+        "folder": "Expedition-01/05-Siv-Envoy"
+      },
+      {
+        "name": "Tal",
+        "body": 4,
+        "height": 4,
+        "mask": 12,
+        "outfit": 5,
+        "dye": 7,
+        "tool": 4,
+        "seed": 22,
+        "role": "Warden",
+        "toolName": "Anchor fins",
+        "traits": {
+          "body": "Broad",
+          "height": "Very tall",
+          "mask": "M · Petals",
+          "outfit": "Pleats",
+          "dye": "Oxblood"
+        },
+        "folder": "Expedition-01/06-Tal-Warden"
+      }
+    ],
+    [
+      {
+        "name": "Neli",
+        "body": 2,
+        "height": 1,
+        "mask": 4,
+        "outfit": 2,
+        "dye": 4,
+        "tool": 0,
+        "seed": 34,
+        "role": "Reader",
+        "toolName": "Echo panes",
+        "traits": {
+          "body": "Heavy",
+          "height": "Short",
+          "mask": "E · Arch",
+          "outfit": "Mantle",
+          "dye": "Plum"
+        },
+        "folder": "Expedition-02/01-Neli-Reader"
+      },
+      {
+        "name": "Ulo",
+        "body": 5,
+        "height": 3,
+        "mask": 6,
+        "outfit": 0,
+        "dye": 3,
+        "tool": 1,
+        "seed": 35,
+        "role": "Scout",
+        "toolName": "Drift weights",
+        "traits": {
+          "body": "Lithe",
+          "height": "Tall",
+          "mask": "G · Disc",
+          "outfit": "Stole",
+          "dye": "Lichen"
+        },
+        "folder": "Expedition-02/02-Ulo-Scout"
+      },
+      {
+        "name": "Keth",
+        "body": 0,
+        "height": 4,
+        "mask": 7,
+        "outfit": 5,
+        "dye": 0,
+        "tool": 2,
+        "seed": 36,
+        "role": "Mason",
+        "toolName": "Seam clamp",
+        "traits": {
+          "body": "Slender",
+          "height": "Very tall",
+          "mask": "H · Pendants",
+          "outfit": "Pleats",
+          "dye": "Slate"
+        },
+        "folder": "Expedition-02/03-Keth-Mason"
+      },
+      {
+        "name": "Oru",
+        "body": 4,
+        "height": 3,
+        "mask": 8,
+        "outfit": 4,
+        "dye": 1,
+        "tool": 3,
+        "seed": 37,
+        "role": "Medic",
+        "toolName": "Living veil",
+        "traits": {
+          "body": "Broad",
+          "height": "Tall",
+          "mask": "I · Span",
+          "outfit": "Cascade",
+          "dye": "Cinder"
+        },
+        "folder": "Expedition-02/04-Oru-Medic"
+      },
+      {
+        "name": "Tevu",
+        "body": 1,
+        "height": 0,
+        "mask": 9,
+        "outfit": 1,
+        "dye": 6,
+        "tool": 5,
+        "seed": 38,
+        "role": "Envoy",
+        "toolName": "Paired chimes",
+        "traits": {
+          "body": "Wiry",
+          "height": "Very short",
+          "mask": "J · Notch",
+          "outfit": "Ridges",
+          "dye": "Saffron"
+        },
+        "folder": "Expedition-02/05-Tevu-Envoy"
+      },
+      {
+        "name": "Aru",
+        "body": 3,
+        "height": 2,
+        "mask": 10,
+        "outfit": 3,
+        "dye": 5,
+        "tool": 4,
+        "seed": 39,
+        "role": "Warden",
+        "toolName": "Anchor fins",
+        "traits": {
+          "body": "Rounded",
+          "height": "Medium",
+          "mask": "K · Strata",
+          "outfit": "Double fold",
+          "dye": "Verdigris"
+        },
+        "folder": "Expedition-02/06-Aru-Warden"
+      }
+    ],
+    [
+      {
+        "tool": 0,
+        "seed": 2745,
+        "name": "Akur",
+        "body": 3,
+        "height": 0,
+        "mask": 2,
+        "outfit": 0,
+        "dye": 6,
+        "role": "Reader",
+        "toolName": "Echo panes",
+        "traits": {
+          "body": "Rounded",
+          "height": "Very short",
+          "mask": "C · Flare",
+          "outfit": "Stole",
+          "dye": "Saffron"
+        },
+        "folder": "Expedition-03/01-Akur-Reader"
+      },
+      {
+        "tool": 1,
+        "seed": 2746,
+        "name": "Iku",
+        "body": 4,
+        "height": 2,
+        "mask": 7,
+        "outfit": 5,
+        "dye": 0,
+        "role": "Scout",
+        "toolName": "Drift weights",
+        "traits": {
+          "body": "Broad",
+          "height": "Medium",
+          "mask": "H · Pendants",
+          "outfit": "Pleats",
+          "dye": "Slate"
+        },
+        "folder": "Expedition-03/02-Iku-Scout"
+      },
+      {
+        "tool": 2,
+        "seed": 2747,
+        "name": "Asha",
+        "body": 5,
+        "height": 1,
+        "mask": 1,
+        "outfit": 2,
+        "dye": 5,
+        "role": "Mason",
+        "toolName": "Seam clamp",
+        "traits": {
+          "body": "Lithe",
+          "height": "Short",
+          "mask": "B · Fourfold",
+          "outfit": "Mantle",
+          "dye": "Verdigris"
+        },
+        "folder": "Expedition-03/03-Asha-Mason"
+      },
+      {
+        "tool": 3,
+        "seed": 2748,
+        "name": "Tuu",
+        "body": 0,
+        "height": 4,
+        "mask": 11,
+        "outfit": 3,
+        "dye": 2,
+        "role": "Medic",
+        "toolName": "Living veil",
+        "traits": {
+          "body": "Slender",
+          "height": "Very tall",
+          "mask": "L · Fork",
+          "outfit": "Double fold",
+          "dye": "Ochre"
+        },
+        "folder": "Expedition-03/04-Tuu-Medic"
+      },
+      {
+        "tool": 5,
+        "seed": 2749,
+        "name": "Iro",
+        "body": 2,
+        "height": 3,
+        "mask": 4,
+        "outfit": 4,
+        "dye": 1,
+        "role": "Envoy",
+        "toolName": "Paired chimes",
+        "traits": {
+          "body": "Heavy",
+          "height": "Tall",
+          "mask": "E · Arch",
+          "outfit": "Cascade",
+          "dye": "Cinder"
+        },
+        "folder": "Expedition-03/05-Iro-Envoy"
+      },
+      {
+        "tool": 4,
+        "seed": 2750,
+        "name": "Oti",
+        "body": 1,
+        "height": 0,
+        "mask": 0,
+        "outfit": 1,
+        "dye": 7,
+        "role": "Warden",
+        "toolName": "Anchor fins",
+        "traits": {
+          "body": "Wiry",
+          "height": "Very short",
+          "mask": "A · Drop",
+          "outfit": "Ridges",
+          "dye": "Oxblood"
+        },
+        "folder": "Expedition-03/06-Oti-Warden"
+      }
+    ]
+  ]
+}

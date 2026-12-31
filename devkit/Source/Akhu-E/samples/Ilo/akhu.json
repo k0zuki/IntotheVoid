@@ -1,0 +1,32 @@
+{
+  "name": "Ilo",
+  "body": 0,
+  "mask": 0,
+  "outfit": 0,
+  "tool": 0,
+  "dye": 0,
+  "mood": 0,
+  "version": 1,
+  "source": "Into the Void / Akhu Generator",
+  "sprite": {
+    "file": "sprites.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "framesPerRow": 8,
+    "baselineY": 60,
+    "facing": "right",
+    "loop": true,
+    "animations": [
+      {
+        "name": "idle",
+        "row": 0,
+        "fps": 4
+      },
+      {
+        "name": "walk",
+        "row": 1,
+        "fps": 10
+      }
+    ]
+  }
+}

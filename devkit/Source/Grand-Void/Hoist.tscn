@@ -1,0 +1,176 @@
+[gd_scene load_steps=18 format=3]
+
+[ext_resource type="Script" path="res://hoist.gd" id="1_motor"]
+[ext_resource type="Texture2D" path="res://art/lif-khuf.png" id="2_sky"]
+[ext_resource type="Texture2D" path="res://pieces/arch.tres" id="3_arch"]
+[ext_resource type="Texture2D" path="res://pieces/truss.tres" id="4_truss"]
+[ext_resource type="Texture2D" path="res://pieces/homes.tres" id="5_homes"]
+[ext_resource type="Texture2D" path="res://pieces/workshop.tres" id="6_workshop"]
+[ext_resource type="Texture2D" path="res://pieces/stacks.tres" id="7_stacks"]
+[ext_resource type="Texture2D" path="res://pieces/granary.tres" id="8_granary"]
+[ext_resource type="Texture2D" path="res://pieces/glasshouse.tres" id="9_glasshouse"]
+[ext_resource type="Texture2D" path="res://pieces/shaft.tres" id="10_shaft"]
+[ext_resource type="Texture2D" path="res://pieces/bridge.tres" id="11_bridge"]
+[ext_resource type="Texture2D" path="res://pieces/stair.tres" id="12_stair"]
+[ext_resource type="Texture2D" path="res://pieces/wheel.tres" id="13_wheel"]
+[ext_resource type="Texture2D" path="res://pieces/cage.tres" id="14_cage"]
+[ext_resource type="Texture2D" path="res://pieces/weight.tres" id="15_weight"]
+[ext_resource type="Texture2D" path="res://pieces/corbel.tres" id="16_corbel"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_peaks"]
+atlas = ExtResource("2_sky")
+region = Rect2(0, 98, 640, 360)
+filter_clip = true
+
+[node name="FreightLift" type="Node2D"]
+texture_filter = 1
+
+[node name="Mountains" type="Sprite2D" parent="."]
+z_index = -1
+texture_filter = 2
+position = Vector2(832, 468)
+scale = Vector2(2.6, 2.6)
+texture = SubResource("AtlasTexture_peaks")
+metadata/_edit_lock_ = true
+
+[node name="Headframe" type="Node2D" parent="."]
+position = Vector2(817, 105)
+
+[node name="UpperShaft" type="Sprite2D" parent="Headframe"]
+scale = Vector2(1.37, 0.81)
+texture = ExtResource("10_shaft")
+centered = false
+offset = Vector2(-211, 0)
+
+[node name="LowerShaft" type="Sprite2D" parent="Headframe"]
+position = Vector2(0, 338)
+scale = Vector2(1.37, 0.81)
+texture = ExtResource("10_shaft")
+centered = false
+offset = Vector2(-211, 0)
+
+[node name="Walkways" type="Node2D" parent="."]
+
+[node name="WestLanding" type="Sprite2D" parent="Walkways"]
+position = Vector2(558, 442)
+scale = Vector2(0.61, 0.67)
+texture = ExtResource("11_bridge")
+centered = false
+offset = Vector2(-226, -96)
+
+[node name="EastLanding" type="Sprite2D" parent="Walkways"]
+position = Vector2(1068, 442)
+scale = Vector2(0.76, 0.67)
+texture = ExtResource("11_bridge")
+centered = false
+offset = Vector2(-226, -96)
+
+[node name="UpperLanding" type="Sprite2D" parent="Walkways"]
+position = Vector2(797, 442)
+scale = Vector2(0.535, 0.67)
+texture = ExtResource("11_bridge")
+centered = false
+offset = Vector2(-226, -96)
+
+[node name="Stair" type="Sprite2D" parent="Walkways"]
+position = Vector2(974, 802)
+scale = Vector2(0.599, 0.737)
+texture = ExtResource("12_stair")
+centered = false
+offset = Vector2(0, -347)
+
+[node name="West" type="Node2D" parent="."]
+position = Vector2(217, 802)
+
+[node name="Granary" type="Sprite2D" parent="West"]
+position = Vector2(0, -360)
+scale = Vector2(0.895, 0.895)
+texture = ExtResource("8_granary")
+centered = false
+offset = Vector2(-245, -405)
+
+[node name="Piers" type="Sprite2D" parent="West"]
+position = Vector2(0, -360)
+scale = Vector2(1.04, 1.17)
+texture = ExtResource("16_corbel")
+centered = false
+offset = Vector2(-230, -5)
+
+[node name="Workshop" type="Sprite2D" parent="West"]
+texture = ExtResource("6_workshop")
+centered = false
+offset = Vector2(-231, -182)
+
+[node name="East" type="Node2D" parent="."]
+position = Vector2(1447, 802)
+
+[node name="Glasshouse" type="Sprite2D" parent="East"]
+position = Vector2(0, -360)
+scale = Vector2(0.934, 0.934)
+texture = ExtResource("9_glasshouse")
+centered = false
+offset = Vector2(-234, -274)
+
+[node name="Homes" type="Sprite2D" parent="East"]
+position = Vector2(0, -180)
+texture = ExtResource("5_homes")
+centered = false
+offset = Vector2(-231, -182)
+
+[node name="Archive" type="Sprite2D" parent="East"]
+texture = ExtResource("7_stacks")
+centered = false
+offset = Vector2(-230, -182)
+
+[node name="Street" type="Node2D" parent="."]
+position = Vector2(832, 802)
+
+[node name="WestArch" type="Sprite2D" parent="Street"]
+position = Vector2(-610, 0)
+scale = Vector2(1.09, 1)
+texture = ExtResource("3_arch")
+centered = false
+offset = Vector2(-230, -10)
+
+[node name="EastArch" type="Sprite2D" parent="Street"]
+position = Vector2(610, 0)
+scale = Vector2(1.09, 1)
+texture = ExtResource("3_arch")
+centered = false
+offset = Vector2(-230, -10)
+
+[node name="WestTruss" type="Sprite2D" parent="Street"]
+position = Vector2(-182, 0)
+scale = Vector2(0.819, 1)
+texture = ExtResource("4_truss")
+centered = false
+offset = Vector2(-230, -5)
+
+[node name="EastTruss" type="Sprite2D" parent="Street"]
+position = Vector2(182, 0)
+scale = Vector2(0.819, 1)
+texture = ExtResource("4_truss")
+centered = false
+offset = Vector2(-230, -5)
+
+[node name="Motor" type="Node2D" parent="."]
+position = Vector2(832, 141)
+script = ExtResource("1_motor")
+
+[node name="Wheel" type="Sprite2D" parent="Motor"]
+scale = Vector2(0.444, 0.435)
+texture = ExtResource("13_wheel")
+
+[node name="Cage" type="Sprite2D" parent="Motor"]
+position = Vector2(-85, 661)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("14_cage")
+centered = false
+offset = Vector2(-168, -395)
+
+[node name="Counterweight" type="Sprite2D" parent="Motor"]
+position = Vector2(85, 136)
+scale = Vector2(0.31, 0.31)
+texture = ExtResource("15_weight")
+centered = false
+offset = Vector2(-164, 83)
