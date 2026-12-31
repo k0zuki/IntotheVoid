@@ -29,7 +29,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 
 | Rule | Proposal |
 |---|---|
-| How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), with [three worlds drawn at random](../design/ideas/C-004-three-worlds.md) |
+| How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), its [tables](../design/ideas/C-004-tables.md), and [four random worlds](../design/ideas/C-004-second-round.md) |
 | Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md) |
 | How building works | [C-005](../design/ideas/C-005-building.md) |
 | What each building does | [C-007](../design/ideas/C-007-buildings.md) |
@@ -41,7 +41,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 ## Known kinks
 
 - **Correct but lifeless adventures.** The greatest risk of any generator (C-004).
-- **Rules with holes.** Where a drawn world gives no answer, the encounter stops. Holes are named in [the three worlds](../design/ideas/C-004-three-worlds.md#what-i-learned-from-it).
+- **Rules with holes.** Where a drawn world gives no answer, the encounter stops. What is still open is named in [the second round](../design/ideas/C-004-second-round.md#what-holds-and-what-does-not).
 - **Pictures for worlds nobody has drawn.** One for each world, assembled from parts. This needs a plan together with ChatGPT.
 - **A blind choice can feel unfair.** Every world must have something for at least five of the six specialties (C-004).
 - **Connecting buildings can become a chore** (C-005).
