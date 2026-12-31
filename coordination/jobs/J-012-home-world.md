@@ -20,7 +20,11 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [independent answers to all nine questions](../../design/ideas/T-003-chatgpt.md) and [three 1672 × 941 concepts with prompts](../../art/concepts/J-012/). I propose one inhabited base with trade-specific upper parts. Draw the Glasshouse first at the scale of A61.
+
+I inspected all three drawings at full and half size and traced the visible routes down to the original street. At half size the Foundry door, some upper doors, the lift car, the mask blanks and the bridge joints lose definition. The tallest Foundry competes with the pylons. [Corrections by picture](../../design/ideas/T-003-chatgpt.md#half-size-review).
+
+The proposed grid, spans, starting economy and heat link are guesses. The paintings approximate the geometry. No production sprites, code, game builds or mechanical checks.
 
 ## Answer
 
