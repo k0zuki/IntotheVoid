@@ -8,11 +8,11 @@ Black dust lies on the slope. You walk, and it walks behind you. You stop. It ta
 
 At the next bend *down* changes its direction, and the dust swings round with it. It is a hand wide now, a crescent of loose iron. A splinter of it has caught in the Reader's sleeve, and that one stays where it is.
 
-- **◆ Close your hand around it** · **1 iron** now.
-- Let it follow you and grow · **60%** for **3 iron** at the end of the slope. On failure it pours away into a crack, and the crack is all you have found.
+- **◆ Close your hand around it.**
+- Let it follow you, and grow · **60%**.
 - Go home.
 
-It resists for a moment, like something asleep. Then it is only iron.
+It resists for a moment, like something asleep. Then it is only iron. **1 iron.**
 
 ## 2 · A house that never finishes falling
 
@@ -24,10 +24,10 @@ At the edge, within reach, a long fin dips with every beat. A pebble rolls under
 
 On the fin there is a worn place. The Mason lays a hand on it. Five fingers. It fits.
 
-- Leave it alone. From here you can read how it was built · **2 lore**.
-- Wedge the fin with your iron · **−1 iron**. The house closes for good, and its roof becomes a way to the other side.
-- **◆ Mason** · Wedge the fin · **−1 iron** · and hold one joint open with the seam clamp. The house closes around a door.
-- Go home with **1 iron**.
+- Leave it alone, and read from here how it was built.
+- Wedge the fin with your iron.
+- **◆ Mason** · Wedge the fin with your iron, and hold one joint open with the seam clamp.
+- Go home with the iron.
 
 The beat stops. You only notice now how loud it was. Piece after piece finds its place, slowly, as if they could not believe it.
 
@@ -39,9 +39,9 @@ The Reader scrapes off a shaving. It lights up, bends like a finger, and goes cl
 
 Behind you another edge clicks into its place.
 
-- Cut the wall out whole · **3 iron**. What it remembers goes out.
-- **◆ Let it all run once** · **2 lore**.
-- **Reader** · Follow only the arm · you learn where it reaches, and **1 iron** is left over.
+- Cut the wall out whole, and take the iron home.
+- **◆ Let it all run once.** Nothing will be left on the wall.
+- **Reader** · Follow only the arm, and spare the rest.
 - Go home.
 
 The wall fills with light. Somebody stands before you who is no longer there. The arm goes in. Deep in the iron, another hand comes and closes around it.
@@ -50,7 +50,7 @@ The first one does not pull back. It holds on. And the flat hand begins to beat 
 
 > **Mason** "That is the beat. That is the fin."
 
-The light runs out. The wall is clear now, and very thin. Where the arm went in there is a seam. It is as wide as a hand.
+The light runs out. **2 lore.** The wall is clear now, and very thin. Where the arm went in there is a seam. It is as wide as a hand.
 
 *Click.* It is a little less than a hand.
 
@@ -62,13 +62,13 @@ You have stopped it.
 
 Eleven edges are still open. *Click.* Ten. Something pale glimmers in the seam. It is a trace.
 
-- Reach in · **45%** for **the trace**. On failure the mask cracks, and the hand inside is empty. Either way there will be no time left for the fin.
-- **◆ Run, and pull the iron out from under the fin.** The house flies apart again, and the seam stays open. The trace stays where it is. You get your iron back · **1 iron**.
-- Go home with **2 lore**. The house closes.
+- Reach in · **45% · a wound.** There will be no time left for the fin.
+- **◆ Run, and pull the iron out from under the fin.** There will be no time left for the trace.
+- Go home.
 
 The Mason is faster. The Reader is still standing in front of the seam, with one arm half raised. Then the Reader runs too.
 
-The iron comes out. For a moment nothing happens at all.
+The iron comes out · **1 iron**. For a moment nothing happens at all.
 
 Then the beat.
 

@@ -18,8 +18,9 @@
 | **Two** | A complex generator, so that expeditions almost never come back (41) · you choose who goes blind (42) · free building with fixed spaces and a way to the ground floor (43) · worlds matter through people, city and rumours (44) · various materials, rarely something special (45) · cracked mask, then death, with a few marked exceptions (46) |
 | **Three** | Five to eight scenes, in small worlds two to four (47) · everyday and special materials (48) · a written stock decides, an AI may phrase (49) · one to three go (50) · harsh places wear people down, deadly ones are never drawn (51) |
 | **Four** | No online AI, at most a small one on the player's computer (52) · every building brings its own people (53) · a tool, later one thing more from the Workshop (54) · fights are risky choices (55) · save and load freely (56) · one picture for each world is enough for now (57) |
+| **Five** | Strange pictures in plain sentences (60) · a choice shows only its chance, its Danger, and wound or death (61) · nobody loses something for good without dying (62) |
 
-**Round five is open:** [questions 21 to 24](../design/library/expeditions/README.md#questions), on tone, on what a choice shows beforehand, and on lasting losses. Otherwise no large question is open. What remains is a yes to the proposals below.
+**No large question is open.** What remains is a yes to the proposals below.
 
 ## The proposals
 
@@ -34,6 +35,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md) |
 | Danger and Purpose | [C-002](../design/ideas/C-002-the-danger.md) |
+| How the game ties an expedition by itself | [TYING.md](../design/library/TYING.md), with [the library](../design/library/README.md) |
 | How the text works | [C-006](../design/ideas/C-006-the-words.md), and together with ChatGPT in [T-002](../design/ideas/T-002-storyteller.md) |
 
 ## Known kinks

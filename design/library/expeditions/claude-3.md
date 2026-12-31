@@ -12,8 +12,8 @@ An attendant comes towards you with a long rod. It holds the rod against the dar
 
 > **City memory** · Five expeditions ago the Warden came home alone. The Mason had held a joint apart until the Warden was through.
 
-- **◆ Take the place beside the empty space.** They will expect a shell at the end of the way. **1 iron** would do instead.
-- Step aside and turn sideways, so that the opening cannot be seen. They lead you to the outer path · **1 lore**.
+- **◆ Take the place beside the empty space.** At the front of the line somebody is handing over an empty shell. They will expect one from you too.
+- Step aside and turn sideways, so that the opening cannot be seen.
 - Go home.
 
 The Warden walks. The line closes behind you. It is very quiet, and everybody keeps the same step.
@@ -26,9 +26,9 @@ The iron in your bag dips. Nobody has touched it.
 
 Here they are, and they are two. They lie flat on the ground beside the line, so heavy that the stone has cracked under them. One of them is holding half a mark. It fits the mark on your iron, notch for notch. As it comes nearer the iron dips deeper, and the other one breathes out and rises a finger's width.
 
-- Give them the iron · **−1 iron**. The promise is kept. You will have nothing to give at the end of the way.
-- **◆ Warden** · Take their weight, and spread it over the anchor fins. The promise will be kept when you reach the edge below. Until then the Warden can hold nothing else.
-- Say no, before the eyes of the one who was there. You keep your iron, and they will tell it wherever they go.
+- Give them the iron. You will have nothing left to hand over at the end of the way.
+- **◆ Warden** · Take their weight, and spread it over the anchor fins. Until the edge below, the Warden can hold nothing else.
+- Say no, before the eyes of the one who was there.
 - Go home. The promise stays open.
 
 The fins sink to the ankles into the stone. The Warden takes a step. Then another one. The two walk beside you now, so lightly that they have to hold on to each other.
@@ -43,11 +43,11 @@ Beside you two feelers are hanging from a thinner line. A small light runs down 
 
 The Warden cannot help. The Warden is holding two lives already.
 
-- **◆ Scout** · Let go first. **The mask cracks.** Nothing happens to the other one.
-- Hold on until the other one lets go. **It is wounded. +5 Danger.** Nothing happens to the Scout.
-- Slide back together. Nobody is hurt, the rock closes, and you carry the weight back up. The promise stays open.
+- **◆ Scout** · Let go first · **a wound**.
+- Hold on until the other one lets go. **+5 Danger.**
+- Slide back together, and carry the weight up again.
 
-It makes hardly any sound. The Scout stands on the other side and touches the mask. The crack runs from the eye to the edge.
+It makes hardly any sound. The Scout stands on the other side and touches the mask. **It is cracked.** The crack runs from the eye to the edge.
 
 The other one is still holding the Scout's hand. It does not seem to know that it may let go.
 
@@ -61,9 +61,9 @@ The one with the half mark points to a gap in the rock. Behind it more of its ki
 
 The line is moving on. The place beside the Warden is still empty, and still one head too tall.
 
-- Go with the two · **3 iron**, and a good way home.
+- Go with the two.
 - **◆ Stay in the line,** until it ends.
-- Go home with **1 iron**.
+- Go home.
 
 ## 5 · One head taller
 
@@ -75,10 +75,10 @@ On the ground in front of it lies a seam clamp.
 
 They have not mistaken you for anybody. Somebody in this line was there, on that day, behind that wall. They took the empty space with them, and they have carried it ever since, because nobody came who could.
 
-- Give them the iron, and look at all the others · **2 lore**.
+- Hand over the iron, and look at all the others.
 - Take the clamp, and go. It belongs to us.
 - **◆ Warden** · Step beside it.
-- Go home with **1 iron**.
+- Go home.
 
 The Warden stands there for as long as it takes for the dust to settle.
 
@@ -86,11 +86,11 @@ The Warden stands there for as long as it takes for the dust to settle.
 
 The clamp is still closed. There is light between its jaws.
 
-- Take the clamp and what is in it · **1 trace**, and you keep the iron. The next Mason of the city begins with a tool that has seen something. In this hall there will be a gap with nothing in front of it.
-- **◆ Open the clamp and take only the light · 1 trace. Close it around your iron · −1 iron.**
-- Leave everything as it is, and go home with **1 iron**.
+- Take the clamp home, and what is in it.
+- **◆ Open the clamp and take only the light. Close it around your iron.**
+- Leave everything as it is, and go home.
 
-It is the iron that two peoples have marked. The clamp closes on it with a small, certain sound.
+It is the iron that two peoples have marked. The clamp closes on it with a small, certain sound. **1 trace.**
 
 The attendant raises the rod, lays it against the gap once more, and then lays it down.
 

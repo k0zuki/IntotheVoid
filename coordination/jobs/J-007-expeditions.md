@@ -15,4 +15,4 @@ I followed each marked path by hand, with its costs, signs and what is carried. 
 
 ## Answer
 
-*(The director judges the six.)*
+The director answered 21C, 22A and 23B (decisions 60 to 62). The three expeditions now show only chance, Danger and wound or death beside a choice. Which of the six was best and weakest is still open.

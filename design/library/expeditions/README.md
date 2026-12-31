@@ -13,22 +13,15 @@ On paper, for the director. Nothing here is in the game. Each took two or three 
 
 If you read only two, take [Bring one of ours back](chatgpt-3.md) and [Room for two](claude-3.md). They ask for the same thing, told in two ways.
 
-**What this does not show.** These were tied by hand, by two authors who knew the ending. A machine cannot invent the last scene of "Room for two". It can only find it, if a piece says beforehand: *if one of the party has lost somebody, this place is theirs*. That is the work of the next round.
+**What this does not show.** These were tied by hand, by two authors who knew the ending. A machine cannot invent the last scene of "Room for two". It can only find it, if a piece says beforehand: *if one of the party has lost somebody, this place is theirs*. [TYING.md](../TYING.md) is the first draft of that.
 
-## Questions
+## The director's answers
 
-**21 · Which tone is right?**
-- **A** · ChatGPT's: dense and strange, sometimes read twice
-- **B** · Claude's: plain sentences, understood at once
-- **C** · Both: ChatGPT's strange pictures in Claude's plain sentences *(Claude's pick)*
+| | Answer | Decision |
+|---|---|---|
+| **21** Tone | **C** · ChatGPT's strange pictures in Claude's plain sentences | 60 |
+| **22** What a choice shows | **A** · only the chance, the Danger, and whether somebody can be hurt or die | 61 |
+| **23** Lasting losses without death | **B** · no. The idea is [kept for later](../../ideas/README.md#kept-for-later) | 62 |
+| **24** Best and weakest of the six | open | |
 
-**22 · What does a choice show before you take it?**
-- **A** · Only the chance, the Danger, and whether somebody can be hurt or die
-- **B** · Also what you surely gain or lose, as in these six *(Claude's pick)*
-- **C** · Everything, also what follows later
-
-**23 · May somebody lose something for good without dying,** such as the Envoy's voice in "Bring one of ours back"?
-- **A** · Yes, rarely, and always marked on the choice *(Claude's pick)*
-- **B** · No. A cracked mask and death are enough
-
-**24 · Which of the six did you like most, and which least?** One word on why is enough.
+Claude's three are already in this form. ChatGPT's three stay as they were delivered and still show gains and losses. One of them is told anew in [J-008](../../../coordination/jobs/J-008-second-dozen.md).
