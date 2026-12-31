@@ -19,7 +19,7 @@
 | **Three** | Five to eight scenes, in small worlds two to four (47) · everyday and special materials (48) · a written stock decides, an AI may phrase (49) · one to three go (50) · harsh places wear people down, deadly ones are never drawn (51) |
 | **Four** | No online AI, at most a small one on the player's computer (52) · every building brings its own people (53) · a tool, later one thing more from the Workshop (54) · fights are risky choices (55) · save and load freely (56) · one picture for each world is enough for now (57) |
 | **Five** | Strange pictures in plain sentences (60) · a choice shows only its chance, its Danger, and wound or death (61) · nobody loses something for good without dying (62) |
-| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63). The world is generated first and dictates the story (64) |
+| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63). The world is generated first and dictates the story (64). In two of nine worlds nobody lives (65) |
 
 **No large question is open.** What remains is a yes to the proposals below.
 
