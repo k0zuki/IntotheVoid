@@ -1,55 +1,104 @@
-# C-004 · How an expedition is generated
+# C-004 · How an expedition grows out of the generated world
 STATUS: OPEN
 
-Decided: every world is unknown and new (40). An expedition is a small role-playing adventure with choices in words and deeds. Specialists reveal extra options or change the chances. You should almost never see the same one again, and that needs a complex generator (41). You choose who goes before you know anything (42). **How the generator works is Claude's proposal.** It builds on ChatGPT's catalogue [G-001](G-001-alien-worlds.md) and on the devkit's [Generation.md](../../devkit/Docs/Generation.md).
+Decided: every world is unknown and new (40). An expedition is a small role-playing adventure from a complex generator (41). You choose who goes before you know anything (42). **What happens there comes from the randomly generated environment and species, and nobody writes expeditions (63).** How the generator does it is Claude's proposal. It uses the variables of ChatGPT's [G-001](G-001-alien-worlds.md).
 
-- **Problem:** a list of written situations runs out, however long it is. So the situation itself must be generated.
+*Rewritten on 31 December 2026 after the director's correction. The earlier version tied a "knot" from written lists of wishes, obstacles and secrets, and grew into [a library of written pieces](../library/README.md). Both are set aside.*
+
+- **Problem:** whoever writes situations will run out of them. So nobody writes any. We write what things **are** and what they **do**, and the situation follows.
 - **What you see:** the gap opens. You know who stands beside you, and nothing else.
-- **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 46.
+- **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 47, 57, 60 to 63.
 
-**The game knows everything before the first choice. The player knows nothing.** The truth is fixed at the start, so clues never lie. You may load whenever you like (56), but the same gap then opens on the same world. Nobody can fish for a kinder one.
+## The main thought
 
-## The six steps
+> **A body lives in a place. The place changes. The body cannot follow. You can do something that it cannot.**
 
-### 1. The place and its people
+Every encounter is that sentence, with drawn values in it. The need comes from the species, the change from the environment, the obstacle from the two together, and the way out from what Akhu are and carry.
 
-Drawn from the variables in [Claude's check of G-001](G-001-variables-checked.md): the kind of place, who is there, their body, how they speak, how they meet strangers, what happened here, and one thing that exists nowhere else.
+**Three worlds drawn at random, followed step by step: [C-004-three-worlds.md](C-004-three-worlds.md).** That page is the best way to judge this idea.
 
-### 2. The knot
+## 1. What is drawn
 
-The heart of the adventure is not picked from a list. It is tied from six parts:
+Each value says what it **does**, not what it means. A few examples of each. The full game needs more values, never more stories.
 
-| Part | Examples |
+**The place**
+
+| Draw | Values, and what each one does |
 |---|---|
-| **Who** | One to three sides from step 1 |
-| **Wants what** | Get somebody back, be left alone, keep something running, be forgiven, find an heir |
-| **What stands in the way** | A law, a broken machine, a feud, a body that cannot reach, shame |
-| **What presses** | The tide, a hunger, a vote, a dying light, a hunt |
-| **What is hidden** | They caused it themselves. The enemy is right. It is already too late. The helper is the thief |
-| **What it has to do with you** | You are mistaken for somebody. You carry what they need. You are the only witness |
+| **Who is here** | Nobody · animals · a people · what a people left behind |
+| **Place** | *Tidal reach:* liquid and food, little firm ground. *Basalt vault:* warmth, iron, a ceiling, no light. *Cloud shelf:* light and height, edges, no liquid. *Salt flat:* light, a thin crust, liquid below, no shelter, no iron. *Ice basin:* frozen liquid, stillness, no warmth. *Fungal forest:* food, shelter, a ceiling of caps, soft ground |
+| **What moves here** | *Flood:* lifts what is light, covers what is low. *Cold:* makes stiff, hardens liquid. *Dark:* ends what needs light. *Wind:* carries off what is light, swallows smell and sound. *Shaking:* breaks what is joined, opens and shuts ways. *Spores:* settle and grow on what stands still. **It returns, so it is also the clock** |
+| **Gravity · Air** | Light, like home, heavy · mild, harsh |
+| **What is only here** | Drawn as well, from two halves: *sound, light, weight, warmth, shadow* or *liquid* · *stays where it was left, arrives late, passes over by touch, gathers around iron, turns round from time to time* or *leaves whatever stands still*. That gives 36, and no city meets the same one twice |
+| **What can be found · Trace** | Food, iron, lore, a special material · yes, no |
 
-Each part says what it needs. "The tide" needs a shore, "a vote" needs a people. What does not fit is drawn again. With only 12 wants, 12 obstacles, 10 pressures, 12 secrets and 8 links to you, there are about 138,000 knots on paper. Most of them will not fit together, and two different knots can still feel alike. So the number promises nothing by itself.
+**The species**
 
-### 3. The scenes
+| Draw | Values, and what each one does |
+|---|---|
+| **Lives on** | Warmth, liquid, light, iron, stillness, the nearness of its own kind. *It sickens without* |
+| **Size** | A hand, a child, twice an Akhu, a house. *What it can lift, and where it fits through* |
+| **Body** | *Shell:* protected, slow. *Plates:* protected, stiff. *Smooth:* quick, unprotected. *Bladder:* light, drifts |
+| **Moves by** | *Stilt legs:* through liquid, not up walls. *Ceiling hooks:* only where something is overhead. *Wings:* needs room, carries nothing. *A coil:* through cracks, never over a gap |
+| **Grips with** | *Tendrils:* fine, weak. *Pincers:* strong, cannot tie. *Fingers:* everything. *Pads:* press, cannot pull. *A tail:* one thing at a time. *Nothing:* only its weight |
+| **Notices** | Light, sound, smell, trembling, warmth, iron. *It knows nothing of the others.* **It speaks in the way it notices** |
+| **Meets us** | Curious, friendly, wary, demanding, hostile |
+| **Sacred · Decides** | What the dead left, giving back, knowing, obeying, being free, the guest, strength · nobody, all, the eldest, one, a machine, the dead. *Animals have neither* |
+| **Sides** | One, or two. A second side lives on something else |
 
-Five to eight, or two to four in a small or empty world (47), in an order that changes: threshold, first step, meeting, a turn when something hidden comes out, turn back or go deeper, the end. Not every expedition has a meeting, and not every one has a turn.
+**The past**
 
-### 4. The options
+| Draw | Values |
+|---|---|
+| **What happened** | It ran low · something broke · what moves here has grown stronger · some went away · somebody came and took · something new has grown |
+| **It hit** | The source of what they live on · the way there · somebody on the way |
 
-The options come from **what is there**, not from a fixed list for each scene:
+## 2. The nine rules
 
-- **from the place:** a rope hangs there, so it can be climbed, cut or repaired
-- **from the people:** they want something, so you can offer, ask, promise, refuse or threaten
-- **from what you found out:** a secret you know becomes something you can say
-- **from whom you brought:** an extra option, or a better chance
+They are always asked in this order. Each answer uses only what was drawn and the answers before it.
 
-Two to five options at a time, and always one way home.
+1. **The source.** Where does this place have what they live on? If it has none, the source is a single thing, and it is guarded.
+2. **The break.** What happened, and what it hit: the source, the way, or somebody.
+3. **Why they cannot mend it.** Go through how they move, grip, how large they are, what they notice. The first that fails is the reason. If nothing fails, what is sacred or whoever decides forbids it.
+4. **Too late.** What moves here comes back. What does it do to the break, to them, to the way home?
+5. **Only here.** Apply the one strange rule to the source, the break and the clock. **It must make possible at least one deed that would be impossible anywhere else.** If it does not, it is drawn again.
+6. **The price.** Whatever could mend the break is taken from somewhere. Who or what depended on that? With two sides, it is the other side.
+7. **Us.** What of us do they notice, and what do they not notice at all? What of us disturbs what they live on? Then comes how they meet strangers.
+8. **The trace** lies where no body from here can reach. That is why it is still there. In an empty world it lies where whoever came last could not reach.
+9. **What we can do.** See the next section.
 
-### 5. What follows
+Then the truth is fixed. It never changes again, except by what you do, so signs never lie. You may load whenever you like (56), but the same gap opens on the same world.
 
-Each option changes a fact, and the people react to the fact by what they want and what turns them. Nobody writes "if A, then B" for every case. If you cut the rope, everything that hung on it falls, whoever it belongs to.
+## 3. The deeds
 
-### 6. What comes home
+There is no list for each scene. There are about twenty verbs, and each works on a property:
+
+*give · take · carry · hold · push · open · shut · join · cut · wake · stop · warm · cool · call · keep silent · stand still · show · lead · wait · leave*
+
+- **A deed is offered when something here has the property that it needs.** Liquid that gathers around iron offers "hang iron here", because Akhu carry iron.
+- **What Akhu are is drawn upon too:** two hands, feet that need only ground, a weight, a voice, a mask that endures harsh air, and one iron tool each. *(That every tool is of iron is a guess.)*
+- **Each specialty knows one kind of thing,** in every world: the Reader signs and speech, the Scout ways and pulls, the Mason joints and loads, the Medic bodies and what they live on, the Envoy wills, the Warden whatever moves here. Each adds a deed or 30 to a chance (C-003).
+- **Two to five are shown,** those that change different things, and always the way home. Beside them only the chance, the Danger, and wound or death (61).
+
+**What follows** is worked out by the same properties. If the caps dry out, whatever hangs from them falls, whoever it belongs to. The people react by what they live on and what is sacred to them.
+
+## 4. The scenes
+
+They follow the way in: **the edge** (what moves here, and what is only here) · **signs of a body** (how high the ways are, what the handles are like) · **the meeting** · **the break** · **the deed and its price** · **deeper, the trace** · **home**. What was not drawn is left out. So an empty world has two to four scenes, and a people five to eight (47).
+
+Every fact that matters is seen at least once before it matters. The signs are not written either: they are what the facts leave behind. Where hooks have run, there are grooves overhead.
+
+## 5. The words
+
+We write **only small fragments**, and each belongs to a value, a verb or a result, never to a story:
+
+- "The ceiling is worn smooth, and the floor has never been walked on." *(moves by ceiling hooks)*
+- "It turns to your tool, not to your face." *(notices iron)*
+- "It has grown stiff. It does not let go, because it cannot." *(cold, on a living body)*
+
+About ten for each value would be a start. A fragment may ask for two values at once, and those are the best ones. The tone is decided: strange pictures, plain sentences (60).
+
+## 6. What comes home
 
 It depends on the place and on what happened there (45):
 
@@ -59,26 +108,23 @@ It depends on the place and on what happened there (45):
 | **Often** | A trace, a remedy, something learned, a friend, a wound |
 | **Rarely** | A special building, something unlocked, or a new ability for a building you already have |
 
-## So that nothing comes back
+## 7. So that nothing comes back
 
-- The same want, obstacle and secret never meet twice in one city.
-- A single part rests for ten expeditions after it was used.
-- **Each larger search (38) brings new parts into play** that could not appear before.
-- Every world has one thing that exists nowhere else.
-- Sentences come from a large stock, and an AI may phrase them anew (49, [C-006](C-006-the-words.md)).
+- "What is only here" never comes twice in one city.
+- **The same need with the same reason why they cannot** rests for ten expeditions. That is what one would recognise, more than a landscape.
+- Each larger search (38) opens new values: new places, bodies, needs.
+- What somebody saw you do can return as a fact in a later world (44).
 
-## So that a blind choice is fair
+## 8. So that a blind choice is fair
 
-You send people without knowing where (42). Therefore:
-
-- **Each world has something for at least five of the six specialties.** Two different specialists always find at least one extra option, a single one nearly always. Whoever goes alone risks less, and also sees less (50).
-- **Harsh places wear people down (51).** Every scene there lowers all chances by 5, and afterwards they rest one turn longer. The threshold shows that a place is harsh.
+- **Each world has something for at least five of the six specialties.** Whoever goes alone risks less, and also sees less (50).
+- **Harsh places wear people down (51).** Every scene there lowers all chances by 5, and afterwards they rest one turn longer.
 - The world never changes because of whom you sent. Only what they notice changes.
 - There is always a way on without the right specialist. It is dearer or riskier.
 
-## One example, tied by hand
+## The salt flat
 
-The director finds it fine (57). It sets the tone.
+The director finds it fine (57). It was tied by hand and by the earlier method, so it shows **the tone**, not how it is made.
 
 *You sent a Mason and a Medic.*
 
@@ -103,17 +149,20 @@ The director finds it fine (57). It sets the tone.
 
 *Change only the secret*, so that the well collapsed by itself and they left too early, and the same evening tells a different story.
 
-- **Cost:** Code L · Story L · Art L. This is the largest part of the game.
-- **Cuts:** the choice of destination, written destinations and return visits as a rule. The six old worlds become a source of parts, and perhaps later story worlds.
+- **Cost:** Code L · Story M · Art L. More rules and far fewer written texts than before.
+- **Cuts:** the choice of destination, written destinations, written knots, and [the library of pieces](../library/README.md).
 
 ## ChatGPT
 
+*(Its G-001 already asked for this: "Support generating the facts of a place before choosing an encounter.")*
+
 ## Claude
 
-**Support.** I had first proposed to choose a written situation and build the world around it. That is withdrawn: the director wants situations that almost never come back, and a written list cannot do that. What could go wrong:
+**Support.** What could go wrong:
 
-- **Correct but lifeless.** Generated adventures easily read like filled-in forms. The parts must be strange and concrete, and somebody must read many finished expeditions and throw out what is weak.
-- **Nonsense.** Parts that contradict each other. Every part must say what it needs and what it excludes.
-- **Pictures.** One picture for each world is enough for now, not one for each step (57). It shows the place and its people, and it is assembled from parts as well.
+- **Correct but cold.** A problem that follows from the facts is always logical. It is not always moving. The nearness between bodies, what is sacred, and what happened must weigh as much as physics.
+- **Too much physics.** The player must understand the strange rule after one scene.
+- **Rules with holes.** Where the rules say nothing, the game would be silent. The three examples name each hole.
+- **Pictures.** One picture for each world (57), assembled from the same values.
 
 ## Director

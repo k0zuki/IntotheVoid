@@ -11,5 +11,6 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-005](jobs/J-005-storyteller.md) | GPT 1 | merged | ChatGPT's own view on the storyteller, the offline system for encounters | |
 | [J-006](jobs/J-006-library.md) | GPT 1 | merged | Twelve pieces for the library, a check of Claude's twelve, and three expeditions on paper | |
 | [J-007](jobs/J-007-expeditions.md) | Claude 1 | merged | Three expeditions from ChatGPT's pieces, and all six in [one place](../design/library/expeditions/README.md) | |
-| [J-008](jobs/J-008-second-dozen.md) | GPT 1 | ready | Its first twelve pieces corrected, twelve more, new turns, and one expedition told anew | |
-| [J-009](jobs/J-009-claude-second-dozen.md) | Claude 1 | waiting | Claude's next twelve pieces, and a check of ChatGPT's | J-008 |
+| [J-008](jobs/J-008-second-dozen.md) | GPT 1 | dropped | Twelve more written pieces. Against decision 63, never started | |
+| [J-009](jobs/J-009-claude-second-dozen.md) | Claude 1 | dropped | The same for Claude | |
+| [J-010](jobs/J-010-break-the-rules.md) | GPT 1 | waiting | Find the holes in the rules of C-004 with three random worlds of its own | The director's yes to C-004 |

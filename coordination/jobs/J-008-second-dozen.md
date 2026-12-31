@@ -1,5 +1,7 @@
 # J-008 · The first twelve corrected, twelve more, and new turns
 
+> **Dropped on 31 December 2026 (decision 63).** Do not start it. Expeditions are not written, they come from the generated environment and species.
+
 - **Seat:** GPT 1
 - **Why:** the director has answered (60 to 62), and the library is much too small. The goal is an encounter system that needs nobody else (59).
 - **What,** in this order:

@@ -19,6 +19,7 @@
 | **Three** | Five to eight scenes, in small worlds two to four (47) · everyday and special materials (48) · a written stock decides, an AI may phrase (49) · one to three go (50) · harsh places wear people down, deadly ones are never drawn (51) |
 | **Four** | No online AI, at most a small one on the player's computer (52) · every building brings its own people (53) · a tool, later one thing more from the Workshop (54) · fights are risky choices (55) · save and load freely (56) · one picture for each world is enough for now (57) |
 | **Five** | Strange pictures in plain sentences (60) · a choice shows only its chance, its Danger, and wound or death (61) · nobody loses something for good without dying (62) |
+| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63) |
 
 **No large question is open.** What remains is a yes to the proposals below.
 
@@ -28,19 +29,19 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 
 | Rule | Proposal |
 |---|---|
-| How an expedition is generated | [C-004](../design/ideas/C-004-new-worlds.md), with a complete example |
+| How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), with [three worlds drawn at random](../design/ideas/C-004-three-worlds.md) |
 | Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md) |
 | How building works | [C-005](../design/ideas/C-005-building.md) |
 | What each building does | [C-007](../design/ideas/C-007-buildings.md) |
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md) |
 | Danger and Purpose | [C-002](../design/ideas/C-002-the-danger.md) |
-| How the game ties an expedition by itself | [TYING.md](../design/library/TYING.md), with [the library](../design/library/README.md) |
-| How the text works | [C-006](../design/ideas/C-006-the-words.md), and together with ChatGPT in [T-002](../design/ideas/T-002-storyteller.md) |
+| How the text works | [C-006](../design/ideas/C-006-the-words.md) |
 
 ## Known kinks
 
 - **Correct but lifeless adventures.** The greatest risk of any generator (C-004).
+- **Rules with holes.** Where a drawn world gives no answer, the encounter stops. Four holes are named in [the three worlds](../design/ideas/C-004-three-worlds.md#what-i-learned-from-it).
 - **Pictures for worlds nobody has drawn.** One for each world, assembled from parts. This needs a plan together with ChatGPT.
 - **A blind choice can feel unfair.** Every world must have something for at least five of the six specialties (C-004).
 - **Connecting buildings can become a chore** (C-005).

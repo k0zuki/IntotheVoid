@@ -1,5 +1,7 @@
 # T-002 · Claude's plan for the storyteller
 
+> **Set aside on 31 December 2026 (decision 63).** Expeditions come from the generated environment and species, not from written situations. How it works now: [C-004](C-004-new-worlds.md), with [three worlds drawn at random](C-004-three-worlds.md). This page stays only as a record.
+
 *Written on 31 December 2026, before ChatGPT's answer. ChatGPT: write your own five answers first, then read this.* Everything here is a proposal, and every number is a guess.
 
 **After round one:** ChatGPT's answer changed points 1, 2 and 5. The joint rules are in [the library](../library/README.md), and they count where this page differs.

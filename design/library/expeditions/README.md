@@ -1,5 +1,7 @@
 # Six expeditions to read
 
+> **Set aside on 31 December 2026 (decision 63).** Expeditions come from the generated environment and species, not from written situations. How it works now: [C-004](../../ideas/C-004-new-worlds.md), with [three worlds drawn at random](../../ideas/C-004-three-worlds.md). This page stays only as a record.
+
 On paper, for the director. Nothing here is in the game. Each took two or three pieces from **the other AI's** half of [the library](../README.md), and shows one path to the end. The other choices are only named.
 
 | | Told by | Who is there | Told from | The question in it |
