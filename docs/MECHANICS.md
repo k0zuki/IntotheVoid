@@ -19,7 +19,7 @@
 | **Three** | Five to eight scenes, in small worlds two to four (47) · everyday and special materials (48) · a written stock decides, an AI may phrase (49) · one to three go (50) · harsh places wear people down, deadly ones are never drawn (51) |
 | **Four** | No online AI, at most a small one on the player's computer (52) · every building brings its own people (53) · a tool, later one thing more from the Workshop (54) · fights are risky choices (55) · save and load freely (56) · one picture for each world is enough for now (57) |
 | **Five** | Strange pictures in plain sentences (60) · a choice shows only its chance, its Danger, and wound or death (61) · nobody loses something for good without dying (62) |
-| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63) |
+| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63). The world is generated first and dictates the story (64) |
 
 **No large question is open.** What remains is a yes to the proposals below.
 
@@ -41,7 +41,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 ## Known kinks
 
 - **Correct but lifeless adventures.** The greatest risk of any generator (C-004).
-- **Rules with holes.** Where a drawn world gives no answer, the encounter stops. Four holes are named in [the three worlds](../design/ideas/C-004-three-worlds.md#what-i-learned-from-it).
+- **Rules with holes.** Where a drawn world gives no answer, the encounter stops. Holes are named in [the three worlds](../design/ideas/C-004-three-worlds.md#what-i-learned-from-it).
 - **Pictures for worlds nobody has drawn.** One for each world, assembled from parts. This needs a plan together with ChatGPT.
 - **A blind choice can feel unfair.** Every world must have something for at least five of the six specialties (C-004).
 - **Connecting buildings can become a chore** (C-005).
