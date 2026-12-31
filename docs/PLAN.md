@@ -10,10 +10,9 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 
 | | Question | Claude recommends |
 |---|---|---|
-| 1 | Is this way of working right, and what goes into the public repository? | The workflow and the devkit without ships and the two superseded gate versions |
-| 2 | May the three quick rule checks run without asking? | Yes. Under two seconds, and they find broken story links |
-| 3 | May ChatGPT draw the sample in [J-002](../coordination/jobs/J-002-kes-portrait.md)? | Yes, one picture |
-| 4 | [T-001](../design/ideas/T-001-engine.md): which engine? | After both AIs have answered separately |
+| 1 | May the three quick rule checks run without asking? | Yes. Under two seconds, and they find broken story links |
+| 2 | May ChatGPT draw the sample in [J-002](../coordination/jobs/J-002-kes-portrait.md)? | Yes, one picture |
+| 3 | [T-001](../design/ideas/T-001-engine.md): which engine? | After both AIs have answered separately |
 
 ## Stages
 

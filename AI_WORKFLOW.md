@@ -1,6 +1,6 @@
 # How we work
 
-> DRAFT for the director, 31 December 2026. It follows the ARPG workflow and becomes the rule when the director says yes. Section 9 lists what is different, and why.
+> Approved by the director on 31 December 2026 (decision 21). It follows the ARPG workflow. Section 9 lists what is different, and why. Anything marked PROPOSED still waits for a yes.
 
 The common rules for everyone. Claude also reads [`CLAUDE.md`](CLAUDE.md), ChatGPT also reads [`AGENTS.md`](AGENTS.md). If one of them disagrees with this file, this file wins.
 

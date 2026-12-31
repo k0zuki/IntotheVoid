@@ -32,4 +32,10 @@ The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates
 | 19 | They wear outfits and carry tools for their role, but nothing that recalls Earth. | "let's try not to associate them with human/earth things" |
 | 20 | Masks have personalities and a great variety of shapes. The clothing keeps the black gap. | "bringing back the big variety of masks and shapes ... but keeping the "void gap" feature in clothing" |
 
+## After the devkit
+
+| No. | Date | Decision | Reason or words |
+|---|---|---|---|
+| 21 | 2026-12-31 | The workflow is approved. The devkit goes into this public repository without the ships and the two older versions of the gate. | The director chose "Workflow and devkit, no ships". No separate reason was given. The exception for the three quick checks and the order J-002 were not part of the question and stay open. |
+
 **Not decided, although it can be played:** every number, the five named delegates and the sending of exactly two, the six destinations, the twelve districts, a sixth role (Envoy), and that body, mask, outfit and colour change with every expedition. The director said they "could".
