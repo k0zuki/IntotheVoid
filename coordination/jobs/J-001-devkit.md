@@ -12,4 +12,8 @@
 
 ## Result
 
+- `devkit/` holds 452 files of the handover, about 325 MB, and one added note, [LEFT-OUT.md](../../devkit/LEFT-OUT.md). `game/` is a copy of its `Source/Crossings`.
+- **Checked:** all 452 files that `Inventory/SHA256SUMS` lists and this copy keeps match it, also after a fresh checkout. The game built from `game/` is identical to the released page. The texts were searched for names, addresses, keys and paths from a computer; nothing was found.
+- **Not checked:** the pictures and films were not looked at one by one for private details. Nobody has played the game from this copy.
+
 ## Answer

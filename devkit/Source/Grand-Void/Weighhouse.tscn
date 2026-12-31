@@ -1,0 +1,364 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://settlement.gd" id="1_actions"]
+[ext_resource type="Texture2D" path="res://art/foundation.png" id="2_city"]
+[ext_resource type="Texture2D" path="res://pieces/glasshouse.tres" id="p_glasshouse"]
+[ext_resource type="Texture2D" path="res://pieces/orchard.tres" id="p_orchard"]
+[ext_resource type="Texture2D" path="res://pieces/foundry.tres" id="p_foundry"]
+[ext_resource type="Texture2D" path="res://pieces/watch.tres" id="p_watch"]
+[ext_resource type="Texture2D" path="res://pieces/archive.tres" id="p_archive"]
+[ext_resource type="Texture2D" path="res://pieces/infirmary.tres" id="p_infirmary"]
+[ext_resource type="Texture2D" path="res://pieces/homes.tres" id="p_homes"]
+[ext_resource type="Texture2D" path="res://pieces/slate.tres" id="p_slate"]
+[ext_resource type="Texture2D" path="res://pieces/truss.tres" id="p_truss"]
+[ext_resource type="Texture2D" path="res://pieces/stacks.tres" id="p_stacks"]
+[ext_resource type="Texture2D" path="res://pieces/stair.tres" id="p_stair"]
+[ext_resource type="Texture2D" path="res://pieces/bridge.tres" id="p_bridge"]
+[ext_resource type="Texture2D" path="res://pieces/shaft.tres" id="p_shaft"]
+[ext_resource type="Texture2D" path="res://pieces/cage.tres" id="p_cage"]
+
+[node name="Weighhouse" type="Node2D"]
+texture_filter = 2
+script = ExtResource("1_actions")
+
+[node name="LifKhuf" type="Sprite2D" parent="."]
+texture = ExtResource("2_city")
+position = Vector2(832, 468)
+scale = Vector2(0.9952153, 0.9946865)
+metadata/_edit_lock_ = true
+
+[node name="Districts" type="Node2D" parent="."]
+scale = Vector2(0.9952153, 0.9946865)
+
+[node name="Archive" type="Node2D" parent="Districts"]
+position = Vector2(371, 647)
+metadata/_edit_group_ = true
+visible = false
+
+[node name="UpperHomes" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(0, -1)
+texture = ExtResource("p_homes")
+scale = Vector2(0.4956710, 0.4574468)
+offset = Vector2(0, -94)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="StackRoom" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(0, -85)
+texture = ExtResource("p_stacks")
+scale = Vector2(0.4967462, 0.4042553)
+offset = Vector2(0, -94)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="Cap" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(0, -143)
+texture = ExtResource("p_truss")
+scale = Vector2(0.5260870, 0.1898734)
+offset = Vector2(0, -79)
+
+[node name="Tower" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(142, -2)
+texture = ExtResource("p_shaft")
+scale = Vector2(0.1516588, 0.4000000)
+offset = Vector2(0, -222.5)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="Car" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(142, -111)
+texture = ExtResource("p_cage")
+scale = Vector2(0.1071429, 0.1090487)
+offset = Vector2(0, -215.5)
+
+[node name="Hall" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(0, -169)
+texture = ExtResource("p_archive")
+scale = Vector2(0.3732877, 0.3746032)
+offset = Vector2(0, -157.5)
+
+[node name="Landing" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(128, -166)
+texture = ExtResource("p_bridge")
+scale = Vector2(0.1924779, 0.1600000)
+offset = Vector2(0, -87.5)
+
+[node name="ServiceStair" type="Sprite2D" parent="Districts/Archive"]
+position = Vector2(-180, -4)
+texture = ExtResource("p_stair")
+scale = Vector2(0.3228700, 0.4282051)
+offset = Vector2(0, -195)
+
+[node name="Infirmary" type="Node2D" parent="Districts"]
+position = Vector2(1321, 647)
+metadata/_edit_group_ = true
+visible = false
+
+[node name="UpperHomes" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(0, -1)
+texture = ExtResource("p_homes")
+scale = Vector2(0.4956710, 0.4574468)
+offset = Vector2(0, -94)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="StackRoom" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(0, -85)
+texture = ExtResource("p_stacks")
+scale = Vector2(0.4967462, 0.4042553)
+offset = Vector2(0, -94)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="Cap" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(0, -143)
+texture = ExtResource("p_truss")
+scale = Vector2(0.5260870, 0.1898734)
+offset = Vector2(0, -79)
+
+[node name="Tower" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(-142, -2)
+texture = ExtResource("p_shaft")
+scale = Vector2(0.1516588, 0.4000000)
+offset = Vector2(0, -222.5)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="Car" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(-142, -111)
+texture = ExtResource("p_cage")
+scale = Vector2(0.1071429, 0.1090487)
+offset = Vector2(0, -215.5)
+
+[node name="Hall" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(0, -169)
+texture = ExtResource("p_infirmary")
+scale = Vector2(0.4308300, 0.4298507)
+offset = Vector2(0, -167.5)
+
+[node name="Landing" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(-128, -166)
+texture = ExtResource("p_bridge")
+scale = Vector2(0.1924779, 0.1600000)
+offset = Vector2(0, -87.5)
+
+[node name="ServiceStair" type="Sprite2D" parent="Districts/Infirmary"]
+position = Vector2(180, -4)
+texture = ExtResource("p_stair")
+scale = Vector2(0.3228700, 0.4282051)
+offset = Vector2(0, -195)
+flip_h = true
+
+[node name="Glasshouse" type="Node2D" parent="Districts"]
+position = Vector2(335, 647)
+metadata/_edit_group_ = true
+
+[node name="WestCourtLevel" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(-97, -6)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1818182, 0.2021277)
+offset = Vector2(0, -94)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="WestCourtRoof" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(-97, -42)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1857451, 0.1734104)
+offset = Vector2(0, -86.5)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="WestHouseLevel" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(-147, -2)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1385281, 0.1542553)
+offset = Vector2(0, -94)
+
+[node name="WestHouseRoof" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(-147, -29)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1425486, 0.1329480)
+offset = Vector2(0, -86.5)
+
+[node name="WestDormLevel" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(-106, -1)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1233766, 0.1170213)
+offset = Vector2(0, -94)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="WestDormRoof" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(-106, -21)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1274298, 0.1040462)
+offset = Vector2(0, -86.5)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="GrainHouse" type="Sprite2D" parent="Districts/Glasshouse"]
+position = Vector2(0, 1)
+texture = ExtResource("p_glasshouse")
+scale = Vector2(0.3846154, 0.3838028)
+offset = Vector2(0, -142)
+
+[node name="Orchard" type="Node2D" parent="Districts"]
+position = Vector2(510, 647)
+metadata/_edit_group_ = true
+
+[node name="GrowersLevel" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(41, -5)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1904762, 0.2500000)
+offset = Vector2(0, -94)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="GrowersRoof" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(41, -50)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1943844, 0.2080925)
+offset = Vector2(0, -86.5)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="GardenersLevel" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(92, -3)
+texture = ExtResource("p_homes")
+scale = Vector2(0.2056277, 0.2074468)
+offset = Vector2(0, -94)
+
+[node name="GardenersRoof" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(92, -40)
+texture = ExtResource("p_slate")
+scale = Vector2(0.2095032, 0.1734104)
+offset = Vector2(0, -86.5)
+
+[node name="LodgeLevel" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(138, -2)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1471861, 0.1436170)
+offset = Vector2(0, -94)
+flip_h = true
+
+[node name="LodgeRoof" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(138, -27)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1511879, 0.1213873)
+offset = Vector2(0, -86.5)
+flip_h = true
+
+[node name="PearTerrace" type="Sprite2D" parent="Districts/Orchard"]
+position = Vector2(-3, 1)
+texture = ExtResource("p_orchard")
+scale = Vector2(0.3406114, 0.3400810)
+offset = Vector2(0, -123.5)
+
+[node name="Foundry" type="Node2D" parent="Districts"]
+position = Vector2(1177, 647)
+metadata/_edit_group_ = true
+
+[node name="WorkersLevel" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(-102, -4)
+texture = ExtResource("p_homes")
+scale = Vector2(0.2186147, 0.1968085)
+offset = Vector2(0, -94)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="WorkersRoof" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(-102, -39)
+texture = ExtResource("p_slate")
+scale = Vector2(0.2224622, 0.1676301)
+offset = Vector2(0, -86.5)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="RailHouseLevel" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(-158, -3)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1580087, 0.1648936)
+offset = Vector2(0, -94)
+
+[node name="RailHouseRoof" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(-158, -32)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1619870, 0.1387283)
+offset = Vector2(0, -86.5)
+
+[node name="LodgeLevel" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(-111, -1)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1406926, 0.1276596)
+offset = Vector2(0, -94)
+flip_h = true
+
+[node name="LodgeRoof" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(-111, -23)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1447084, 0.1098266)
+offset = Vector2(0, -86.5)
+flip_h = true
+
+[node name="IronHall" type="Sprite2D" parent="Districts/Foundry"]
+position = Vector2(0, 1)
+texture = ExtResource("p_foundry")
+scale = Vector2(0.3718690, 0.3725490)
+offset = Vector2(0, -178.5)
+
+[node name="Watch" type="Node2D" parent="Districts"]
+position = Vector2(1360, 647)
+metadata/_edit_group_ = true
+
+[node name="GarrisonLevel" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(-48, -5)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1623377, 0.1968085)
+offset = Vector2(0, -94)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="GarrisonRoof" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(-48, -40)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1663067, 0.1618497)
+offset = Vector2(0, -86.5)
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="EastCourtLevel" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(58, -4)
+texture = ExtResource("p_homes")
+scale = Vector2(0.2142857, 0.2021277)
+offset = Vector2(0, -94)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="EastCourtRoof" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(58, -40)
+texture = ExtResource("p_slate")
+scale = Vector2(0.2181425, 0.1734104)
+offset = Vector2(0, -86.5)
+flip_h = true
+self_modulate = Color(0.78, 0.76, 0.80, 1)
+
+[node name="EastHouseLevel" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(104, -2)
+texture = ExtResource("p_homes")
+scale = Vector2(0.1558442, 0.1489362)
+offset = Vector2(0, -94)
+
+[node name="EastHouseRoof" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(104, -28)
+texture = ExtResource("p_slate")
+scale = Vector2(0.1598272, 0.1271676)
+offset = Vector2(0, -86.5)
+
+[node name="Lookout" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(0, 1)
+texture = ExtResource("p_watch")
+scale = Vector2(0.3360000, 0.3349398)
+offset = Vector2(0, -207.5)
+
+[node name="Lift" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(146, -1)
+texture = ExtResource("p_shaft")
+scale = Vector2(0.1303318, 0.1797753)
+offset = Vector2(0, -222.5)
+
+[node name="Car" type="Sprite2D" parent="Districts/Watch"]
+position = Vector2(146, -2)
+texture = ExtResource("p_cage")
+scale = Vector2(0.0833333, 0.0835267)
+offset = Vector2(0, -215.5)

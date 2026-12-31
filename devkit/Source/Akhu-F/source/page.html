@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Into the Void · Akhu expeditions</title>
+<style>
+*{box-sizing:border-box} :root{color-scheme:dark;--ink:#18161e;--text:#fff0d6;--warm:#f6bf72;--dim:#c7bbb4;--line:#46383a}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;align-content:center;justify-items:center;background:radial-gradient(ellipse at 48% 35%,#332537,#15141b 78%);font:15px system-ui,Arial,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}
+main{width:min(1536px,100%,max(900px, calc(220svh - 478px)));background:var(--ink);box-shadow:0 12px 60px #08070872;overflow:hidden}
+header,footer,.group,.play,.buttons,.mobile{display:flex;align-items:center}
+header,footer{padding:0 1.65%;justify-content:space-between;gap:12px}
+header{height:67px;border-bottom:2px solid #e29b48}
+.group{gap:15px}
+.brand{font-family:Georgia,'Times New Roman',serif;letter-spacing:.13em;font-weight:600;white-space:nowrap;display:flex;gap:12px;align-items:center;font-size:clamp(16px,1.4vw,22px)}
+.brand svg{height:28px;width:32px;color:#edaa4e}
+h1{font:normal clamp(17px,1.4vw,23px) Georgia,serif;margin:0;padding:0 0 0 16px;border-left:1px solid #645041;color:#f5d6b1}
+button{color:inherit;font:inherit;cursor:pointer;background:#27232c;border:1px solid #584747;border-radius:4px;padding:0 14px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;touch-action:manipulation}
+button:hover:enabled{background-color:#40343a;border-color:#bf9768}
+button:focus-visible{outline:2px solid var(--warm);outline-offset:-2px}
+button:disabled{opacity:.42;cursor:default}
+button svg,.notice svg{width:17px;height:17px;flex-shrink:0}
+.buttons{gap:12px;font-size:14px}
+.play,.mobile{gap:0}
+.play button,.mobile button{border-radius:0;color:#daccc3;min-width:60px;font-size:14px;padding:0 12px}
+.play button+button,.mobile button+button{border-left:none}
+.play button:first-child,.mobile button:first-child{border-radius:4px 0 0 4px}
+.play button:last-child,.mobile button:last-child{border-radius:0 4px 4px 0}
+.play button[aria-pressed=true],.mobile button[aria-pressed=true]{color:#ffdc9c;background:#513924;box-shadow:inset 0 0 0 1px #8b5a2a}
+#pause{min-width:37px;padding:0 9px}
+#download{color:var(--warm)}
+.view{position:relative}
+.scene{position:relative;isolation:isolate}
+canvas{display:block;width:100%;image-rendering:pixelated}
+.flag{position:absolute;top:3.5%;left:1.6%;font:600 clamp(12px,1.10vw,16px) Georgia,serif;letter-spacing:.1em;background:#1f1822ef;color:#ffe0ac;padding:.3em .92em .28em .8em;clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%,0 5px);pointer-events:none}
+#roles,#hits{display:grid;grid-template-columns:repeat(6,1fr)}
+#roles{padding:11px 0 13px;background:linear-gradient(180deg,#211f28,#1c1a23);border-bottom:1px solid #c08050}
+#roles div{text-align:center;font:clamp(17px,1.55vw,24px) Georgia,serif}
+#roles div+div{border-left:1px solid var(--line)}
+#roles small{display:block;font:clamp(12px,1vw,15px) system-ui,Arial,sans-serif;color:var(--warm);margin-top:3px}
+#hits{position:absolute;inset:0}
+#hits button{height:100%;min-height:0;border:none;border-radius:0;padding:0;position:relative;background:transparent}
+#hits span{position:absolute;bottom:.6%;font-size:13px;font-weight:500;line-height:1;letter-spacing:.025em;display:flex;align-items:center;gap:7px;min-height:9%;padding:0 8px;opacity:0}
+#hits span svg{width:14px;height:14px}
+#hits button[aria-pressed=true]{background:linear-gradient(0deg,#ffcc6545,transparent 58%);box-shadow:inset 0 -3px var(--warm)}
+#hits button[aria-pressed=true] span,#hits button:focus-visible span{opacity:1;background:var(--warm);color:#311d0e}
+@media (hover:hover){#hits button:hover{background-color:#fff1d513}#hits button:hover span{opacity:1;color:#291c12;background:#ffdea5}}
+footer{min-height:77px;border-bottom:1px solid var(--line)}
+.notice{display:flex;gap:9px;align-items:center;font-size:clamp(13px,1vw,15px);color:var(--dim)}
+.notice svg{color:#d8aa70}
+#new{border:1px solid #f8ce90;border-radius:4px;background:linear-gradient(#ffda98,#e9a558);font-weight:620;color:#312011;padding:0 22px;min-height:42px}
+#new:hover:enabled{filter:brightness(1.09)}
+#back,#next,#reset{background:transparent;padding:0 10px}
+#back:hover:enabled,#next:hover:enabled,#reset:hover:enabled{background:#33292c}
+#actions{gap:7px}#new{margin-left:5px}
+.mobile{display:none}
+#msg{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--ink);border-radius:4px;padding:.7em 1em;text-align:center;max-width:90%}
+#msg:empty{display:none}
+@media(max-width:900px){h1{display:none}.buttons{gap:7px}header{height:56px}footer{min-height:64px}#roles{padding:9px 0}.notice{max-width:44%}.brand{gap:6px;letter-spacing:.06em}#new{padding:0 15px}}
+@media(max-width:680px){
+ main{width:100%}header{height:54px}.brand{font-size:15px}.brand svg{width:23px}
+ #download{padding:0 9px;font-size:13px}#download span{display:none}
+ .play button,.mobile button{font-size:13px;min-width:42px;min-height:32px;padding:0 9px}
+ #pause{min-width:32px}button#download{min-height:32px}
+ .mobile{display:flex;padding:7px 10px;background:#1f1b24}
+ .mobile b{margin-right:auto;letter-spacing:.03em;font:normal 16px Georgia,serif;color:#f7d8ac}
+ .mobile button{min-height:29px;font-size:12px;min-width:60px}
+ .view{width:200%;transition:transform .28s}
+ .view.later{transform:translateX(-50%)}
+ #roles div{font-size:17px}#roles small{font-size:12px;margin-top:3px}
+ .flag{font-size:10px;left:1.1%;padding:.28em .75em;background:#211a22fa}
+ .later .flag{left:51.1%}
+ #hits span{font-size:11px;padding:2px 6px}
+ #hits span svg{width:11px;height:11px}
+ footer{flex-direction:column;justify-content:center;padding:11px 8px 15px;gap:11px}
+ .notice{max-width:100%;font-size:12px}.notice svg{width:14px}
+ #actions{width:100%;justify-content:center;max-width:425px}
+ #back,#next,#reset{min-height:39px;padding:0 10px}
+ #new{min-height:39px;padding:0 10px;flex:1}
+}
+@media(max-width:365px){.brand{font-size:13px}.brand svg{width:19px}.play button{padding:0 7px}.notice{font-size:11px}#new{padding:0 6px;font-size:13px}#roles div{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.view{transition:none}}
+</style></head>
+<body><main>
+<header>
+<div class="group"><div class="brand"><svg viewBox="0 0 32 28" aria-hidden="true"><path fill="currentColor" d="M5 26H1v-3h3l4-16V2h6v17l-2 7ZM27 26h4v-3h-3L24 7V2h-6v17l2 7Z"/></svg>INTO THE VOID</div><h1>Akhu expeditions</h1></div>
+<div class="buttons"><div class="play"><button id="idle" aria-pressed="true">Idle</button><button id="walk" aria-pressed="false">Walk</button><button id="pause" aria-label="Pause"></button></div>
+<button id="download" title="Export both parties as PNG sheets, JSON and Godot 4 animations" aria-label="Export sprites"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20"><path d="M10 1v12m-5-5 5 5 5-5M2 12v5h16v-5"/></svg><span>Export sprites</span></button></div>
+</header>
+<div class="mobile"><b>Akhu expeditions</b><button id="first" aria-pressed="true">1 – 3</button><button id="second" aria-pressed="false">4 – 6</button></div>
+<div class="view">
+<section class="scene"><canvas width="384" height="87" id="day" role="img" aria-label="The original Akhu expedition at dawn"></canvas><div class="flag">EXPEDITION 01</div></section>
+<div id="roles"></div>
+<section class="scene"><canvas width="384" height="87" id="night" role="img" aria-label="The new Akhu expedition at dusk"></canvas>
+<div id="hits"></div><div class="flag" id="number">EXPEDITION 02</div></section>
+</div>
+<footer><div class="notice"><i id="pin"></i><span id="hint" aria-live="polite"></span></div>
+<div class="buttons" id="actions"><button id="reset" title="Restore original expeditions" aria-label="Restore original expeditions"></button>
+<button id="back" title="Previous expedition" aria-label="Previous expedition"></button>
+<button id="next" title="Next expedition" aria-label="Next expedition"></button>
+<button id="new"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 20 20" aria-hidden="true"><path d="M1 4h3q2 0 4 3l4 6q2 3 4 3h3m-4-4 4 4-4 4M1 16h3q2 0 4-3m4-6q2-3 4-3h3m-4-4 4 4-4 4"/></svg>New expedition</button></div>
+</footer></main>
+<div id="msg" role="status"></div>
+<script>
+/*SCRIPTS*/
+</script>
+</body></html>

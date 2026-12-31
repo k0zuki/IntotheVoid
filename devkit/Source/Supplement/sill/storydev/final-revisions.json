@@ -1,0 +1,113 @@
+[
+  {
+    "start": 44,
+    "before": [
+      "        ['Cut off a loaded corner','theft']\n"
+    ],
+    "after": [
+      "        ['Cut off a loaded corner','theft'],\n",
+      "        ['Signal the boats to ease off together','winch','Warden']\n"
+    ]
+  },
+  {
+    "start": 135,
+    "before": [
+      "      choices:[['Dive with the children','dive'],['Join the communal meal','meal'],['Study the nursery','nursery','Reader']]\n"
+    ],
+    "after": [
+      "      choices:[['Dive with the children','dive'],['Join the communal meal','meal'],['Study the nursery','lesson','Reader']]\n"
+    ]
+  },
+  {
+    "start": 137,
+    "before": [
+      "    nursery:{title:'One in six',text:'The families return every sixth mussel to the lines. You learn to spot the ones that will breed, and leave the nursery a little richer than you found it.',end:{food:3,lore:2,mem:'ally',token:'Tide kin'}},\n"
+    ],
+    "after": []
+  },
+  {
+    "start": 259,
+    "before": [
+      "      clues:[['Warden','The gallery has collapsed. One trained guard can hold the remaining line.'],['Scout','The culvert runs under the spikes.']],\n",
+      "      choices:[['Rush the line','yard','force:3','rout'],['Crawl through the culvert','whisper','Scout'],['Fall back immediately','back']]\n"
+    ],
+    "after": [
+      "      clues:[['Warden','The gallery has collapsed. A lone officer is still returning the old two-knuckle salute.'],['Scout','The culvert runs under the spikes.']],\n",
+      "      choices:[['Rush the line','yard','force:3','rout'],['Crawl through the culvert','whisper','Scout'],['Salute and offer a ceasefire','parley','Warden'],['Fall back immediately','back']]\n"
+    ]
+  },
+  {
+    "start": 262,
+    "before": [],
+    "after": [
+      "    parley:{title:'Two knuckles',text:'The officer salutes. Each side gives up a firing pin and the patrol opens a path for the next delegation. Your copy of the agreement fits inside a cartridge case.',end:{iron:1,lore:1,mem:'seen'}},\n"
+    ]
+  },
+  {
+    "start": 577,
+    "before": [
+      "      choices:[['Take the hush money','hush'],['Insist he reset the scales','fair'],['Call the towns to witness','witness','Reader']]\n"
+    ],
+    "after": [
+      "      choices:[['Take the hush money','hush'],['Insist he reset the scales','fair'],['Call the towns to witness','witness','Reader'],['Hold the scale for a hearing','hearing','Warden']]\n"
+    ]
+  },
+  {
+    "start": 590,
+    "before": [],
+    "after": [
+      "    hearing:{title:'In plain sight',text:'The merchant agrees to weigh the next harvest in front of the growers. For your first shift as witnesses they send up loaves baked in stolen minutes.',end:{food:2,lore:1,mem:'customer'}},\n"
+    ]
+  },
+  {
+    "start": 835,
+    "before": [
+      "          ['Call over the officer','bounty']\n"
+    ],
+    "after": [
+      "          ['Call over the officer','bounty'],\n",
+      "          ['Mark the trolley for inspection','inspection','Warden']\n"
+    ]
+  },
+  {
+    "start": 837,
+    "before": [],
+    "after": [
+      "      },\n",
+      "      inspection:{\n",
+      "        title:'The inspector’s mark',\n",
+      "        text:'The Warden hangs a blade across the rails. Two sentries stop the trolley and fetch a book of safety rules. Inside the cover someone has written the number of every shell on the hooks.',\n",
+      "        choices:[['Ask to check the names against the rolls','rolls'],['Let the worker speak in private','whisper'],['Call the officer back to the trolley','bounty']]\n"
+    ]
+  },
+  {
+    "start": 879,
+    "before": [
+      "        text:'The salt peels off in sheets. Far below, rows of roofless houses have filled with white crystals. Every seventh tide mark on the handrail is cut twice. A square socket waits at the top.',\n"
+    ],
+    "after": [
+      "        text:'The salt peels off in sheets. Far below, rows of roofless houses have filled with white crystals. A square socket sits beside a row of tide marks on the rail, every seventh one cut twice.',\n"
+    ]
+  },
+  {
+    "start": 1012,
+    "before": [
+      "          ['Match the two pulses through the frame','greeting','Medic']\n"
+    ],
+    "after": [
+      "          ['Match the pulses through the frame','greeting','Medic'],\n",
+      "          ['Give the signal to halt','signals','Warden']\n"
+    ]
+  },
+  {
+    "start": 1014,
+    "before": [],
+    "after": [
+      "      },\n",
+      "      signals:{\n",
+      "        title:'Orders in the sand',\n",
+      "        text:'The ray stops in midair. It draws two long lines and a single short one with its wingtip. It waits for you to finish the order.',\n",
+      "        choices:[['Study the marks','lines','Reader'],['Point to the tower windows','lights'],['Signal a withdrawal','quiet']]\n"
+    ]
+  }
+]

@@ -32,9 +32,11 @@ There are four seats. **Two are filled now, two are only prepared.**
 | What does the live game do? | `game/`. The code and its data win over any description |
 | Where does the design come from? | `devkit/`, the handover of 31 December 2026, never changed |
 
-`game/` and `devkit/` arrive with job J-001.
+What the devkit copy leaves out is listed in [`devkit/LEFT-OUT.md`](devkit/LEFT-OUT.md).
 
 **Reading the devkit.** It holds several versions of the project side by side. Only these parts describe today's direction: `Docs/Direction.md`, `Docs/People.md`, `Docs/Generation.md`, `Docs/Production.md` and `Docs/Crossings/`. Everything in `Docs/Explorations/` is an earlier study: useful to look at, not a rule. The devkit calls many things "proposed". Those are not decisions.
+
+**When two pictures disagree, the newer one counts** (decision 22). The plates carry no dates. A higher plate number counts as newer.
 
 **Not part of this game:** the ships and the space game around them (The Hollow Saint, Second Bell, Votive, NAVE, plates A01 to A24). Do not build on them, draw from them or quote them. The Vey are an earlier name and people; the player's people are the Akhu.
 

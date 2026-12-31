@@ -1,0 +1,32 @@
+{
+  "name": "Oru",
+  "body": 4,
+  "mask": 0,
+  "outfit": 2,
+  "tool": 3,
+  "dye": 4,
+  "mood": 0,
+  "version": 1,
+  "source": "Into the Void / Akhu Generator",
+  "sprite": {
+    "file": "sprites.png",
+    "frameWidth": 64,
+    "frameHeight": 64,
+    "framesPerRow": 8,
+    "baselineY": 60,
+    "facing": "right",
+    "loop": true,
+    "animations": [
+      {
+        "name": "idle",
+        "row": 0,
+        "fps": 4
+      },
+      {
+        "name": "walk",
+        "row": 1,
+        "fps": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16151b">
+<title>Akhu Generator · Into the Void</title>
+<style>/*STYLE*/</style></head>
+<body>
+<div id="pre"><span>Into the Void</span><small>Preparing the Akhu…</small></div>
+<header><div class="brand"><i id="emblem"></i><strong>Into the Void</strong></div><div class="divider"></div><h1>Akhu Generator</h1>
+<nav id="actions" aria-label="Character actions"></nav></header>
+<main>
+<section id="look" aria-label="Akhu preview">
+ <div id="stage">
+  <canvas id="figure" width="680" height="850" aria-label="Akhu in their chosen outfit"></canvas>
+  <div id="identity"><div class="over"><i></i>Lif Khuf</div><button data-do="rename" title="Rename Akhu" id="rename"><span id="name"></span></button><span id="role"></span></div>
+  <div id="viewTools"></div>
+  <div id="keep"></div>
+ </div>
+ <div id="playback">
+  <div class="sprTools">
+   <div class="spriteName">Sprite preview</div>
+   <div class="scale"></div>
+   <div id="extra"></div>
+  </div>
+  <div class="motions">
+   <figure><canvas width="64" height="64" id="idle" aria-label="Idle sprite"></canvas><figcaption>Idle</figcaption></figure>
+   <figure><canvas width="64" height="64" id="walk" aria-label="Walking sprite"></canvas><figcaption>Walk</figcaption></figure>
+  </div>
+  <div id="moveTools"></div>
+ </div>
+</section>
+<section id="design" aria-label="Customize this Akhu">
+ <div id="designTop"></div>
+ <div id="parts"></div>
+ <div id="details"></div>
+</section>
+</main>
+<dialog id="modal"></dialog><div role="status" id="message" hidden></div>
+<script id="data" type="application/json">/*ATLASES*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>

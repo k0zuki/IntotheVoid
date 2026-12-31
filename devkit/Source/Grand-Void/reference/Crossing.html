@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Into the Void • Grand Void</title>
+<style>
+*{box-sizing:border-box}
+:root{--gold:#ffda8b;--text:#fff3d8;--soft:#edddbd;--serif:Georgia,serif;background:#08090d;color:var(--text);font-family:system-ui,sans-serif}
+body,dialog{margin:0;padding:0}
+body{display:grid;place-items:center;min-height:100vh;min-height:100dvh;background:linear-gradient(#0b0810a1,#140c1bab),url(../art/lif-khuf.png) center/cover}
+button{color:inherit;cursor:pointer;background:transparent;border:0;padding:0;font:inherit}
+#startVoid{font:clamp(20px,4vw,36px)/1.32 var(--serif);background:#101017ef;color:var(--gold);padding:21px 31px;border:1px solid #deb677}
+#startVoid:hover{background:#24232c}
+button[hidden]{display:none!important}
+#movie{max-height:none;max-width:none;width:100vw;border:0}
+ .crossButton{transition:background .12s}
+ @media(max-width:1050px){.caption .identity{gap:9px;font-size:14px}.caption{gap:13px}.caption .title{gap:12px}.crossButton{padding-inline:13px;font-size:14px}}
+ @media(max-width:820px) and (min-width:766px){.caption .title h2{font-size:25px}.identity .dia{width:4px;height:4px}.caption .identity{font-size:13px;gap:7px}}
+ @media(max-width:765px){.crossButton{width:100%;margin-top:5px}.caption .title{gap:8px}}
+ @media(min-width:766px) and (max-height:650px){#home{width:min(100%,max(min(735px,100%),(100svh - 155px)*1.777));padding-top:10px}.caption{margin-top:12px}.caption .title h2{font-size:26px}}
+ /* The player always reserves layout space for its controls. */
+ #movie,#cinema{background:#08090d;color:var(--text);overscroll-behavior:contain}
+ #movie{height:100vh;height:100dvh}
+ #cinema{
+  --controls:66px;--margin:clamp(12px,1.8vw,28px);--safeT:env(safe-area-inset-top,0px);--safeB:env(safe-area-inset-bottom,0px);
+  height:100%;width:100%;min-height:0;display:grid;place-items:center;
+  padding:var(--safeT) env(safe-area-inset-right,0px) var(--safeB) env(safe-area-inset-left,0px)
+ }
+ #moviePanel{width:min(100%,calc((100vh - var(--controls) - var(--safeT) - var(--safeB))*16/9));width:min(100%,calc((100dvh - var(--controls) - var(--safeT) - var(--safeB))*16/9));min-width:0}
+ #motionFrame{width:100%;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
+ #stageCanvas{display:block;width:100%;height:auto;max-height:100%;aspect-ratio:16/9;object-fit:contain;touch-action:manipulation;cursor:pointer}
+ #readout{
+  padding-inline:var(--margin) calc(var(--margin) * .65);display:grid;width:100%;height:var(--controls);align-items:center;
+  gap:clamp(11px,1.5vw,25px);grid-template-columns:90px minmax(0,1fr) max-content min(175px,18vw) auto;
+  grid-template-areas:'play track time phase actions';background:#101117
+ }
+ #readout button{height:44px;display:inline-flex;align-items:center;justify-content:center;line-height:1;color:var(--soft)}
+ #readout button svg{width:19px;height:19px}
+ #readout button:focus-visible,#cue:focus-visible{outline-offset:0}
+ #readout button:hover{color:#fff7d7}
+ #readout button:disabled{cursor:default}
+ #readout #activate{grid-area:play;justify-content:flex-start;gap:9px;font-size:15px;letter-spacing:.01em;color:var(--gold);font-weight:500;min-width:0}
+ #activate svg path,#full .exitIcon,#cinema.wide #full .enterIcon{display:none}
+ #activate[data-mode=play] .play,#activate[data-mode=pause] .pause,#activate[data-mode=replay] .replay,#cinema.wide #full .exitIcon{display:block}
+ #readout #activate:hover{color:var(--text)}
+ #readout #activate svg{flex-shrink:0;width:18px;height:18px}
+ #meter{--fraction:0%;grid-area:track;min-width:0;position:relative;height:44px;display:flex;align-items:center}
+ #timeline{height:3px;position:absolute;inset-inline:7px;background:linear-gradient(to right,#f1c474 var(--fraction),#565665 var(--fraction));pointer-events:none}
+ #markers i{position:absolute;background:#a5a1a0;top:7px;height:4px;width:1px;opacity:.75}
+ #cue{height:44px;position:relative;width:100%;min-width:0;margin:0;padding:0;appearance:none;-webkit-appearance:none;background:transparent;cursor:pointer;touch-action:none;border:0}
+ #cue::-webkit-slider-runnable-track{background:transparent;height:14px;border:none}
+ #cue::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;background:#ffe0a2;border:2px solid #141319;transform:rotate(45deg);border-radius:1px}
+ #cue::-moz-range-track,#cue::-moz-range-progress{height:14px;background:transparent;border:none}
+ #cue::-moz-range-thumb{width:10px;height:10px;transform:rotate(45deg);border:2px solid #141319;background:#ffe0a2;border-radius:1px}
+ #clock{grid-area:time;display:flex;align-items:baseline;color:#acaab4;font-size:14px;font-variant-numeric:tabular-nums;gap:5px;line-height:1;white-space:nowrap}
+ #seconds{color:var(--text);width:5ch;text-align:right}
+ #titlePhase{grid-area:phase;display:flex;align-items:center;gap:13px;font:normal 19px/1.1 var(--serif);color:var(--soft);white-space:nowrap}
+ #titlePhase .sigil{width:22px;height:25px;flex-shrink:0}
+ #filmActions{display:flex;grid-area:actions;align-items:center;justify-content:flex-end}
+ #filmActions button{width:44px}
+ #filmActions button:hover{background:#eeb25815}
+ @media(max-width:940px),(max-height:560px){
+  #cinema{--controls:54px;--margin:10px}
+  #readout{grid-template-columns:75px minmax(0,1fr) max-content 145px auto;gap:10px}
+  #readout #activate{font-size:14px;gap:6px}
+  #clock{font-size:13px}
+  #titlePhase{font-size:17px;gap:7px}
+  #titlePhase .sigil{width:18px;height:20px}
+ }
+ @media(max-width:690px),(max-height:410px){
+  #cinema{--controls:48px}
+  #readout{grid-template-columns:72px minmax(0,1fr) max-content 116px auto;gap:7px}
+  #clock{font-size:12px}
+  #titlePhase{font-size:16px}
+  #titlePhase .sigil{display:none}
+ }
+ @media(max-width:600px) and (min-height:381px),(max-width:510px) and (min-height:320px){
+  #cinema{--controls:100px;--margin:12px}
+  #readout{grid-template-columns:76px minmax(0,1fr) auto;grid-template-rows:44px 44px;grid-template-areas:'phase phase actions' 'play track time';gap:1px 5px;padding-block:4px 7px;padding-inline:var(--margin) 8px}
+  #readout #activate{font-size:14px;gap:7px}
+  #titlePhase{font-size:19px;gap:10px}
+  #titlePhase .sigil{display:block;width:20px;height:23px}
+  #clock{padding-right:7px;gap:3px}
+ }
+ @media(max-width:355px) and (min-height:320px){
+  #clock span{display:none}
+  #seconds:after{content:' s'}
+  #seconds{width:6.4ch}
+  #readout{grid-template-columns:72px minmax(0,1fr) auto}
+  #titlePhase{font-size:17px}
+ }
+ @media(max-height:350px) and (min-width:511px){
+  #clock span{display:none}
+  #readout{grid-template-columns:70px minmax(0,1fr) max-content 105px auto;gap:6px}
+ }
+ @media(max-height:319px){
+  #cinema{--controls:44px}
+  #readout{grid-template-areas:'play track time actions';grid-template-columns:33px minmax(0,1fr) auto auto}
+  #clock span,#titlePhase,#state{display:none}
+ }
+
+</style></head>
+<body>
+<svg style="position:absolute" width="0" height="0" aria-hidden="true"><defs><symbol id="seal" viewBox="0 0 40 44"><path fill="#f3c778" d="M17 1 11 8v7l-4 5v8l-4 5v5h5v-6l4-4v-8l3-4v-5l2-2zm6 0 6 7v7l4 5v8l4 5v5h-5v-6l-4-4v-8l-3-4v-5l-2-2z"/><path d="M17.5 31h5m-8 3.5h11m-14 3.5h17M8 41.5h24" stroke="#f3c778" stroke-width="1.8"/></symbol><image id="src-lif-khuf" href="../art/lif-khuf.png"/><image id="src-threshold" href="../art/threshold.png"/><image id="src-red-thread" href="../art/red-thread.png"/><image id="src-fittings" href="../art/fittings.png"/><image id="src-foundation" href="../art/foundation.png"/></defs></svg>
+<button id="startVoid">Open the Grand Void</button>
+<dialog id="movie" aria-label="Grand Void · First crossing">
+ <div id="cinema" role="group" aria-label="Crossing playback">
+  <div id="moviePanel">
+   <div id="motionFrame">
+    <canvas id="stageCanvas" width="1600" height="900" aria-label="The Weighhouse opens the Grand Void. Beyond the door lies the tidal estuary at Red Thread."></canvas>
+   </div>
+   <div id="readout">
+    <button id="activate" type="button" data-mode="play" disabled>
+     <svg viewBox="0 0 20 20" aria-hidden="true">
+      <path class="play" fill="currentColor" d="M4 2L18 10 4 18Z"/>
+      <path class="pause" fill="currentColor" d="M4 3H8V17H4ZM12 3H16V17H12Z"/>
+      <path class="replay" fill="none" stroke="currentColor" stroke-width="2" d="M2.5 2V8H8M2.5 8A7.4 7.4 0 1 1 3.2 13.4"/>
+     </svg>
+     <span id="state">Play</span>
+    </button>
+    <div id="meter">
+     <div id="timeline" aria-hidden="true"><div id="markers"></div></div>
+     <input id="cue" type="range" min="0" max="15.5" step=".001" value="0" aria-label="Crossing time in seconds" disabled>
+    </div>
+    <div id="clock"><output id="seconds" aria-live="off">0.00</output><span> / 15.50 s</span></div>
+    <div id="titlePhase">
+     <svg class="sigil" viewBox="0 0 40 44" aria-hidden="true"><use href="#seal"/></svg>
+     <span id="event">Lif Khuf</span>
+    </div>
+    <div id="filmActions">
+     <button id="full" aria-label="Enter fullscreen" title="Enter fullscreen" hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+       <path class="enterIcon" d="M2 7V2H7M13 2H18V7M18 13V18H13M7 18H2V13"/>
+       <path class="exitIcon" d="M7 2V7H2M18 7H13V2M13 18V13H18M2 13H7V18"/>
+      </svg>
+     </button>
+     <button id="leave" aria-label="Close animation" title="Close animation">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14m0-14L3 17" stroke="currentColor" stroke-width="1.6"/></svg>
+     </button>
+    </div>
+   </div>
+  </div>
+ </div>
+</dialog>
+
+<script src="grand-void.js"></script>
+<script>
+(()=>{
+ 'use strict';
+ const el=id=>document.getElementById(id);
+ const dialog=el('movie'),theatre=el('cinema'),surface=el('stageCanvas'),
+ context=surface.getContext('2d',{alpha:false}), button=el('activate'), cue=el('cue'),
+ meter=el('meter'), seconds=el('seconds'), label=el('event'), fullscreen=el('full');
+ const phases=[[0,'Lif Khuf'],[.5,'Counterweights'],[2.45,'The Stair'],[3.5,'The pulse'],[5.85,'Impact'],[6.96,'Grand Void'],[9.8,'Crossing'],[13.55,'Red Thread']];
+ const duration=Number(cue.max);
+ for(const [at] of phases.slice(1)){
+  const mark=document.createElement('i');
+  mark.style.left=(100*at/duration)+'%';
+  el('markers').append(mark);
+ }
+ let time=0,playing=false,origin=0,request=0,generation=0,paint,load,previous='',resizing=0;
+ function setState(mode){
+  button.dataset.mode=mode;
+  el('state').textContent=mode[0].toUpperCase()+mode.slice(1);
+ }
+ function update(){
+  if(!paint)return;
+  paint(time);
+  cue.value=String(time);
+  meter.style.setProperty('--fraction',(time/duration*100)+'%');
+  const text=time.toFixed(2);
+  if(seconds.textContent!==text)seconds.textContent=text;
+  let index=phases.length-1;
+  while(index>0&&time<phases[index][0])index--;
+  const phase=phases[index][1];
+  if(phase!==previous){label.textContent=phase;previous=phase}
+  cue.setAttribute('aria-valuetext',phase+', '+text+' seconds');
+ }
+ function resize(){
+  if(!dialog.open)return;
+  const target=surface.clientWidth*Math.min(devicePixelRatio||1,2);
+  const width=target>1440?1600:target>1060?1280:1024;
+  if(surface.width===width)return;
+  surface.width=width;
+  surface.height=width*9/16;
+  if(!playing&&paint)update();
+ }
+ function queueResize(){
+  if(!dialog.open)return;
+  cancelAnimationFrame(resizing);
+  resizing=requestAnimationFrame(resize);
+ }
+ function pause(){
+  cancelAnimationFrame(request);
+  playing=false;
+  setState(time>=duration?'replay':'play');
+ }
+ function frame(now){
+  if(!playing||!dialog.open)return;
+  time=Math.min(duration,Math.max(time,(now-origin)*.001));
+  update();
+  if(time>=duration)pause();
+  else request=requestAnimationFrame(frame);
+ }
+ function play(){
+  if(!paint||playing||!dialog.open)return;
+  if(time>=duration){time=0;update()}
+  origin=performance.now()-time*1000;
+  playing=true;
+  setState('pause');
+  request=requestAnimationFrame(frame);
+ }
+ function toggle(){if(playing)pause();else play()}
+ function jump(value){
+  if(!paint)return;
+  time=Math.max(0,Math.min(duration,value));
+  pause();update();
+ }
+ async function start(){
+  if(dialog.open)return;
+  const id=++generation;
+  time=0;pause();previous='';
+  dialog.showModal();
+  resize();
+  label.textContent='Lif Khuf';
+  button.disabled=cue.disabled=true;
+  setState('loading');
+  cue.value='0';meter.style.setProperty('--fraction','0%');seconds.textContent='0.00';
+  try{
+   if(!paint){
+    if(!load)load=Promise.all(['lif-khuf','threshold','red-thread','fittings','foundation'].map(async name=>{
+      const img=new Image();
+      img.src=el('src-'+name).getAttribute('href');
+      await img.decode();return img;
+    }));
+    const images=await load;
+    if(id!==generation||!dialog.open)return;
+    paint=makeCrossing(context,...images);
+   }
+   button.disabled=cue.disabled=false;
+   update();button.focus({preventScroll:true});play();
+  }catch(e){
+   load=null;paint=null;pause();
+   label.textContent='Unable to load';
+   button.disabled=cue.disabled=true;
+   console.error(e);
+  }
+ }
+ const enter=theatre.requestFullscreen||theatre.webkitRequestFullscreen;
+ const exit=document.exitFullscreen||document.webkitExitFullscreen;
+ const canFull=enter&&exit&&(document.fullscreenEnabled||document.webkitFullscreenEnabled);
+ function isFull(){return (document.fullscreenElement||document.webkitFullscreenElement)===theatre}
+ function styleFull(){
+  const state=isFull();
+  theatre.classList.toggle('wide',state);
+  fullscreen.title=state?'Exit fullscreen':'Enter fullscreen';
+  fullscreen.setAttribute('aria-label',fullscreen.title);
+  queueResize();
+ }
+ async function toggleFull(){
+  if(!canFull||fullscreen.hidden)return;
+  try{
+   if(isFull())await exit.call(document);else await enter.call(theatre);
+   styleFull();
+  }catch(e){if(!isFull())fullscreen.hidden=true}
+ }
+ fullscreen.hidden=!canFull;
+ fullscreen.onclick=toggleFull;
+ document.addEventListener('fullscreenchange',styleFull);
+ document.addEventListener('webkitfullscreenchange',styleFull);
+ window.addEventListener('resize',queueResize);
+ el('startVoid').onclick=start;
+ el('leave').onclick=()=>dialog.close();
+ dialog.onclose=()=>{
+  if(dialog.open)return;
+  ++generation;
+  pause();cancelAnimationFrame(resizing);
+  if(isFull())toggleFull();
+  context.clearRect(0,0,surface.width,surface.height);
+ };
+ button.onclick=surface.onclick=toggle;
+ cue.onpointerdown=()=>{if(playing)pause()};
+ cue.oninput=()=>jump(Number(cue.value));
+ dialog.onkeydown=ev=>{
+  if(ev.ctrlKey||ev.altKey||ev.metaKey)return;
+  const key=ev.key;
+  if(key==='Escape'&&isFull()){ev.preventDefault();toggleFull()}
+  else if(key===' '&&ev.target!==el('leave')&&ev.target!==fullscreen){ev.preventDefault();if(!ev.repeat)toggle()}
+  else if(key==='ArrowRight'||key==='ArrowLeft'||key==='ArrowUp'||key==='ArrowDown'){
+   ev.preventDefault();const step=ev.shiftKey?.05:.25;
+   jump(time+((key==='ArrowRight'||key==='ArrowUp')?step:-step));
+  }else if(key==='Home'||key==='End'){ev.preventDefault();jump(key==='Home'?0:duration)}
+  else if(key.toLowerCase()==='f'&&!ev.repeat){ev.preventDefault();toggleFull()}
+ };
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)pause()});
+})();
+
+</script></body></html>

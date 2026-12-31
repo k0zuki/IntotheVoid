@@ -1,0 +1,8 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://art/founding.png" id="1_page"]
+
+[resource]
+atlas = ExtResource("1_page")
+region = Rect2(511, 193, 458, 247)
+filter_clip = true

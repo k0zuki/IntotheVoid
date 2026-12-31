@@ -34,7 +34,7 @@ You program the expeditions. You push `claude/*` branches and fill in `## Result
 
 ## The live game
 
-`game/` arrives with job J-001 as a copy of the devkit's `Source/Crossings`. It needs Node.js 18 or newer and no packages.
+`game/` began as a copy of the devkit's `Source/Crossings`. It needs Node.js 18 or newer and no packages.
 
 ```sh
 node build.cjs              # writes one HTML file that runs offline

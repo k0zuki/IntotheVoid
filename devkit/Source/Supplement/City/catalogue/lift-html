@@ -1,0 +1,5 @@
+<h3 class="stageHead" id="fittingsName">Fittings &amp; crossings</h3>
+<div class="workbench rig" aria-labelledby="fittingsName">
+ <div class="draft"><div id="assembly"></div><button id="liftButton">Raise the lift ↑</button></div>
+ <div><p class="rigText">A single cable connects the cage to its counterweight. The stair keeps both landings open while the lift is in motion.</p><div id="fittings"></div></div>
+</div>

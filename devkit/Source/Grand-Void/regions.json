@@ -1,0 +1,245 @@
+{
+  "arch": {
+    "sheet": "structure",
+    "region": [
+      27,
+      141,
+      459,
+      169
+    ]
+  },
+  "truss": {
+    "sheet": "structure",
+    "region": [
+      538,
+      152,
+      460,
+      158
+    ]
+  },
+  "corbel": {
+    "sheet": "structure",
+    "region": [
+      1050,
+      152,
+      460,
+      158
+    ]
+  },
+  "homes": {
+    "sheet": "structure",
+    "region": [
+      25,
+      455,
+      462,
+      188
+    ]
+  },
+  "workshop": {
+    "sheet": "structure",
+    "region": [
+      537,
+      455,
+      462,
+      188
+    ]
+  },
+  "stacks": {
+    "sheet": "structure",
+    "region": [
+      1050,
+      455,
+      461,
+      188
+    ]
+  },
+  "slate": {
+    "sheet": "structure",
+    "region": [
+      25,
+      774,
+      463,
+      173
+    ]
+  },
+  "barley": {
+    "sheet": "structure",
+    "region": [
+      537,
+      791,
+      463,
+      156
+    ]
+  },
+  "pears": {
+    "sheet": "structure",
+    "region": [
+      1051,
+      806,
+      460,
+      141
+    ]
+  },
+  "glasshouse": {
+    "sheet": "founding",
+    "region": [
+      18,
+      156,
+      468,
+      284
+    ]
+  },
+  "orchard": {
+    "sheet": "founding",
+    "region": [
+      511,
+      193,
+      458,
+      247
+    ]
+  },
+  "foundry": {
+    "sheet": "founding",
+    "region": [
+      1002,
+      84,
+      519,
+      357
+    ]
+  },
+  "watch": {
+    "sheet": "founding",
+    "region": [
+      71,
+      532,
+      250,
+      415
+    ]
+  },
+  "archive": {
+    "sheet": "founding",
+    "region": [
+      378,
+      632,
+      584,
+      315
+    ]
+  },
+  "infirmary": {
+    "sheet": "founding",
+    "region": [
+      995,
+      612,
+      506,
+      335
+    ]
+  },
+  "granary": {
+    "sheet": "expansion",
+    "region": [
+      21,
+      51,
+      490,
+      413
+    ]
+  },
+  "ballast": {
+    "sheet": "expansion",
+    "region": [
+      551,
+      70,
+      517,
+      394
+    ]
+  },
+  "listening": {
+    "sheet": "expansion",
+    "region": [
+      1131,
+      16,
+      377,
+      447
+    ]
+  },
+  "guest": {
+    "sheet": "expansion",
+    "region": [
+      10,
+      600,
+      508,
+      363
+    ]
+  },
+  "graft": {
+    "sheet": "expansion",
+    "region": [
+      535,
+      569,
+      488,
+      392
+    ]
+  },
+  "tide": {
+    "sheet": "expansion",
+    "region": [
+      1050,
+      623,
+      465,
+      338
+    ]
+  },
+  "wheel": {
+    "sheet": "fittings",
+    "region": [
+      76,
+      73,
+      380,
+      391
+    ]
+  },
+  "weight": {
+    "sheet": "fittings",
+    "region": [
+      604,
+      88,
+      329,
+      377
+    ]
+  },
+  "cage": {
+    "sheet": "fittings",
+    "region": [
+      1108,
+      35,
+      336,
+      431
+    ]
+  },
+  "stair": {
+    "sheet": "fittings",
+    "region": [
+      40,
+      574,
+      446,
+      390
+    ]
+  },
+  "bridge": {
+    "sheet": "fittings",
+    "region": [
+      545,
+      686,
+      452,
+      175
+    ]
+  },
+  "shaft": {
+    "sheet": "fittings",
+    "region": [
+      1065,
+      528,
+      422,
+      445
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "png": {
+    "b68ff2bb": {
+      "size": 1667945,
+      "sha256": "a6dceefce118fac187d977fab75b4c9f3398ae6e9d9795b1a080647b0d167005"
+    },
+    "4fa21f2e": {
+      "size": 1864109,
+      "sha256": "0cd3d5760eb0851e5b33e39c302a11c9a888988e5b2924000c8f9cbddca3b6db"
+    },
+    "e1af1fe1": {
+      "size": 1848580,
+      "sha256": "6279a3e83ef2373b492cf765a475219553670a29fe931a880cb31e28cc6362f5"
+    },
+    "3e7a3ac9": {
+      "size": 2191781,
+      "sha256": "dad6d0d3d89b2b4960ca2cb2fccbb8c311979e8d4bd6ad92fb7d9ce5473fab33"
+    },
+    "ba71d973": {
+      "size": 2895198,
+      "sha256": "6f1ad28f4a64d11d605c13b08dd27a7f4d8ec04255b65085a7562cc95a9c8463"
+    },
+    "de381923": {
+      "size": 3295420,
+      "sha256": "77ce79ca76274654e195de7558222874c0646dc40e0b4fa7dd2c274ace280525"
+    },
+    "5ca1ff5c": {
+      "size": 3589209,
+      "sha256": "011d04281b94dff9d718245b0b8147e3b4a6adcf1157e231f5eb60faab7884d5"
+    },
+    "77e8d839": {
+      "size": 2261044,
+      "sha256": "6efc644a4e517f922805d4a664f5eeae89f55c6cad3125e18a14e327c18a6c18"
+    },
+    "990aa937": {
+      "size": 2199151,
+      "sha256": "ff2089d29fedb47f7faa45870b5fda5f8aa18a4b0754d48d170c2b24093baedb"
+    },
+    "2ae98eb2": {
+      "size": 2858276,
+      "sha256": "7734617481f80ef46403a6b8e76bb8d0001d004d1f2f74b46646b6e2b9837167"
+    },
+    "73baa0df": {
+      "size": 2009298,
+      "sha256": "44009119c225e9efd96e3b55fee65e5526b887f1d37b295bb930dd8ba8888af3"
+    },
+    "bd233f7d": {
+      "size": 2203305,
+      "sha256": "a8261278073f126bf889373764e819c1f7e445872e5d4e0922195bc74ea8156d"
+    },
+    "bd2a0411": {
+      "size": 2701184,
+      "sha256": "587ff08aa74b711b4a924cdc9bc57a03ee2d6f692d05b85ba46448e092a6b11d"
+    },
+    "680837b0": {
+      "size": 3165960,
+      "sha256": "392f23c1a9887293c6484b2059024f76303dbc431c9297eb8780f52e578fa7dd"
+    },
+    "d026e8bd": {
+      "size": 2874518,
+      "sha256": "f1f899ef87c0a278c058cb1b3d6bfbbd800a2ebef8af4000222da519ca41eee7"
+    },
+    "b33fb82b": {
+      "size": 2879390,
+      "sha256": "cb7677997a094f9d380e654b8f6cc59d7b819b714cb4d2972b4e031e007c7a8a"
+    }
+  },
+  "output": {
+    "Nave-Ink.html": "3c83f5ff8418a6f68fcb4aff9f3c13b00140b542fa477f51458d3f93f1792e42",
+    "Nave.html": "06945dcc95f41f0a54c62d9f7b5397c10ba8e732a04b6740e7691e5655a5bbe2",
+    "Tideways.html": "fcd2f8231c0cefbc45160a783f5078421aa5f91998583a29f182d12522f5c811",
+    "Weighhouse-Field-Guide.html": "b9742c0f00e244d557f8aad3e71fdff94e1b36228d38619c526b9ee3f4d41a9c",
+    "Weighhouse-Growth.html": "b94803166c92ce3a7c0dbf30dda1b8fcb4a38d8b37ff6cee5fdfd6f6c8643663",
+    "Weighhouse-Landfall.html": "c34f1766f0e3f038524d7e4b4a46ef3237e9e7f40a5482f0bc6a94b2d782495f",
+    "Weighhouse-World-Kits.html": "70075057440c11143fc8555e55adb709f20e7d9d33a6df5592880c74ffc60159",
+    "Weighhouse.html": "a5da4ca1de464466e2aed9a39cac687479c9670d982068314916ba7a248107dd"
+  }
+}

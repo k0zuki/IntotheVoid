@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8">
+<title>The Weighhouse · A question of weight</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>
+*{box-sizing:border-box}html{background:#121516;color:#f2ecdd;color-scheme:dark;font:16px/1.49 'Iowan Old Style',Georgia,serif;--gold:#e5bc7b;--faint:#bcb9ae;--line:#423f3a;--type:Consolas,'Liberation Mono',monospace}
+body{margin:0 auto;max-width:1700px;background:#141718;min-height:100vh}
+button,select,input{font:inherit;color:inherit;background:#1e2121;border:1px solid #494741;padding:7px 12px;border-radius:0;cursor:pointer}
+button,.row,header,nav,.tabs,.tabs2,#steps,.logo,form,.trade,.setter{display:flex;align-items:center;gap:10px}
+button{justify-content:center;min-height:37px;font:13px var(--type)}
+select{min-height:37px}button:hover:enabled,button[aria-pressed=true]:enabled{background:#393127;color:var(--gold);border-color:#b78f5a}button:disabled,select:disabled{opacity:.52;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffe4ab;outline-offset:2px}
+.primary{color:#181615;background:#e9c790;border-color:#e9c790}
+input{max-width:90px;min-height:37px;font:14px var(--type);cursor:text}
+.icon{width:17px;height:17px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+header,nav{justify-content:space-between;padding:18px 26px;border-bottom:1px solid var(--line)}
+header{background:#121516}nav{background:#191c1e;padding:12px 26px;gap:16px;flex-wrap:wrap}
+.logo{gap:14px;letter-spacing:.11em;font-size:20px;text-transform:uppercase}
+.logo svg{width:33px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.4}
+.label,#steps,.setter label,.small{font:11px/1.35 var(--type);text-transform:uppercase;letter-spacing:.095em;color:#ada99e}
+.small{display:block;font-size:12px;line-height:1.45;text-transform:none;letter-spacing:0}
+.label.gold,.gold{color:var(--gold)}.title{border-left:1px solid #555047;padding-left:17px;margin-left:8px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(344px,30vw,460px)}
+aside{padding:25px 28px;border-left:1px solid var(--line);background:linear-gradient(135deg,#242522,#181a1b)}
+.view{min-width:0}
+.loc{display:flex;align-items:center;justify-content:space-between;padding:15px 26px;gap:12px}
+h1,h2,h3,p{margin:0;font-weight:400}
+h1{font-size:clamp(23px,2.1vw,36px);line-height:1.1}h2{font-size:clamp(27px,2.28vw,39px);line-height:1.1;margin:13px 0 16px;letter-spacing:-.02em}
+h3{font-size:18px;margin:0 0 6px;color:#dfc7a6}
+p{color:#d8d2c4}
+#steps{gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.055em}
+#steps .now{color:var(--gold);border-bottom:1px solid #f3cc8b;padding-bottom:3px}
+#beach{position:relative;overflow:hidden;aspect-ratio:16/9;background-size:201% 201%;background-image:url(ARTWORK)}
+.s0{background-position:left top}.s1{background-position:right top}.s2{background-position:left bottom}.s3{background-position:right bottom}
+.water{display:block;width:100%;height:auto}
+.hot{position:absolute;transform:translate(-50%,-50%) rotate(45deg);background:#201c16de;border:1px solid #ffdfa7;color:#ffe4b1;min-height:0;width:30px;height:30px;padding:0;box-shadow:0 0 0 3px #110f0d77,0 1px 5px #0005}
+.hot svg{transform:rotate(-45deg)}.hot[aria-pressed=true]:enabled{background:#f9d99d;color:#232220}
+.moves{display:grid;gap:9px;margin-top:24px}
+.choice{justify-content:space-between;font:16px/1.35 Georgia,serif;text-align:left;padding:13px 14px;min-height:54px}.choice svg{color:var(--gold)}
+.choice small{display:block;color:#b9b6aa;font:13px/1.4 Georgia,serif;margin-top:3px}
+#observations,#why{padding:17px 26px 22px}
+.tabs{gap:7px;flex-wrap:wrap}.tabs button{font-size:12px;padding:7px 12px}
+.note{margin-top:17px;border-left:2px solid #b79767;padding-left:15px}.note p{font-size:15px;margin-top:4px}
+#why{border-top:1px solid #635742;background:#1c1c1b}.logic{display:grid;grid-template-columns:1fr 1.7fr;gap:25px;font-size:14px;color:#cdc6b9;margin:14px 0}.logic ul{margin:0;padding-left:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.grid b{display:block;font-size:17px;margin-top:6px;font-weight:400}.trade{justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:17px;padding-top:15px}
+.delta{font:13px var(--type)}.plus{color:#b4d7b6}.minus{color:#efaf91}
+@media(min-width:1450px){p{font-size:18px}.choice{padding:15px 18px;font-size:18px}.choice small{font-size:15px}}
+@media(max-width:1110px){.title{display:none}header,nav{padding:12px 15px}.setter,.row{gap:6px}.label,#steps,.setter label{font-size:10px}.loc{padding:14px 15px}.tabs button{padding:6px 9px}#observations,#why{padding:16px}.loc{align-items:flex-start;flex-direction:column}#steps{gap:12px}.choice{padding:10px}.grid{grid-template-columns:1fr 1fr}.logic{grid-template-columns:1fr}}
+@media(max-width:865px){main{display:block}nav{gap:10px}.logo{font-size:17px}.setter,.tabs2{gap:8px}nav select{padding:5px 8px}aside{border-left:none;border-top:1px solid var(--line);padding:21px 18px}form{gap:4px}#observations{padding:15px}.note p{font-size:14px}.loc{flex-direction:row;align-items:center}.grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:660px){header{flex-wrap:wrap}.logo{font-size:16px;gap:8px}.logo svg{width:23px;height:30px}.loc{flex-direction:column;align-items:flex-start}.title{display:none}#logic{font-size:11px}.tabs2{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}.setter{display:block;min-width:0}.setter select{width:100%;font-size:14px;display:block;margin-top:3px}nav{display:grid;grid-template-columns:1fr auto;gap:9px}.setter label{font-size:10px}nav>.setter:last-of-type{grid-column:2}form{grid-column:1}nav .row{grid-column:1/3;justify-content:space-between}input{width:78px}nav .row button{flex:1}.tabs{display:grid;grid-template-columns:repeat(2,1fr)}.tabs button{font-size:11px;min-height:30px;padding:5px 6px}.hot{width:23px;height:23px}.hot svg{width:15px}.grid{grid-template-columns:1fr 1fr}.note{margin-top:11px}.note p{line-height:1.35}#steps{gap:11px}.label{letter-spacing:.05em}.gains{gap:12px}.moves{margin-top:16px}}
+.pair{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}.pair .small{flex:1;min-width:190px}
+@media(max-width:600px){nav{grid-template-columns:1fr 1fr;gap:6px 12px}.tabs2{grid-row:2;grid-column:1/3;gap:12px}nav .row{grid-row:1;grid-column:2;gap:5px}input{width:63px}nav .row button,form button{padding-inline:7px;font-size:12px}.setter select{font-size:15px;margin-top:2px}.setter label{line-height:1}.setter{line-height:1}.tabs button{min-height:36px}}
+@media(max-width:380px){nav,header{padding-inline:9px}#logic{padding:5px 8px;gap:4px}nav{gap:7px 4px}nav .row button,form button{padding-inline:4px;font-size:11px}input{padding-inline:4px;width:62px}#steps{gap:7px;font-size:9px}.loc{padding:10px}.tabs button{padding-inline:2px;white-space:normal}.logo{letter-spacing:.07em}}
+</style></head>
+<body><header><div class="logo"><svg viewBox="0 0 40 42"><path d="M3 5H37 M9 7V32L14 38H26L31 32V7 M20 1V26M11 33H29M15 29H25 M9 9L2 24H16L9 9 M31 9L24 24H38L31 9 M4 27H14M26 27H36"/></svg>The Weighhouse <span class="label title">Red Thread &nbsp; / &nbsp; Encounter study</span></div><button id="logic"></button></header>
+<nav><form id="selectSeed"><label class="label" for="seed">Seed</label><input id="seed" type="number" step="1" min="0" max="9999999" required><button>Load</button></form>
+<div class="tabs2"><div class="setter"><label for="site">Settlement</label><select id="site"></select></div><div class="setter"><label for="job">Specialist</label><select id="job"></select></div></div>
+<div class="row"><button id="replay">Replay</button><button id="new" class="primary">New seed</button></div></nav>
+<main><div class="view"><div class="loc"><div><div class="label gold" id="status"></div><h1 id="place"></h1></div><div id="steps"></div></div>
+<div id="beach"></div><div id="observations"></div><div id="why" hidden></div></div>
+<aside id="story" aria-live="polite"></aside></main>
+<script>CODE_SECTION</script></body></html>

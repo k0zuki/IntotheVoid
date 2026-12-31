@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path');
+const output=path.resolve(process.argv[2]||'Into-the-Void-Crossings.html');
+process.chdir(__dirname);
+const read=name=>fs.readFileSync(name,'utf8');
+const files=['buildings','glyphs','story','city','crossing','game','ui','field','main'];
+const code=files.map(name=>read(name+'.js')).join('\n;\n');
+new Function(code);
+const assets=Object.fromEntries(fs.readdirSync('art').filter(v=>v.endsWith('.webp')).map(v=>[v.slice(0,-5),'data:image/webp;base64,'+fs.readFileSync('art/'+v).toString('base64')]));
+const pack=data=>JSON.stringify(data).replaceAll('<','\\u003c');
+const out=read('shell.html').replace('/*STYLE*/',()=>read('style.css')).replace('ASSETS',()=>pack(assets)).replace('LEGACY',()=>pack(read('workshop.html'))).replace('/*CODE*/',()=>code);
+fs.writeFileSync(output,out);
+console.log(output,Buffer.byteLength(out));
