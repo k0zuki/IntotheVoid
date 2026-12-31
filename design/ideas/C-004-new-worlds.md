@@ -1,13 +1,13 @@
 # C-004 · How an expedition grows out of the generated world
 STATUS: OPEN
 
-Decided: every world is unknown and new (40). An expedition is a small role-playing adventure from a complex generator (41). You choose who goes before you know anything (42). **What happens there comes from the randomly generated environment and species, and nobody writes expeditions (63).** How the generator does it is Claude's proposal. It uses the variables of ChatGPT's [G-001](G-001-alien-worlds.md).
+Decided: every world is unknown and new (40). An expedition is a small role-playing adventure from a complex generator (41). You choose who goes before you know anything (42). **The world is generated first and dictates the story (63, 64).** Nobody writes expeditions. The values, rules and numbers below are Claude's proposal. It uses the variables of ChatGPT's [G-001](G-001-alien-worlds.md).
 
 *Rewritten on 31 December 2026 after the director's correction. The earlier version tied a "knot" from written lists of wishes, obstacles and secrets, and grew into [a library of written pieces](../library/README.md). Both are set aside.*
 
 - **Problem:** whoever writes situations will run out of them. So nobody writes any. We write what things **are** and what they **do**, and the situation follows.
 - **What you see:** the gap opens. You know who stands beside you, and nothing else.
-- **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 47, 57, 60 to 63.
+- **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 47, 57, 60 to 64.
 
 ## The main thought
 
@@ -44,6 +44,7 @@ Each value says what it **does**, not what it means. A few examples of each. The
 | **Notices** | Light, sound, smell, trembling, warmth, iron. *It knows nothing of the others.* **It speaks in the way it notices** |
 | **Meets us** | Curious, friendly, wary, demanding, hostile |
 | **Sacred · Decides** | What the dead left, giving back, knowing, obeying, being free, the guest, strength · nobody, all, the eldest, one, a machine, the dead. *Animals have neither* |
+| **Custom** | *Forbids* or *demands* one of the verbs from section 3, on what is sacred to them. *Only for a people* |
 | **Sides** | One, or two. A second side lives on something else |
 
 **The past**
@@ -52,8 +53,9 @@ Each value says what it **does**, not what it means. A few examples of each. The
 |---|---|
 | **What happened** | It ran low · something broke · what moves here has grown stronger · some went away · somebody came and took · something new has grown |
 | **It hit** | The source of what they live on · the way there · somebody on the way |
+| **Where they are now** | Whoever went away or took something: close by · far away · dead |
 
-## 2. The nine rules
+## 2. The eleven rules
 
 They are always asked in this order. Each answer uses only what was drawn and the answers before it.
 
@@ -65,7 +67,11 @@ They are always asked in this order. Each answer uses only what was drawn and th
 6. **The price.** Whatever could mend the break is taken from somewhere. Who or what depended on that? With two sides, it is the other side.
 7. **Us.** What of us do they notice, and what do they not notice at all? What of us disturbs what they live on? Then comes how they meet strangers.
 8. **The trace** lies where no body from here can reach. That is why it is still there. In an empty world it lies where whoever came last could not reach.
-9. **What we can do.** See the next section.
+9. **What they may not do.** The custom forbids or demands one verb. If it touches the break, there is a second reason why they have not mended it, and helping them can offend them.
+10. **Whoever is not here.** If somebody went away or took something, they are a side too. They live on what was drawn for the second side, and they have left one sign of their body on the way.
+11. **What we can do.** See the next section.
+
+*Rules 9 and 10 are new. They close two holes that showed in the three worlds.*
 
 Then the truth is fixed. It never changes again, except by what you do, so signs never lie. You may load whenever you like (56), but the same gap opens on the same world.
 
@@ -113,7 +119,7 @@ It depends on the place and on what happened there (45):
 - "What is only here" never comes twice in one city.
 - **The same need with the same reason why they cannot** rests for ten expeditions. That is what one would recognise, more than a landscape.
 - Each larger search (38) opens new values: new places, bodies, needs.
-- What somebody saw you do can return as a fact in a later world (44).
+- **The city remembers up to five open facts:** a witness, a promise, somebody who left, a thing that is missing, such as a hole with the exact shape of what was taken. A later world may take one of them as a drawn value (44). So the past enters like any other value, and nobody writes a sequel.
 
 ## 8. So that a blind choice is fair
 

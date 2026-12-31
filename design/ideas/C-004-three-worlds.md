@@ -1,6 +1,6 @@
 # Three worlds, drawn at random
 
-Beside [C-004](C-004-new-worlds.md). **Nobody chose these worlds.** They are the first three draws, and none was thrown away. Values that played no part are left out of the tables. Then each one was followed by hand through the nine rules. Behind each answer stands where it comes from.
+Beside [C-004](C-004-new-worlds.md). **Nobody chose these worlds.** They are the first three draws, and none was thrown away. Values that played no part are left out of the tables. Then each one was followed by hand through the nine rules that C-004 had then. Behind each answer stands where it comes from.
 
 **What this is not:** a test, or a part of the game. The values were fixed before drawing. The rules were sharpened while following them. Wherever they did not give an answer, it says **gap**, and nothing was invented to fill it.
 
@@ -186,5 +186,7 @@ One of them took all the weight, so that the other could cross.
 | 2 | What becomes of those who left or took | They are a second side that is not here, with one trace that they left |
 | 3 | A thing that turns up again in a later world | The city remembers up to five open facts, such as the shape of a hole |
 | 4 | What the city itself may do for them later | Leave it out for now |
+
+*The first three are now in [C-004](C-004-new-worlds.md), as rules 9 and 10 and as the open facts that the city remembers. The three worlds above were followed before that, and are left as they were.*
 
 **What is not proven:** that it still works with the hundredth draw, and that small fragments of text read as well as these pages, whose sentences I wrote by hand for these three worlds. That is where the real work lies.

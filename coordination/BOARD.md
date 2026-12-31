@@ -13,4 +13,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-007](jobs/J-007-expeditions.md) | Claude 1 | merged | Three expeditions from ChatGPT's pieces, and all six in [one place](../design/library/expeditions/README.md) | |
 | [J-008](jobs/J-008-second-dozen.md) | GPT 1 | dropped | Twelve more written pieces. Against decision 63, never started | |
 | [J-009](jobs/J-009-claude-second-dozen.md) | Claude 1 | dropped | The same for Claude | |
-| [J-010](jobs/J-010-break-the-rules.md) | GPT 1 | waiting | Find the holes in the rules of C-004 with three random worlds of its own | The director's yes to C-004 |
+| [J-010](jobs/J-010-break-the-rules.md) | GPT 1 | ready | Find the holes in the rules of C-004 with three random worlds of its own, and try twenty text fragments | |
