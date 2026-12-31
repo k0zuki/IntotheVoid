@@ -10,10 +10,10 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 
 | | Question | Claude recommends |
 |---|---|---|
-| 1 | Does [the page about the whole game](GAME.md) describe what you want? And its four open questions | See the page |
-| 2 | May the three quick rule checks run without asking? | Yes. Under two seconds, and they find broken story links |
-| 3 | [C-001](../design/ideas/C-001-specialists.md), specialists who live, learn and can die: is the first version right, and may it be built? | After question 1, because the answers may change it |
-| 4 | [T-001](../design/ideas/T-001-engine.md): which engine? | After both AIs have answered separately |
+| 1 | [C-002](../design/ideas/C-002-the-gap-is-closing.md): what is the danger at home? | The Grand Void is closing |
+| 2 | [T-001](../design/ideas/T-001-engine.md): which engine? | Godot now, after one small test. Both AIs agree |
+| 3 | May the three quick rule checks run without asking? | Yes. Under two seconds, and they find broken story links |
+| 4 | [C-001](../design/ideas/C-001-specialists.md), specialists, and [C-003](../design/ideas/C-003-chances-you-can-see.md), chances: are they right? | Yes, as a first version for Red Thread |
 
 ## Stages
 

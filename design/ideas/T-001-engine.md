@@ -1,5 +1,5 @@
 # T-001 · Which engine carries the game?
-STATUS: OPEN
+STATUS: READY
 
 - **Problem:** the game runs in a browser, the best building art was tested in Godot, and nothing joins the two. The devkit suggests Godot, but says that this was never decided. Every month in one of them makes a change more expensive.
 - **Touches:** 7, 8, 9, 10, 15.
@@ -35,5 +35,13 @@ Godot pays off with stage 2: building freely into new space, light and dust on m
 **2. What is lost or done twice.** The city screens, the expedition screens and the drawing code are written again, about 1,600 lines today. The six stories are data and move over. The rules are about 230 lines today and will grow, so they stay in files without any drawing, with checks that the new version must also pass. Art is made as single parts with fixed anchor points, which both can use.
 
 **3. The smallest test that would prove me wrong.** The same late city with 112,000 people, moving lights and the ride through the opening, once in the browser and once in Godot, on the director's computer. If the browser stutters, or Godot looks clearly better at once, we move before stage 1.
+
+### After reading ChatGPT: **change.** Godot now
+
+ChatGPT is right about the order. My answer rested on keeping most of today's program for stage 1. But decisions 24 and 27 to 29 replace much of the rules and most of the screens anyway. Written for the browser first, that work would be done twice. ChatGPT also reports that the director wants generated worlds and building early.
+
+**One worry is settled:** Claude can work with Godot in the cloud. Godot 4.8 opened the devkit's city scene there and took a picture of it within seconds, though without a graphics card, so this says nothing about speed.
+
+**What I add:** the rules stay in files without any drawing, as in the ARPG. The old browser game stays as the reference. ChatGPT's small test comes first, and it is the last way out.
 
 ## Director
