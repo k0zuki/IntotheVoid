@@ -4,7 +4,7 @@
 
 ## In three sentences
 
-◇ You run a city of thousands, built around an opening to other worlds. You decide what it builds, what it can spare and which two people it sends through. What those two do to strangers comes home as food, iron, knowledge, friends, wounds or a missing person, and the city lives with it.
+◇ You run a city of thousands, built around an opening to other worlds. You decide what it builds, what it can spare and whom it sends through. What they do to strangers comes home as food, iron, knowledge, friends, wounds or a missing person, and the city lives with it.
 
 ## At home
 
@@ -16,7 +16,7 @@
 ## The crossing
 
 - ✔ You choose blind. Nobody knows the world until the gap opens (42).
-- ✔ You choose who goes from up to 5 or 6 specialists, old hands or a new one (24). You do not choose the world (40).
+- ✔ You choose who goes from up to 5 or 6 specialists, old hands or a new one (24). One to three go (50). You do not choose the world (40).
 - ◇ This is the central decision of the game: who is worth risking, and for what.
 
 ## Away
@@ -26,7 +26,7 @@
 - ✔ You can bring home resources, knowledge or nothing, or get into a conflict that is won or lost depending on whom you sent (5).
 - ✔ Every world is unknown and new (40), but each choice still feels made by hand (7). You should almost never see the same expedition again (41).
 - ✔ Later, the story or an artifact may open a way back to certain worlds (40).
-- ✔ An expedition is a small role-playing adventure, in words and deeds. Specialists reveal extra options or change the chances (41).
+- ✔ An expedition is a small role-playing adventure, in words and deeds. Specialists reveal extra options or change the chances (41). It has five to eight scenes, in small worlds two to four (47).
 
 ## Coming home
 
