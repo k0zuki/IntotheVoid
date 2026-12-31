@@ -1,63 +1,66 @@
 # C-002 · Two pressures: the Danger and the Purpose
 STATUS: OPEN
 
-Decided: the Danger grows through what the city does, and staying at home without exploring must be bad (32). The Akhu are looking for something, or someone, that they desperately need for their purpose (33). **Everything else here is Claude's proposal, every number is a first guess, and both names are working names.**
+Decided: the Danger grows through what the city does (32), and the higher it is, the worse everything slowly gets, without a single blow (37). The Purpose sinks every turn, only discoveries fill it, and when it runs out people give up and districts empty (36). Each find opens a larger search, and there is no last one (38). **Everything else is Claude's proposal, every number is a first guess, and both names are working names.**
 
-- **Problem:** if only deeds are dangerous, doing nothing is safest. So there must be a second pressure that pulls the other way.
+- **Problem:** the city needs a reason to go out, a reason to be careful, and a way to fall.
 - **What you see:** two bars. One fills when you act. The other empties when you wait.
-- **Touches:** 5, 24, 27, 28, 29, 30, 32, 33.
+- **Touches:** 5, 27, 28, 30, 32, 33, 36, 37, 38, 40.
 
-## 1. The Danger: what you do
+## 1. The Danger: from 0 to 100
 
 | Deed | Danger |
 |---|---|
-| Crossing | +1 |
-| Founding or enlarging a district. The Watch and repairs are free | +1 |
-| Harming people in another world | +2 |
+| Crossing | +2 |
+| Founding or enlarging a district. Repairs are free | +2 |
+| Harming people in another world | +5 |
 
-- It never sinks by itself. Only what comes home from other worlds lowers it, or protects against it (27).
-- **Every choice shows its Danger beforehand.**
-- **At 6 a blow falls,** and the bar starts again at 0. The first blow has strength 1, each later one is 1 stronger. So you know exactly which deed will bring the next one.
+- **One simple rule:** at Danger 30, every district makes 30 percent less. Also, risky choices lose 1 for every 5 Danger, so 6 at Danger 30.
+- Every choice shows its Danger beforehand.
+- It never sinks by itself. Only what comes home from other worlds lowers it (27).
+- There is no day of disaster. The city simply carries less and less. **At about 50, a young city can only just feed itself.**
 
-## 2. What a blow does
+## 2. What lowers it
 
-- The city has **protection**. Each point of strength above it closes one district, three at most. The heavier side is hit first, so where you build matters.
-- A closed district produces nothing until it is repaired for a little iron.
-- **If no district is open, the city has fallen (28).**
+Since you cannot come back to a world (40), the choice between two kinds of remedy falls within one journey.
 
-## 3. The Purpose: why you cannot stay at home
+| | Taken by force | Earned |
+|---|---|---|
+| **Effect** | −20 Danger at once | From now on, one kind of deed brings 1 Danger less, for good |
+| **Price** | It harms them: +5, and nobody there will show you a trace | It takes harder choices, and the party must stay one turn longer |
 
-- It starts at 10, which is also the most it can be. **Every turn takes 1.**
-- Other worlds hold **traces** of what the Akhu are looking for. A journey that finds one gives 4. A journey that finds none gives 1.
-- Each world has only a few traces. Going to the same safe place again and again does not help.
-- **Below 5,** people lose heart: one shift fewer works.
-- **At 0,** one more district empties each turn, because its people give up.
+## 3. The Purpose: from 10 to 0
 
-So there is one way to lose, no open district, and two roads to it: too much Danger, or too little Purpose.
+- **Every turn takes 1.** A journey that finds a **trace** gives 4. A journey without one gives 1.
+- A trace never lies at the entrance. You must go deeper, where the risk is greater. So every journey asks: turn back with what we have, or go on?
+- **Below 5,** people lose heart: one shift fewer works. **At 0,** one district empties each turn.
 
-## 4. What this does to three kinds of player
+## 4. The search without an end
 
-Calculated on paper with the numbers above. Nothing was played.
+- **Five traces make a find.** A find fills the Purpose, gives the city something new that it could not do before, and opens the next, larger search.
+- Each search needs more traces than the last and leads to stranger, harder worlds. What is found belongs to the story and comes later.
+
+## 5. How the city falls
+
+There is one way to lose: **no open district is left (28).** Two roads lead there.
+
+- **Hunger, from too much Danger.** If food is short, one district empties that turn.
+- **Giving up, from too little Purpose.**
+
+An empty district can be settled again for food, once its cause is gone.
+
+## 6. Three kinds of player
+
+Calculated on paper with the numbers above, without remedies. Nothing was played.
 
 | | What happens |
 |---|---|
-| **Stays at home** | Loses a shift from turn 7, the first district from turn 11, and the new city with its four districts around turn 14 |
-| **Crosses every turn** | A blow every six turns, each stronger, while tired and hurt people pile up at home |
-| **Crosses every fourth turn and builds once in between** | The Purpose holds as long as traces are found. A blow about every twelve turns, so there is time to prepare |
-
-## 5. What protects, and what it costs
-
-| | Effect | Price |
-|---|---|---|
-| **Barricades** | +1 protection against the next blow | 3 iron |
-| **The Watch**, if staffed | Protection equal to its level | People who are missing elsewhere |
-| **A quick remedy**, taken from another world | The Danger falls to 0 at once | That world is harmed. Its remaining traces and its lasting remedy are lost |
-| **A lasting remedy**, learned from another world | +2 protection for good | About three visits and their trust. One specialist learns it, and it is lost if they die on the way |
-
-Taking a quick remedy saves the city today and costs it part of what it is looking for. That is meant to be the hardest choice in the game.
+| **Stays at home** | Loses a shift from turn 7, the first district in turn 11, and the new city with its four districts in turn 14 |
+| **Crosses every turn** | Danger 50 after 25 turns, and tired and hurt specialists at home |
+| **Crosses every fourth turn, builds once in between** | The Purpose holds if every journey finds a trace. Danger 50 after about 50 turns |
 
 - **Cost:** Code M · Art S at first
-- **Cuts:** the storm every fourth turn, and the iron ballast for an uneven city, because the blow now does that work
+- **Cuts:** the storm every fourth turn, and the kitchens that burn iron instead of going hungry
 
 ## For later: the story
 
@@ -70,7 +73,7 @@ What the Akhu are looking for, what the purpose is, and what the Danger is.
 **Support.** Three things could go wrong:
 
 - **Fear of building.** If growing brings Danger, players may stop growing. Growth must give clearly more than it costs.
-- **A downward spiral.** Closed districts mean less iron and so more closed districts. Therefore cheap repairs, and three districts at most.
-- **Running out of traces.** Written worlds end. The Purpose needs enough worlds, or later the generated ones.
+- **A slow death that nobody notices.** Without a blow there is no alarm. The city itself must show the Danger, and each stage must look worse.
+- **A downward spiral.** Less food empties districts, which means still less. The remedies must be strong enough to turn it around.
 
 ## Director
