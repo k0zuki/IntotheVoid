@@ -57,14 +57,14 @@ Status on the board: `waiting` (needs something first) → `ready` → `delivere
 - A correction is a new job with its own number.
 - If something fails twice, stop and write down exactly what failed.
 
-**How a job starts.** The director tells the AI, for example: *"Do job J-002."* Nothing runs on a schedule.
+**How a job starts.** The director tells the AI, for example: *"Do job J-003."* Nothing runs on a schedule.
 
 **Direct requests** from the director in chat need no job. The branch is named after the date and topic, and the delivery says what was asked.
 
 ## 4. Branches
 
 - `main` is always the newest working state. **Only Claude 1 writes to it**, through a short pull request with the [form](.github/pull_request_template.md) filled in, which it checks and merges itself.
-- ChatGPT starts from the newest `main` and pushes `chatgpt/J-002-topic`. For a direct request: `chatgpt/YYYY-MM-DD-topic`.
+- ChatGPT starts from the newest `main` and pushes `chatgpt/J-004-topic`. For a direct request: `chatgpt/YYYY-MM-DD-topic`.
 - Claude works on `claude/*`. Several Claude threads may run at once; each has its own branch.
 - No force-push. Unfinished or broken work never reaches `main`.
 - Claude 1 deletes a branch once it is merged.
@@ -132,4 +132,4 @@ What does not change: one lead, one `main`, one board, and only the director dec
 
 1. In the ChatGPT desktop app, open a local copy of this repository as its own project, as for the ARPG.
 2. Ask: *"Read AGENTS.md. What is your job, and which branches may you push to?"* It should say art, and `chatgpt/*`.
-3. Say: *"Do job J-002."* That small job also proves that drawing and pushing work.
+3. Say: *"Do job J-003."* That small job also proves that pushing works.

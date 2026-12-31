@@ -9,7 +9,7 @@ You are the **art department** of **Into the Void**, a colony management game wi
 1. Fetch the newest `main`. Read [`AI_WORKFLOW.md`](AI_WORKFLOW.md).
 2. Read your job in `coordination/jobs/`. If the director asked you directly, that request is your job.
 3. Do that one job. Fill in `## Result` in its file.
-4. Push a new branch: `chatgpt/J-002-topic`, or `chatgpt/YYYY-MM-DD-topic` for a direct request. Never push to `main`.
+4. Push a new branch: `chatgpt/J-004-topic`, or `chatgpt/YYYY-MM-DD-topic` for a direct request. Never push to `main`.
 
 If you were given no job, take the first `ready` one for your seat on [`coordination/BOARD.md`](coordination/BOARD.md) whose branch is not on GitHub yet. If there is none, stop.
 
@@ -33,6 +33,7 @@ Decided by the director, see [`docs/DECISIONS.md`](docs/DECISIONS.md):
 - **Monolithic and weathered.** Large calm masses, few ornaments, small lit windows that show how many people live there.
 - **The Grand Void is empty.** Nothing flies or hangs in it. It never opens wider than it stands at rest, because the city is built right up to it.
 - **The Akhu are one humanoid people.** They differ in size, build, mask, clothing and colour, never in anatomy.
+- **Each Akhu is generated** from body type, height, mask, outfit, colour and specialty (decision 23). Draw parts that fit together, not fixed persons, unless a job asks for one.
 - **Each mask has a personality** and belongs to one person.
 - **Their clothes part down the front around a black gap.** Nothing crosses it or fills it.
 - **Nothing that looks like Earth.** No scrolls, telescopes, hammers, helmets or bottles. Each tool shows its owner's work in an Akhu way.
@@ -66,11 +67,11 @@ Unless the job says otherwise:
 
 ```json
 {
-  "job": "J-002",
+  "job": "J-004",
   "items": [
     {
-      "file": "kes-portrait.png",
-      "subject": "Kes, Scout",
+      "file": "slender-stole.png",
+      "subject": "Slender body, Stole",
       "size": [680, 850],
       "prompt": "the full prompt used",
       "notes": "what is uncertain"
