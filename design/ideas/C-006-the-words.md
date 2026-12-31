@@ -1,5 +1,5 @@
 # C-006 · Where the words come from
-STATUS: OPEN
+STATUS: DECIDED in the main point (49, 52). The work continues in [T-002](T-002-storyteller.md)
 
 Decided: a stock written beforehand decides what happens. An AI may only phrase it (49), and online AI is to be avoided (52). **The rest is Claude's proposal.**
 
@@ -31,7 +31,7 @@ Another world takes other sentences. The same facts can choose among several.
 
 **Two examples from others,** read as summaries, not in full. *Caves of Qud* generates its histories with rules and replaceable sentences, without a language model ([paper](https://pcgworkshop.com/archive/grinblat2017subverting.pdf)). A study with a small model trained for one game needed 1.32 gigabytes and about 2.5 seconds for each text on a good graphics card, and one in five texts did not pass ([study](https://arxiv.org/html/2601.23206)).
 
-**So the game does not depend on an AI at all.** A small one on the player's computer (52) can be added at the end, if it really makes the text better. If not, it is left out.
+**So the game does not depend on an AI at all.** A small one on the player's computer (52) can be added at the end, if it really makes the text better. If not, it is left out. It may not be trained with our text as things stand, see [T-002](T-002-claude-plan.md).
 
 ## Who does what
 

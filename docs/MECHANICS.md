@@ -34,7 +34,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md) |
 | Danger and Purpose | [C-002](../design/ideas/C-002-the-danger.md) |
-| How the text works | [C-006](../design/ideas/C-006-the-words.md) |
+| How the text works | [C-006](../design/ideas/C-006-the-words.md), and together with ChatGPT in [T-002](../design/ideas/T-002-storyteller.md) |
 
 ## Known kinks
 
