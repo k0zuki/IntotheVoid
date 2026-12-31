@@ -10,8 +10,8 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 
 | | Question | Claude recommends |
 |---|---|---|
-| 1 | [MECHANICS.md](MECHANICS.md): the five questions of round two, 6 to 10 | 6A 7A 8A 9A 10A |
-| 2 | Round three on the same page | After round two, because the answers may change it |
+| 1 | [MECHANICS.md](MECHANICS.md): the five questions of round three, 11 to 15 | 11A 12A 13A 14B 15A |
+| 2 | Round four on the same page | After round three, because the answers may change it |
 
 Nothing is built or tested until the mechanics are complete (35).
 
@@ -21,7 +21,7 @@ Nothing is built or tested until the mechanics are complete (35).
 |---|---|---|
 | **0. Foundation** ← now | The devkit is in the repository, ChatGPT can deliver, the engine is chosen (34), and the mechanics are complete on paper (26, 35) | The director says that [MECHANICS.md](MECHANICS.md) has no open question left |
 | **1. One complete trip** | In Godot (34): found the city, open the Grand Void, enter a generated world (40), decide something there, come home changed, and go again to a different one. With generated specialists (23, 24), the two pressures (36, 37) and visible chances (29) | The director wants to open the gap once more |
-| **2. A city of one's own** | Building into new space, with supports and a way to the stair, joined to food, iron and shifts | Two players' cities look different, and both work |
+| **2. A city of one's own** | Free building with fixed spaces, supports and ways to the ground floor (43), joined to food, materials and shifts | Two players' cities look different, and both work |
 | **3. People worth keeping** | The full life of specialists, with the Envoy, contacts, and ties between them | The director remembers a delegate by name |
 | **4. The larger search** | Many more kinds of worlds and situations, the story, and ways back to certain worlds (38, 40) | A generated visit cannot be told from a written one |
 
@@ -29,4 +29,4 @@ Sound follows when stage 1 is right. Nothing from a later stage is built early.
 
 ## Biggest risk
 
-**Size.** The devkit already holds sixteen playable versions and 192 written scenes. Adding is easy, joining is hard. And since every world is new (40), generated worlds, the hardest part, now come first instead of last. Stage 1 therefore begins with few kinds of places and few, well-written situations.
+**Size.** The devkit already holds sixteen playable versions and 192 written scenes. Adding is easy, joining is hard. And since every world is new (40), generated worlds, the hardest part, now come first instead of last. The director wants expeditions that almost never come back (41), so the generator is the heart of the project. Stage 1 therefore begins with few parts, but with the whole generator from place to homecoming.

@@ -10,11 +10,12 @@
 
 - ✔ A monolithic city on both sides of the Grand Void. It grows outwards into new space (8), joined by the main stair (13).
 - ✔ A district is not a room with ten people. Thousands live there and spend their lives on one task.
-- ◇ You have few hands and many wishes: what to staff, what to build, what to save. Building one side heavier than the other makes the next opening dearer.
+- ◇ You have few hands and many wishes: what to staff, what to build, what to save.
 - ✔ New specialists are made in a building (24). Each looks different, and only the tool shows the role (25).
 
 ## The crossing
 
+- ✔ You choose blind. Nobody knows the world until the gap opens (42).
 - ✔ You choose who goes from up to 5 or 6 specialists, old hands or a new one (24). You do not choose the world (40).
 - ◇ This is the central decision of the game: who is worth risking, and for what.
 
@@ -23,21 +24,22 @@
 - ✔ First you see the world and read a little about it. That decides your first step. Then comes a meeting or a discovery (6).
 - ✔ A world can be empty, alive, ruined or inhabited. Its people can talk or not, trade, rule by force, attack at once, or be friendly without a word. How advanced they are is a separate matter.
 - ✔ You can bring home resources, knowledge or nothing, or get into a conflict that is won or lost depending on whom you sent (5).
-- ✔ Every world is unknown and new (40), but each choice still feels made by hand (7).
+- ✔ Every world is unknown and new (40), but each choice still feels made by hand (7). You should almost never see the same expedition again (41).
 - ✔ Later, the story or an artifact may open a way back to certain worlds (40).
+- ✔ An expedition is a small role-playing adventure, in words and deeds. Specialists reveal extra options or change the chances (41).
 
 ## Coming home
 
 - ✔ Survivors carry experience, knowledge and contacts, or something bad (24).
-- ◇ You normally never see a world again (40). What you did there lives on in the people who went, in the city, and in echoes in other worlds.
+- ✔ You normally never see a world again (40). What you did there lives on in the people who went, in the city, and in other worlds that may have heard of you (44).
 
 ## How the two halves should feed each other
 
 | The city gives | The journey gives back |
 |---|---|
 | ◇ People, and the building that makes them ready | ✔ The same people, changed |
-| ◇ Food and iron for the passage | ✔ Resources, or nothing |
-| ◇ Knowledge about kinds of places and what to expect there | ✔ Knowledge that opens new buildings and new answers |
+| ◇ Food and iron for the passage | ✔ Materials of all kinds, or nothing (45) |
+| ◇ Knowledge about kinds of places and what to expect there | ✔ Knowledge, and rarely a special building or a new ability (45) |
 | ✔ A reason to go: the danger at home (27) | ◇ A reason to build differently |
 
 ## What is thin in today's version
@@ -49,7 +51,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - **Journeys are safe.** 9 of 103 endings hurt someone. 3 cost more than they bring.
 - **Conflict is one number.** Only 11 of 283 choices compare strength, and the result is fixed beforehand.
 - **Who goes matters as a key.** 62 choices open only for one specialty. A person has nothing else that counts.
-- **What works best today, a world that remembers you on the next visit, falls away as a rule** (40). Something must take its place ([C-004](../design/ideas/C-004-new-worlds.md)).
+- **What works best today, a world that remembers you on the next visit, falls away as a rule** (40). People, the city and rumours in other worlds take its place (44).
 
 ## The core, since 31 December 2026
 
@@ -61,7 +63,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - ✔ **What the Akhu want:** something or someone that they desperately need for their purpose (33).
 - ✔ **Pressure:** what the city does feeds the danger. The higher it is, the worse everything slowly gets (37). Staying at home without exploring is bad too, because the purpose sinks (32, 36).
 - ✔ **No last goal:** each find opens a larger search (38).
-- ✔ **Building:** outward on plots, and freely with single pieces (39).
+- ✔ **Building:** freely. Functional buildings need a fixed space, and stairs, lifts, bridges and supports connect them to the ground floor (43).
 
 ## ? What must be settled next
 
