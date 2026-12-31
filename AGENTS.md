@@ -33,7 +33,7 @@ Decided by the director, see [`docs/DECISIONS.md`](docs/DECISIONS.md):
 - **Monolithic and weathered.** Large calm masses, few ornaments, small lit windows that show how many people live there.
 - **The Grand Void is empty.** Nothing flies or hangs in it. It never opens wider than it stands at rest, because the city is built right up to it.
 - **The Akhu are one humanoid people.** They differ in size, build, mask, clothing and colour, never in anatomy.
-- **Each Akhu is generated** from body type, height, mask, outfit, colour and specialty (decision 23). Draw parts that fit together, not fixed persons, unless a job asks for one.
+- **Each Akhu is generated** from body type, height, mask, outfit, colour and specialty (decision 23). The look is random and says nothing about the role; only the tool does (decision 25). Draw parts that fit together, not fixed persons, unless a job asks for one.
 - **Each mask has a personality** and belongs to one person.
 - **Their clothes part down the front around a black gap.** Nothing crosses it or fills it.
 - **Nothing that looks like Earth.** No scrolls, telescopes, hammers, helmets or bottles. Each tool shows its owner's work in an Akhu way.
