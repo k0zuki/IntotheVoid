@@ -73,5 +73,6 @@ The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates
 | 55 | 2026-12-31 | A fight works like every risky choice, with a chance that you can see. | The director chose 19A of three. No separate reason was given. |
 | 56 | 2026-12-31 | Save and load whenever you like. | The director chose 20C of three. Claude had recommended one automatic save, 20A. No separate reason was given. |
 | 57 | 2026-12-31 | The example expedition with the salt flat is fine. A new picture for each step is not needed for now. First the environment, the alien species and the choice system must work. | The director: "the salt flat example is ok, maybe we don't need a new picture for each step for now, as long as we have everything else working - the environment, alien species and choice system". |
+| 58 | 2026-12-31 | Building does not begin yet. The director reads the remaining proposals first and says what should change. | The director chose "Not yet". Claude had recommended starting with the expedition. No separate reason was given. |
 
 **Not decided, although it can be played:** every number, the six destinations, the twelve districts, what the Envoy can do on a journey, and how specialists are made, learn, are hurt and die.
