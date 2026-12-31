@@ -25,6 +25,7 @@ There are four seats. **Two are filled now, two are only prepared.**
 | Question | File |
 |---|---|
 | What is decided? | [`docs/DECISIONS.md`](docs/DECISIONS.md). The newest entry wins |
+| What is the whole game? | [`docs/GAME.md`](docs/GAME.md). Only ✔ is decided |
 | What are we building now, and what waits for the director? | [`docs/PLAN.md`](docs/PLAN.md), one page |
 | Who does what next? | [`coordination/BOARD.md`](coordination/BOARD.md), with one file per job in `coordination/jobs/` |
 | Which ideas are open? | [`design/ideas/`](design/ideas/README.md) |
