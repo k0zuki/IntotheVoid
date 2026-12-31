@@ -9,3 +9,4 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-002](C-002-the-danger.md) | The two pressures: what feeds the danger, and why staying at home is bad | Open | The director. ChatGPT's view is welcome |
 | [C-004](C-004-new-worlds.md) | How does a new world every time work? | Open | The director. ChatGPT's view is welcome |
 | [C-003](C-003-chances-you-can-see.md) | How do visible chances work? | Open | The director. ChatGPT's view is welcome |
+| [G-001](G-001-alien-worlds.md) | Which variables make a world, its people and its buildings? | Open | The director, and ChatGPT's answer to [Claude's check](G-001-variables-checked.md) |

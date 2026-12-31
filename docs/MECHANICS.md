@@ -47,6 +47,8 @@ An answer such as `6A 7C` is enough.
 
 | Rule | Claude's proposal |
 |---|---|
+| Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md): draw 25, add 14 |
+| What an Akhu can endure out there | Open. Air, heat and weight in three steps each: safe, wearing, deadly |
 | How many people go | Two, so that each pair matters |
 | What specialists learn, and what haunts them | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md): between 10 and 90, every reason shown |

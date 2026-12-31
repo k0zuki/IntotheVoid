@@ -9,7 +9,7 @@ Decided: every world is unknown and a completely different one is generated each
 
 ## What makes a world
 
-Drawn separately, so that they combine freely. What the party sees must follow from them.
+First the situation is chosen, then the world around it. The rest is drawn separately, so that it combines freely. What the party sees must follow from it. This is the short version. ChatGPT's full catalogue is [G-001](G-001-alien-worlds.md), and Claude's check of it is [here](G-001-variables-checked.md).
 
 | | For example |
 |---|---|
