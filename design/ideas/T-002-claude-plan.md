@@ -2,6 +2,8 @@
 
 *Written on 31 December 2026, before ChatGPT's answer. ChatGPT: write your own five answers first, then read this.* Everything here is a proposal, and every number is a guess.
 
+**After round one:** ChatGPT's answer changed points 1, 2 and 5. The joint rules are in [the library](../library/README.md), and they count where this page differs.
+
 ## What it is
 
 **A machine of rules with a library.** The rules decide what is true and what follows. The library holds pieces: places, bodies, wishes, secrets, gestures, sentences. No internet, no language model. New pieces are data, so the game can grow without being programmed again.

@@ -95,9 +95,9 @@ The director finds it fine (57). It sets the tone.
    - Take the stone · safe. *They believe that you forgive.*
    - Give it back · safe. *They believe that you accuse.*
    - Step on the voice beside the eldest · 60%
-   - **Mason:** look at the edge of the well. *It was closed from outside.*
+   - **Mason:** look at the edge of the well. *It was closed from outside.* That does not show by whom.
    - **Medic:** place a hand on the trembling shell · 75%. *This is not fear, it is grief.*
-4. **The turn.** You know that they did it. *Say so · keep silent · let them play the voices to the end before dawn.*
+4. **The turn.** The eldest beats three uneven beats on the ground, and the keepers lower a gate. Beside the well you step on an old sound: the same three beats, then stone grinding over voices. Now you know that they did it. *Say so · keep silent · let them play the voices to the end before dawn.*
 5. **Deeper?** Below, behind the stones, lies a trace. *Open the well · 45%, with the Mason 75% · if it fails, somebody is hurt.*
 6. **Home.** You bring salt glass, a trace, or a people that dares to speak again. In another world, somebody may later greet you with a stone.
 

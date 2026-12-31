@@ -1,0 +1,51 @@
+# The library
+
+The pieces from which the storyteller ties encounters. **On paper.** Nothing here is in the game, and nothing is approved until the director says so. The rules below join ChatGPT's and Claude's answers to [T-002](../ideas/T-002-storyteller.md).
+
+## What a piece is
+
+> **A strange fact that the player can put to work, and that somebody else needs too.** *(ChatGPT)*
+
+Not a mood and not a backdrop. If the player can ignore the opening detail and simply take the highest chance, the piece is dead.
+
+| Part | What it says |
+|---|---|
+| **Fact** | The one strange rule of this place, and what can be done with it |
+| **Needs · Excludes** | Where it can appear |
+| **Picture** | What one sees in a single picture, and the first words |
+| **Decision** | Which of the twelve kinds below |
+| **Signs** | Each sign, and **exactly what it proves**, no more. Two must be within reach before the choice, without a specialist |
+| **Deeds** | What one can do, what it changes, its chance and danger. One is always to leave |
+| **Specialist** | Who sees more, or does it better. There is always a way without |
+| **Stays** | What it changes later in the same expedition, at home, or in other worlds |
+
+## Twelve kinds of decision
+
+ChatGPT's most important correction: players do not notice that a wish comes back, they notice that **a decision** comes back. "One cure, two who need it" is the same in a mine and in a temple. So the game remembers the kind of decision and lets it rest for at least six expeditions.
+
+| | | | |
+|---|---|---|---|
+| **1** One thing, two who need it | **2** Now or later | **3** Can I prove it? | **4** Do it for them, or teach them? |
+| **5** Truth or peace | **6** A promise falls due | **7** One of us, or one of them | **8** They take us for somebody else |
+| **9** Trust without proof | **10** Interfere, or leave it alone | **11** Outwit the rule, and nobody loses | **12** What is knowing worth? |
+
+## Rules for all pieces
+
+1. **Who saw it?** Only what somebody saw can be told elsewhere. Without a witness the news may travel, but not your name.
+2. **Unfinished business does not rest.** A promise or a witness may come back at any time.
+3. **An early deed has a later effect** within the same expedition.
+4. **A sign keeps its meaning** within one people.
+5. **Not every expedition asks for a sacrifice.** Some reward a clever idea.
+6. **If two pieces do not work together, drop the pairing, not the piece.**
+7. **Nothing dangerous comes without a warning on the choice** (46).
+8. Numbers are first guesses. Harm raises the Danger by 5 ([C-002](../ideas/C-002-the-danger.md)).
+
+## Who writes, who checks
+
+| File | Written by | Checked by |
+|---|---|---|
+| [claude.md](claude.md) | Claude | ChatGPT |
+| `chatgpt.md` | ChatGPT, job [J-006](../../coordination/jobs/J-006-library.md) | Claude |
+| `expeditions/` | Each ties three expeditions from the *other's* pieces | The director reads all six |
+
+The checker marks each piece **alive**, **dead** or **nonsense**, names the first choice where it stopped caring, and says where the words promise something that the rules cannot keep.
