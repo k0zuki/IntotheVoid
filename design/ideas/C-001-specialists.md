@@ -1,10 +1,10 @@
 # C-001 · Specialists who live, learn and can die
 STATUS: OPEN
 
-It builds on decisions 23 to 25. It changes with [C-003](C-003-chances-you-can-see.md), because risky choices now have a visible chance (29). What the director said is in decision 24. **Everything below it is Claude's proposal, and every number is a first guess.**
+It builds on decisions 23 to 25. Since every world is new (40), knowledge and contacts no longer depend on going back. It changes with [C-003](C-003-chances-you-can-see.md), because risky choices now have a visible chance (29). What the director said is in decision 24. **Everything below it is Claude's proposal, and every number is a first guess.**
 
 - **Problem:** today five fixed delegates exist for ever. They learn nothing, and the worst that can happen to them is two cycles of rest. Only 9 of the 103 endings hurt anyone.
-- **What you see:** before a crossing you look at up to six masks. One is a veteran the waders know by name, but her mask is cracked. Do you send her once more, or somebody new whom nobody will recognise?
+- **What you see:** before a crossing you look at up to six masks. One is a veteran who has read four tidal shores, but the mask is cracked. Do you send the veteran once more, or somebody new who has seen nothing yet?
 - **Touches:** 5, 18, 20, 23, 24, 25. It changes saved games.
 
 ## The first version
@@ -21,16 +21,16 @@ It builds on decisions 23 to 25. It changes with [C-003](C-003-chances-you-can-s
 
 | | How | What it does |
 |---|---|---|
-| **Experience** | 1 for each trip, 1 more for a world they had not seen | At 3, *Seasoned*: they also notice what a second specialty would notice. At 7, *Veteran*: they can also act on it. The second specialty is that of the companion they travelled with most |
-| **Knowledge** | After two visits to a world | They see all first clues there, without the matching specialist |
-| **Contacts** | They were there when a friendship or a deal was made | Somebody there knows this one Akhu. If the city is shut out later, the contact still opens a door |
+| **Experience** | 1 for each trip, 1 more for a kind of place they had not seen | At 3, *Seasoned*: they also notice what a second specialty would notice. At 7, *Veteran*: they can also act on it. The second specialty is that of the companion they travelled with most |
+| **Knowledge** | After two journeys to the same kind of place, such as tidal shores | They see all first clues in places of that kind, without the matching specialist |
+| **Contacts** | They made a friend out there | The friend may turn up again: as a guest in the city, or in another world. Later, a friend may be the way back to a story world (40) |
 
 **What can go wrong**
 
 | | How | What it does |
 |---|---|---|
 | **Cracked mask** | An ending that hurts them | They rest as today. **If they are hurt again while the mask is cracked, they die.** The Infirmary can mend it for 1 lore. A golden seam stays visible for good |
-| **Blamed** | They were there when the city was shut out | That world recognises them. No friendly welcome while they are in the party, until somebody makes amends |
+| **Bad name** | They harmed people out there | Word travels. Meeting a people that speaks is harder for them, until they have helped somebody |
 | **Shaken** | Their companion died | 1 less force until they come home safely once |
 
 **Death never comes from a hidden danger.** The crack is shown before departure. A risky choice shows its chance, and says when failing would kill.

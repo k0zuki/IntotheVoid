@@ -5,7 +5,7 @@ How decision 29 could work. Every number is a first guess.
 
 - **Problem:** today a choice is either open or locked, and its result is fixed. Who you bring is only a key.
 - **What you see:** *"Wade out to the children · 70% · if it fails, someone may be hurt."* Beside it, the names of those who make it 70.
-- **Touches:** 5, 24, 29.
+- **Touches:** 5, 24, 29, 37.
 
 ## How it works
 
@@ -16,10 +16,10 @@ How decision 29 could work. Every number is a first guess.
 |---|---|
 | The right specialty | +30 |
 | A second specialty they have learned | +15 |
-| They know this world | +10 |
-| The Watch is staffed, for a fight | +10 |
+| They know this kind of place | +10 |
 | Cracked mask, or shaken | −10 |
-| This world blames them, or the city took its remedy by force ([C-002](C-002-the-danger.md)) | −20 |
+| A bad name, when meeting a people that speaks | −10 |
+| The Danger at home ([C-002](C-002-the-danger.md)) | −1 for every 5 |
 
 - **Never below 10, never above 90.** Something can always go wrong, and there is always hope.
 - **The kind of harm is named before you choose:** a wound, a debt, a closed door. A cracked mask shows that a wound would kill.
