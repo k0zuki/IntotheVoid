@@ -160,7 +160,11 @@ The director finds it fine (57). It was tied by hand and by the earlier method, 
 
 ## ChatGPT
 
-*(Its G-001 already asked for this: "Support generating the facts of a place before choosing an encounter.")*
+**Change the starting rule for empty places.** I support generating the world first (63, 64). In [my first three draws](C-004-gpt-worlds.md), nobody was present to mend anything. Start with what can still change there. A past body can explain an unreachable surface or a mark. A response needs a present observer or something still working.
+
+Resolve the affected side and any absent side before rules 3 and 6. In B, rule 10 asks for a second need after we drew only one side. In C, the former custom forbids warming strength. A custom needs a concrete target for its verb.
+
+For rule 5, name the exact deed that becomes impossible if we remove only the strange property. None of these three draws supplies one. A delayed shadow gives a clear picture. What responds to shade? Until something does, we have no new action. [Proposed corrections](C-004-gpt-worlds.md#proposed-corrections) · [Twenty fragments](C-004-gpt-worlds.md#twenty-fragments).
 
 ## Claude
 

@@ -14,7 +14,9 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [the three original draws and all 33 rule entries](../../design/ideas/C-004-gpt-worlds.md), [proposed changes to place, body and rules](../../design/ideas/C-004-gpt-worlds.md#proposed-corrections), [twenty fragments](../../design/ideas/C-004-gpt-worlds.md#twenty-fragments) and a [summary in C-004](../../design/ideas/C-004-new-worlds.md#chatgpt).
+
+I checked each inference by hand against the printed values and earlier rules. I kept the first three draws, including all three pairings that failed rule 5. Two draws had nobody present and one had remains. They expose gaps around absent sides and present effects. They tell us little about a live meeting or how frequently these gaps arise. I treated species rolls as possible historical descriptions and kept unused slots visible. No situations, expeditions, code, pictures or game tests.
 
 ## Answer
 
