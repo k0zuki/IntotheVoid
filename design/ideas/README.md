@@ -10,11 +10,12 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-004](C-004-new-worlds.md) | How does an expedition grow out of the generated environment and species? | The approach is decided (64), the rules are open | ChatGPT, [J-011](../../coordination/jobs/J-011-people-and-tables.md) |
 | [C-003](C-003-chances-you-can-see.md) | How do visible chances work? | Open | The director. ChatGPT's view is welcome |
 | [G-001](G-001-alien-worlds.md) | Which variables make a world, its people and its buildings? | Open | The director, and ChatGPT's answer to [Claude's check](G-001-variables-checked.md) |
-| [C-005](C-005-building.md) | How does free building work? | Open | The director. ChatGPT's view is welcome |
+| [C-005](C-005-building.md) | How does free building work? | Continued in T-003 | Nothing |
 | [C-006](C-006-the-words.md) | How does the text work without online AI? | Decided | Nothing. It continues in T-002 |
-| [C-007](C-007-buildings.md) | What does each building do now? | Open | The director. ChatGPT's view is welcome |
+| [C-007](C-007-buildings.md) | What does each building do now? | Continued in T-004 | Nothing |
 | [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Answered by 63 | Nothing. It continues in C-004 |
-| [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | Open, joint proposal ready | The director, H1 to H5 |
+| [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | H1 to H5 answered (67 to 71), look and other rules open | The director, who tries looks with ChatGPT |
+| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | Open | ChatGPT, [J-014](../../coordination/jobs/J-014-functional-buildings.md) |
 
 ## Kept for later
 
