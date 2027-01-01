@@ -14,7 +14,15 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [the parts and placement guide](../../art/source/J-017/README.md) with a [manifest](../../art/source/J-017/manifest.json) and [layout data](../../art/source/J-017/layout.json).
+
+- [Street](../../art/source/J-017/proof/street.jpg) · A 192 px repeat adds four cells on either wing. The outer post, cables and weight move with the edge. The original service stairs stay in place.
+- [Clouds and light](../../art/source/J-017/proof/independent.jpg) · The foreground bank moves independently of the sky and stair glow. Its highest crest reaches y = 647. The main stair stays in front.
+- [Fitted rooms](../../art/source/J-017/proof/insets.gif) · Both Small Beds and both Academies fit all three variants of their own host. Each has a separate light. The original sockets and motion anchors stay unchanged.
+
+Checked nine street and lighting configurations, including unequal wings and three spans on each side. The repeat edges match on every row. At either light extreme the rising bank leaves the image above the street unchanged. All 12 fitted combinations cleared the full motion box in all 16 poses, lit and unlit, for 384 comparisons.
+
+These are art composites. Engine import, camera travel, pulse timing on extended streets and the readability of Glasshouse B at distant zoom still need testing. The proposed light and cloud endpoints are adjustable. No earlier art or game files changed.
 
 ## Answer
 

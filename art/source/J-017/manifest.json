@@ -1,0 +1,496 @@
+{
+  "job": "J-017",
+  "method": "Registered A1 atlas pieces, separate light passes, an original transparent cloud bank and host-specific recessed fittings. The cloud strips share one generated source. Null prompts mean existing artwork or a direct composition. Comparisons are in proof/.",
+  "source": [
+    "../weighhouse-parts/manifest.json",
+    "../../concepts/a1-threshold/manifest.json",
+    "../../concepts/district-fittings/manifest.json"
+  ],
+  "items": [
+    {
+      "file": "clouds/bank.png",
+      "subject": "clouds · bank",
+      "size": [
+        1672,
+        350
+      ],
+      "prompt": "Single horizontal cloud sprite for a hand painted 2D strategy game above an ocean of clouds. A panoramic 3:1 wide illustration with real alpha transparency. Only the foreground cloud bank. Side view at the level of an elevated viaduct. Entire sky above the undulating cloud tops is fully transparent. Full bleed across left, right and bottom edges, not tapering at the ends. A continuous dense opaque base in the lower half. Long low profile top edge with many varied small and medium rolling overlapping cumulus billows, a few taller curls. Many layers of scalloped shapes in perspective. A soft luminous peach-pink and ivory rim of evening sunlight along the very top of the billows, soft dusty lilac half tones cascading to dense shadowy muted periwinkle, slate lavender and grey violet at the bottom. Beautiful fine detailed 2D game pixel painting, discrete chunky clusters of painterly pixels, finely stepped contour edges, warm highlights with crisp cool-edged cel shaded facets, atmospheric depth. Subtle windswept asymmetry. Calm, clouds in sunlight with deep shadows underneath. No other objects, no land or buildings, no blue sky, no horizon, no sun, no stars, no beams, no floating particles. No characters, labels or text. Transparent background.",
+      "notes": "Keep every crest at or below the walking line. Check texture filtering near the clip.",
+      "sha256": "8b4f363845d88f444783b02e7583df444a1da354e7330875d9aeed31043412a7"
+    },
+    {
+      "file": "clouds/east-bank.png",
+      "subject": "clouds · east bank",
+      "size": [
+        576,
+        350
+      ],
+      "prompt": "Single horizontal cloud sprite for a hand painted 2D strategy game above an ocean of clouds. A panoramic 3:1 wide illustration with real alpha transparency. Only the foreground cloud bank. Side view at the level of an elevated viaduct. Entire sky above the undulating cloud tops is fully transparent. Full bleed across left, right and bottom edges, not tapering at the ends. A continuous dense opaque base in the lower half. Long low profile top edge with many varied small and medium rolling overlapping cumulus billows, a few taller curls. Many layers of scalloped shapes in perspective. A soft luminous peach-pink and ivory rim of evening sunlight along the very top of the billows, soft dusty lilac half tones cascading to dense shadowy muted periwinkle, slate lavender and grey violet at the bottom. Beautiful fine detailed 2D game pixel painting, discrete chunky clusters of painterly pixels, finely stepped contour edges, warm highlights with crisp cool-edged cel shaded facets, atmospheric depth. Subtle windswept asymmetry. Calm, clouds in sunlight with deep shadows underneath. No other objects, no land or buildings, no blue sky, no horizon, no sun, no stars, no beams, no floating particles. No characters, labels or text. Transparent background.",
+      "notes": "Keep every crest at or below the walking line. Check texture filtering near the clip.",
+      "sha256": "682a6bf7345212058b2e68ec45b364eeb735a8f72d4ffe38e2ab0326d7457243"
+    },
+    {
+      "file": "clouds/west-bank.png",
+      "subject": "clouds · west bank",
+      "size": [
+        576,
+        350
+      ],
+      "prompt": "Single horizontal cloud sprite for a hand painted 2D strategy game above an ocean of clouds. A panoramic 3:1 wide illustration with real alpha transparency. Only the foreground cloud bank. Side view at the level of an elevated viaduct. Entire sky above the undulating cloud tops is fully transparent. Full bleed across left, right and bottom edges, not tapering at the ends. A continuous dense opaque base in the lower half. Long low profile top edge with many varied small and medium rolling overlapping cumulus billows, a few taller curls. Many layers of scalloped shapes in perspective. A soft luminous peach-pink and ivory rim of evening sunlight along the very top of the billows, soft dusty lilac half tones cascading to dense shadowy muted periwinkle, slate lavender and grey violet at the bottom. Beautiful fine detailed 2D game pixel painting, discrete chunky clusters of painterly pixels, finely stepped contour edges, warm highlights with crisp cool-edged cel shaded facets, atmospheric depth. Subtle windswept asymmetry. Calm, clouds in sunlight with deep shadows underneath. No other objects, no land or buildings, no blue sky, no horizon, no sun, no stars, no beams, no floating particles. No characters, labels or text. Transparent background.",
+      "notes": "Keep every crest at or below the walking line. Check texture filtering near the clip.",
+      "sha256": "1df89b01d5ca85e1cb402687392481a497e799fb109790daefe0e2c26c39f9db"
+    },
+    {
+      "file": "insets/archive-a--akhu-academy-a-light.png",
+      "subject": "insets · archive a with akhu academy a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "3506245a1cec6e84821024cfd159831006cebd574c10a48697cad34882ff1036"
+    },
+    {
+      "file": "insets/archive-a--akhu-academy-a-shell.png",
+      "subject": "insets · archive a with akhu academy a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "13ef331a6bc7ebd12207fc48e3483a80b8dd9d39c3247d5953d7cc0138f5636a"
+    },
+    {
+      "file": "insets/archive-a--akhu-academy-b-light.png",
+      "subject": "insets · archive a with akhu academy b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "d5ad21d3736abe8233b9062709ba1572ed62b237692746ef1c563093704d1f36"
+    },
+    {
+      "file": "insets/archive-a--akhu-academy-b-shell.png",
+      "subject": "insets · archive a with akhu academy b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "5b8d6e4127e0d6b1e4710b3ce47b3e6a22844b0d4c2a4176ebf2a6c7a795f2f9"
+    },
+    {
+      "file": "insets/archive-b--akhu-academy-a-light.png",
+      "subject": "insets · archive b with akhu academy a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "4e9435c475f57c10e075998b20a415badbcf15117073e8856cb51710ee6ce868"
+    },
+    {
+      "file": "insets/archive-b--akhu-academy-a-shell.png",
+      "subject": "insets · archive b with akhu academy a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "3021ce61b64f384857bcb85c8e3b4ef8b1a8333016b02f1a48fb0a4fffa468e4"
+    },
+    {
+      "file": "insets/archive-b--akhu-academy-b-light.png",
+      "subject": "insets · archive b with akhu academy b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "d2da5263f7a4897c45993d6dc752f3dedbcd4b2982c972d42ce39da164191227"
+    },
+    {
+      "file": "insets/archive-b--akhu-academy-b-shell.png",
+      "subject": "insets · archive b with akhu academy b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "9da14fe9f80ee33a36ce1eee5cb49089a628cb3e35bae45aff8102d93da3dce0"
+    },
+    {
+      "file": "insets/archive-c--akhu-academy-a-light.png",
+      "subject": "insets · archive c with akhu academy a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "f595503c79908880641d81bb47d7626f35d23fbb4dace5c5712f323b972a1fd8"
+    },
+    {
+      "file": "insets/archive-c--akhu-academy-a-shell.png",
+      "subject": "insets · archive c with akhu academy a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "84caa7f6fc27710dc8b2bb9a9ab20e04ec149e8acd316795856c42bb99e163c3"
+    },
+    {
+      "file": "insets/archive-c--akhu-academy-b-light.png",
+      "subject": "insets · archive c with akhu academy b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "6a0f61e05b50faaf8494e47866fd3e2fc8eaa8a97827df3d49e779fd362e4ab2"
+    },
+    {
+      "file": "insets/archive-c--akhu-academy-b-shell.png",
+      "subject": "insets · archive c with akhu academy b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "35b8b73ac9c60fcdc6308392f20eb034a1f5d4f8acabfa8ae8b93da0aebbc432"
+    },
+    {
+      "file": "insets/glasshouse-a--small-bed-a-light.png",
+      "subject": "insets · glasshouse a with small bed a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "88061ad8d8e3ad4658be9d69869595557eab2b42cb2678ee0f7029f5c4630046"
+    },
+    {
+      "file": "insets/glasshouse-a--small-bed-a-shell.png",
+      "subject": "insets · glasshouse a with small bed a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "72043a8414b7c7bba318e4f94ea41162626c10ba5cdbdc484dfce1b2cefa1a7e"
+    },
+    {
+      "file": "insets/glasshouse-a--small-bed-b-light.png",
+      "subject": "insets · glasshouse a with small bed b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "f22540777898dd50cc4de594c524e55135fea537f246cd915c70d5b1522f79da"
+    },
+    {
+      "file": "insets/glasshouse-a--small-bed-b-shell.png",
+      "subject": "insets · glasshouse a with small bed b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "167d9ad4971917f5d679e95446f1faba362be7c5a49e41ccb514d9a2f4b19889"
+    },
+    {
+      "file": "insets/glasshouse-b--small-bed-a-light.png",
+      "subject": "insets · glasshouse b with small bed a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "a699855bfc4106d90688f1a95ac6c40d9d5824bc1fe43cfccc769403b14e7bff"
+    },
+    {
+      "file": "insets/glasshouse-b--small-bed-a-shell.png",
+      "subject": "insets · glasshouse b with small bed a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "455008956e77cc70e5ccfa9ae77dbe2b331e473c8a7a5e3d433b3a17892c3810"
+    },
+    {
+      "file": "insets/glasshouse-b--small-bed-b-light.png",
+      "subject": "insets · glasshouse b with small bed b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "70ded48470450aeb2cd530bae2d910142bcbe12ad6697655cfc5788d55fa5402"
+    },
+    {
+      "file": "insets/glasshouse-b--small-bed-b-shell.png",
+      "subject": "insets · glasshouse b with small bed b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "6c5891e05d0696697e3ad0dd8fecbc4c0e9f07b54c7abfaecb146f1bb1afc891"
+    },
+    {
+      "file": "insets/glasshouse-c--small-bed-a-light.png",
+      "subject": "insets · glasshouse c with small bed a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "2a33a91066fe70cdf478c5b184a249f35cae7783ef71d6af31e240ed13114da8"
+    },
+    {
+      "file": "insets/glasshouse-c--small-bed-a-shell.png",
+      "subject": "insets · glasshouse c with small bed a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "da0604a38f68558379bd46eacafbe063d7360d0857f1d8a8174710db0b43d649"
+    },
+    {
+      "file": "insets/glasshouse-c--small-bed-b-light.png",
+      "subject": "insets · glasshouse c with small bed b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "591a3425a183b357d6ffcff918ad1b53c72211c31e17043525f7448b6d234dd0"
+    },
+    {
+      "file": "insets/glasshouse-c--small-bed-b-shell.png",
+      "subject": "insets · glasshouse c with small bed b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Only for the named host. Readability at distant zoom requires an engine check.",
+      "sha256": "b1adfdac673f62188716e26182e1245ced765bb9168a58dea0b31d1e33d262c6"
+    },
+    {
+      "file": "light/east-horizon.png",
+      "subject": "light · east horizon",
+      "size": [
+        576,
+        941
+      ],
+      "prompt": null,
+      "notes": "Matched to the A1 world origin. Check the fade and shutter transition in the engine.",
+      "sha256": "a2cd19bde2ba89506975454b1bab934734735e1a4a8d3aabbe72b41d011db57f"
+    },
+    {
+      "file": "light/sky-glow.png",
+      "subject": "light · sky glow",
+      "size": [
+        1672,
+        638
+      ],
+      "prompt": null,
+      "notes": "Matched to the A1 world origin. Check the fade and shutter transition in the engine.",
+      "sha256": "5aa953d83420c1222151e804cde72a7e159f92f9ba2bc4a868adb686c61f7833"
+    },
+    {
+      "file": "light/sky.png",
+      "subject": "light · sky",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Matched to the A1 world origin. Check the fade and shutter transition in the engine.",
+      "sha256": "06edfa187094ca692dd54cfc0043d7c720e6df02037575855de20ed957119fcd"
+    },
+    {
+      "file": "light/stair-glow.png",
+      "subject": "light · stair glow",
+      "size": [
+        642,
+        367
+      ],
+      "prompt": null,
+      "notes": "Matched to the A1 world origin. Check the fade and shutter transition in the engine.",
+      "sha256": "89b4d917d3060c12ef2c2d418c8345aeeee25a0dfc3de09d88942572349a3da2"
+    },
+    {
+      "file": "light/stair.png",
+      "subject": "light · stair",
+      "size": [
+        642,
+        367
+      ],
+      "prompt": null,
+      "notes": "Matched to the A1 world origin. Check the fade and shutter transition in the engine.",
+      "sha256": "a6fe2411d754f8330e2f66a7ded4898e69448c138ee0575a0845692ba6f92dd8"
+    },
+    {
+      "file": "light/west-horizon.png",
+      "subject": "light · west horizon",
+      "size": [
+        576,
+        941
+      ],
+      "prompt": null,
+      "notes": "Matched to the A1 world origin. Check the fade and shutter transition in the engine.",
+      "sha256": "0eec5f7fe83141eb7ed30cda3349ba6ecd77911caacb0e9985dfc036a0eec577"
+    },
+    {
+      "file": "proof/independent.jpg",
+      "subject": "proof · independent",
+      "size": [
+        1660,
+        768
+      ],
+      "prompt": null,
+      "notes": "Visual comparison made from registered game art outside the engine. Do not import as a sprite.",
+      "sha256": "c72e805ef151e4d2bef06555078190e3e2ce417521a16c3b6411f17cbc026864"
+    },
+    {
+      "file": "proof/insets.gif",
+      "subject": "proof · insets",
+      "size": [
+        714,
+        825
+      ],
+      "prompt": null,
+      "notes": "Visual comparison made from registered game art outside the engine. Do not import as a sprite.",
+      "sha256": "66b1395934a077a8f0e40cd41d40d656c07ba062cd5683279d0b48fc243705bd",
+      "frames": 60
+    },
+    {
+      "file": "proof/street.jpg",
+      "subject": "proof · street",
+      "size": [
+        1132,
+        1716
+      ],
+      "prompt": null,
+      "notes": "Visual comparison made from registered game art outside the engine. Do not import as a sprite.",
+      "sha256": "dd6e7329e6f9392f6da84aff1a4427e286ca580b3adb06bb9439ac9c97d58eff"
+    },
+    {
+      "file": "street/cable.png",
+      "subject": "street · cable",
+      "size": [
+        12,
+        232
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "c589250a3927f369f6dacb77b094eec40b222df637b15286c47271770d46a6b6"
+    },
+    {
+      "file": "street/channel.png",
+      "subject": "street · channel",
+      "size": [
+        192,
+        12
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "f1f10a760277a8f4397d9d06667eaf04358a531a4eb2288e77435faf3aa1067a"
+    },
+    {
+      "file": "street/east-end.png",
+      "subject": "street · east end",
+      "size": [
+        59,
+        284
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "4212cbacc18faf5ae58501ccc6d738fd119c0d1a8ce0b238ee889afaec6484f5"
+    },
+    {
+      "file": "street/old-vaults.png",
+      "subject": "street · old vaults",
+      "size": [
+        1388,
+        284
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "3bd8eefcec250c650235ff7b831b511fde031c9cc475ea78bb1c7b0496e2f4ae"
+    },
+    {
+      "file": "street/span.png",
+      "subject": "street · span",
+      "size": [
+        192,
+        284
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "b775e59c1121644861bae6c347b9a09aeb7f7c4e4d8624bec99b6e88b893f10a"
+    },
+    {
+      "file": "street/weight-east.png",
+      "subject": "street · weight east",
+      "size": [
+        34,
+        103
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "838e4706e2a71a5486c3cf3830af53a528fc77a1fb033574a3480a973128c513"
+    },
+    {
+      "file": "street/weight-west.png",
+      "subject": "street · weight west",
+      "size": [
+        34,
+        103
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "6b7431998070a3eafae8eee3a2fd54b9e8000485a62d93046a285d54a809f6b4"
+    },
+    {
+      "file": "street/west-end.png",
+      "subject": "street · west end",
+      "size": [
+        64,
+        284
+      ],
+      "prompt": null,
+      "notes": "Check the new joins, cable travel and channel pulse at gameplay zoom.",
+      "sha256": "0dda3e78573625954825370735f7c77f54a7f9cca0c6ec299323e3b2193b6f3c"
+    }
+  ]
+}
