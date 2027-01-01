@@ -13,7 +13,11 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [my independent answers to all seven questions](../../design/ideas/T-004-chatgpt.md). One table covers six regular buildings. I would join recruitment and repair in the Mask House and cut the Archive first if it rarely has work.
+
+I followed two turns on paper, compared three purchases and waiting, and counted the shifts and meals in cities of 700 and 800. The Archive runs out of work after its first account. The Foundry can still work but loses its shift to mending. I also covered losing the last party and how a generated world can change the building menu.
+
+The opening, workforce, costs, yields, pressure effects and unlocks are guesses. Discovery frequency and food margins remain open. No game build, tests, code or artwork.
 
 ## Answer
 
