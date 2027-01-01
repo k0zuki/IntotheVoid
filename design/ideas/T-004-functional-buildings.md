@@ -36,7 +36,7 @@ STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76).
 
 | Building | Space | Its one job | What you ask yourself | Runs on | Gives each turn |
 |---|---|---|---|---|---|
-| ✔ **Glasshouse** | 4 × 2 | The only food | Can I spare two crews? Is it time to extend it? | 2 crews | 60 food |
+| ✔ **Glasshouse** | 4 × 2 | The only food | Can I spare two crews? Is it time to extend it? | 2 crews | 50 food (97) |
 | ✔ **Foundry** | 4 × 3 | Iron | Build sooner, or get somebody ready? | 1 crew | 20 iron |
 | ✔ **Mask House** | 4 × 3 | Gets one person ready | Somebody new, or mend the veteran? | 1 crew and 20 food or 10 lore | ✔ A mended mask after 2 turns, or somebody new after 3 |
 | ✔ **Archive** | 4 × 3 | Reads what came home | Read now, or make iron? | 1 crew and one unread discovery | 20 lore, once for each discovery |
@@ -55,10 +55,10 @@ From [G-002](G-002-modular-upgrades.md), ✔ in principle (76):
 
 | | Room | Crews | Food |
 |---|---|---|---|
-| As it is | 4 × 2 | 2 | 60 |
-| With a small bed **inside** | 4 × 2 | 2, or only 1 | 60, or 30 |
-| With the bed in a room **beside it** | 6 × 2 | 3 | 90 |
-| A second Glasshouse | 8 × 2 | 4, but it brings 1 | 120, but it eats 10 |
+| As it is | 4 × 2 | 2 | 50 |
+| With a small bed **inside** | 4 × 2 | 2, or only 1 | 50, or 25 |
+| With the bed in a room **beside it** | 6 × 2 | 3 | 75 |
+| A second Glasshouse | 8 × 2 | 4, but it brings 1 | 100, but it eats 10 |
 
 One part for each building. Moving it is free, like moving a building (87). An added room raises the Danger by 1, a new building by 2.
 
