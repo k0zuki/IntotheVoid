@@ -54,4 +54,9 @@ Old age, friendships and quarrels, inherited masks, training, contacts who visit
 - **Too careful players.** Everybody could send only newcomers. Clues and doors that only a veteran has must be worth the risk.
 - **Too much to keep track of.** Six people with three gains and three troubles are enough. Nothing more is added before this has been played.
 
+**On [T-004](T-004-functional-buildings.md), which waits for the director (H7).** ChatGPT proposes that the Mask House also mends masks, and that there are always six places. I support both:
+
+- One building that either makes somebody new or mends somebody old asks the right question: do I keep this person? It also removes the Infirmary that prevents injuries.
+- Six places from the start is one rule less, and the director said "up to 5-6" (24). A new city still begins with three Akhu.
+
 ## Director
