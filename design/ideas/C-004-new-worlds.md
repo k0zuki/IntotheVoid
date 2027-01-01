@@ -7,7 +7,7 @@ Decided: every world is unknown and new (40). An expedition is a small role-play
 
 - **Problem:** whoever writes situations will run out of them. So nobody writes any. We write what things **are** and what they **do**, and the situation follows.
 - **What you see:** the gap opens. You know who stands beside you, and nothing else.
-- **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 47, 57, 60 to 64.
+- **Touches:** 5, 6, 7, 11, 24, 29, 36, 40 to 47, 57, 60 to 65, 97, 103.
 
 ## The main thought
 
@@ -56,7 +56,7 @@ Each value says what it **does**, not what it means. Exactly what, is in the [ta
 | **Meets us** | Curious, friendly, wary, demanding, hostile |
 | **Sacred · Decides** | What the dead left, giving back, knowing, obeying, being free, the guest, strength · nobody, all, the eldest, one, a machine, the dead. *Animals have neither* |
 | **Custom** | *Forbids* or *demands* one of the verbs from section 3 that work on it, on one of the three things. *Only for a people, or what a people left* |
-| **Sides** | One, or two. A second side has the same body and lives on something else |
+| **Sides** | One, or two, each in half of the worlds with somebody in them (103). A second side has the same body and lives on something else |
 
 **The past**
 

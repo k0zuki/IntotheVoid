@@ -19,7 +19,7 @@
 | **Three** | Five to eight scenes, in small worlds two to four (47) · everyday and special materials (48) · a written stock decides, an AI may phrase (49) · one to three go (50) · harsh places wear people down, deadly ones are never drawn (51) |
 | **Four** | No online AI, at most a small one on the player's computer (52) · every building brings its own people (53) · a tool, later one thing more from the Workshop (54) · fights are risky choices (55) · save and load freely (56) · one picture for each world is enough for now (57) |
 | **Five** | Strange pictures in plain sentences (60) · a choice shows only its chance, its Danger, and wound or death (61) · nobody loses something for good without dying (62) |
-| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63). The world is generated first and dictates the story (64). In two of nine worlds nobody lives (65) |
+| **Correction** | What happens comes from the generated environment and species. Nobody writes expeditions (63). The world is generated first and dictates the story (64). In two of nine worlds nobody lives (65). In about half of the others, two sides cannot both be helped (103) |
 
 **No large question is open.** What remains is a yes to the proposals below.
 
@@ -29,7 +29,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 
 | Rule | Proposal |
 |---|---|
-| How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), its [tables](../design/ideas/C-004-tables.md), and [three worlds followed with them](../design/ideas/C-004-third-round.md). **Question 26 is open:** must helping always cost somebody something? |
+| How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), its [tables](../design/ideas/C-004-tables.md), and [three worlds followed with them](../design/ideas/C-004-third-round.md). |
 | Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md) |
 | How building works | [C-005](../design/ideas/C-005-building.md), continued in [T-006](../design/ideas/T-006-slots-and-ways.md): slots and ways |
 | What everything in the city costs, and how fast it grows | [T-007](../design/ideas/T-007-the-numbers.md), answered (95 to 98). The numbers are first values |
