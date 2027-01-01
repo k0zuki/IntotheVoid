@@ -15,8 +15,9 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-007](C-007-buildings.md) | What does each building do now? | Continued in T-004 | Nothing |
 | [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Answered by 63 | Nothing. It continues in C-004 |
 | [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | H1 to H5 answered (67 to 71), connecting parts cost iron (82), look chosen (88 to 90), other rules open | The director |
-| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | The list is final (72 to 83), the numbers are open | Nothing for now |
-| [T-006](T-006-slots-and-ways.md) | How do the buildings click together, and how does everything connect? | H11 to H13 answered (85 to 87), lifts outside (89), no automatic building (92), the other rules open | The director, "yes to the rest" |
+| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | The list is final (72 to 83), the numbers continue in T-007 | Nothing |
+| [T-006](T-006-slots-and-ways.md) | How do the buildings click together, and how does everything connect? | H11 to H13 answered (85 to 87), lifts outside (89), no automatic building (92), building from below (94), the limits are working values | ChatGPT's check, [J-018](../../coordination/jobs/J-018-the-numbers.md) |
+| [T-007](T-007-the-numbers.md) | What does everything cost, and how fast does a city grow? | New | ChatGPT, [J-018](../../coordination/jobs/J-018-the-numbers.md), and Claude's own answer |
 | [T-005](T-005-later-building.md) | Which building comes later? | Decided: the Hinge House (79) | Nothing |
 | [G-003](G-003-akhu-academy.md) | Can the whole people learn from an expedition? | Decided: yes, and each lesson costs more (81) | A table of which events can become which lesson |
 | [G-002](G-002-modular-upgrades.md) | How is a building improved without a larger footprint? | Decided in principle (76) | Nothing |
