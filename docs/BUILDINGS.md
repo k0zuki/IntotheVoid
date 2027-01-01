@@ -36,7 +36,7 @@ Each building has three variants, A, B and C. They look different and do the sam
 - **Steps and open corners.** Small rooms and stairs climb to one side, and the sky shows at the other. One door to the street.
 - **Three signs, independent of each other:** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached. A building without a way is completely dark (85).
 - **A place for the added part** (76): an opening of 2 × 1 units in the middle, directly above the bottom row. The Hinge House has none.
-- **Nothing stands on a roof.** Buildings stand on the street or on a deck. The tips of a roof may stand up to 24 pixels above its own slots and cross in front of the floor above. Where they would cover a door or a moving part, they go behind it.
+- **Nothing stands on a roof.** Buildings stand on the street or on a deck. The tips of a roof may stand up to 24 pixels above its own slots and cross in front of the floor above. They always do, also where they cover a door or a moving part (93).
 
 ## The added parts
 
@@ -50,7 +50,7 @@ Parts for the Foundry, the Mask House and the Workshop depend on what an expedit
 
 ## Connecting parts
 
-**Drawn and chosen** (89). How they fit together is in [T-006](../design/ideas/T-006-slots-and-ways.md#the-rules-in-order).
+**Drawn and chosen** (89). The player places each of them, and the game adds none (92). How they fit together is in [T-006](../design/ideas/T-006-slots-and-ways.md#the-rules-in-order).
 
 | Part | Units | What it does |
 |---|---|---|

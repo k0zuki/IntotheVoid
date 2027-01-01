@@ -39,6 +39,6 @@ So a city shows where its people have been.
 
 ## Claude
 
-**Support.** The risk: **connecting becomes a chore.** A stair should be drawn in one stroke, and the game should suggest a way when one is missing.
+**Support.** The risk: **connecting becomes a chore.** A stair should be drawn in one stroke, and the game should show where a way is missing. It does not build one by itself (92).
 
 ## Director
