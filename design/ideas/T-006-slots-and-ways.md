@@ -114,6 +114,12 @@ The director and ChatGPT settled the look on the same day (88 to 90).
 
 - **A lift takes no slot.** A stair is still the cheapest way for one step up or down. For three levels the lift now also saves room, and only its price speaks against it.
 - **The drawn city follows these rules.** Claude checked the [layout from 3 to 21 buildings](../../art/source/weighhouse-parts/layout/growth.json): nothing overlaps, every floor has its piers, every pier stands on another or on the street, and every floor reaches the street. No lift covers a door, but one runs across the moving jaws of a Workshop A in the east.
-- **Tall roofs can cover the door above.** Claude measured all pairs of buildings 4 wide, one straight above the other. The fan of Archive C hides the door of nearly every building above it. Foundry A, Foundry C, Mask House A, Workshop C and Archive A do it in one case each. Another variant or a step to the side always helps.
+- **Tall roofs can cover the door above.** Claude measured all pairs of buildings 4 wide, one straight above the other. The fan of Archive C hides the door of nearly every building above it. Foundry A, Foundry C, Mask House A, Workshop C and Archive A do it in one case each. See H14 for the way out.
 
-**H14 · Who picks the variant of a building, A, B or C?** **A** the game picks one that leaves the door and the work above it visible, and you can switch it at any time for free · **B** you always pick yourself · **C** chance. *Claude recommends A.*
+**H14 · Who picks the variant of a building, A, B or C?** **A** the game picks one that leaves the door and the work above it visible, and you can switch it at any time for free · **B** you always pick yourself · **C** chance. *Claude recommended A.*
+
+On 1 January 2027: *"h14 C"* (91).
+
+**So that chance never hides a door,** the game decides in the drawing, not in the rules: the tips of a roof cross in front of the floor above, as in the chosen look. Only where they would cover a door or a moving part do they go behind the upper building. *Claude's proposal. It needs no new picture.*
+
+![Left in front, right behind, twice](../home/12-roof-tips.png)

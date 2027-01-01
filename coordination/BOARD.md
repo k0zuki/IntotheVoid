@@ -20,4 +20,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-014](jobs/J-014-functional-buildings.md) | GPT 1 | merged | ChatGPT's own list of functional buildings | |
 | [J-015](jobs/J-015-later-building.md) | GPT 1 | merged | Options for a later building, and eight turns with the new Mask House | |
 | [J-016](jobs/J-016-slots-and-ways.md) | GPT 1 | merged | How the buildings click together in slots, and how everything connects | |
-| [J-017](jobs/J-017-missing-pieces.md) | GPT 1 | waiting | New street, clouds and light as layers, and the added parts inside their buildings | A yes from the director |
+| [J-017](jobs/J-017-missing-pieces.md) | GPT 1 | merged | New street, clouds and light as layers, and the added parts inside their buildings | |
