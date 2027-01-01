@@ -15,7 +15,7 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-007](C-007-buildings.md) | What does each building do now? | Continued in T-004 | Nothing |
 | [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Answered by 63 | Nothing. It continues in C-004 |
 | [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | H1 to H5 answered (67 to 71), connecting parts cost iron (82), look and other rules open | The director, who tries looks with ChatGPT |
-| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | The list and the first turn are decided (72 to 81), the numbers are open | Nothing for now |
+| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | The list is final (72 to 83), the numbers are open | Nothing for now |
 | [T-005](T-005-later-building.md) | Which building comes later? | Decided: the Hinge House (79) | Nothing |
 | [G-003](G-003-akhu-academy.md) | Can the whole people learn from an expedition? | Decided: yes, and each lesson costs more (81) | A table of which events can become which lesson |
 | [G-002](G-002-modular-upgrades.md) | How is a building improved without a larger footprint? | Decided in principle (76) | Nothing |

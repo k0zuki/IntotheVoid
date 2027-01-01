@@ -29,6 +29,7 @@ There are four seats. **Two are filled now, two are only prepared.**
 | What are we building now, and what waits for the director? | [`docs/PLAN.md`](docs/PLAN.md), one page |
 | Who does what next? | [`coordination/BOARD.md`](coordination/BOARD.md), with one file per job in `coordination/jobs/` |
 | Which rules are still open? | [`docs/MECHANICS.md`](docs/MECHANICS.md) |
+| Which buildings are there, and what does their art need? | [`docs/BUILDINGS.md`](docs/BUILDINGS.md) |
 | Which ideas are open? | [`design/ideas/`](design/ideas/README.md) |
 | What happened? | The merged pull requests. There is no separate log |
 | What does the live game do? | `game/`. The code and its data win over any description |

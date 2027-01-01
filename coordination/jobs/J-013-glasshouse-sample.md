@@ -1,7 +1,7 @@
 # J-013 · One sample: a Glasshouse on a deck
 
 - **Seat:** GPT 1
-- **Waits for:** a look that the director likes (67) and a yes to a sample (71). The Akhu are about 5 pixels high in the full view (69). Claude then updates this job and sets it to `ready`.
+- **Waits for:** a look that the director likes (67). The director now works on the art with ChatGPT directly (83), which may replace this job. The sizes are in [BUILDINGS.md](../../docs/BUILDINGS.md). The Akhu are about 5 pixels high in the full view (69). Claude then updates this job and sets it to `ready`.
 - **Why:** both AIs propose one sample before any set is drawn. It settles look, size and joints at once.
 - **What:**
   1. **Glasshouse**, 4 × 2 units: 768 × 384 source for 192 × 96 in the full view
