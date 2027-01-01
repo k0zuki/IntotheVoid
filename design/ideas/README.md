@@ -14,7 +14,7 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-006](C-006-the-words.md) | How does the text work without online AI? | Decided | Nothing. It continues in T-002 |
 | [C-007](C-007-buildings.md) | What does each building do now? | Continued in T-004 | Nothing |
 | [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Answered by 63 | Nothing. It continues in C-004 |
-| [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | H1 to H5 answered (67 to 71), connecting parts cost iron (82), look chosen (88 to 90), other rules open | The director |
+| [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | H1 to H5 answered (67 to 71), connecting parts cost iron (82), look chosen (88 to 90), the last rules answered (99 to 102) | Nothing |
 | [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | The list is final (72 to 83), the numbers continue in T-007 | Nothing |
 | [T-006](T-006-slots-and-ways.md) | How do the buildings click together, and how does everything connect? | H11 to H13 answered (85 to 87), lifts outside (89), no automatic building (92), building from below (94), checked by ChatGPT, the limits are working values | The director, if a limit should change |
 | [T-007](T-007-the-numbers.md) | What does everything cost, and how fast does a city grow? | H15 and H16 answered (95, 96), food is tighter (97), one plan and one payment (98) | Nothing. The numbers are first values |

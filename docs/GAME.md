@@ -66,7 +66,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - ✔ **Pressure:** what the city does feeds the danger. The higher it is, the worse everything slowly gets (37). Staying at home without exploring is bad too, because the purpose sinks (32, 36).
 - ✔ **No last goal:** each find opens a larger search (38).
 - ✔ **Building:** freely. Functional buildings need a fixed space, and stairs, lifts, bridges and supports connect them to the ground floor (43). Decks, piers and stairs cost a little iron, a lift more (82). You place every part yourself, nothing is built automatically (92), and you build from below: piers, floor, building (94). You draw a whole plan and pay once (98). New street gets dearer the further out it goes (86), and still the city grows both outward and upward (96). Moving a building is free (87), and a building without a way stays dark (85).
-- ✔ **The look:** dark terraces rising in steps, with gardens, copper and warm light, and lifts on the outside (88, 89). Galleries and open arches reach up to the Grand Void, but the gap stays empty (90).
+- ✔ **The look:** dark terraces rising in steps, with gardens, copper and warm light, and lifts on the outside (88, 89). Galleries and open arches reach up to the Grand Void, but the gap stays empty (90). Nothing rises above it (99). Each building shows whether it is lived in, works and can be reached (101). Very far away stand broken towers that nobody explains (100).
 - ✔ **Learning:** the Archive can become an Academy. It teaches the whole people what its specialists lived through, and each lesson costs more than the last (81).
 
 ## ? What must be settled next
