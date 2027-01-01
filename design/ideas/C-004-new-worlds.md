@@ -115,15 +115,19 @@ We write **only small fragments**, and each belongs to a value, a verb or a resu
 
 About ten for each value would be a start. A fragment may ask for two values at once, and those are the best ones. The tone is decided: strange pictures, plain sentences (60).
 
-## 6. What comes home
+## 6. What it costs, and what comes home
 
-It depends on the place and on what happened there (45):
+**Leaving costs food:** ✔ a small amount (97), at first 5 for each person. It is paid at the gate, also if they turn back at once. Nothing more is due on the way, even if they stay a turn longer *(a guess)*.
+
+What comes home depends on the place and on what happened there (45):
 
 | How often | What |
 |---|---|
 | **Usually** | Food, iron or lore, and special materials that only such places have (48) |
 | **Often** | A trace, a remedy, something learned, a friend, a wound |
 | **Rarely** | A special building, something unlocked, or a new ability for a building you already have |
+
+**How much?** If the world has food or iron and they took it, each one who returns carries **10 food or 5 iron**. So food from outside pays for the journey and a little more, but never replaces the fields. Whoever dies carries nothing. *(A guess. The tables in [T-007](T-007-the-numbers.md) count nothing from outside.)*
 
 ## 7. So that nothing comes back
 
