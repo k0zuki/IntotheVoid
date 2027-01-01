@@ -5,20 +5,20 @@ Decided: the Danger grows through what the city does (32), and the higher it is,
 
 - **Problem:** the city needs a reason to go out, a reason to be careful, and a way to fall.
 - **What you see:** the clouds below the city rise with the Danger, and the light in the Grand Void fades with the Purpose (70). One grows when you act, the other sinks when you wait.
-- **Touches:** 5, 27, 28, 30, 32, 33, 36, 37, 38, 40, 69, 70.
+- **Touches:** 5, 27, 28, 30, 32, 33, 36, 37, 38, 40, 69, 70, 97.
 
 ## 1. The Danger: from 0 to 100
 
 | Deed | Danger |
 |---|---|
-| Crossing | +2 |
+| Crossing. It also costs 5 food for each person (97) | +2 |
 | Founding or enlarging a district. Repairs are free | +2 |
 | Harming people in another world | +5 |
 
 - **One simple rule:** at Danger 30, every district makes 30 percent less. Also, risky choices lose 1 for every 5 Danger, so 6 at Danger 30.
 - Every choice shows its Danger beforehand.
 - It never sinks by itself. Only what comes home from other worlds lowers it (27).
-- There is no day of disaster. The city simply carries less and less. **At about 50, a young city can only just feed itself.**
+- There is no day of disaster. The city simply carries less and less. **At about 40, a young city with one Glasshouse can only just feed itself.** It was 50 before the harvest became smaller (97, [T-007](T-007-the-numbers.md#food-made-tighter)).
 
 ## 2. What lowers it
 
@@ -44,14 +44,14 @@ Since you cannot come back to a world (40), the choice between two kinds of reme
 
 There is one way to lose: **no open district is left (28).** Two roads lead there.
 
-- **Hunger, from too much Danger.** If food is short, one district empties that turn.
+- **Hunger, from too much Danger.** If food is short, one district empties that turn. A city without food cannot send anybody either (97), so it must send its crews to the fields before its Purpose runs out.
 - **Giving up, from too little Purpose.**
 
 An empty district can be settled again for food, once its cause is gone.
 
 ## 6. Three kinds of player
 
-Calculated on paper with the numbers above, without remedies. Nothing was played.
+Calculated on paper with the numbers above, without remedies and before the harvest became smaller (97). Nothing was played.
 
 | | What happens |
 |---|---|
