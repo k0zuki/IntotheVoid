@@ -13,6 +13,7 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | **26 · Must helping always cost somebody something?** **A** In about half of the worlds with somebody in them, two sides cannot both be helped. In the others, help can be free · **B** In all of them · **C** Only rarely. See [the third round](../design/ideas/C-004-third-round.md) | A. If every world hurts, nobody wants to help any more |
 | 3 | Start ChatGPT with *"Do job J-019."* It checks the newest rules with two new worlds | Whenever you like. Nothing is built by it |
+| 4 | Start ChatGPT with *"Do job J-020."* It says [what each lesson changes in the city](../design/ideas/T-008-lessons-at-home.md), the last open piece of the base | Yes. It can run before or after J-019 |
 
 Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
 

@@ -23,3 +23,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-017](jobs/J-017-missing-pieces.md) | GPT 1 | merged | New street, clouds and light as layers, and the added parts inside their buildings | |
 | [J-018](jobs/J-018-the-numbers.md) | GPT 1 | merged | A check of the new building rules, and ChatGPT's own numbers for the base | |
 | [J-019](jobs/J-019-needs-and-refusals.md) | GPT 1 | ready | Two new worlds with a people, and a check of Claude's four new tables | |
+| [J-020](jobs/J-020-lessons-at-home.md) | GPT 1 | ready | What each lesson of the Academy changes in the city, and a look at the new food numbers | |

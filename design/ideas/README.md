@@ -18,6 +18,7 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | The list is final (72 to 83), the numbers continue in T-007 | Nothing |
 | [T-006](T-006-slots-and-ways.md) | How do the buildings click together, and how does everything connect? | H11 to H13 answered (85 to 87), lifts outside (89), no automatic building (92), building from below (94), checked by ChatGPT, the limits are working values | The director, if a limit should change |
 | [T-007](T-007-the-numbers.md) | What does everything cost, and how fast does a city grow? | H15 and H16 answered (95, 96), food is tighter (97), one plan and one payment (98) | Nothing. The numbers are first values |
+| [T-008](T-008-lessons-at-home.md) | What does a lesson change in the city? | New | ChatGPT, [J-020](../../coordination/jobs/J-020-lessons-at-home.md), and Claude's own answer |
 | [T-005](T-005-later-building.md) | Which building comes later? | Decided: the Hinge House (79) | Nothing |
 | [G-003](G-003-akhu-academy.md) | Can the whole people learn from an expedition? | Decided: yes, and each lesson costs more (81) | A table of which events can become which lesson |
 | [G-002](G-002-modular-upgrades.md) | How is a building improved without a larger footprint? | Decided in principle (76) | Nothing |
