@@ -1,5 +1,5 @@
 # G-002 · One part, two ways to upgrade a building
-STATUS: OPEN
+STATUS: The principle is decided (76). Sizes, costs and examples are open, and the amounts in T-004 count
 
 - **Problem** · A player who built tightly should still be able to improve a district. A player who left room should have a reason to use it.
 - **What you see** · A new growing bed clicks into the Glasshouse and changes the ribs behind its front opening. Later you drag that very bed out into a room beside it and see both beds working.

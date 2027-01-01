@@ -12,12 +12,13 @@
 - ✔ A building is not a room with ten people. Whole communities live there and spend their lives on one task. The city has many hundreds of people, later a few thousand (69).
 - ✔ The clouds below the city rise with the Danger, and the light in the Grand Void fades with the Purpose (70).
 - ◇ You have few hands and many wishes: what to staff, what to build, what to save.
-- ✔ New specialists are made in a building (24). Each looks different, and only the tool shows the role (25).
+- ✔ The buildings: one for food that can be extended, the Foundry, the Mask House, the Archive, the Workshop, and one more later (72 to 76).
+- ✔ New specialists are made in the Mask House, which also mends cracked masks (24, 74). Each looks different, and only the tool shows the role (25).
 
 ## The crossing
 
 - ✔ You choose blind. Nobody knows the world until the gap opens (42).
-- ✔ You choose who goes from up to 5 or 6 specialists, old hands or a new one (24). One to three go (50). You do not choose the world (40).
+- ✔ You choose who goes from up to 4 specialists, old hands or a new one (24, 74). One to three go (50). You do not choose the world (40).
 - ◇ This is the central decision of the game: who is worth risking, and for what.
 
 ## Away

@@ -50,4 +50,4 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 - **Saving freely takes away fear.** So a result never changes by loading, only by choosing differently (C-003).
 - **No alarm.** Without a blow, the city must show by itself how bad things are (C-002).
 - **Fear of building,** because growth feeds the Danger. Connecting parts are therefore free of it (C-005).
-- **The Infirmary prevents injuries.** Then no mask would ever crack. It should mend instead (C-001).
+- **The Mask House can fall behind.** It mends one mask in 2 turns or makes one specialist in 3 (74). Whoever crosses every turn wears people out faster than that.
