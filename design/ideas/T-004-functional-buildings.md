@@ -1,5 +1,5 @@
 # T-004 · Which functional buildings are there?
-STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is answered too (77)
+STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is answered too (77), and the Archive can become an Academy (81)
 
 - **Problem:** the list comes from the old game. Some buildings lost their work, others do the same (see [C-007](C-007-buildings.md)). The director wants this settled before the first turn (68).
 - **What you see:** you can afford one building. Three would help you, each in a different way.
@@ -61,6 +61,14 @@ From [G-002](G-002-modular-upgrades.md), ✔ in principle (76):
 One part for each building. Moving it costs that building its work for one turn. An added room raises the Danger by 1, a new building by 2.
 
 **Without the Orchard the trouble with it is gone too:** it had been the better choice as long as there was room.
+
+### How the Archive grows
+
+✔ Its added part is the [Akhu Academy](G-003-akhu-academy.md) (81). It teaches the whole people something that its specialists lived through, and it lasts as long as the city.
+
+- **Proposed:** 10 iron to fit it. A lesson takes one crew and two turns.
+- ✔ **Each lesson costs more than the last.** Proposed: 20, 30, 40 lore. One discovery gives 20, which also mends two masks.
+- Inside the Archive you either read or teach. With a side room, or beside the Hinge House, both work at once.
 
 ### How the Mask House works
 

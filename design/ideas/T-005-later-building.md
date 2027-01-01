@@ -68,7 +68,7 @@ Keep the generated world's own rules in force. A sample can redistribute existin
 
 - **The room is right:** Glasshouse 4, Hinge House 2 and a second building 4 make ten units. With a side room each it would be twelve.
 - **It is not too strong.** It brings one crew and eats 10 food. That crew is just enough for the second job. On the day it turns the floor, the second job has nobody. Two side rooms raise the Danger by the same 2, take two units more, bring no crew, but can both run.
-- **It needs a tight street.** As long as decks cost nothing, nobody lacks room. So decks and piers must cost some iron, which T-003 does not say yet.
+- **It needs a tight street.** As long as decks cost nothing, nobody lacks room. So decks and piers must cost some iron. They now do (82).
 - **It comes late by itself,** because two neighbours with added parts must exist first.
 - **Still to be said:** both neighbours stand directly beside it on the same level, and while the floor turns, only the ordinary jobs run.
 
