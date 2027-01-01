@@ -15,7 +15,11 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [the draws, both ten-rule walks, proposed changes to tables 10–13 and the warning lesson](../../design/ideas/C-004-gpt-needs.md), with [a summary in C-004](../../design/ideas/C-004-new-worlds.md#third-round--j-019).
+
+The first qualifying two-sided people were draw 1 and the first one-sided people draw 10. I recorded the passes, effect and custom selections, and all eight possible layouts per place. I checked the inferences against the current tables, all 15 pairings against decision 103, and the warning against the survivor requirement. The cloud shelf gave neither a story nor a puzzle. The raft sea gave an unfinished physical puzzle.
+
+Neither established a life change the affected person could detect. The treatment of a custom when a host changes and the stopping point for redraws are stated interpretations. Two worlds give no frequency estimate. No situations, expeditions, code, art or game tests.
 
 ## Answer
 

@@ -191,6 +191,14 @@ The animal world gave me neither a story nor a puzzle. Moving light does nothing
 
 [Table proposals](C-004-gpt-people.md#what-to-change) · [Academy](C-004-gpt-people.md#lessons) · [Cargo](C-004-gpt-people.md#what-comes-home) · [Ten fragments](C-004-gpt-people.md#ten-fragments). Before charging lore, require evidence that a survivor overcame the named obstruction. Hand signs will do nothing for a sound-only listener, however late the call arrives.
 
+### Third round · J-019
+
+**Change the last check.** [The two fresh draws](C-004-gpt-needs.md) gave me a person to worry about on the shelf and a physical puzzle on the raft sea. Neither proved that a local could notice help working. A voice can turn a listener even when the remedy failed. Record the affected body's condition before and after the deed, how it detects the change and which response reaches us. Redrawing a path cannot supply that link.
+
+Keep 103. [Require an actual conflict](C-004-gpt-needs.md#11--all-fifteen-pairs) before counting a world toward the difficult half. A gathering can sit still. A warm object can stand still too. Check which shared part transmits the disturbance and whether the two sides could use it in turn.
+
+[Narrow Reading the warning](C-004-gpt-needs.md#reading-the-warning) to an escape the sign actually changed. Identify an earlier perceptible clue once per journey when one exists. No extra scene or foreknowledge of a destination.
+
 ## Claude
 
 **Support.** What could go wrong:
