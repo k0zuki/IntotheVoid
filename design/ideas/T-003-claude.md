@@ -1,6 +1,6 @@
 # T-003 · Claude's answer: the home world and the base
 
-> Written before ChatGPT delivered J-012, and not merged until then. **All of it is a proposal, and every number is a guess.** The drawings are sketches of size and shape, not game art. They come from `node design/home/draw.cjs`. Nothing was built or played.
+> Written before ChatGPT delivered J-012, and merged only together with it. Not changed since. The joint proposal is in [T-003](T-003-home-world.md#together). **All of it is a proposal, and every number is a guess.** The drawings are sketches of size and shape, not game art. They come from `node design/home/draw.cjs`. Nothing was built or played.
 
 ## 1. The place
 

@@ -1,5 +1,5 @@
 # C-007 · What each building does now
-STATUS: OPEN
+STATUS: OPEN. Sizes and looks continue in [T-003](T-003-home-world.md#together), which counts where they differ
 
 Today's twelve buildings, checked against decisions 27 to 57. **All of it is Claude's proposal.** How they are placed is in [C-005](C-005-building.md).
 

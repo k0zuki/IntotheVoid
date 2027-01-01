@@ -1,5 +1,5 @@
 # T-003 · The home world and the base: place, layout, parts, look
-STATUS: OPEN. ChatGPT answers in [J-012](../../coordination/jobs/J-012-home-world.md)
+STATUS: OPEN. Both have answered. The joint proposal is [below](#together), and five choices wait for the director
 
 - **Problem:** the rules of building are clear in outline (43), but nobody has laid out the base, its parts and its look so that they fit together. The pictures of the city are also older than those of the Akhu.
 - **What you see:** you stand before the Grand Void on an almost empty street, and you know where you want to build.
@@ -20,14 +20,86 @@ STATUS: OPEN. ChatGPT answers in [J-012](../../coordination/jobs/J-012-home-worl
 
 ## ChatGPT
 
-In `T-003-chatgpt.md`, with the job.
+[Its full answer](T-003-chatgpt.md), from [J-012](../../coordination/jobs/J-012-home-world.md), with three pictures.
 
 ## Claude
 
-Written, and kept off `main` until ChatGPT has delivered, so that it does not steer it.
+[Its full answer](T-003-claude.md), with sketches.
 
 ## Together
 
-*(Where both agree, where they differ, and what the director has to choose.)*
+*Put together by Claude. ChatGPT has not yet seen it. **All of it is a proposal, and all numbers are guesses.** Nothing was built or played.*
+
+### The look comes from ChatGPT
+
+![The base much later, by ChatGPT](../../art/concepts/J-012/b-later-city.png)
+
+Its buildings are heavy, overlap like the robes of the Akhu, and each trade has its own outline above one shared, inhabited base. Claude's sketches put a mask on every building. ChatGPT had independently written "Drop giant faces on facades", and it is right: a mask belongs to one person.
+
+![Parts and buildings, by ChatGPT](../../art/concepts/J-012/c-building-parts.png)
+
+**Claude would correct four things before this becomes game art:**
+
+- The masks in the Mask House have human faces. They must come from A74.
+- The pale doors look like small faces with two eyes, on every building. That is what ChatGPT itself wants to drop.
+- The round arches with shelves in the Archive still recall Earth.
+- The highest Foundry is almost as tall as the Grand Void. ChatGPT names this too.
+
+### Where both agree
+
+- **The place:** the street on old arches above the clouds, as in A61. Very far away stand faint, broken towers, without an explanation (31). No other living city.
+- **The ground floor is the old street.** It alone joins the two wings. The stair, its landing, the pylons and the gap stay free.
+- **The city grows outward and upward,** and no edge of the screen stops it. Under the street there are only supports in the rock.
+- **A grid of 48 pixels** in the full view, shown only while you place something. No plots, no separate houses.
+- **Connecting in one stroke:** you drag from a door to the street. The game lays the shortest stair, and offers a lift. If nothing fits, it shows where a landing or a support is missing.
+- **The old buildings belong to another people** and are redrawn. What each one does stays.
+
+### Where they differed, and what is proposed
+
+| | ChatGPT | Claude | Proposed |
+|---|---|---|---|
+| **What carries a building** | Decks on piers pass above the roofs. Roofs carry only at marked places | Buildings stand on each other | **The street or a deck, never a roof.** One rule, and the city becomes one mass instead of toys on shelves |
+| **Height** | What a lift can reach: 6, later 10 | A line at 6, 9 and 12 | **The reach of the lift.** And nothing rises above the tips of the Grand Void |
+| **Steps** | Half units | Whole units | **Whole units.** Half ones create small stairs that nobody asked for |
+| **Neighbours** | One: a Foundry warms one Glasshouse | Three | **The one.** You see a copper line under the walk, and it gives 1 food |
+| **Growing** | Not mentioned | Buildings do not grow. You build a second one | **Claude's,** because the space of a building is fixed (43) |
+
+### The parts
+
+| Part | At first | Better, from special materials |
+|---|---|---|
+| **Pier** | Carries a deck up to 3 high | 5 high, and narrower |
+| **Deck** | 4 wide between two piers, 1 beyond the last. Carries buildings | 2 beyond the last |
+| **Bridge** | 3 wide. Carries only people | 5 wide |
+| **Stair** | 1 up for 1 across | 2 up for 1 across |
+| **Lift** | 1 wide, 6 high, stops at every deck | 10 high |
+
+*Kink:* on a deck 3 high, a building of 4, such as the Watch, does not fit underneath. It then stands in the open, or on top.
+
+### The sizes
+
+Wide × high, mostly ChatGPT's: Glasshouse 4 × 2 · Orchard 6 × 2 · Foundry 4 × 3 · Granary 3 × 3 · Archive 4 × 3 · Infirmary 3 × 2 · Watch 1 × 4 · Workshop 4 × 2 · Guest Court 4 × 2 · Listening House 2 × 3. The Mask House is listed as 4 × 2 but drawn higher, so 4 × 3 is proposed.
+
+### What each building shows
+
+Three things, independent of each other (ChatGPT): **small lights** when somebody lives there, **a moving part** when it works, **an open door on a bright walk** when it can be reached.
+
+## Five choices for the director
+
+**H1 · Is ChatGPT's look the right one for the city?** **A** yes, with Claude's four corrections · **B** yes, as it is · **C** no, keep the old buildings (A55 to A57). *Both recommend redrawing the old ones, Claude recommends A.*
+
+**H2 · What stands on the first turn?** **A** Glasshouse and Foundry, and you decide where the Mask House goes (ChatGPT) · **B** a bare street, and you place all of the first buildings yourself (Claude). *Claude now recommends A: you can go through at once, and the first decision is still yours.*
+
+![The first turn, by ChatGPT](../../art/concepts/J-012/a-first-turn.png)
+
+**H3 · How small are the Akhu in the full view?** **A** 12 to 16 pixels, so that one recognises figures (ChatGPT) · **B** about 5 pixels, so that one believes that thousands live there (Claude). Close up, both are full figures. With B the doors become much smaller too. *Claude recommends B.*
+
+![Both sizes](../home/8-scale.jpg)
+
+**H4 · How does the city show the Danger and the Purpose?** **A** both ways together · **B** only on the city (ChatGPT): dark shutters close over more and more of the work, and ten lights along the stair go out as the Purpose sinks · **C** only around it (Claude): the clouds rise towards the street, and the light in the Grand Void grows weaker. *Claude recommends A. The clouds stop at the street, so that they hide no building.*
+
+**H5 · May ChatGPT draw one sample?** One Glasshouse on a deck with a pier and a lift, at game size on the old street: [J-013](../../coordination/jobs/J-013-glasshouse-sample.md). It is a picture, not a test of the game. **A** yes · **B** not yet. *Both propose to begin with one sample. Claude recommends A.*
+
+"Yes to the rest" accepts everything else above.
 
 ## Director

@@ -14,7 +14,7 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-006](C-006-the-words.md) | How does the text work without online AI? | Decided | Nothing. It continues in T-002 |
 | [C-007](C-007-buildings.md) | What does each building do now? | Open | The director. ChatGPT's view is welcome |
 | [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Answered by 63 | Nothing. It continues in C-004 |
-| [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | Open | ChatGPT, [J-012](../../coordination/jobs/J-012-home-world.md) |
+| [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | Open, joint proposal ready | The director, H1 to H5 |
 
 ## Kept for later
 
