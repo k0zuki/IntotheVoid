@@ -1,5 +1,5 @@
 # T-006 · How do the buildings click together, and how does everything connect?
-STATUS: OPEN. The direction is decided (84). ChatGPT and Claude work out the system, each on their own first
+STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 wait for the director
 
 - **Problem:** building should feel like Lego. But everything must stand, and everything needs a way to the ground floor (43). Nobody should have to fiddle with single steps.
 - **What you see:** you hold a Foundry over the city. It clicks into place, and everything it still lacks appears around it by itself.
@@ -25,12 +25,74 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 
 ## ChatGPT
 
-In its own file, `T-006-chatgpt.md`, from [J-016](../../coordination/jobs/J-016-slots-and-ways.md).
+[Its full answer](T-006-chatgpt.md), from [J-016](../../coordination/jobs/J-016-slots-and-ways.md).
 
 ## Claude
 
-Written at the same time. It is merged only together with ChatGPT's answer.
+[Its full answer](T-006-claude.md), with diagrams.
 
 ## Together
+
+*Put together by Claude. ChatGPT has not yet seen it. ✔ is decided, **everything else is a proposal, and all prices are guesses.** Nothing was built or played.*
+
+![Ten buildings by the joint rules](../home/11-together.png)
+
+### What both wrote without knowing of each other
+
+- **You place the building, and the game adds the rest:** floor, piers and the cheapest way, in one preview with one price. You can switch to another way and pin it.
+- **The front edge of every floor is the road.** People walk past the buildings, so a building never blocks a way.
+- **Floors, piers and bridges take no slots.** Only buildings, side rooms, stairs and lifts do.
+- **Nothing collapses, and nothing is pushed aside** without asking. Parts give their iron back.
+- **A stair is cheap but takes three slots of street, a lift is dear but takes one.**
+
+### Where they differed, and what is proposed
+
+| | ChatGPT | Claude | Proposed |
+|---|---|---|---|
+| **Piers** | In a row of their own **behind** the buildings | On the lines **between** the buildings | **Behind.** Then a building may stand anywhere, and the game always finds a place for a pier |
+| **Upper piers** | Exactly above a lower pier, down to the street | Anywhere on a deck | **Exactly above.** One sees where the weight goes. The game does it by itself |
+| **Seeing the piers** | A small mark on the floor above each. While you build, walls fade | They stand in the open | **ChatGPT's mark,** and in empty slots one sees the pier itself |
+| **How high** | Up to the tips of the Grand Void. Above 6, a second lift | The highest floor is 6, later 9 | **Up to the tips,** 12 slots, with a second lift |
+| **A lift costs** | 12, whether 3 or 6 high | 4 for each level | **12.** Simpler, and it rewards building on above it |
+| **A deck costs** | 4 for every started 4 slots | 1 for each slot | **1 for each slot.** Nobody has to count in fours |
+| **Without a way** | Not possible | Possible, but the building is dark | Question H11 |
+| **New street** | Always the same price | Each stretch dearer | Question H12 |
+
+### The rules in order
+
+1. **The slots.** 48 × 48 pixels, 12 to each side of the old street, 12 high. The seven slots in the middle stay free at every height, for the gap, the pylons and the stair. They are seen only while you build.
+2. **Fitting.** A building clicks to the nearest place where it fits, less than one slot away. If two are equal: a floor that is already there, then the cheaper connection, then closer to the gate. It never jumps to a distant gap.
+3. **Standing.** Under every slot of a building there is street or deck. A deck rests on at least two piers, at most 4 slots apart, and reaches at most 1 beyond the last. A pier is at most 3 high from floor to floor. Roofs, bridges and stairs carry nothing.
+4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). A bridge needs street or deck at both ends. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count.
+5. **Choosing.** Among all complete plans the game takes the one with the least iron, then the one that uses less street, then the shorter way. It keeps what you have pinned and never changes anything that already stands.
+6. **Saying no.** It marks the one slot that is in the way and says what is missing, such as 2 iron.
+7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. If you take out a pier, you see everything that rests on it.
+8. **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside. A side room or an empty slot between them breaks the pair.
+
+### Checked by hand
+
+- **ChatGPT's three cities are right:** Claude recalculated the fits, piers, ways and sums. They cost 0, 101 and 332 iron, including the buildings.
+- **The late one in the picture,** by the joint prices: decks 28, eleven piers 22, one lift 12, one bridge 3, one stair 3. That is **68 iron for parts** for ten buildings. ChatGPT counted 72.
+- **Claude's own diagrams** have the piers between the buildings. With the piers behind, they stand too, with one exception: in the late city the bridge in the east begins at a lift. By the joint rule it needs a piece of floor there.
+
+### For the art
+
+- **The pier stays one slot wide** and stands behind the buildings, as in [BUILDINGS.md](../../docs/BUILDINGS.md). Every floor gets a small mark above it.
+- **A deck hangs about 8 pixels down.** So the top 8 pixels of a building 3 high must be plain.
+- Every floor, stair and lift is made of pieces of one slot, with ends that vanish where they join. [ChatGPT's list](T-006-chatgpt.md#9--what-i-would-draw-separately) has them all.
+
+### What can still annoy
+
+**You cannot see what a hidden pier carries** (ChatGPT), and **ten pieces appearing at once may confuse** (Claude). Both have the same answer: while you hold something, the game shows one line of weight down to the street and one line of light home to the stair.
+
+## Three choices for the director
+
+**H11 · Can a building stand without a way?** **A** no. The game always builds a way with it, and the last way cannot be taken out (ChatGPT) · **B** yes, but it stays dark until it has one (Claude). *Claude now recommends A. It is simpler, and it is what 43 says: everything needs a way.*
+
+**H12 · Does new street get dearer the further out it goes?** **A** no, always about 8 iron for 4 slots (ChatGPT) · **B** yes, 8, then 12, then 16 on the same side (Claude). *Claude recommends B. With A there is always cheap room, and then nobody needs upper floors or the Hinge House.*
+
+**H13 · What does it cost to move a building?** **A** nothing · **B** one turn of its work, but no iron. *Claude recommends B. With A one could rearrange the city every turn. ChatGPT names the lost turn only for moving an added part.*
+
+"Yes to the rest" accepts the rules above. The prices stay open in any case.
 
 ## Director

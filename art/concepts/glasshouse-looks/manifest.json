@@ -1,0 +1,85 @@
+{
+  "job": "2027-01-01-glasshouse-looks",
+  "type": "Glasshouse concept options for the director. No selection recorded.",
+  "method": "Built-in image generation for all four paintings. Static layout with source viewports for the shared lower course, three separate façades and the transparent bed. The comparison sheet places the views on the original A61 street.",
+  "references": [
+    "A61",
+    "A75",
+    "docs/BUILDINGS.md"
+  ],
+  "placement": {
+    "unit": [
+      48,
+      48
+    ],
+    "source_scale": 4,
+    "origin": "top left",
+    "street_y": 96,
+    "door_center_x": 96,
+    "growing_bed": [
+      48,
+      0,
+      96,
+      48
+    ],
+    "shared_lower_course": [
+      0,
+      48,
+      192,
+      48
+    ],
+    "orientation": "left of the gate, light from the upper right"
+  },
+  "items": [
+    {
+      "file": "a-gate-stone.png",
+      "size": [
+        768,
+        384
+      ],
+      "subject": "A · Gate stone",
+      "prompt": "Use case: stylized-concept. A beautifully art-directed, polished fine pixel art building sprite for Into the Void. The first supplied picture of the Akhu is a materials and culture reference. The second picture of the Grand Void and street is the EXACT game style and light reference. Generate a NEW isolated sprite of only ONE building, a huge civilization-scale alien GLASSHOUSE district to be placed on the LEFT part of that existing street. Do NOT draw the street or landscape or people. Transparent alpha background.\nSTRICT COMPOSITION: wide 2:1 image. The object itself is exactly twice as wide as high. Orthographic FRONT ELEVATION, a single rectilinear four-module-wide, two-module-high game piece. Camera looks horizontally straight at its front. No perspective, isometric, tilt, side walls or top view. Fill canvas almost edge to edge, full flat bottom, sharp flush vertical ends. Show the whole thing with a minimal transparent margin. The footprint is a wide straight level rectangular slab. No surrounding platform or drop shadow. Nothing sticks out past the two vertical ends. No grid lines, guides, captions, UI, logos, text, rocks, stars or particles.\nStructure: exactly TWO horizontal courses of equal height. Lower 50% is a shared monumental inhabited plinth for 200 people made of weighty, cracked midnight blue basalt. A calm broad plane of dark stone, heavily recessed fine horizontal seams, very few thin worn brass joins where it locks together. Inset into this stone are broken ribbons of dozens of extremely TINY pinprick amber rectangular residential slit windows in two staggered thin bands at DIFFERENT heights running nearly the width. A SINGLE minuscule rectangular lighted doorway at the exact bottom center, a tiny slit one-fifteenth the building height, no decoration, no arch. Strong dark course line midway. Upper half is the trade. In its central half-width is a flush TWO-TO-ONE rectangular opening with a removable visible growing bed inside. Glossy exotic nonterrestrial food colonies glow behind its dark transparent panes. Right and left shoulders are the outer quarters, each can have its own profile. Three unequally sized glazed vent fins are integrated INTO the upper story, seams barely open. The entire shape is broad, weighty and inhabited. \nART DIRECTION: GATE STONE. This looks hewn from the same rock as the tall gate in picture two. An angular, asymmetrically stepped profile. Three massive translucent smoked JADE glass blades are set into black basalt like the pages of a book tilted together towards the right light. Wide, unequal bevelled thicknesses. The highest one is left of centre, then two slant down towards the right in a low sawtooth rhythm. Broad planes, precise diagonal joints, sparse ochre on the corners. The central long glazed grow-bed exposes an amber honeycomb of luminous, hollow pod-like nodules encrusting the inner ledge. NO plants or leaves. Do not lose the read of beautifully luminous deep green glass. Restrained, geological and nearly brutalist. \nExceptional hand-crafted pixel art. Deliberate clusters of square pixels and stepped silhouettes visible at game scale, heavy inky shadow design like the Grand Void art, mineral surface wear and thin gleaming bevels. Strong, controlled, warm light from UPPER RIGHT grazes the top and right edges, cool dark blue-violet shade left. Keep surfaces calm, concentrate detail where people live and work. No blurry painting, plastic 3D render, generic industrial sci-fi, neon, pipes, outlines round every stone, greeble or brickwork. No Earth roof, tree, leaves, flower, branches, chimneys, cranes, wheels, dish, emblem, Egyptian motif, glyphs or face-like features. No human-sized windows. No other objects.",
+      "notes": "Strongest silhouette at city scale. Separate the three vents into moving parts if chosen. All variants use A's lower course. Lights, door and vents are painted in for this review."
+    },
+    {
+      "file": "b-ceramic-mantle.png",
+      "size": [
+        768,
+        384
+      ],
+      "subject": "B · Ceramic mantle",
+      "prompt": "Use case: stylized-concept. A beautifully art-directed, polished fine pixel art building sprite for Into the Void. The first supplied picture of the Akhu is a materials and culture reference. The second picture of the Grand Void and street is the EXACT game style and light reference. Generate a NEW isolated sprite of only ONE building, a huge civilization-scale alien GLASSHOUSE district to be placed on the LEFT part of that existing street. Do NOT draw the street or landscape or people. Transparent alpha background.\nSTRICT COMPOSITION: wide 2:1 image. The object itself is exactly twice as wide as high. Orthographic FRONT ELEVATION, a single rectilinear four-module-wide, two-module-high game piece. Camera looks horizontally straight at its front. No perspective, isometric, tilt, side walls or top view. Fill canvas almost edge to edge, full flat bottom, sharp flush vertical ends. Show the whole thing with a minimal transparent margin. The footprint is a wide straight level rectangular slab. No surrounding platform or drop shadow. Nothing sticks out past the two vertical ends. No grid lines, guides, captions, UI, logos, text, rocks, stars or particles.\nStructure: exactly TWO horizontal courses of equal height. Lower 50% is a shared monumental inhabited plinth for 200 people made of weighty, cracked midnight blue basalt. A calm broad plane of dark stone, heavily recessed fine horizontal seams, very few thin worn brass joins where it locks together. Inset into this stone are broken ribbons of dozens of extremely TINY pinprick amber rectangular residential slit windows in two staggered thin bands at DIFFERENT heights running nearly the width. A SINGLE minuscule rectangular lighted doorway at the exact bottom center, a tiny slit one-fifteenth the building height, no decoration, no arch. Strong dark course line midway. Upper half is the trade. In its central half-width is a flush TWO-TO-ONE rectangular opening with a removable visible growing bed inside. Glossy exotic nonterrestrial food colonies glow behind its dark transparent panes. Right and left shoulders are the outer quarters, each can have its own profile. Three unequally sized glazed vent fins are integrated INTO the upper story, seams barely open. The entire shape is broad, weighty and inhabited. \nART DIRECTION: CERAMIC MANTLE. A sweeping, asymmetrical, low silhouette. The curved layered mantle of the Akhu in picture one inspires a shell of WARM IVORY vitreous ceramic armor that wraps the two shoulders of this weighty dark stone structure. A long elegant porcelain sweep crosses from high left to low right along the top with two shorter arcs slipping underneath like a folded robe. Each edge has a narrow band of rich oxidized dark teal glass between the ceramic plates. Three unequal, open, smoked turquoise glass vents inclined toward the same side. A warm, dark amber growing chamber across the middle containing clusters of glowing wine-red and pale saffron folded, pleated membranes arranged like sideways nests in liquid, no branches or plants. Materials are ancient, broad, simple, deeply shaded, worn, a very few hair-thin golden joins. The impression is a grand alien conservatory, graceful asymmetric shell. Keep the dark lower half exactly as described. No giant face or animal. \nExceptional hand-crafted pixel art. Deliberate clusters of square pixels and stepped silhouettes visible at game scale, heavy inky shadow design like the Grand Void art, mineral surface wear and thin gleaming bevels. Strong, controlled, warm light from UPPER RIGHT grazes the top and right edges, cool dark blue-violet shade left. Keep surfaces calm, concentrate detail where people live and work. No blurry painting, plastic 3D render, generic industrial sci-fi, neon, pipes, outlines round every stone, greeble or brickwork. No Earth roof, tree, leaves, flower, branches, chimneys, cranes, wheels, dish, emblem, Egyptian motif, glyphs or face-like features. No human-sized windows. No other objects.",
+      "notes": "Pale overlapping plates stand out from the dark city. A row of these draws a lot of attention. All variants use A's lower course. Lights, door and vents are painted in for this review."
+    },
+    {
+      "file": "c-violet-cisterns.png",
+      "size": [
+        768,
+        384
+      ],
+      "subject": "C · Violet cisterns",
+      "prompt": "Use case: stylized-concept. A beautifully art-directed, polished fine pixel art building sprite for Into the Void. The first supplied picture of the Akhu is a materials and culture reference. The second picture of the Grand Void and street is the EXACT game style and light reference. Generate a NEW isolated sprite of only ONE building, a huge civilization-scale alien GLASSHOUSE district to be placed on the LEFT part of that existing street. Do NOT draw the street or landscape or people. Transparent alpha background.\nSTRICT COMPOSITION: wide 2:1 image. The object itself is exactly twice as wide as high. Orthographic FRONT ELEVATION, a single rectilinear four-module-wide, two-module-high game piece. Camera looks horizontally straight at its front. No perspective, isometric, tilt, side walls or top view. Fill canvas almost edge to edge, full flat bottom, sharp flush vertical ends. Show the whole thing with a minimal transparent margin. The footprint is a wide straight level rectangular slab. No surrounding platform or drop shadow. Nothing sticks out past the two vertical ends. No grid lines, guides, captions, UI, logos, text, rocks, stars or particles.\nStructure: exactly TWO horizontal courses of equal height. Lower 50% is a shared monumental inhabited plinth for 200 people made of weighty, cracked midnight blue basalt. A calm broad plane of dark stone, heavily recessed fine horizontal seams, very few thin worn brass joins where it locks together. Inset into this stone are broken ribbons of dozens of extremely TINY pinprick amber rectangular residential slit windows in two staggered thin bands at DIFFERENT heights running nearly the width. A SINGLE minuscule rectangular lighted doorway at the exact bottom center, a tiny slit one-fifteenth the building height, no decoration, no arch. Strong dark course line midway. Upper half is the trade. In its central half-width is a flush TWO-TO-ONE rectangular opening with a removable visible growing bed inside. Glossy exotic nonterrestrial food colonies glow behind its dark transparent panes. Right and left shoulders are the outer quarters, each can have its own profile. Three unequally sized glazed vent fins are integrated INTO the upper story, seams barely open. The entire shape is broad, weighty and inhabited. \nART DIRECTION: VIOLET CISTERNS. Monumental and strongly vertical above the low base. Three enormous blunt, translucent indigo-violet pressure chambers, unequal in width and slightly different in height, form a terraced crown contained inside thick, straight fluted basalt buttresses. These three massive upright lenses ARE the vent fins, rising slightly out of deep dark grooves, with flat bevelled tops. Highest just right of center. Each chamber has a thin horizontal line of glowing peach liquid and a raft of mysterious floating translucent amber oval food vesicles in suspended bands, inky blue-violet above the waterline and warm luminous apricot below. A continuous straight dark retaining ledge in front joins the central half-width cultivation bed. Large geometric forms, clear fluid menisci, denser silhouette like a miniature city carved down into a single stone bench. No pitched roofs, no round pipes or jars. Keep the dark plinth untouched. \nExceptional hand-crafted pixel art. Deliberate clusters of square pixels and stepped silhouettes visible at game scale, heavy inky shadow design like the Grand Void art, mineral surface wear and thin gleaming bevels. Strong, controlled, warm light from UPPER RIGHT grazes the top and right edges, cool dark blue-violet shade left. Keep surfaces calm, concentrate detail where people live and work. No blurry painting, plastic 3D render, generic industrial sci-fi, neon, pipes, outlines round every stone, greeble or brickwork. No Earth roof, tree, leaves, flower, branches, chimneys, cranes, wheels, dish, emblem, Egyptian motif, glyphs or face-like features. No human-sized windows. No other objects.",
+      "notes": "Clear fluid line. The tanks could be confused with the Archive at a distance. All variants use A's lower course. Lights, door and vents are painted in for this review."
+    },
+    {
+      "file": "small-bed.png",
+      "subject": "Small growing bed",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": "Use case: stylized-concept. The reference board shows variants of an alien glasshouse in a pixel-art colony game. Use it for style and scale ONLY. Draw ONLY ONE small removable inset for the building's existing central growing bed on a completely transparent background. This will be an independent sprite, not a whole building.\nIt is a SINGLE very low, extremely wide, compact rectangular insert like a strip of stained glass set in a nearly black mineral frame. Overall proportions of the visible strip are six times as wide as it is high. Strictly orthographic straight-on elevation with perfectly straight top and bottom edges, blunt square corners and flush vertical ends. It is an interchangeable sealed panel. In dark translucent blue-green glass, luminous alien food cultures in two close offset rows of jade-gold glistening little membrane curls nestled in one continuous trough. Rich amber bioluminescence with a few bright mint tips. The growth stays contained UNDER THE EDGE of the strip, never protrudes upwards. The very slim top and bottom lips are deep charcoal indigo weathered stone with a touch of worn gold light along the upper edge hitting from the right, and small recessed dull brass fastening tabs at each end. Simple graphic read at 96 pixels wide. Fine carefully hand-pixelled stepped edges, heavy grouped ink shadows and vibrant saturated colour behind glass. Clean, restrained and built to fit the three existing buildings.\nShow just this one thin wide narrow piece on TRANSPARENT ALPHA. Landscape canvas, centered on its own with empty transparency above and below. No fins, roofs, houses or inhabited base. No sky, scenery, background, exterior glow, cast shadows, foliage, people, letters, labels, UI, arrows or additional objects.",
+      "notes": "Only the low lip and culture are opaque. The clear upper area leaves the fins visible. Place at (192,0) in the source or (48,0) on screen."
+    },
+    {
+      "file": "Glasshouse-comparison.png",
+      "subject": "Glasshouse comparison at matching scales",
+      "size": [
+        1548,
+        981
+      ],
+      "prompt": "Layout of the four generated concepts above and A61. No independent image prompt.",
+      "notes": "Reference size applies to the middle row when viewed at 100%. The bottom row shows the shared insert in A and B."
+    }
+  ]
+}

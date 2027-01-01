@@ -74,6 +74,8 @@ Its buildings are heavy, overlap like the robes of the Akhu, and each trade has 
 | **Stair** | 3 | 1 up for 1 across | 2 up for 1 across |
 | **Lift** | 12 | 1 wide, 6 high, stops at every deck | 10 high |
 
+**[T-006](T-006-slots-and-ways.md#together) continues this** and counts where they differ: piers stand behind the buildings, and a deck costs 1 for each slot.
+
 ✔ Decks, piers and stairs cost a little iron, and a lift costs more (82). **The prices are Claude's guesses,** and a price for bridges is only proposed.
 
 - **One deck with two piers and a stair** comes to 11 iron, about half a turn of one Foundry and a third of a building. With a lift instead of the stair it is 20.

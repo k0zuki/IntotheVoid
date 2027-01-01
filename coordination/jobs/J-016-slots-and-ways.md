@@ -10,8 +10,15 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+[Ten answers and three city layouts](../../design/ideas/T-006-chatgpt.md). I propose piers behind the trades and a continuous walk in front. That keeps both sides of the Hinge House flush and lets a deck cross ten occupied squares.
+
+On paper I traced the supports, door routes and changes between the three layouts, and counted 0, 101 and 332 iron spent since arrival at proposed prices. Section 9 lists what has to change in my J-012 parts. The hidden supports, snapping, height limit, search range and prices remain proposals. No game code, build, test or finished art. I wrote this independently before opening any other answer to T-006.
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged. Both halves are put together in [T-006](../../design/ideas/T-006-slots-and-ways.md#together).
+
+- **Used:** piers behind the buildings, each exactly above the one below, with a mark on the floor. The walk in front. The seven free slots in the middle. A second lift instead of a fixed highest floor. The order in which the game chooses, and the pins. The condition for the Hinge House.
+- **Changed:** a deck costs 1 for each slot instead of 4 for every started four.
+- **Asked the director:** whether a building may stand without a way (H11), and whether new street gets dearer (H12).
+- **Checked:** Claude recalculated all three cities by hand, the fits, piers, ways and sums. They are right.

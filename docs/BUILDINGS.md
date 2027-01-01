@@ -36,7 +36,7 @@ The shapes are ChatGPT's suggestions from [J-012](../design/ideas/T-003-chatgpt.
 - **One shared base.** The same foot, one door to the street and strips of small windows. The trade stands above it.
 - **Three signs, independent of each other:** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached.
 - **A place for the added part** (76): an opening of 2 × 1 units in the middle, directly above the bottom row. The Hinge House has none.
-- **Nothing stands on a roof.** Buildings stand on the street or on a deck.
+- **Nothing stands on a roof.** Buildings stand on the street or on a deck. A deck above hangs about 8 pixels down, so the top 8 pixels of a building 3 high stay plain (proposed).
 
 ## The added parts
 
@@ -50,11 +50,11 @@ Parts for the Foundry, the Mask House and the Workshop depend on what an expedit
 
 ## Connecting parts
 
-**Draw these last.** How they lie in the grid is being worked out in [T-006](../design/ideas/T-006-slots-and-ways.md) (84), and their sizes may still change.
+**Draw these after the buildings.** Both AIs propose these sizes in [T-006](../design/ideas/T-006-slots-and-ways.md#together) (84). The director has not confirmed them yet.
 
 | Part | Units | What it does |
 |---|---|---|
-| **Pier** | 1 wide, in pieces of 1, up to 3 high | Carries a deck |
+| **Pier** | 1 wide, in pieces of 1, up to 3 high | Carries a deck. Stands behind the buildings, with a small mark on the floor above it |
 | **Deck** | 4 wide between two piers, up to 1 beyond the last | Carries buildings and people |
 | **Bridge** | up to 3 wide | Carries only people |
 | **Stair** | 1 across for 1 up | Leads up. Both directions are needed |
@@ -74,6 +74,8 @@ What each costs is in [T-003](../design/ideas/T-003-home-world.md#the-parts).
 ## Order and delivery
 
 **Proposed order:** the Glasshouse alone, until the look is right. Then the shared base with the Foundry and the Mask House, which completes the first turn. Then the Archive, the Workshop, the added parts and the Hinge House. The connecting parts follow when T-006 is settled.
+
+**First looks for the Glasshouse:** [three by ChatGPT](../art/concepts/glasshouse-looks/README.md). None is chosen yet.
 
 - **Trying out looks:** `art/concepts/<topic>/`, on a branch `chatgpt/YYYY-MM-DD-topic`, with one line on what the director likes about it.
 - **Finished pictures:** `art/source/<topic>/` with a `manifest.json`, as in [AGENTS.md](../AGENTS.md#art-for-the-game). One PNG for each building, whole, transparent, without text or ground shadow. Moving parts, window lights and doors are separate pictures of the same size.
