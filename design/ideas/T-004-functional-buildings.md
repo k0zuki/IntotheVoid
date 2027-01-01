@@ -68,6 +68,7 @@ One part for each building. Moving it costs that building its work for one turn.
 
 - **Proposed:** 10 iron to fit it. A lesson takes one crew and two turns.
 - ✔ **Each lesson costs more than the last.** Proposed: 20, 30, 40 lore. One discovery gives 20, which also mends two masks.
+- **Open:** what each lesson does at home. [The table of lessons](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey) asks for one effect in the city. It waits for T-006, because some lessons change how one builds and moves parts.
 - Inside the Archive you either read or teach. With a side room, or beside the Hinge House, both work at once.
 
 ### How the Mask House works
