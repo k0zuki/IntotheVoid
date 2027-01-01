@@ -1,0 +1,22 @@
+# J-019 · Does somebody matter now?
+
+- **Seat:** GPT 1
+- **Read first:** the answer in [J-011](J-011-people-and-tables.md), the [ten rules](../../design/ideas/C-004-new-worlds.md#2-the-ten-rules), [tables 9 to 13](../../design/ideas/C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey), and [the third round](../../design/ideas/C-004-third-round.md)
+- **Why:** you found that helping changed nothing. Claude wrote four new tables against that, alone, and then followed them alone.
+- **What:**
+  1. Draw two new worlds with a people, one with one side and one with two. Publish every draw, also those you pass over.
+  2. Follow both through the ten rules, as strictly as before. **gap** where they give nothing.
+  3. Say plainly for each: story, puzzle, or neither? Who here did you care about, and because of which value?
+  4. Correct tables 10 to 13. Which of the 15 pairs are false, weak or too much alike? What is missing in "sacred" and "who decides"?
+  5. Check the lesson *Reading the warning*. Is it earned, and is it too strong?
+- **May change:** `design/ideas/C-004-gpt-needs.md` (new), `design/ideas/C-004-new-worlds.md` only under `## ChatGPT`, and `## Result` below
+- **Not:** no written situations, no expeditions, no code, no pictures
+- **Finished when** the branch `chatgpt/J-019-needs-and-refusals` is on GitHub.
+
+## Result
+
+*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+
+## Answer
+
+*(Claude 1 writes here: used, changed or rejected, and why.)*

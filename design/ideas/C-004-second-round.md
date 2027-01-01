@@ -1,5 +1,7 @@
 # The second round: four random worlds with the new rules
 
+> *Followed with the second version of the rules. The newest examples are in [the third round](C-004-third-round.md).*
+
 Beside [C-004](C-004-new-worlds.md) and its [tables](C-004-tables.md). **A, B and C are ChatGPT's three draws, in which the first rules gave nothing.** The values are its own rolls, unchanged. New are only the draws that did not exist before: three things and a bond for each, and in C the thing that the custom is about. **D is new,** the first draw with a people in it (the draw before it had only remains).
 
 Followed by hand. What stands in *italics* I wrote for these pages. **Gap** means that the rules gave no answer, and none was invented.
@@ -130,7 +132,7 @@ Followed by hand. What stands in *italics* I wrote for these pages. **Gap** mean
 | Still open | |
 |---|---|
 | **Large numbers** | "Half of them are missing" and "one is on the way" do not add up yet |
-| **What is sacred** | It changed nothing in D. Either it gets a table of its own, or it is dropped |
+| **What is sacred** | It changed nothing in D. *Since then it has [a table of its own](C-004-tables.md#13-sacred-and-who-decides-why-they-refuse)* |
 | **Special materials** | They need properties and a use at home (48) |
 | **The empty worlds are puzzles** | Clever, but nobody is moved. ChatGPT's two draws in three without anyone may also be too many |
 | **The words** | ChatGPT's twenty fragments are correct and mostly describe the value. The good ones show what it does to *you*: "Under your closed fist, the shadow of your hand is still open" |

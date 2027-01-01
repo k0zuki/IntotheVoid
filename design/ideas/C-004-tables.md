@@ -2,7 +2,7 @@
 
 Beside [C-004](C-004-new-worlds.md). **These tables are the storyteller.** They hold no story, only what a thing is, and what changes it. They are small on purpose: a first set to see whether it carries. Every entry is a proposal.
 
-*Written after [ChatGPT's three draws](C-004-gpt-worlds.md) had shown that drawn values alone give nothing to act upon.*
+*Written after [ChatGPT's three draws](C-004-gpt-worlds.md) had shown that drawn values alone give nothing to act upon. Corrected after [its two worlds with somebody in them](C-004-gpt-people.md), where helping changed nothing that anybody could notice. Tables 10 to 13 are new.*
 
 ## 1. Things: every place has three
 
@@ -15,9 +15,13 @@ One lies on the **way** from the gap, one in the **middle**, one **beyond**, whe
 | **Cloud shelf** | 1 a slab over the edge *(carries, joined, with an underside)* · 2 a string of floating stones *(carries, loose, light)* | 1 a hollow in the rock *(liquid, can be shut)* · 2 a field that opens in light *(alive, food)* | 1 a slab across a gap *(far)* · 2 the underside of the shelf *(low, overhead)* |
 | **Salt flat** | 1 a thin crust *(carries little)* · 2 a ridge *(carries, seen from afar)* | 1 a hole down to the liquid *(open, liquid)* · 2 a pillar of salt *(joined, heavy, lets light through)* | 1 the ground below the liquid *(low)* · 2 a hollow under the crust *(low, shut)* |
 | **Ice basin** | 1 a bridge of ice *(carries, joined)* · 2 a crack *(narrow, low)* | 1 something frozen in *(shut, holds something)* · 2 a warm spot in thin ice *(warmth, carries little)* | 1 a ledge high on the wall *(high)* · 2 the space under the ice *(low, shut)* |
-| **Fungal forest** | 1 a path of caps *(carries, high)* · 2 soft ground *(gives way)* | 1 a hollow under closed caps *(stillness, shelter)* · 2 a cap full of liquid *(liquid, high)* | 1 above the caps *(high)* · 2 between the roots *(low, narrow)* |
+| **Fungal forest** | 1 a path of caps *(carries, high)* · 2 soft ground *(gives way, wet)* | 1 a hollow under closed caps *(stillness, shelter, shut)* · 2 a cap full of liquid *(liquid, high)* | 1 above the caps *(high)* · 2 between the roots *(low, narrow)* |
 
-**What can be found** lies in the middle. **A trace** lies beyond. Without a trace, the find lies beyond.
+**What can be found** lies in the middle. **A trace** lies beyond. Without a trace, the find lies beyond. The find is a thing of its own, with a place and an amount of one to three loads. It is never the same piece as the store that somebody lives on, unless the draw says so.
+
+**How each thing looks** is in [ChatGPT's list](C-004-gpt-people.md#what-the-player-can-see), for all 36. It also gives **two more places, the bell reef and the raft sea.** Both are in the draw from now on, so there are eight places.
+
+**High** counts from where one stands. Whoever lives on the caps walks there without climbing.
 
 ## 2. The bond: nothing stands alone
 
@@ -26,28 +30,32 @@ One is drawn. It gives every deed its price, also where nobody lives.
 | | |
 |---|---|
 | **a** | The middle **holds the way**. Whoever weakens the middle loosens the way back |
-| **b** | The middle **keeps shut** what lies beyond. Whoever opens one opens the other |
+| **b** | The middle **keeps shut** what lies beyond. Whoever opens one opens the other. How, is told by what the middle is: a *shut* thing and the far one hang on the same lid · a *full* or *heavy* one presses the far one shut, and lifts once it is empty or gone · a *warm* one keeps the ice thin, or keeps it from closing · a *living* one holds the far one with its roots, and lets go when it opens. **One can see at both ends that they move together** |
 | **c** | The middle **feeds something that grows**, and this growth reaches across to what lies beyond |
 
 ## 3. What happened: before and after
 
-| | To a thing | Its sign |
-|---|---|---|
-| **It ran low** | Half of what it held is left | A line where it once reached |
-| **Something broke** | What was joined is in two | An edge that fits another edge |
-| **What moves here has grown stronger** | It reaches one thing more than before | Its new mark lies beyond the old one |
-| **Some went away** | Nobody keeps it up: what was held open has shut, what was held firm is loose | A handle, a groove or a step in their size |
-| **Somebody came and took** | A part is missing | The gap has the shape of what is gone, and shows how they grip |
-| **Something new has grown** | It covers or shuts a thing | Its rim is fresh |
+| | To a thing | Its sign | What would mend it |
+|---|---|---|---|
+| **It ran low** | Half of what it held is left | A line where it once reached | More of it, or fewer who need it |
+| **Something broke** | What was joined is in two | An edge that fits another edge | Joining it, or something that takes its place |
+| **What moves here has grown stronger** | It reaches one thing more than before | Its new mark lies beyond the old one | Keeping it off, or moving what it reaches |
+| **Some went away** | Nobody keeps it up: what was held open has shut, what was held firm is loose | A handle, a groove or a step in their size | Doing what they did |
+| **Somebody came and took** | A part is missing | The gap has the shape of what is gone, and shows how they grip | Bringing it back, or something that takes its place |
+| **Something new has grown** | It covers or shuts a thing | Its rim is fresh | Cutting, opening, or taking away what it lives on |
 
-*It hit* the source: that is the **middle**. The way: the **way**. Somebody: **one of them is lying, waiting or stuck on the way,** and it is their bond with the middle that has suffered.
+*It hit* the source: that is the **middle**. The way: the **way**. Somebody: **one of them is lying, waiting or stuck on the way,** and it is their bond with the middle that has suffered. How they got there, and what holds them, follows from the force and the ground: a flood carries off whoever is light or caught, and cold makes wet ground hard around whoever has sunk in.
+
+**With two sides,** one more draw says which side it hit. **If somebody took something and is close by, the taker is the other side,** and [table 11](#11-two-sides-why-they-cannot-share) says why. They have it with them: beyond if they can get there, otherwise on the way.
+
+**Where they are now:** *close by* means beyond, if they can get there, otherwise on the way. *Dead* means that what is left of them lies there. *Far* means that only the sign is left. It is drawn only if somebody went away or took something.
 
 ## 4. What moves here: a warning, then a change
 
 | | Warning | Things | Bodies |
 |---|---|---|---|
 | **Flood** | A wet line, rising | Low things are covered, light ones float | *Stilt legs* go on. *Coils* and *shells* are caught |
-| **Cold** | Rime at the edges | Liquid hardens and carries. What grows turns stiff, then brittle | *Smooth* bodies fall still. *Hooks* and *wings* fail first |
+| **Cold** | Rime at the edges | Liquid and wet ground harden and carry. Nothing smells any more. What grows turns stiff, then brittle | *Smooth* bodies fall still. *Hooks* and *wings* fail first |
 | **Dark** | Long shadows | Ways cannot be seen. What opens in light shuts | Whoever notices *light* is lost, we too. All others are not |
 | **Wind** | Dust that moves by itself | Light things leave. Sound and smell do not arrive | *Bladders* and *wings* are carried off |
 | **Shaking** | Fine cracks | What is joined comes apart. What was shut may open | *Hooks* let go. *Coils* feel it first |
@@ -77,21 +85,28 @@ ChatGPT asked the right question: what can one do here that would be impossible 
 
 **36 are soon used up.** So a pairing rests for twenty expeditions and never returns with the same place. More halves are needed before the larger searches.
 
+**Six more halves** come from ChatGPT: [divides equally, crosses between matching broken faces, skips the first layer, runs along the last track, hangs from what is above, cancels where two meet](C-004-gpt-people.md#six-new-halves). Each is only drawn with the two subjects for which it names a deed. That makes 48 pairings.
+
 ## 6. Bodies: can it, or can it not?
 
-Asked in this order. The first "no" is the reason. If nothing says "no", they **can**, and then the custom may forbid it, or they simply need one more pair of hands.
+First say **what exactly they would have to do**: from where, to what, and what must change there. [Table 3](#3-what-happened-before-and-after) names it. Then ask in this order. The first "no" is the reason. If nothing says "no", they **can**, and then what is sacred or the custom may forbid it, or they simply need one more pair of hands.
 
 | | Yes | No |
 |---|---|---|
+| **0 Leave** | *Warmth, liquid, light, iron:* for a short while | *Nearness:* never alone. *Stillness:* never while the force of this place is moving |
 | **1 Get there** | *Stilt legs:* low, under liquid. *Hooks:* anything with an overhead. *Wings:* far, high. *Coil:* narrow, low | *Stilt legs:* narrow, high. *Hooks:* anything open above. *Wings:* narrow, shut, under liquid. *Coil:* far, and any gap |
 | **2 Fit** | Not larger than the opening. A *shell* and *plates* do not bend | |
 | **3 Do it** | *Fingers:* pinch, pull, turn, tie. *Pincers:* hold, cut, break. *Tendrils:* pull lightly, reach far. *Pads:* press, close, hold. *Tail:* pull hard, one thing. *Nothing:* push | Whatever is not named |
 | **4 Lift it** | Up to its own size | More |
 | **5 Notice it** | Only what it notices | All else: **they do not know that it is there** |
 
+**They can always move where they live.** If their body could not, then there is exactly as much there as they need, and not one step more: for *hooks* something overhead, for *stilts* a level floor. Where it ends, their world ends.
+
+ChatGPT's [finer checks](C-004-gpt-people.md#what-a-body-can-do) apply when a route is measured.
+
 ## 7. Custom: a sign that tells the truth
 
-A custom forbids or demands **one verb on one of the three things**. It exists because somebody once learned what that verb does to that thing. **So it is always right about one fact,** even where nobody is left. It may be wrong for today, because something has happened since.
+A custom forbids or demands **one verb on one of the three things**. Only verbs that table 8 allows on that thing are drawn. It exists because somebody once learned what that verb does to that thing. **So it is always right about one fact,** even where nobody is left. It may be wrong for today, because something has happened since.
 
 ## 8. Verbs: what they work on
 
@@ -112,40 +127,108 @@ The special rule of the place changes one of them. Where nothing is lost, a deed
 
 ## 9. Lessons: what the whole people can learn from a journey
 
-For the Academy ([G-003](G-003-akhu-academy.md), 81). A lesson is not on a list either. It is made from **what a survivor did** and **what stood in the way**:
+For the Academy ([G-003](G-003-akhu-academy.md), 81). The first version made a lesson out of any deed and any hindrance. ChatGPT checked it and found that [most of them taught nothing](C-004-gpt-people.md#lessons): waiting in the cold does not show how to work in the cold. So there is now **one lesson for each hindrance, and it has to be earned.**
 
-> **We did this, although that.** From now on, that no longer stands in the way of this, for every Akhu.
-
-**What was done** is a group of verbs from table 8:
-
-| Group | Verbs |
-|---|---|
-| **Moving** | carry · hold · push |
-| **Making** | join · cut · open · shut · wake · stop |
-| **Tending** | warm · cool · give · take |
-| **Telling** | call · show · lead |
-| **Waiting** | keep silent · stand still · wait |
-
-**What stood in the way,** and what the lesson then does:
-
-| In the way | It counts if | After the lesson, this group of verbs |
+| Lesson | Earned when a survivor | From then on, for every Akhu out there |
 |---|---|---|
-| **No sound arrives** | Wind, or a strange rule about sound | works by sight |
-| **No light** | The dark, a tunnel | works by touch |
-| **Cold** | The cold was there | loses nothing to stiff hands |
-| **Harsh air** | The air was harsh | does not wear a mask down in the first scene |
-| **Heavy, or light** | The pull was not like home | is done as at home |
-| **Loose ground** | Something carried little, or gave way | does not make it give way |
-| **Shaking** | The shaking was there | can be finished while it shakes |
-| **Alone** | One Akhu did it without a companion | needs one Akhu fewer |
+| **Hand signs** | did something together with a companion in sight, while no sound arrived | Two who see each other can act together without a sound |
+| **Working by touch** | finished something with their hands in the dark | What lies within reach loses no chance in the dark |
+| **Warm hands** | finished something with their hands in the cold | Work with the hands loses no chance in the cold |
+| **Breath control** | kept their mask sealed through at least two scenes of harsh air | The first scene of harsh air does not wear the mask down. Once for each journey |
+| **Spreading the load** | got a load across ground that carries little | Such ground carries one load more |
+| **Foreign weight** | carried something where the pull is not like at home | Loads there are as sure in the hand as at home. Nobody can carry more |
+| **Holding through** | kept hold through a shake, and finished | What was begun before a shake can be finished in it, if the thing itself holds |
+| **Reading the warning** | saw the warning of whatever moves there, and was out of its way in time | The warning shows one scene earlier |
 
-**Four rules**
+**The rules**
 
-1. **Somebody did it and came home.** A failure counts too: whoever was wounded by it knows how not to do it.
-2. **Never the strange rule itself, and never a foreign body.** One can learn to talk without sound, but not to lay sound down.
-3. **The Archive offers at most three,** from the last journeys it has read. What is not taught may be offered again, as long as somebody who was there is alive.
-4. **Each lesson also does one thing at home,** if the same hindrance can be there. If not, it only works out there.
+1. **The hindrance must have mattered.** Think it away. If everything would have gone the same, there is no lesson.
+2. **Somebody did it and came home.** A wound teaches only if it is known what would have prevented it.
+3. **Never the strange rule itself, and never a foreign body.**
+4. **The Archive offers at most three.** What is not taught stays on offer as long as somebody who was there is alive. Once taught, it belongs to the city for ever.
+5. **Each lesson is learned once,** and each costs more than the last.
+6. **What a lesson does at home** is decided with the buildings, in [T-004](T-004-functional-buildings.md).
 
-ChatGPT's three examples come out of this: **Hand signs** is *telling, although no sound arrives*. **Breath control** is *waiting, although the air is harsh*. **Refitting under load** is *moving, although the ground is loose*, seen from home.
+*ChatGPT's corrections are all in here. "Alone" is gone, because whoever did it alone only proves that one was enough. The last lesson is Claude's and has not been checked by ChatGPT. Eight lessons together would cost 440 lore, so a city learns a few. A new thing that stands in the way brings a new lesson.*
 
-Five groups and eight hindrances make 40 lessons at most, and some will make no sense. Because each costs more than the last, a city will learn only a few. *All of this is a proposal, and ChatGPT has not seen it yet.*
+## 10. What they live on is in them
+
+So one can tell who belongs to which side, and who is starving, without a word.
+
+| Lives on | If this place does not give it, the middle holds a small store | On a healthy body | On a starving one |
+|---|---|---|---|
+| **Warmth** | A stone that stays warm | Warm to the touch | Cold, slow |
+| **Liquid** | A skin full of liquid | Heavy, leaves wet marks | Cracked, light |
+| **Light** | A thing that shines | Shines faintly | Grey |
+| **Iron** | A lump of iron | Iron in its shell or skin, so everything that iron does, it does too | Pale, soft |
+| **Stillness** | A heavy thing that holds the rest quiet | Nothing around it stirs | It trembles |
+| **Nearness** | They themselves | One can hardly tell where one ends | It leans against whatever is there |
+
+**The store is added to the middle. The middle stays what it is.**
+
+## 11. Two sides: why they cannot share
+
+Both live on the same middle. What one needs troubles the other. So whoever helps one side changes something for the other, and both can be right.
+
+| | |
+|---|---|
+| **Warmth · liquid** | Warmth drives the liquid away as mist |
+| **Warmth · light** | To let light in, one must open, and then the warmth leaves |
+| **Warmth · iron** | Iron carries the warmth away |
+| **Warmth · stillness** | What is warm stirs, and what lies still goes cold |
+| **Warmth · nearness** | The gathering fills the warm place, and nobody else fits |
+| **Liquid · light** | Deep liquid swallows the light |
+| **Liquid · iron** | Liquid eats iron |
+| **Liquid · stillness** | Liquid runs, and what must lie still must not run |
+| **Liquid · nearness** | Too many drink at one place |
+| **Light · iron** | Whoever bends over the iron stands in the light |
+| **Light · stillness** | What is lit grows, and what grows stirs |
+| **Light · nearness** | A gathering stands in its own light |
+| **Iron · stillness** | Breaking iron loose makes everything tremble |
+| **Iron · nearness** | The gathering lies on top of the iron |
+| **Stillness · nearness** | Many bodies are never still |
+
+## 12. Us: what they notice, and what they do first
+
+| They notice | Of us |
+|---|---|
+| **Light** | Two shapes with pale faces. They take the mask for the face |
+| **Sound** | Voices and steps |
+| **Smell** | The growing things of home, in our clothes |
+| **Trembling** | Every step |
+| **Warmth** | Two warm places that come nearer |
+| **Iron** | The tools, not us |
+
+| They meet us | They first |
+|---|---|
+| **Curious** | come close to whatever of us they notice |
+| **Friendly** | show us the middle |
+| **Wary** | stay between us and the middle, and do nothing |
+| **Demanding** | want from us what would mend it, at once |
+| **Hostile** | drive us back to the way. This is a risky choice like any other (55) |
+
+## 13. Sacred, and who decides: why they refuse
+
+What is sacred can forbid even what would save them. It never explains itself in words. One sees what they do and what they refuse.
+
+| Sacred | They refuse | What moves them |
+|---|---|---|
+| **What the dead left** | to use it, cut it or move it | Somebody who leaves it where it lies |
+| **Giving back** | to accept what they cannot answer | A gift. And whoever took something owes them |
+| **Knowing** | to do what they have not seen done | Showing it |
+| **Obeying** | whatever the one who decides has not said | That one alone |
+| **Being free** | to be led, held or shut in, also for their own good | An open way, and nobody who pushes |
+| **The guest** | to let us do anything dangerous | They do it for us, and may be hurt by it |
+| **Strength** | help, unless it comes from somebody who has proved it | A deed that they cannot do |
+
+| Decides | Before they act |
+|---|---|
+| **Nobody** | Each one has to be won alone |
+| **All** | All have to be there. If one is missing, nothing is decided |
+| **The eldest · one** | This one has to notice you |
+| **A machine** | The same deed always gets the same answer |
+| **The dead** | Only the custom counts. It can be fulfilled, but never talked over |
+
+**With two sides there is still only one who decides,** and this one belongs to the side that was not hit.
+
+**Tables 10 to 13 are Claude's, and ChatGPT checks them in [J-019](../../coordination/jobs/J-019-needs-and-refusals.md).*

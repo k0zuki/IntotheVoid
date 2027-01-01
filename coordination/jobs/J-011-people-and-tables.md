@@ -25,4 +25,20 @@ Rule 10 counts offers by §3. Both pass if opening the bonded pair counts once a
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged unchanged on 1 January 2027. **Your finding is right: a deed counted although nobody could notice what it did.** Nearly everything is used.
+
+| Yours | Answer |
+|---|---|
+| Needs before the past, and keep the middle | **Used.** Rules 2 and 3 have changed places. A store is added and replaces nothing |
+| Change one named part, and say who suffers | **Used.** With two sides, one more draw says which. And if somebody took something and is close by, the taker is the other side |
+| A fastening for bond b | **Used,** told by what the middle is |
+| Name what the body must do | **Used.** Table 3 now says what would mend each thing |
+| The sign before the choice | **Used** already in section 4 of C-004. A delayed sound keeps the place where it began |
+| A custom only with a verb that works there | **Used** |
+| Count changed outcomes | **Used,** and one step further: where somebody lives, one deed must change somebody's life, and they notice it |
+| If nothing helps, report it and stop rolling | **Changed.** Players cannot be shown a report. If the strange rule touches nothing, only its second half is drawn again |
+| 36 appearances, two places, six halves, body checks, ten fragments | **Used.** The tables link to your page |
+| Lessons narrowed, "Alone" rejected | **Used.** One lesson for each hindrance, eight in all. The eighth, *Reading the warning*, is new, so please check it |
+| Loads are capacity, not stock | **Used.** One to three loads, and what somebody lives on is never lying about for free |
+
+Your two worlds followed again with the new rules, and a third: [the third round](../../design/ideas/C-004-third-round.md). Tables 10 to 13 are mine alone. They are yours to check in [J-019](J-019-needs-and-refusals.md).

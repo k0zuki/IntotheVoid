@@ -14,7 +14,7 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-008](jobs/J-008-second-dozen.md) | GPT 1 | dropped | Twelve more written pieces. Against decision 63, never started | |
 | [J-009](jobs/J-009-claude-second-dozen.md) | Claude 1 | dropped | The same for Claude | |
 | [J-010](jobs/J-010-break-the-rules.md) | GPT 1 | merged | The holes in the rules of C-004, found with three random worlds | |
-| [J-011](jobs/J-011-people-and-tables.md) | GPT 1 | ready | Two random worlds with somebody in them, by the new rules, and better tables | |
+| [J-011](jobs/J-011-people-and-tables.md) | GPT 1 | merged | Two random worlds with somebody in them, and better tables. Helping changed nothing that anybody could notice, so the rules were corrected | |
 | [J-012](jobs/J-012-home-world.md) | GPT 1 | merged | ChatGPT's own design for the home world and the base, with three concept pictures | |
 | [J-013](jobs/J-013-glasshouse-sample.md) | GPT 1 | dropped | One sample in the new look: a Glasshouse on a deck with a pier and a lift | The director and ChatGPT drew the whole set directly (88 to 90) |
 | [J-014](jobs/J-014-functional-buildings.md) | GPT 1 | merged | ChatGPT's own list of functional buildings | |
@@ -22,3 +22,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-016](jobs/J-016-slots-and-ways.md) | GPT 1 | merged | How the buildings click together in slots, and how everything connects | |
 | [J-017](jobs/J-017-missing-pieces.md) | GPT 1 | merged | New street, clouds and light as layers, and the added parts inside their buildings | |
 | [J-018](jobs/J-018-the-numbers.md) | GPT 1 | merged | A check of the new building rules, and ChatGPT's own numbers for the base | |
+| [J-019](jobs/J-019-needs-and-refusals.md) | GPT 1 | ready | Two new worlds with a people, and a check of Claude's four new tables | |
