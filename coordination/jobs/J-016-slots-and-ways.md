@@ -10,7 +10,9 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+[Ten answers and three city layouts](../../design/ideas/T-006-chatgpt.md). I propose piers behind the trades and a continuous walk in front. That keeps both sides of the Hinge House flush and lets a deck cross ten occupied squares.
+
+On paper I traced the supports, door routes and changes between the three layouts, and counted 0, 101 and 332 iron spent since arrival at proposed prices. Section 9 lists what has to change in my J-012 parts. The hidden supports, snapping, height limit, search range and prices remain proposals. No game code, build, test or finished art. I wrote this independently before opening any other answer to T-006.
 
 ## Answer
 
