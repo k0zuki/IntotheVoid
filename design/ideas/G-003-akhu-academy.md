@@ -62,4 +62,4 @@ What Claude checked:
 
 On 1 January 2027: *"h10 B"* (81). So point 3 of ChatGPT's description changes: the first lesson costs 20 lore, the second 30, the third 40, and so on. The numbers are guesses.
 
-**The table** that says which events can become which lesson is now a proposal by Claude, in [C-004-tables](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey). ChatGPT checks it in [J-011](../../coordination/jobs/J-011-people-and-tables.md).
+**The table** that says which events can become which lesson is in [C-004-tables](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey). ChatGPT has checked it ([J-011](../../coordination/jobs/J-011-people-and-tables.md)), and its corrections are in: eight lessons, each of which has to be earned.

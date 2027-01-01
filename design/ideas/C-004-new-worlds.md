@@ -15,12 +15,14 @@ Decided: every world is unknown and new (40). An expedition is a small role-play
 
 Every encounter is that sentence, with drawn values in it. The need comes from the species, the change from the environment, the obstacle from the two together, and the way out from what Akhu are and carry.
 
-**A drawn world with a people in it, followed step by step: [the one on the ice](C-004-second-round.md#d--a-new-world-with-a-people).** That is the best way to judge this idea.
+**Three drawn worlds with somebody in them, followed step by step: [the third round](C-004-third-round.md).** That is the best way to judge this idea.
 
 | Page | What it holds |
 |---|---|
 | [Tables](C-004-tables.md) | What every thing, body, force and verb does. **The storyteller itself** |
-| [Second round](C-004-second-round.md) | Four random worlds, followed with these rules |
+| [Third round](C-004-third-round.md) | Three random worlds with somebody in them, followed with these rules |
+| [ChatGPT's two worlds](C-004-gpt-people.md) | How the second rules failed: nobody could notice that help helped |
+| [Second round](C-004-second-round.md) | Four random worlds, followed with the second rules |
 | [ChatGPT's three draws](C-004-gpt-worlds.md) | How the first rules failed |
 | [Claude's first three draws](C-004-three-worlds.md) | How the idea began |
 
@@ -35,7 +37,7 @@ Each value says what it **does**, not what it means. Exactly what, is in the [ta
 | **Who is here** | Of nine worlds, two have nobody living in them (65): one is bare, one holds what a people left behind. The other seven: five a people, two animals *(this split is a guess)* |
 | **Place** | *Tidal reach:* liquid and food, little firm ground. *Basalt vault:* warmth, iron, a ceiling, no light. *Cloud shelf:* light and height, edges, no liquid. *Salt flat:* light, a thin crust, liquid below, no shelter, no iron. *Ice basin:* frozen liquid, stillness, no warmth. *Fungal forest:* food, shelter, a ceiling of caps, soft ground |
 | **What moves here** | *Flood:* lifts what is light, covers what is low. *Cold:* makes stiff, hardens liquid. *Dark:* ends what needs light. *Wind:* carries off what is light, swallows smell and sound. *Shaking:* breaks what is joined, opens and shuts ways. *Spores:* settle and grow on what stands still. **It returns, so it is also the clock** |
-| **Gravity · Air** | Light, like home, heavy · mild, harsh |
+| **Gravity · Air** | Light, like home, heavy: you carry twice as much, as at home, or half · mild, harsh |
 | **What is only here** | Drawn as well, from two halves: *sound, light, weight, warmth, shadow* or *liquid* · *stays where it was left, arrives late, passes over by touch, gathers around iron, turns round from time to time* or *leaves whatever stands still*. That gives 36. What each makes possible is in [table 5](C-004-tables.md#5-only-here-what-each-strange-rule-makes-possible) |
 | **Three things** | One on the way, one in the middle, one beyond, from [table 1](C-004-tables.md#1-things-every-place-has-three) |
 | **The bond** | The middle holds the way · keeps shut what lies beyond · feeds a growth that reaches there |
@@ -53,8 +55,8 @@ Each value says what it **does**, not what it means. Exactly what, is in the [ta
 | **Notices** | Light, sound, smell, trembling, warmth, iron. *It knows nothing of the others.* **It speaks in the way it notices** |
 | **Meets us** | Curious, friendly, wary, demanding, hostile |
 | **Sacred · Decides** | What the dead left, giving back, knowing, obeying, being free, the guest, strength · nobody, all, the eldest, one, a machine, the dead. *Animals have neither* |
-| **Custom** | *Forbids* or *demands* one of the verbs from section 3, on one of the three things. *Only for a people, or what a people left* |
-| **Sides** | One, or two. A second side lives on something else |
+| **Custom** | *Forbids* or *demands* one of the verbs from section 3 that work on it, on one of the three things. *Only for a people, or what a people left* |
+| **Sides** | One, or two. A second side has the same body and lives on something else |
 
 **The past**
 
@@ -68,21 +70,21 @@ Each value says what it **does**, not what it means. Exactly what, is in the [ta
 
 Always asked in this order. Each answer uses only what was drawn, the tables, and the answers before it.
 
-1. **Lay out the place.** Three things, the bond between them, and whatever the strange rule brings along. What can be found, and the trace, get their spots.
-2. **What happened.** Change one thing: before, after, and the sign it left.
-3. **Who is here now?** This decides how the rest is asked.
-   - **Animals or a people:** what they live on is in the middle. If this place cannot give it, the middle is replaced by a small store of it. If they live on nearness, the middle is where they gather.
+1. **Lay out the place.** Three things, the bond between them and how it can be seen, and whatever the strange rule brings along. What can be found, and the trace, get their spots.
+2. **Who is here, and what do they live on?** This comes before anything goes wrong.
+   - **Animals or a people:** they live on the middle. If it does not give what they need, a small store of it is added there ([table 10](C-004-tables.md#10-what-they-live-on-is-in-them)). With two sides, both needs are in the middle, and [table 11](C-004-tables.md#11-two-sides-why-they-cannot-share) says how they trouble each other.
    - **What a people left behind:** their body explains marks, sizes and what they could never reach. Their custom is still to be seen. They want nothing.
-   - **Nobody:** whoever was here once left at most one mark. "Close by" then means "not long ago".
-4. **Why has nobody mended it?** Only for the living. Go through [table 6](C-004-tables.md#6-bodies-can-it-or-can-it-not) and stop at the first "no".
+   - **Nobody:** whoever was here once left at most one mark.
+3. **What happened?** Change one named thing: before, after, the sign it left, and **who suffers from it.**
+4. **Why has nobody mended it?** Only for the living. Say what would mend it, then go through [table 6](C-004-tables.md#6-bodies-can-it-or-can-it-not) and stop at the first "no".
 5. **Too late.** What does the thing that moves here do to each of the three things, to them, and to us?
-6. **Only here.** Which deed does the strange rule make possible, and on which of the three things?
-7. **The price.** Follow the bond. Who or what else changes, if you do it? If nothing does, it is free.
-8. **Us.** Only for the living. What of us do they notice? **What do we notice that they do not?** How do they meet strangers?
-9. **The custom.** Which fact does it tell? Is that still true after what happened?
-10. **The deeds.** At least three that change different things, besides leaving. If there are fewer, the three things are drawn again, not the world.
+6. **Only here.** Which deed does the strange rule make possible? **It must touch something from rules 1 to 4.** If it does not, its second half is drawn again.
+7. **The price.** Follow the bond, and with two sides table 11. Who or what else changes, if you do it? If nothing does, it is free.
+8. **Us.** Only for the living. What of us do they notice, and what do they do first ([table 12](C-004-tables.md#12-us-what-they-notice-and-what-they-do-first))? **What do we notice that they do not?**
+9. **What they refuse.** What is sacred, who decides ([table 13](C-004-tables.md#13-sacred-and-who-decides-why-they-refuse)), and the custom: which fact does it tell, and is that still true?
+10. **The deeds.** At least three besides leaving that **can be reached and end differently,** and one sees the difference. Where somebody lives, **at least one of them changes somebody's life here, and they notice it.** If there are fewer, the three things are drawn again, not the world.
 
-*Rewritten after ChatGPT's check. The first rules asked what goes wrong before anything had been put in place. So its three worlds had nothing to act upon, and in Claude's own three the missing things had been filled in without saying so.*
+*Rewritten twice after ChatGPT's checks. The first rules asked what goes wrong before anything stood there. The second let something be taken before it was known what anybody lived on, and counted a deed even if nobody noticed what it did.*
 
 Then the truth is fixed. It never changes again, except by what you do, so signs never lie. You may load whenever you like (56), but the same gap opens on the same world.
 
@@ -127,7 +129,7 @@ What comes home depends on the place and on what happened there (45):
 | **Often** | A trace, a remedy, something learned, a friend, a wound |
 | **Rarely** | A special building, something unlocked, or a new ability for a building you already have |
 
-**How much?** If the world has food or iron and they took it, each one who returns carries **10 food or 5 iron**. So food from outside pays for the journey and a little more, but never replaces the fields. Whoever dies carries nothing. *(A guess. The tables in [T-007](T-007-the-numbers.md) count nothing from outside.)*
+**How much?** One to three loads are there. If they took them, each one who returns carries **10 food or 5 iron**. So food from outside pays for the journey and a little more, but never replaces the fields. Whoever dies carries nothing. **What somebody lives on is never lying about for free:** whoever takes it takes it from them. *(A guess. The tables in [T-007](T-007-the-numbers.md) count nothing from outside.)*
 
 ## 7. So that nothing comes back
 
@@ -181,13 +183,21 @@ Resolve the affected side and any absent side before rules 3 and 6. In B, rule 1
 
 For rule 5, name the exact deed that becomes impossible if we remove only the strange property. None of these three draws supplies one. A delayed shadow gives a clear picture. What responds to shade? Until something does, we have no new action. [Proposed corrections](C-004-gpt-worlds.md#proposed-corrections) · [Twenty fragments](C-004-gpt-worlds.md#twenty-fragments).
 
+### Second round · J-011
+
+**Change the order of rules 2 and 3.** [My two new draws](C-004-gpt-people.md) both gave a fungal forest and two sides. In one, somebody took part of the source. Then the rules can replace that source to provide what the inhabitants live on. Put both supplies on the drawn middle first. Remove a particular part and keep its mark. Give a custom a verb that once worked on the named surface.
+
+The animal world gave me neither a story nor a puzzle. Moving light does nothing that a smell-only animal can notice. The people's delayed calls gave me a timing puzzle. An unheard answer and an answer still travelling could matter very differently. Preserve who sent it and when it arrives.
+
+[Table proposals](C-004-gpt-people.md#what-to-change) · [Academy](C-004-gpt-people.md#lessons) · [Cargo](C-004-gpt-people.md#what-comes-home) · [Ten fragments](C-004-gpt-people.md#ten-fragments). Before charging lore, require evidence that a survivor overcame the named obstruction. Hand signs will do nothing for a sound-only listener, however late the call arrives.
+
 ## Claude
 
 **Support.** What could go wrong:
 
-- **Correct but cold.** A problem that follows from the facts is always logical. It is not always moving. The nearness between bodies, what is sacred, and what happened must weigh as much as physics.
+- **Correct but cold.** A problem that follows from the facts is always logical. It is not always moving. ChatGPT called its two worlds "neither" story nor puzzle, and "a timing puzzle, barely". Tables 10 to 13 are the answer to that: who is starving can be seen, two sides can both be right, and what is sacred can forbid what would save them.
 - **Too much physics.** The player must understand the strange rule after one scene.
-- **Rules with holes.** Where the rules say nothing, the game would be silent. ChatGPT found the largest one: values without things. What is still missing stands at the end of [the second round](C-004-second-round.md#what-holds-and-what-does-not).
+- **Rules with holes.** Where the rules say nothing, the game would be silent. ChatGPT found the largest one: values without things. What is still missing stands at the end of [the third round](C-004-third-round.md#what-holds-and-what-does-not).
 - **Pictures.** One picture for each world (57), assembled from the same values.
 
 ## Director
