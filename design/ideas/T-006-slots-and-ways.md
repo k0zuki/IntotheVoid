@@ -1,5 +1,5 @@
 # T-006 · How do the buildings click together, and how does everything connect?
-STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 are answered (85 to 87), lifts run outside (89), nothing builds itself (92), the other rules are open
+STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 are answered (85 to 87), lifts run outside (89), nothing builds itself (92), you build from below (94). The limits are working values until the director changes them
 
 - **Problem:** building should feel like Lego. But everything must stand, and everything needs a way to the ground floor (43). Nobody should have to fiddle with single steps.
 - **What you see:** you hold a Foundry over the city. It clicks into place, and you see what it still lacks. *Changed by 92: at first the missing parts were to appear by themselves.*
@@ -64,9 +64,9 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 2. **Fitting.** A building clicks to the nearest place where it fits, less than one slot away. If two are equal, the one closer to the gate. Floors, piers, bridges, stairs and lifts click in the same way. Nothing jumps to a distant gap.
 3. **Standing.** Under every slot of a building there is street or deck. A deck rests on at least two piers, at most 4 slots apart, and reaches at most 1 beyond the last. A pier is at most 3 high from floor to floor. Roofs, bridges and stairs carry nothing.
 4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). ✔ A lift runs in front of the buildings on a line of the grid and takes no slot (89). It must not cover a door or a moving part. A bridge needs street or deck at both ends. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count. ✔ A building without a way may stand, but it is dark and does not work (85).
-5. **Placing.** ✔ You place every part yourself. The game never adds, chooses or pays for one (92). You draw a part in one stroke: a pier up from the floor, a deck from pier to pier, a bridge, a stair or a lift from floor to floor. Ends that meet join at once. You build from below: first piers, then the deck, then the building. The way can come before or after.
+5. **Placing.** ✔ You place every part yourself. The game never adds, chooses or pays for one (92). You draw a part in one stroke: a pier up from the floor, a deck from pier to pier, a bridge, a stair or a lift from floor to floor. Ends that meet join at once. ✔ You build from below (94): first piers, then the deck, then the building. The way can come before or after.
 6. **Saying no.** It marks the slot that is in the way, or the place where a pier or a deck is missing, and the iron you lack. It only shows this and builds nothing. A missing way is never a no: you may place the building and connect it later (85).
-7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. A pier or a deck cannot be taken out while something rests on it, and the game shows what does. If you take out a way, you see which buildings go dark. ✔ Moving a building is free (87). Its new place needs street or deck first, and its old parts stay where they are until you take them out.
+7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. ✔ A pier or a deck cannot be taken out while something rests on it, and the game shows what does (94). If you take out a way, you see which buildings go dark. ✔ Moving a building is free (87). Its new place needs street or deck first, and its old parts stay where they are until you take them out (94).
 8. **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside. A side room or an empty slot between them breaks the pair.
 
 ### Checked by hand
@@ -130,4 +130,6 @@ On 1 January 2027: *"h14 C"* (91).
 
 On 1 January 2027, to the rules above: *"no automatic building"* (92). Claude changed rules 2, 5, 6 and 7 to fit. ChatGPT has not seen the new version. The two full answers by ChatGPT and Claude still describe the automatic way and are only kept as a record.
 
-The director did not mention the other rules, so they stay open.
+On the same day, to the three new rules in 5 and 7: *"yes, build from below. yes again. yes"* (94). The limits were not answered. They stay as they are until the director wants them changed.
+
+**Next:** ChatGPT checks the new version, and both propose the numbers, in [T-007](T-007-the-numbers.md).
