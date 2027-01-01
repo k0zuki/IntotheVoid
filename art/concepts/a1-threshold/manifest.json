@@ -1,0 +1,150 @@
+{
+  "job": "Direct request · refine A1 scale, ground-level architecture and Grand Void pulse",
+  "method": "Built-in image generation for the new threshold, approach and clear weight wells. Registered artwork and transparent parts assembled at city scale. Motion study based on the project's crossing artwork and choreography.",
+  "source": {
+    "A1": "https://github.com/k0zuki/IntotheVoid/tree/52c3997bd277d1cfcf60d1051247e563962378ad/art/concepts/base-city",
+    "opening": "https://github.com/k0zuki/IntotheVoid/blob/4c6f2dffb20411a68cf739ae24647f8ec1355dba/game/crossing.js",
+    "scale": "devkit/Source/Akhu-F/Expedition-01/05-Siv-Envoy/sprites.png · first idle frame",
+    "motion_textures": [
+      "game/art/fittings.webp",
+      "game/art/threshold.webp",
+      "game/art/red-thread.webp"
+    ],
+    "regions": "Crops use x, y, width, height from the top left on A1."
+  },
+  "items": [
+    {
+      "file": "a1-empty.png",
+      "subject": "Unbuilt city at rest",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled view including both weights, cables and inlays."
+    },
+    {
+      "file": "a1-first-street.png",
+      "subject": "Three first-turn buildings",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Reuses the earlier founding overlay."
+    },
+    {
+      "file": "a1-grown.png",
+      "subject": "Both developed wings",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Reuses the earlier grown overlay."
+    },
+    {
+      "file": "base.png",
+      "subject": "Foundation with clean weight wells",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": [
+        {
+          "target": "Pylon feet and upper stair",
+          "input_1": [
+            642,
+            392,
+            390,
+            260
+          ],
+          "input_2": "First-turn A1 at [505,445,664,496]",
+          "text": "Use case: precise-object-edit. Ground-level refinement of an existing fine pixel-art game environment, Into the Void. The FIRST image is the EXACT CROP to edit in place and return. The second image is ONLY to understand the scale of doors on the distant houses at street level. No houses in the edited crop. Return ONLY the first crop, landscape 3:2, exact same close-up camera, same scene. Do NOT zoom out. We cannot see the tops of the two monoliths. The brilliant gold narrow opening continues off the top image edge. \nKeep all the existing geometry down to the pixel: preserve the entire upper half, preserve the clouds and mountains at the edges, the massive rough charcoal vertical basalt facets, keep the monoliths' cut side profiles unchanged. Preserve both perfectly straight parallel inner edges enclosing an absolutely EMPTY luminous strip at center between x=45% and 55%. Do not widen it at the base. The perfectly flat east-west street still runs along the very bottom 6% of the frame. \nCHANGE ONLY the staircase and the feet of the pylons just ABOVE this street. 1. The ten giant glowing slab steps at bottom center are BADLY out of scale! REMOVE them entirely. WITHIN THE SAME SMALL TRAPEZOID at the bottom, replace with about THIRTY-FIVE DELICATE THIN dark basalt stair treads between the street and opening. Like thin horizontal ruled lines, tiny steps in two or three shallow flights, a short halfway landing, narrow dark risers glinting gold along their worn edges, luminous reflection up their middle, low and slim bevelled kerbs beside them with inset brass strips. Stairs rise from 94% canvas height up to 69% canvas height. Bottom stair width just 21% of full picture, top width 10%. Reflected sunlight, preserve detail even against the light. This is a walkable passage. \n2. Make the colossal weight of the pylons meet the ground. On each side of the new stair, sculpt the very base of each monolith into three nested asymmetrical bevelled stone feet, angular and heavy but shallow terraced corbels growing out of the pylon face. Keep the outside edges INSIDE their existing silhouette. They MUST NOT rise into or straddle the central slit or block the steps. Slim stepped inlaid brass channels turn from the level street at each foot up diagonally into the old vertical golden seams. Let these hold a substantial recessed narrow bronze sliding lock on each side, dark inset slots with just a subtle amber bevel, paired, precision-cut into the stone, quiet at rest, ready to conduct a light pulse. The center stair remains dominant. Clear rectangular interlocking planes. No technological gadgetry. Tiny details in a few places surrounded by calm, severe stone. No embellishment higher up. \nMatch the same game hand-painted fine pixel-art cel shading, sharp deep ink shadows, slate-charcoal basalt and subtle aged bronze with golden reflected light. No big glowing light fixtures, torches, braziers, vegetation, people or silhouettes, text, glyphs, ring, circles, gears, cables, steampunk, markings, arrows, numbering or HUD. No extra object or floating debris in the empty sky or gate. Single seamless art asset only."
+        },
+        {
+          "target": "Approach",
+          "input_1": [
+            505,
+            445,
+            664,
+            496
+          ],
+          "input_2": "First-turn A1 at [505,445,664,496]",
+          "text": "Use case: precise-object-edit. Redraw only the broad FOREGROUND STAIRCASE in the lower half of an existing original game background, Into the Void. The first input is the full edit target. Return the same 4:3 image in the identical framing and perspective. Second image shows scale ONLY. No houses or details from that second image in the finished output. No zoom or crop. Keep the gate, sky, horizontal road, clouds, and arched bridge IDENTICAL. The street runs horizontally across the entire picture at 40% height. Leave the entire street free. Keep all edits entirely below that level and in the central area of the picture.\nThe enormous staircase below the street in the foreground has steps much too large. Make it legible as a very long walk to a colossal gate far away. Replace this huge unbroken flight with THREE gracefully foreshortened flights of many much smaller and shallower worn stone steps connected by TWO flat rectangular stone rest landings. At least sixty individually discernible thin horizontal tread edges total, much denser small step spacing near the street, slightly larger near the bottom of frame. Each step is a delicately drawn hairline brass glint on dark basalt. The two rest landings must be unmistakable flat platforms of paving stones in perspective, each a few steps deep. Keep the existing central axis, same original framing, and exactly the same outside wall silhouette. Let the walkable steps themselves be noticeably narrower throughout, only about 13% of the whole picture width where they meet the street, widening to about 40% of the canvas at the near bottom edge. Pave the resulting shoulders with charcoal stone. Thick, severe, stepped cheek walls and recessed narrow parapets INTEGRATED into the existing walls, running alongside the stair in perspective. A single hairline recessed aged golden metal inlay follows the pitch and the two flat landings along each cheek wall. At each change of pitch there is ONE low, modest chamfered square stone terminal on each side, with a tiny brass notch, below waist height. All this is part of the one stone stairway. The monumental approach falls away off the bottom edge toward the viewer just as before. The upper half of the image, the center of the brilliant gate, both arched galleries beside the foreground stairs, street height and gate itself MUST remain as they are.\nPreserve the amazing peach-gold reflection down the center from the opening, quieter toward the camera. Same original fine painterly pixel art with rich ink shadows and crisp weathered seams at city scale. No people of any size, no statues, poles, braziers, fires, trees or buildings. No bright added lamps, no steampunk machinery, no fantasy ornament, signs, numbers, UI or text, no guardrails in the middle. Show only the single clean background."
+        },
+        {
+          "target": "Clear wells",
+          "input_1": [
+            0,
+            0,
+            1672,
+            941
+          ],
+          "text": "Use case: precise-object-edit. This is the background layer for the user's own game. Keep this exact entire image, same size and aspect 16:9. Make ONE subtle clean-up ONLY. At the two OUTERMOST ends of the bridge, below the street level at extreme LEFT and extreme RIGHT, there is a small dark pair of cables and pointed hanging plumb bob on each end. Remove ONLY THOSE TWO SUSPENDED WEIGHTS AND THEIR DANGLING CABLES, from TOP to BOTTOM, so they can be animated independently later. Replace with matching empty pale peach lavender mountain mist background and cloud where those thin ropes and weights were. Leave both small square brass end fittings ON the edge of the road exactly where they are, undisturbed. Preserve absolutely all other pixels. Keep the same perfectly straight street, the two open vaults, all their tiny windows, small exterior stairs, original large central stair, clouds, light, mountains, sky and monolithic gate in exactly the same positions, framing, drawings, colours and textures. No zoom or crop. No other change, no extra detail, no figures, text, graphics or markings."
+        }
+      ],
+      "notes": "The two flights around the street stay in the painting. See pulse-layout.json for their lighting."
+    },
+    {
+      "file": "inlays.png",
+      "subject": "Idle channels, contact plates and lock seats",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Transparent. The slides and light move during the preview."
+    },
+    {
+      "file": "stair-scale.png",
+      "subject": "A1 stair scale comparison",
+      "size": [
+        1582,
+        732
+      ],
+      "prompt": null,
+      "notes": "Single envoy shown only for scale."
+    },
+    {
+      "file": "weight-east.png",
+      "subject": "Eastern counterweight",
+      "size": [
+        34,
+        103
+      ],
+      "prompt": null,
+      "notes": "Isolated from the selected A1 at its original scale."
+    },
+    {
+      "file": "weight-west.png",
+      "subject": "Western counterweight",
+      "size": [
+        34,
+        103
+      ],
+      "prompt": null,
+      "notes": "Isolated from the selected A1 at its original scale."
+    },
+    {
+      "file": "pulse-cues.png",
+      "subject": "Six cues of the opening",
+      "size": [
+        1580,
+        1485
+      ],
+      "prompt": null,
+      "notes": "Frames from the stand-alone art preview."
+    },
+    {
+      "file": "opening-reference.mp4",
+      "subject": "Silent 9.75 s opening study at 24 fps",
+      "size": [
+        1024,
+        576
+      ],
+      "prompt": null,
+      "notes": "Compressed reference. Ends before camera travel."
+    }
+  ]
+}
