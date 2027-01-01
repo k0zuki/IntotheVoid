@@ -12,7 +12,7 @@
 - ✔ A building is not a room with ten people. Whole communities live there and spend their lives on one task. The city has many hundreds of people, later a few thousand (69).
 - ✔ The clouds below the city rise with the Danger, and the light in the Grand Void fades with the Purpose (70).
 - ◇ You have few hands and many wishes: what to staff, what to build, what to save.
-- ✔ The buildings: one for food that can be extended, the Foundry, the Mask House, the Archive, the Workshop, and one more later (72 to 76).
+- ✔ The buildings: one for food that can be extended, the Foundry, the Mask House, the Archive, the Workshop, and one more later (72 to 76). Food, Foundry and Mask House stand from the first turn (77).
 - ✔ New specialists are made in the Mask House, which also mends cracked masks (24, 74). Each looks different, and only the tool shows the role (25).
 
 ## The crossing

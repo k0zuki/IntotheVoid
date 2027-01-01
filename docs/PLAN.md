@@ -15,7 +15,6 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 | 3 | Start ChatGPT with *"Do job J-015."* It looks for [a later building](../design/ideas/T-005-later-building.md). Claude does the same, then you choose | Now. It can run beside J-011 |
 | 4 | Find a look for the city with ChatGPT (67). [What every picture can keep](../design/ideas/T-003-home-world.md#while-the-look-is-being-tried-out) | Whenever you like |
 | 5 | Are the other rules and sizes in [T-003](../design/ideas/T-003-home-world.md#together) right? | Yes. It can wait |
-| 6 | H9: what stands on [the first turn](../design/ideas/T-004-functional-buildings.md#four-choices-for-the-director)? | A: Glasshouse, Foundry and Mask House, and iron for one more |
 
 Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
 

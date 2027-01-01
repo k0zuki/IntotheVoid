@@ -1,5 +1,5 @@
 # T-004 · Which functional buildings are there?
-STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is still open
+STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is answered too (77)
 
 - **Problem:** the list comes from the old game. Some buildings lost their work, others do the same (see [C-007](C-007-buildings.md)). The director wants this settled before the first turn (68).
 - **What you see:** you can afford one building. Three would help you, each in a different way.
@@ -95,4 +95,5 @@ ChatGPT's rule, which Claude supports: first look at what really changed out the
 On 1 January 2027: *"glasshouse and orchard - keep only 1 food making option, but it can be upgraded/expanded. foundry - ok. mask house - ok, but 2 shifts to heal, 3 shifts for new specialist. and only keep 4 specialists in choice tab, you can reroll one when 3 shifts pass if there is no empty slot. archive - ok. workshop - ok. h6 - new building later ok, but not the guest court, something else. let's work on some options. h7A h8A"*
 
 - **H6:** a later building, but another one (75), see [T-005](T-005-later-building.md). **H7:** A (74). **H8:** A (76).
-- **H9 and the rest** were not mentioned and stay open.
+- **H9:** *"h9 mask house, food building and foundry"*, so A (77).
+- **The rest** was not mentioned and stays open.
