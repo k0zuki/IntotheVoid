@@ -51,7 +51,7 @@ Its buildings are heavy, overlap like the robes of the Akhu, and each trade has 
 - **The ground floor is the old street.** It alone joins the two wings. The stair, its landing, the pylons and the gap stay free.
 - **The city grows outward and upward,** and no edge of the screen stops it. Under the street there are only supports in the rock.
 - **A grid of 48 pixels** in the full view, shown only while you place something. No plots, no separate houses.
-- **Connecting in one stroke:** you drag from a door to the street. The game lays the shortest stair, and offers a lift. If nothing fits, it shows where a landing or a support is missing.
+- **Connecting in one stroke:** you draw each stair, lift or bridge from floor to floor. ✔ The game adds nothing by itself (92). If something does not fit, it shows where a landing or a support is missing.
 - **The old buildings belong to another people** and are redrawn. What each one does stays.
 
 ### Where they differed, and what is proposed

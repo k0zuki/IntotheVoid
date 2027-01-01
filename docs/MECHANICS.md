@@ -45,7 +45,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 - **Rules with holes.** Where a drawn world gives no answer, the encounter stops. What is still open is named in [the second round](../design/ideas/C-004-second-round.md#what-holds-and-what-does-not).
 - **Pictures for worlds nobody has drawn.** One for each world, assembled from parts. This needs a plan together with ChatGPT.
 - **A blind choice can feel unfair.** Every world must have something for at least five of the six specialties (C-004).
-- **Connecting buildings can become a chore** (C-005).
+- **Connecting buildings can become a chore** (C-005), all the more since the player places every part (92). Each part is therefore one stroke ([T-006](../design/ideas/T-006-slots-and-ways.md#the-rules-in-order)).
 - **Sentences that come back** are noticed quickly. The game remembers what it has shown (C-006).
 - **Saving freely takes away fear.** So a result never changes by loading, only by choosing differently (C-003).
 - **No alarm.** Without a blow, the city must show by itself how bad things are (C-002).
