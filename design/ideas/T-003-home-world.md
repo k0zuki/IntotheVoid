@@ -62,17 +62,23 @@ Its buildings are heavy, overlap like the robes of the Akhu, and each trade has 
 | **Height** | What a lift can reach: 6, later 10 | A line at 6, 9 and 12 | **The reach of the lift.** And nothing rises above the tips of the Grand Void |
 | **Steps** | Half units | Whole units | **Whole units.** Half ones create small stairs that nobody asked for |
 | **Neighbours** | One: a Foundry warms one Glasshouse | Three | **The one.** You see a copper line under the walk, and it gives 1 food |
-| **Growing** | One added part, inside or beside ([G-002](G-002-modular-upgrades.md)) | Buildings do not grow. You build a second one | Question H8 in [T-004](T-004-functional-buildings.md#four-choices-for-the-director) |
+| **Growing** | One added part, inside or beside ([G-002](G-002-modular-upgrades.md)) | Buildings do not grow. You build a second one | ✔ **One added part,** inside or beside (76) |
 
 ### The parts
 
-| Part | At first | Better, from special materials |
-|---|---|---|
-| **Pier** | Carries a deck up to 3 high | 5 high, and narrower |
-| **Deck** | 4 wide between two piers, 1 beyond the last. Carries buildings | 2 beyond the last |
-| **Bridge** | 3 wide. Carries only people | 5 wide |
-| **Stair** | 1 up for 1 across | 2 up for 1 across |
-| **Lift** | 1 wide, 6 high, stops at every deck | 10 high |
+| Part | Iron | At first | Better, from special materials |
+|---|---|---|---|
+| **Pier** | 2 | Carries a deck up to 3 high | 5 high, and narrower |
+| **Deck** | 4 | 4 wide between two piers, 1 beyond the last. Carries buildings | 2 beyond the last |
+| **Bridge** | 3 | 3 wide. Carries only people | 5 wide |
+| **Stair** | 3 | 1 up for 1 across | 2 up for 1 across |
+| **Lift** | 12 | 1 wide, 6 high, stops at every deck | 10 high |
+
+✔ Decks, piers and stairs cost a little iron, and a lift costs more (82). **The prices are Claude's guesses,** and a price for bridges is only proposed.
+
+- **One deck with two piers and a stair** comes to 11 iron, about half a turn of one Foundry and a third of a building. With a lift instead of the stair it is 20.
+- **You cannot get stuck:** a building on the street needs no part at all. Only building upward costs extra.
+- **They still do not raise the Danger.** Proposed: whoever takes a part away gets its iron back, so that rebuilding is never punished.
 
 *Kink:* on a deck 3 high, a building of 4, such as the Watch, does not fit underneath. It then stands in the open, or on top.
 

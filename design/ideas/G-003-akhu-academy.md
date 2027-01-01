@@ -1,5 +1,5 @@
 # G-003 · An Academy for the Akhu
-STATUS: OPEN. The Hinge House and the rule about lore are decided (79, 80). The Academy waits for the director, [H10](#director)
+STATUS: DECIDED. The Academy comes, and each lesson costs more than the last (81). The Hinge House and the rule about lore are decided too (79, 80). Numbers and lessons are still proposals
 
 ### Choices from the director
 
@@ -58,4 +58,8 @@ What Claude checked:
 
 ## Director
 
-**H10 · Shall the Archive become an Academy that teaches the whole people?** **A** yes, as ChatGPT describes it · **B** yes, and each lesson costs more than the last · **C** no. *Claude recommends B.*
+**H10 · Shall the Archive become an Academy that teaches the whole people?** **A** yes, as ChatGPT describes it · **B** yes, and each lesson costs more than the last · **C** no. *Claude recommended B.*
+
+On 1 January 2027: *"h10 B"* (81). So point 3 of ChatGPT's description changes: the first lesson costs 20 lore, the second 30, the third 40, and so on. The numbers are guesses.
+
+**Still missing:** the table that says which events can become which lesson.
