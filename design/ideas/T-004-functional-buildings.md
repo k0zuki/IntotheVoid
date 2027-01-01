@@ -58,7 +58,7 @@ From [G-002](G-002-modular-upgrades.md), ✔ in principle (76):
 | With the bed in a room **beside it** | 6 × 2 | 3 | 90 |
 | A second Glasshouse | 8 × 2 | 4, but it brings 1 | 120, but it eats 10 |
 
-One part for each building. Moving it costs that building its work for one turn. An added room raises the Danger by 1, a new building by 2.
+One part for each building. Moving it is free, like moving a building (87). An added room raises the Danger by 1, a new building by 2.
 
 **Without the Orchard the trouble with it is gone too:** it had been the better choice as long as there was room.
 
@@ -68,7 +68,7 @@ One part for each building. Moving it costs that building its work for one turn.
 
 - **Proposed:** 10 iron to fit it. A lesson takes one crew and two turns.
 - ✔ **Each lesson costs more than the last.** Proposed: 20, 30, 40 lore. One discovery gives 20, which also mends two masks.
-- **Open:** what each lesson does at home. [The table of lessons](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey) asks for one effect in the city. It waits for T-006, because some lessons change how one builds and moves parts.
+- **Open:** what each lesson does at home. [The table of lessons](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey) asks for one effect in the city. It had to wait for T-006, because some lessons change how one builds and moves parts.
 - Inside the Archive you either read or teach. With a side room, or beside the Hinge House, both work at once.
 
 ### How the Mask House works

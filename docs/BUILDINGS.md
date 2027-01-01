@@ -34,7 +34,7 @@ The shapes are ChatGPT's suggestions from [J-012](../design/ideas/T-003-chatgpt.
 
 - **People live in it.** There are no separate houses (53). About 200 Akhu live and work in each. In the full view one of them is about 5 pixels high, so doors and windows are tiny.
 - **One shared base.** The same foot, one door to the street and strips of small windows. The trade stands above it.
-- **Three signs, independent of each other:** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached.
+- **Three signs, independent of each other:** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached. A building without a way is completely dark (85).
 - **A place for the added part** (76): an opening of 2 × 1 units in the middle, directly above the bottom row. The Hinge House has none.
 - **Nothing stands on a roof.** Buildings stand on the street or on a deck. A deck above hangs about 8 pixels down, so the top 8 pixels of a building 3 high stay plain (proposed).
 

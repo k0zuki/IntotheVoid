@@ -65,7 +65,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - ✔ **What the Akhu want:** something or someone that they desperately need for their purpose (33).
 - ✔ **Pressure:** what the city does feeds the danger. The higher it is, the worse everything slowly gets (37). Staying at home without exploring is bad too, because the purpose sinks (32, 36).
 - ✔ **No last goal:** each find opens a larger search (38).
-- ✔ **Building:** freely. Functional buildings need a fixed space, and stairs, lifts, bridges and supports connect them to the ground floor (43). Decks, piers and stairs cost a little iron, a lift more (82).
+- ✔ **Building:** freely. Functional buildings need a fixed space, and stairs, lifts, bridges and supports connect them to the ground floor (43). Decks, piers and stairs cost a little iron, a lift more (82). New street gets dearer the further out it goes (86). Moving a building is free (87), and a building without a way stays dark (85).
 - ✔ **Learning:** the Archive can become an Academy. It teaches the whole people what its specialists lived through, and each lesson costs more than the last (81).
 
 ## ? What must be settled next
