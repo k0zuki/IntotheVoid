@@ -118,5 +118,6 @@ The director's own words from `Docs/Creative-Briefs.md` in the devkit. The dates
 | 100 | 2027-01-01 | Very far away stand faint, broken towers, and the game never explains them. There is no other living city. | The same answer as 99. |
 | 101 | 2027-01-01 | Each building shows three things: small lights when people live in it, a moving part when it works, an open door when it can be reached. | The same answer as 99. *Claude's reading:* where a roof tip covers the door (93), the mark on the walk shows it instead. |
 | 102 | 2027-01-01 | Special materials later improve the connecting parts, such as longer bridges and higher lifts. | The same answer as 99. How much better each part gets stays a guess. |
+| 103 | 2027-01-01 | In about half of the worlds with somebody in them, two sides cannot both be helped. In the others, help can simply be good. | The director chose 26 A of three. Claude had recommended it: if every world hurts somebody, nobody wants to help any more, and if none does, the choices weigh little. No separate reason was given. |
 
 **Not decided, although it can be played:** every number, the six destinations, the twelve districts, what the Envoy can do on a journey, and how specialists are made, learn, are hurt and die.
