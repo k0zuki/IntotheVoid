@@ -45,6 +45,7 @@ Decided by the director, see [`docs/DECISIONS.md`](docs/DECISIONS.md):
 | For | Newest | Also useful |
 |---|---|---|
 | The Akhu: masks, clothing, tools | A74, A75, A76, and `Source/Akhu-F/` for the small figures | A70 for how a tool is held, `Docs/People.md` |
+| Which buildings there are, their sizes and states | [`docs/BUILDINGS.md`](docs/BUILDINGS.md), the only current list (83) | Its J-012 pictures, as one possible look |
 | The city and its parts | A54 to A57, A60, A61 | A53 for the full size of the late city |
 | The Grand Void | A59 | `Film/Grand-Void-Fixed.mp4` |
 | Other worlds | A58, A62 | A36 to A46 |

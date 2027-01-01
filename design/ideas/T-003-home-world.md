@@ -84,6 +84,8 @@ Its buildings are heavy, overlap like the robes of the Akhu, and each trade has 
 
 ### The sizes
 
+**The current sizes are in [BUILDINGS.md](../../docs/BUILDINGS.md).** What follows is the older, longer list.
+
 Wide × high, mostly ChatGPT's: Glasshouse 4 × 2 · Orchard 6 × 2 · Foundry 4 × 3 · Granary 3 × 3 · Archive 4 × 3 · Infirmary 3 × 2 · Watch 1 × 4 · Workshop 4 × 2 · Guest Court 4 × 2 · Listening House 2 × 3. The Mask House is listed as 4 × 2 but drawn higher, so 4 × 3 is proposed.
 
 ### What each building shows

@@ -9,6 +9,7 @@ On Lif Khuf, many hundreds of Akhu, later a few thousand, live and work in the W
 |---|---|
 | **Where are we, and what waits for the director?** | [docs/PLAN.md](docs/PLAN.md) |
 | **What is decided?** | [docs/DECISIONS.md](docs/DECISIONS.md) |
+| **Which buildings are there, for the art?** | [docs/BUILDINGS.md](docs/BUILDINGS.md) |
 | **Who is doing what right now?** | [coordination/BOARD.md](coordination/BOARD.md) |
 | **What ideas are being discussed?** | [design/ideas/](design/ideas/README.md) |
 | **How do we work?** | [AI_WORKFLOW.md](AI_WORKFLOW.md) |

@@ -1,5 +1,5 @@
 # T-004 · Which functional buildings are there?
-STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is answered too (77), and the Archive can become an Academy (81)
+STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is answered too (77), and the Archive can become an Academy (81). The list is final (83), and [BUILDINGS.md](../../docs/BUILDINGS.md) has it for the art. The numbers are open
 
 - **Problem:** the list comes from the old game. Some buildings lost their work, others do the same (see [C-007](C-007-buildings.md)). The director wants this settled before the first turn (68).
 - **What you see:** you can afford one building. Three would help you, each in a different way.
