@@ -1,5 +1,5 @@
 # G-003 · An Academy for the Akhu
-STATUS: OPEN. The Academy is a proposal.
+STATUS: OPEN. The Hinge House and the rule about lore are decided (79, 80). The Academy waits for the director, [H10](#director)
 
 ### Choices from the director
 
@@ -46,4 +46,16 @@ This gives the player a reason to rearrange the city as soon as an important dis
 
 ## Claude
 
+**Support, with one change.** It gives lore a third use, needs no further building, and each city learns from what it has really lived through (63). It also keeps experience and contacts with the person (24).
+
+What Claude checked:
+
+- **Lore is scarce enough.** One discovery gives 20 lore. That is one lesson, or two mended masks. So every lesson is a choice against the Mask House.
+- **The ten units are right,** and so is the choice inside the Archive between reading and teaching.
+- **The danger: everything only becomes easier.** Lessons last for ever and cost the same each time. After ten of them the harsh places (51) hardly hurt. And the cities grow alike, because in the end each has learned everything.
+- **Change:** each lesson costs 10 lore more than the last: 20, 30, 40. Then a city learns a few things and has to choose which.
+- **Missing:** a table that says which events can become which lesson. Without it the three examples would soon be the only ones. It belongs beside the [tables of C-004](C-004-tables.md).
+
 ## Director
+
+**H10 · Shall the Archive become an Academy that teaches the whole people?** **A** yes, as ChatGPT describes it · **B** yes, and each lesson costs more than the last · **C** no. *Claude recommends B.*

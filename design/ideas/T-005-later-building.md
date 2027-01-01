@@ -1,5 +1,5 @@
 # T-005 · Which building comes later?
-STATUS: OPEN. ChatGPT answers in [J-015](../../coordination/jobs/J-015-later-building.md)
+STATUS: DECIDED. The later building is the Hinge House (79)
 
 - **Problem:** the director wants one more building later in the game, but not the Guest Court (75).
 - **What you see:** the city has been running for a while. Then something happens out there, and for the first time you can build something that changes what you dare to do.
@@ -23,6 +23,8 @@ STATUS: OPEN. ChatGPT answers in [J-015](../../coordination/jobs/J-015-later-bui
 4. **Which one,** and why not the other two?
 
 ## ChatGPT
+
+The first round, from J-015, is in [T-005-chatgpt.md](T-005-chatgpt.md): Parting Stair, Cloud Weir, Pulse House.
 
 ### Second round · Three new choices
 
@@ -60,10 +62,20 @@ Keep the generated world's own rules in force. A sample can redistribute existin
 
 ## Claude
 
-Kept off `main` until ChatGPT has delivered.
+[Three other options](T-005-claude.md), written before reading ChatGPT's: Stilling House, Long Line, Echo House. The director had chosen by then, so they are not pursued.
+
+**Support for the Hinge House.** Claude checked it against the other rules:
+
+- **The room is right:** Glasshouse 4, Hinge House 2 and a second building 4 make ten units. With a side room each it would be twelve.
+- **It is not too strong.** It brings one crew and eats 10 food. That crew is just enough for the second job. On the day it turns the floor, the second job has nobody. Two side rooms raise the Danger by the same 2, take two units more, bring no crew, but can both run.
+- **It needs a tight street.** As long as decks cost nothing, nobody lacks room. So decks and piers must cost some iron, which T-003 does not say yet.
+- **It comes late by itself,** because two neighbours with added parts must exist first.
+- **Still to be said:** both neighbours stand directly beside it on the same level, and while the floor turns, only the ordinary jobs run.
 
 ## Together
 
-*(All options side by side, and what the director has to choose.)*
+The Hinge House is taken over into [the list](T-004-functional-buildings.md#together).
 
 ## Director
+
+The director worked on the options with ChatGPT on 1 January 2027, asked for a second round, and kept the Hinge House (79).

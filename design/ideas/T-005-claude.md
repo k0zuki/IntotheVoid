@@ -1,6 +1,6 @@
 # T-005 · Claude's answer: a later building
 
-> Written before ChatGPT delivered J-015, and not merged until then. **All of it is a proposal, every name and number is a guess.** Nothing was built or played.
+> Written before ChatGPT delivered J-015. Not pursued: the director chose the [Hinge House](T-005-later-building.md) (79). **All of it is a proposal, every name and number is a guess.** Nothing was built or played.
 
 ## 1. Three options
 

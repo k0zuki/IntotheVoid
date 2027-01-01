@@ -20,4 +20,8 @@ Wounds and traces were assumed by crossing number. Their frequency and the openi
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged, together with the second round and G-003, which the director made with ChatGPT.
+
+- **Used:** the Hinge House (79), the eight turns, the free choice to keep all four specialists, three turns also after a total loss, and progress that is kept.
+- **Checked:** food, iron, Danger and Purpose of both eight-turn cities are right.
+- **Not pursued:** Parting Stair, Cloud Weir, Pulse House, Mask Choir and Confluence. The Parting Stair and the Confluence would fit as rare abilities from other worlds (45).
