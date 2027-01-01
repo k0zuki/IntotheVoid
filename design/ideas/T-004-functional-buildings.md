@@ -30,6 +30,8 @@ STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76).
 
 **A new word:** the group of workers that a building needs is now a **crew**. *Shift* meant that here before, while the director uses it for a turn.
 
+**The current numbers are in [T-007](T-007-the-numbers.md#the-numbers).** Where they differ from this page, T-007 counts.
+
 ### The list
 
 | Building | Space | Its one job | What you ask yourself | Runs on | Gives each turn |

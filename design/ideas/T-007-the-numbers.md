@@ -1,5 +1,5 @@
 # T-007 · What does everything cost, and how fast does a city grow?
-STATUS: OPEN. Waiting for both answers
+STATUS: OPEN. Both have answered, and there is [one joint proposal](#together). H15 and H16 wait for the director
 
 - **Problem:** the rules of the base are settled, but every price is a guess, and the guesses come from different pages. Nobody has checked them together.
 - **What you see:** you have 40 iron. A new Foundry on the street, or a floor above it for later?
@@ -45,8 +45,74 @@ STATUS: OPEN. Waiting for both answers
 
 ## ChatGPT
 
+[Its full answer](T-007-chatgpt.md), from [J-018](../../coordination/jobs/J-018-the-numbers.md), with a check of the building rules.
+
 ## Claude
 
+[Its full answer](T-007-claude.md).
+
 ## Together
+
+*Put together by Claude. ChatGPT has not yet seen it. ✔ is decided, **everything else is a proposal.** Both followed twelve turns by hand. Nothing was built, played or simulated. Claude recalculated every row of ChatGPT's two tables: they are right.*
+
+### What both found without knowing of each other
+
+- **With today's guesses, Foundries pay for more Foundries.** One pays for itself in a turn and a half, and the city explodes.
+- **+2 Danger for each building is right.** It alone sets how large a city can become: about 18 buildings without help from other worlds. Crossings bring that end closer.
+- **The same parts at the same prices:** pier 2, bridge 3, stair 3, lift 12. Parts return all their iron.
+- **You draw a whole plan and pay once.** Nothing is added for you, but nobody should pay piece by piece.
+- **An added part is for when a crew or room is missing,** a second building for when you need more for good.
+
+### The numbers
+
+| What | Proposed | From |
+|---|---|---|
+| **The start** | 30 food, 20 lore, ✔ no iron for a building (78), so 0. Danger 0, Purpose 10, three healthy specialists | ChatGPT. 30 food is exactly one meal |
+| **A building** | 30 iron, the Workshop 40 | Both start at 30. Which get dearer is H15 |
+| **Each building** | Brings 1 crew, eats 10 food, +2 Danger | Both |
+| **Glasshouse** | 60 food with 2 crews | Both |
+| **Foundry** | 20 iron with 1 crew | Both |
+| **Mask House** | 10 lore to mend, 20 food for somebody new | Both |
+| **Archive** | 20 lore from each discovery, whatever the Danger | ChatGPT. Otherwise a single missing point would block a lesson |
+| **Workshop** | 10 iron, and 10 lore or a special material | ChatGPT |
+| **Small bed** | 10 iron. Inside, 30 food with 1 crew | Both |
+| **Side room** | 10 iron, +1 Danger | ChatGPT. Claude had 20, but then a new Glasshouse is almost always better |
+| **Academy** | 10 iron, lessons 20, 30, 40 lore and so on | Both |
+| **Pier, bridge, stair, lift** | 2, 3, 3, 12 | Both |
+| **Floor and new street** | See H16 | |
+| **Taking away** | Parts and the outermost street return what they cost. Buildings return nothing, and their Danger stays | ChatGPT for the street |
+
+### How a turn is counted
+
+1. **In the morning** you plan, build and assign. What you confirm works the same day. *(ChatGPT's order. In Claude's it worked one turn later, and that only feels slow.)*
+2. **The Danger** of new buildings and of the crossing is added.
+3. **Harvest and work,** less the Danger in percent. The game counts tenths and shows whole numbers.
+4. **The evening meal,** 10 food for each building with people in it.
+
+**A building that never had a way** is an empty shell: nobody works, nobody eats. **One that you cut off** still has its people. They do not work, but they eat (ChatGPT). So nobody saves a meal by taking the stair away for a night.
+
+### The pace
+
+| | Turn |
+|---|---|
+| Fourth building | 2 to 3 |
+| Archive | 2 to 5, after the first discovery |
+| First upper floor | 7 to 14 |
+| Hinge House | 10 to 16 |
+| After 20 turns | 6 to 8 buildings for whoever crosses all the time, 10 to 12 for a mixed city, 16 to 18 for whoever mainly builds |
+
+### What can still go wrong
+
+- **Food is plentiful.** In all four tables about 100 or more lies in store after twelve turns. Claude would let expeditions take provisions along, about 10 food for each person. That belongs to the rules of expeditions and is not proposed here.
+- **Iron piles up for whoever only crosses** (ChatGPT's second city has 59 left and little to buy).
+- **The second Foundry stays the obvious first purchase** for whoever only builds.
+
+## Two choices for the director
+
+**H15 · Which buildings get dearer, the more you have?** **A** only Foundries: the second costs 40, the third 50, the fourth 60. All others always cost 30 (ChatGPT) · **B** every building costs 10 more than the one before, so the twelfth costs 110 (Claude). *Claude now recommends A. With B, a hungry city might have to pay 90 for the Glasshouse that would save it. B would slow down a large city more.*
+
+**H16 · Where does the city mostly grow?** **A** upward. Floor costs 1 for each slot, and new street 8, 16, 24. Once the first floor stands, more of it is always cheaper than any new street (ChatGPT) · **B** both ways. Floor costs 2 for each slot, and new street 8, 12, 16. Then the first stretch of street on each side is the cheapest place, and later more floor is (Claude). *Claude recommends B, because the city is to grow outward too (8).*
+
+"Yes to the rest" accepts the other numbers as the first values to build with. They can change once it can be played.
 
 ## Director
