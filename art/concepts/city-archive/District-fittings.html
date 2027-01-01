@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Weighhouse · District additions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14151d;color:#f8ecd5;font:15px/1.5 "Segoe UI",sans-serif}main{max-width:1392px;padding:27px clamp(14px,3vw,44px);margin:auto}header,.toolbar,.opt,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between}h1{font:400 38px Georgia,serif;margin:3px 0 0}.eyebrow,.cap,span{font-size:12px;font-weight:600;letter-spacing:1.55px;text-transform:uppercase;color:#e3b677}button{background:#242531;border:1px solid #444551;color:#d9d5d0;border-radius:4px;padding:8px 14px;font:inherit;line-height:1.3;cursor:pointer}button[aria-pressed=true]{color:#241b0e;background:#efc27b;border-color:#efc27b}button:hover{border-color:#edc47e}button:focus-visible{outline:2px solid #fff;outline-offset:3px}nav{gap:6px}nav button{font-weight:600}.toolbar{margin:22px 0;gap:15px 26px;justify-content:space-between}.opt{gap:5px}.opt span{display:block;width:100%;margin-bottom:3px;color:#c3bdb5;font-size:11px}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cap{display:flex;justify-content:space-between;align-items:center;padding:11px 15px;background:#23232e;color:#f3dec2;border-top:1px solid #7d6446}.cap small{color:#b4adad;letter-spacing:.8px;font-size:11px}svg{display:block;width:100%}footer{margin:14px 0;color:#c5c1bb}footer button{padding:7px 13px}details{margin-top:22px;border-top:1px solid #46434a;padding-top:12px}summary{cursor:pointer;color:#e6bc81;margin-bottom:12px;font-size:16px}#description{margin:0;max-width:68ch}.view{overflow:hidden;background:#272837}.eyebrow{letter-spacing:2.1px}.checks{display:flex;gap:6px}button:disabled{opacity:.42;cursor:default}
+@media(max-width:780px){.row{grid-template-columns:1fr}.toolbar{justify-content:start;gap:15px}.opt{flex:1 1 43%}button{font-size:14px;padding:7px 10px}.cap{font-size:11px}h1{font-size:32px}.eyebrow{font-size:10px}}
+</style>
+<body><main>
+<svg style="position:absolute;width:0;height:0" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"><defs><image id="p0" xlink:href="../six-districts/glasshouse-a.png" width="768" height="384"/></defs><defs><image id="p1" xlink:href="../six-districts/glasshouse-b.png" width="768" height="424"/></defs><defs><image id="p2" xlink:href="../six-districts/glasshouse-c.png" width="768" height="408"/></defs><defs><image id="p9" xlink:href="../six-districts/archive-a.png" width="768" height="648"/></defs><defs><image id="p10" xlink:href="../six-districts/archive-b.png" width="768" height="632"/></defs><defs><image id="p11" xlink:href="../six-districts/archive-c.png" width="768" height="624"/></defs><defs><image id="p15" xlink:href="../six-districts/hinge-house-a.png" width="384" height="624"/></defs><defs><image id="p18" xlink:href="../district-fittings/small-bed-a.png" width="384" height="192"/></defs><defs><image id="p19" xlink:href="../district-fittings/small-bed-b.png" width="384" height="192"/></defs><defs><image id="p20" xlink:href="../district-fittings/akhu-academy-a.png" width="384" height="192"/></defs><defs><image id="p21" xlink:href="../district-fittings/akhu-academy-b.png" width="384" height="192"/></defs><defs><image id="p22" xlink:href="../district-fittings/side-room-a.png" width="384" height="384"/></defs><defs><image id="p23" xlink:href="../district-fittings/side-room-b.png" width="384" height="384"/></defs><defs><image id="p24" xlink:href="../a1-threshold/a1-empty.png" width="1672" height="941"/></defs></svg>
+<header><div><div class="eyebrow">Into the Void &nbsp; / &nbsp; The Weighhouse</div><h1>District additions</h1></div><nav id="district" aria-label="Select building"></nav></header>
+<div class="toolbar"><div class="opt" id="host"></div><div class="opt" id="part"></div><div class="opt" id="frame"></div><div class="opt" id="side"></div></div>
+<div class="row"><div class="view"><div class="cap" id="insideLabel"></div><svg id="inside" role="img" aria-label="Upgrade in the host" viewBox="0 0 336 210"></svg></div><div class="view"><div class="cap">Moved to the side room <small>+2 columns</small></div><svg id="beside" role="img" aria-label="Upgrade in a side room" viewBox="0 0 336 210"></svg></div></div>
+<footer><p id="description" aria-live="polite"></p><div class="checks"><button type="button" id="rim">Recess</button><button type="button" id="grid">48 px grid</button></div></footer>
+<details open><summary>Both districts on the A1 foundation</summary><svg id="street" viewBox="0 405 1672 337" role="img" aria-label="Host upgrades on the left wing and Side Room upgrades on the right wing"></svg><p style="color:#b7b4af">On the left, both additions sit inside their buildings. On the right, the same pieces occupy Side Rooms. Changes to each district stay in place while you switch between them.</p></details>
+</main><script>
+const ids=["ga","gb","gc","fa","fb","fc","ma","mb","mc","aa","ab","ac","wa","wb","wc","ha","hb","hc"],heights=[96,106,102,168,166,160,162,165,152,162,158,156,104,96,102,156,156,156],titles=["Jade fins","Seed pendants","Standing tablets","Teaching tiers","Cut stone","Crescent stair"];
+const group=(x,y,z,s)=>'<g transform="translate('+x+' '+y+') scale('+z+')">'+s+'</g>';
+const panel=function panel(i,b,x,y,w,h){return '<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" viewBox="'+b.join(' ')+'" overflow="hidden" preserveAspectRatio="none"><use xlink:href="#p'+i+'"/></svg>'};
+const wide=k=>k[0]==='h'?2:4;
+const sprite=(k,x,y)=>{const j=ids.indexOf(k),h=heights[j],w=wide(k)*48;return panel(j,[0,0,w*4,h*4],x,y-h,w,h)};
+const art=(i,x,y)=>{const h=i<4?48:96;return panel(18+i,[0,0,384,4*h],x,y-h,96,h)};
+const slot=(i,x,y,n)=>(n?panel(22,[0,0,384,207],x+1,y-38,94,42):panel(22,[0,185,384,32],x+1,y-1,94,5))+art(i,x,y);
+const mounted=(k,i,n=i>=2)=>sprite(k,0,0)+slot(i,48,-48,n);
+const annex=(i,v)=>art(4+v,0,0)+art(i,0,-48);
+const joined=(k,i,v,left=false)=>sprite(k,left?96:0,0)+group(left?0:192,0,1,annex(i,v));
+const sceneBase=()=>panel(24,[0,0,1672,941],0,0,1672,941);
+const el=id=>document.getElementById(id);
+let district=0,grid=false;
+const state=[{host:1,part:1,frame:1,side:1,rim:false},{host:2,part:1,frame:0,side:1,rim:true}];
+function menu(id,cap,options,active,change){
+ const o=el(id);o.innerHTML=cap?'<span>'+cap+'</span>':'';
+ options.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.setAttribute('aria-pressed',String(i===active));b.onclick=()=>{change(i);update();el(id).querySelectorAll('button')[i].focus({preventScroll:true})};o.append(b)});
+}
+function artFor(idx,side){
+ let st=state[idx],host='ga'[idx]+'abc'[st.host],i=2*idx+st.part;
+ return side?joined(host,i,st.frame,!st.side):mounted(host,i,st.rim);
+}
+const box=(x,y,w,h,c,op=0,sw=.6)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" fill-opacity="'+op+'" stroke="'+c+'" stroke-width="'+sw+'"/>';
+function detail(side){
+ const s=state[district],h=2+district,y=182,x=side?24:72,hx=side&&!s.side?120:x,px=side?(s.side?216:24):120;
+ let content=group(-214,-465,1,sceneBase())+group(x,y,1,artFor(district,side));
+ if(grid){for(let j=0;j<4;j++)for(let i=0;i<6;i++)content+=box(24+48*i,y-48*(j+1),48,48,'#ffffff',.016,.26);content+=box(hx,y-h*48,192,h*48,'#f8ce81',.05,1);if(side)content+=box(px,y-96,96,96,'#f8ce81',.06,1);content+=box(px,y-96,96,48,'#7effde',.12,1.3)}
+ return content;
+}
+function update(){
+ const s=state[district];
+ menu('district','',['Glasshouse','Archive'],district,i=>district=i);
+ menu('host','Building',['A','B','C'],s.host,i=>s.host=i);menu('part',district?'Akhu Academy':'Small Bed',titles.slice(2*district,2*district+2),s.part,i=>s.part=i);
+ menu('frame','Side Room',titles.slice(4),s.frame,i=>s.frame=i);menu('side','Position',['Left','Right'],s.side,i=>s.side=i);
+ el('insideLabel').innerHTML='Inside the '+(district?'Archive':'Glasshouse')+'<small>4 × '+(district+2)+' units</small>';
+ el('inside').innerHTML=detail(false);el('beside').innerHTML=detail(true);
+ el('street').innerHTML=sceneBase()+group(142,647,1,artFor(0,false)+sprite('ha',192,0)+group(288,0,1,artFor(1,false)))+group(1002,647,1,artFor(0,true)+group(288,0,1,artFor(1,true)));
+ el('grid').setAttribute('aria-pressed',String(grid));el('rim').setAttribute('aria-pressed',String(s.rim));
+ el('description').textContent=grid?'Gold outlines the buildings. Mint marks the same 2 × 1 opening in both views.':'The '+(district?'Akhu Academy':'Small Bed')+' sits one grid row above the street in both positions.';
+}
+el('rim').onclick=()=>{state[district].rim=!state[district].rim;update()};el('grid').onclick=()=>{grid=!grid;update()};update();
+</script></body></html>

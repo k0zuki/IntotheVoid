@@ -1,0 +1,554 @@
+{
+  "order": [
+    "pier",
+    "deck",
+    "bridge",
+    "stair",
+    "lift"
+  ],
+  "selection": "BABBA",
+  "cells": {
+    "width": 48,
+    "height": 48,
+    "artScale": 4,
+    "streetY": 647,
+    "westLeft": 94,
+    "eastLeft": 1006
+  },
+  "semantics": {
+    "build": "Building ID, left column, floor, optional internal upgrade index. Columns count left to right on each wing.",
+    "decks": "Start, exclusive end, height, pier columns",
+    "bridges": "Start, exclusive end, height",
+    "stairs": "Foot column line, lower floor, signed horizontal run and absolute rise",
+    "shaft": "Column, height, stops, car height"
+  },
+  "buildingIDs": {
+    "ga": "glasshouse-a",
+    "gb": "glasshouse-b",
+    "gc": "glasshouse-c",
+    "fa": "foundry-a",
+    "fb": "foundry-b",
+    "fc": "foundry-c",
+    "ma": "mask-house-a",
+    "mb": "mask-house-b",
+    "mc": "mask-house-c",
+    "aa": "archive-a",
+    "ab": "archive-b",
+    "ac": "archive-c",
+    "wa": "workshop-a",
+    "wb": "workshop-b",
+    "wc": "workshop-c",
+    "ha": "hinge-house-a",
+    "hb": "hinge-house-b",
+    "hc": "hinge-house-c"
+  },
+  "upgrades": [
+    "small-bed-a",
+    "small-bed-b",
+    "akhu-academy-a",
+    "akhu-academy-b"
+  ],
+  "layouts": [
+    {
+      "name": "High gardens",
+      "west": {
+        "title": "High gardens",
+        "build": [
+          [
+            "gc",
+            0,
+            0,
+            1
+          ],
+          [
+            "ha",
+            4,
+            0
+          ],
+          [
+            "ac",
+            6,
+            0,
+            2
+          ],
+          [
+            "mb",
+            2,
+            3
+          ],
+          [
+            "fc",
+            6,
+            3
+          ],
+          [
+            "wb",
+            6,
+            6
+          ],
+          [
+            "ga",
+            6,
+            8
+          ]
+        ],
+        "decks": [
+          [
+            2,
+            10,
+            3,
+            [
+              2,
+              4,
+              6,
+              9
+            ]
+          ],
+          [
+            4,
+            10,
+            6,
+            [
+              4,
+              6,
+              9
+            ]
+          ],
+          [
+            6,
+            10,
+            8,
+            [
+              6,
+              9
+            ]
+          ]
+        ],
+        "bridges": [],
+        "stairs": [
+          [
+            4,
+            6,
+            2
+          ]
+        ],
+        "shaft": [
+          10,
+          6,
+          [
+            0,
+            3,
+            6
+          ],
+          3
+        ],
+        "rows": 10
+      },
+      "east": {
+        "title": "East bend",
+        "build": [
+          [
+            "aa",
+            1,
+            0,
+            3
+          ],
+          [
+            "ha",
+            5,
+            0
+          ],
+          [
+            "gb",
+            7,
+            0,
+            0
+          ],
+          [
+            "fc",
+            1,
+            3
+          ],
+          [
+            "wa",
+            8,
+            3
+          ],
+          [
+            "mc",
+            1,
+            6
+          ]
+        ],
+        "decks": [
+          [
+            1,
+            5,
+            3,
+            [
+              1,
+              4
+            ]
+          ],
+          [
+            7,
+            12,
+            3,
+            [
+              7,
+              10
+            ]
+          ],
+          [
+            1,
+            5,
+            6,
+            [
+              1,
+              4
+            ]
+          ]
+        ],
+        "bridges": [
+          [
+            5,
+            7,
+            3
+          ]
+        ],
+        "stairs": [
+          [
+            8,
+            3,
+            -3
+          ]
+        ],
+        "shaft": [
+          0,
+          6,
+          [
+            0,
+            3,
+            6
+          ],
+          3
+        ],
+        "rows": 9
+      }
+    },
+    {
+      "name": "Lower terraces",
+      "west": {
+        "title": "West gardens",
+        "build": [
+          [
+            "gc",
+            0,
+            0,
+            1
+          ],
+          [
+            "ha",
+            4,
+            0
+          ],
+          [
+            "ac",
+            6,
+            0,
+            2
+          ],
+          [
+            "ga",
+            2,
+            3
+          ],
+          [
+            "wb",
+            6,
+            3
+          ],
+          [
+            "mb",
+            5,
+            5
+          ]
+        ],
+        "decks": [
+          [
+            2,
+            10,
+            3,
+            [
+              2,
+              5,
+              9
+            ]
+          ],
+          [
+            5,
+            10,
+            5,
+            [
+              5,
+              9
+            ]
+          ]
+        ],
+        "bridges": [],
+        "stairs": [],
+        "shaft": [
+          10,
+          5,
+          [
+            0,
+            3,
+            5
+          ],
+          3
+        ],
+        "rows": 8
+      },
+      "east": {
+        "title": "East span",
+        "build": [
+          [
+            "fc",
+            0,
+            0
+          ],
+          [
+            "mc",
+            5,
+            0
+          ],
+          [
+            "wb",
+            0,
+            3
+          ],
+          [
+            "gb",
+            6,
+            3
+          ],
+          [
+            "aa",
+            0,
+            5
+          ]
+        ],
+        "decks": [
+          [
+            0,
+            4,
+            3,
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            6,
+            11,
+            3,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            0,
+            4,
+            5,
+            [
+              0,
+              3
+            ]
+          ]
+        ],
+        "bridges": [
+          [
+            4,
+            6,
+            3
+          ]
+        ],
+        "stairs": [
+          [
+            6,
+            3,
+            -2
+          ]
+        ],
+        "shaft": [
+          11,
+          3,
+          [
+            0,
+            3
+          ],
+          1.6
+        ],
+        "rows": 8
+      }
+    },
+    {
+      "name": "Outer lift",
+      "west": {
+        "title": "West terraces",
+        "build": [
+          [
+            "ga",
+            0,
+            0,
+            0
+          ],
+          [
+            "ha",
+            4,
+            0
+          ],
+          [
+            "ac",
+            6,
+            0,
+            3
+          ],
+          [
+            "mb",
+            2,
+            3
+          ],
+          [
+            "fc",
+            6,
+            3
+          ],
+          [
+            "gc",
+            6,
+            6
+          ]
+        ],
+        "decks": [
+          [
+            2,
+            10,
+            3,
+            [
+              2,
+              6,
+              9
+            ]
+          ],
+          [
+            6,
+            10,
+            6,
+            [
+              6,
+              9
+            ]
+          ]
+        ],
+        "bridges": [],
+        "stairs": [],
+        "shaft": [
+          10,
+          6,
+          [
+            0,
+            3,
+            6
+          ],
+          3
+        ],
+        "rows": 8
+      },
+      "east": {
+        "title": "East stair",
+        "build": [
+          [
+            "fc",
+            0,
+            0
+          ],
+          [
+            "mb",
+            5,
+            0
+          ],
+          [
+            "aa",
+            0,
+            3
+          ],
+          [
+            "gb",
+            7,
+            3
+          ],
+          [
+            "wa",
+            0,
+            6
+          ]
+        ],
+        "decks": [
+          [
+            0,
+            4,
+            3,
+            [
+              0,
+              3
+            ]
+          ],
+          [
+            6,
+            11,
+            3,
+            [
+              6,
+              9
+            ]
+          ],
+          [
+            0,
+            4,
+            6,
+            [
+              0,
+              3
+            ]
+          ]
+        ],
+        "bridges": [
+          [
+            4,
+            6,
+            3
+          ]
+        ],
+        "stairs": [
+          [
+            7,
+            3,
+            -3
+          ]
+        ],
+        "shaft": [
+          11,
+          3,
+          [
+            0,
+            3
+          ],
+          1.6
+        ],
+        "rows": 8
+      }
+    }
+  ]
+}

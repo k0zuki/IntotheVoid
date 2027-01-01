@@ -1,0 +1,125 @@
+{
+  "job": "Direct request, 1 January 2027. Show two or three city layouts on the grid with shorter decks and lifts over the fronts of buildings. Use A52 for the silhouette.",
+  "status": "Art study. The lift placement rule is a proposal.",
+  "method": "Four transparent pieces made with built-in image generation, trimmed and scaled to match the charcoal and brass of the existing art. All city images are layered compositions of project artwork and these four pieces. Grid lines and captions are separate proof marks on the comparison sheets.",
+  "sources": {
+    "reference": "A52-Foundry-and-Archive-district-plaques.png",
+    "foundation": "f0885b7a7867145868047f122c92831cc9fd72f1",
+    "buildings": "d4a909aba300a1a8606a5d515664f5c3b46fa55a",
+    "fittings": "7b564947ba43ede5e2b8c6c1cbbe8468b0973e3f",
+    "connections": "62b867028ca591c0442d1d5250b87d12d24523c8",
+    "previous_city": "01079014880b25174e242e9befaa6012c56f5716"
+  },
+  "items": [
+    {
+      "file": "cascade.png",
+      "subject": "Water and planted ledge on the western terraces",
+      "size": [
+        416,
+        184
+      ],
+      "prompt": "Use case: stylized-concept. A small isolated TRANSPARENT modular sprite for the original game Into the Void. Reference #1 is the source city A52 at game scale. Study its irregular silhouette and closely fitted terraces. References #2 and #3 are the ACTUAL final scale of detail, architecture and materials to match. Make ONE foreground piece to layer across a joint between these sprites. Show only that piece, NO surrounding city scene or extra prop. Strictly flat and straight front-on orthographic 2D game elevation. No perspective, no side faces. Fine hand painted pixel art, heavy shadows of black ink, dark charcoal basalt with delicate weathering and narrow sunlit edges, very fine aged brass rims and luminous amber windows. Clean silhouette, not too busy. No figures, no faces, no sky, no ground or shadows, no text, numbers, UI, signs or lettering. Close frame with a thin clear margin on all sides. Genuine transparent alpha all round it, and through all open air.\nA lush curving hanging terrace of alien crops and water like the overflowing small gardens at left in reference 1. Landscape canvas. A single isolated, highly irregular, delicate thin balcony, with three ascending inset small pools on an uphill diagonal towards the right. Massed luminous lime and amber leaf-like growth, little downturned glassy leaves lit gold from within, varying size. No trees, visible stems or earth flowers. Two bright pearly streams of falling water spill at the left side in thin PARALLEL vertical cascades, falling past two lower small basins and into a low stepped basin at bottom left. Cold white glints in aquamarine water. Terrace ledges dark, knife thin and only a few feet of stone are visible under the growth. Asymmetrical silhouette with foliage spilling over the ledges. Empty space BELOW AND AROUND. No towers, building, windows, walls, pillars, ground, hillside or rock foundation. About 1.5 times as wide as high. Will appear at 78 × 50 pixels.",
+      "references": [
+        "A52-Foundry-and-Archive-district-plaques.png",
+        "glasshouse-b.png",
+        "archive-c.png"
+      ],
+      "notes": "Check whether the spill is legible at street scale."
+    },
+    {
+      "file": "stairfront.png",
+      "subject": "Sloping trim with lit rooms and small steps",
+      "size": [
+        432,
+        176
+      ],
+      "prompt": "Use case: stylized-concept. A small isolated TRANSPARENT modular sprite for the original game Into the Void. Reference #1 is the source city A52 at game scale. Study its irregular silhouette and closely fitted terraces. References #2 and #3 are the ACTUAL final scale of detail, architecture and materials to match. Make ONE foreground piece to layer across a joint between these sprites. Show only that piece, NO surrounding city scene or extra prop. Strictly flat and straight front-on orthographic 2D game elevation. No perspective, no side faces. Fine hand painted pixel art, heavy shadows of black ink, dark charcoal basalt with delicate weathering and narrow sunlit edges, very fine aged brass rims and luminous amber windows. Clean silhouette, not too busy. No figures, no faces, no sky, no ground or shadows, no text, numbers, UI, signs or lettering. Close frame with a thin clear margin on all sides. Genuine transparent alpha all round it, and through all open air.\nA freestanding sloping outer SKIN of the front of a city, with stair and tiny inhabited rooms, to dress an exposed corner. It tapers to nothing on BOTH ends and will overlap a rigid horizontal floor line like a thin ribbon across it. Wide landscape, modular piece roughly twice as wide as high. ONE sweeping exterior stair climb diagonally from the very bottom left up to the very top right in three straight unequal short flights with two little flat landings. Needle-fine illuminated amber stair nosings and delicate brass handrail. Immediately UNDER the diagonal is a narrow inhabited strip of layered weathered black stone, only a third of the picture height deep, pierced with tiny warm glowing narrow window slits in small irregular clusters, and one gold-edged hanging dark oxblood banner with a pointed end, no emblem. Air beneath. Upper edge cleanly stepped, lower edge steps too. Dark charcoal matching reference #3. No archways below, no full base across the bottom, no giant support wall, no box, no roof, no central doorway, no building tower, no separate props.",
+      "references": [
+        "A52-Foundry-and-Archive-district-plaques.png",
+        "hinge-house-a.png",
+        "archive-c.png"
+      ],
+      "notes": "These small steps are trim only. The playable stair in C uses the pierced masonry piece."
+    },
+    {
+      "file": "terrace.png",
+      "subject": "Tapered cluster of inhabited ledges",
+      "size": [
+        544,
+        252
+      ],
+      "prompt": "Use case: stylized-concept. A small isolated TRANSPARENT modular sprite for the original game Into the Void. Reference #1 is the source city A52 at game scale. Study its irregular silhouette and closely fitted terraces. References #2 and #3 are the ACTUAL final scale of detail, architecture and materials to match. Make ONE foreground piece to layer across a joint between these sprites. Show only that piece, NO surrounding city scene or extra prop. Strictly flat and straight front-on orthographic 2D game elevation. No perspective, no side faces. Fine hand painted pixel art, heavy shadows of black ink, dark charcoal basalt with delicate weathering and narrow sunlit edges, very fine aged brass rims and luminous amber windows. Clean silhouette, not too busy. No figures, no faces, no sky, no ground or shadows, no text, numbers, UI, signs or lettering. Close frame with a thin clear margin on all sides. Genuine transparent alpha all round it, and through all open air.\nOne SINGLE low tapering wedge of small uneven inhabited stone terraces that forms a transition between city districts. This is the side of a district. Many clustered Akhu apartments carved from dark weathered cut basalt in the same style and fine scale as the SMALL background apartments in the sprite references. A sweeping asymmetric silhouette that steps and curves up from one tiny dark ledge at lower LEFT up to a tall slim pointed upward-tilting fin at the right like the first diagonal of a dark basalt wave. Groups of very small glowing deep-set amber window slits and a few arched recesses, narrow inset flights of steps on the front, staggered warm ledges. Calm sombre stone faces dominate the lit detail. One or two pockets of muted green leaf tips around a balcony. Level base with no foundation or shadow. Broad silhouette TWICE as wide as high, landscape format. Flat front orthographic elevation. No recognisable Earth roofs, no pitched roofs, no domes, no chimneys, no tower or tall landmark, no banners, no trees and no cranes. Treat it as a side section that will tuck right into a larger structure.",
+      "references": [
+        "A52-Foundry-and-Archive-district-plaques.png",
+        "hinge-house-a.png",
+        "archive-c.png"
+      ],
+      "notes": "Part of the adjacent façade. It adds no floor or building."
+    },
+    {
+      "file": "landing.png",
+      "subject": "Small landing and canopy for a lift stop",
+      "size": [
+        160,
+        160
+      ],
+      "prompt": "Use case: stylized-concept. A small isolated TRANSPARENT modular sprite for the original game Into the Void. Reference #1 is the source city A52 at game scale. Study its irregular silhouette and closely fitted terraces. References #2 and #3 are the ACTUAL final scale of detail, architecture and materials to match. Make ONE foreground piece to layer across a joint between these sprites. Show only that piece, NO surrounding city scene or extra prop. Strictly flat and straight front-on orthographic 2D game elevation. No perspective, no side faces. Fine hand painted pixel art, heavy shadows of black ink, dark charcoal basalt with delicate weathering and narrow sunlit edges, very fine aged brass rims and luminous amber windows. Clean silhouette, not too busy. No figures, no faces, no sky, no ground or shadows, no text, numbers, UI, signs or lettering. Close frame with a thin clear margin on all sides. Genuine transparent alpha all round it, and through all open air.\nDraw just the front passenger LIFT STOP and a short sunshade projecting over a single city landing, like an exotic narrow golden swept wing over a lit doorway and an oxblood ribbon hanging below one end of the landing. A tiny horizontal stone balcony with a fine, low brass filigree safety rail with a central opening, capped by a single elegant asymmetric upswept dark bronze blade canopy arching up to one pointed wing on the right, razor-thin pale gold edges, dark opening between. A little lit amber glow under the canopy. A small hanging deep red cloth pennant with a gold edge and a pointed cut bottom on one SIDE only, reaching down past the balcony into transparent space. No other objects. Do not depict a lift shaft or cabin, any building or foundation. The landing must be a delicate bright detail to cover where a lift meets a building. The silhouette is around as wide as it is high, extremely clear at 28px. No individual person, figure, number, symbol or text.",
+      "references": [
+        "A52-Foundry-and-Archive-district-plaques.png",
+        "hinge-house-a.png",
+        "archive-c.png"
+      ],
+      "notes": "May need more separation from the windows at game scale."
+    },
+    {
+      "file": "A-Split-levels.png",
+      "subject": "Split levels on the A1 foundation",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "One lift alternates between the two terrace heights."
+    },
+    {
+      "file": "B-Bridge-courts.png",
+      "subject": "Bridge courts on the A1 foundation",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "The two short crossings leave some sky between buildings."
+    },
+    {
+      "file": "C-Rising-terraces.png",
+      "subject": "Rising terraces on the A1 foundation",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "One stair per wing joins the offset decks."
+    },
+    {
+      "file": "Lift-options.png",
+      "subject": "Three street elevations at matching scale",
+      "size": [
+        1672,
+        1536
+      ],
+      "prompt": null,
+      "notes": "Composed at 48 px per cell. The street crops omit the top and bottom of the full scene."
+    },
+    {
+      "file": "Lift-grid.png",
+      "subject": "Three matching elevations with footprints, decks, crossings and lift stops",
+      "size": [
+        1672,
+        1599
+      ],
+      "prompt": null,
+      "notes": "White outlines mark building footprints. Roof tips and dressing can project outside them."
+    }
+  ]
+}

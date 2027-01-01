@@ -1,0 +1,74 @@
+{
+  "job": "2027-01-01-inhabited-terraces",
+  "method": "Built-in image generation for the two paintings and gallery artwork. Static composition at 48 px per square for the measured view, shown at 3×.",
+  "references": [
+    "A50, A52 and A53 from the director",
+    "A61 street",
+    "Gate stone concept 3723ae207d4f36006a58dc4195004c841ffe0e54"
+  ],
+  "items": [
+    {
+      "file": "join.png",
+      "subject": "The Mask House nestled above the two lower workshops",
+      "size": [
+        1469,
+        1071
+      ],
+      "prompt": "Use case: precise-object-edit. Make an art-directed revision of the FIRST image, a close-up of three districts, removing the awful gaps between the floors. The second and third images show EARLY CONCEPT ART for this same world. Borrow the magnificent nested terraced density, the little stories in the windows and sense of human scale from the two reference images. DO NOT copy their Earth-like buildings, text, frame or interface. Deliver one finished close-up illustration, same aspect and exact same straight-on framing as the FIRST image, without text.\nMaintain these specific iconic trades and their positions and proportions from the FIRST image. Lower left the angular basalt Foundry with a copper-black wedge and glowing orange pool of molten iron. Lower right the Glasshouse with exactly three jade green unequal glass blades and a bank of amber alien growing pods behind panes. Above, the Mask House with two pale carved ivory ceramic moulds curling toward one another and their dark central workshop still visible. Keep the slim foot with pin-size amber dots and doorways at ground level. Preserve the mountain backdrop and early morning lighting.\nRADICALLY REPLACE the open scaffold and the three empty sky bays between levels. Completely remove three posts and the long tabletop. There is NO SKY OR VIEW OF MOUNTAINS BETWEEN LOWER AND UPPER LEVELS. The three districts are densely interlocked into a single intimate stepped hill-town, visually one piece of architecture at three scales. The upper building nestles into the two lower ones. The old shelf is replaced with a short, thick, strongly supported built-in terrace only as wide as the main building on top. On the outside left and right ends the terraces step DOWN closely following the silhouette of the wedge and the glass, like low overlapping folds. No thin stilts, no long straight shelf running across the whole picture.\nFill the entire former open zone with a deep, receding, inhabited layer of beautifully detailed graphite and blue basalt buildings and walls behind the diagonal workshop shoulders, like the many small illuminated chambers in references 2 and 3. Cluster narrow angular coffered openings, warm glowing recesses, work galleries, shallow stairs, a few groups of minuscule dark robed pedestrians on slender gold-edged parapets. A tiny person is 1/60 of image height. Inset the bronze lift mechanism into the outer right wall as a narrow vertical channel. Show a path leading up to the Mask House. We should see a bustling colony around the three beautiful focal buildings, very small inhabited steps and alcoves, dramatic variation of scale. Keep the three trade shapes the focal points almost unchanged. Tiny amber lights, deep black ink-shadow, worn muted blue stone, gold bevels and porcelain with sparse gold repairs. Remain true to the original fine detailed pixel art, crisp economic clusters of pixels. No modern city, pointed roofs, chimneys, cranes, wheels, trees, blank foundation boxes, brown brick, generic sci-fi, literal faces, writing or UI. Do not zoom out to the whole world. Only show this one cluster on the original street.",
+      "inputs": [
+        "upper-street.png",
+        "A52",
+        "A53"
+      ],
+      "notes": "Concept only. The rising steps and individual characters are drawn into the scene."
+    },
+    {
+      "file": "city.png",
+      "subject": "Growing towards the Grand Void",
+      "size": [
+        1671,
+        941
+      ],
+      "prompt": "Use case: compositing. One finished wide 16:9 view of INTO THE VOID. Edit IMAGE 1, the uninhabited grand gate on the street above clouds. Take the best sense of scale, depth, terracing and human life from the early concept paintings 2 and 3. For the individual main buildings, use the very specific ALIEN designs and materials from image 4. Design a gorgeous new view of a mid-sized, densely TERRACED inhabited city. No graphics, no text, no labels, no flags, no HUD, pure game artwork. FINE PIXEL ART with heavy ink shadows, visible precise, stepped pixel clusters exactly in the visual language of the early concept images.\nABSOLUTE LOCKS: preserve the entire backdrop, framing, open sky and mountain peaks, scale and size of the two monolithic black pylons, the empty glowing golden gap, the entire broad stair climbing up from the foreground, the dark arched stone street structure, gold street and the clouds FROM IMAGE 1. No platform above the gate. No overhang or people or shapes filling the golden slit between the pylons. The pylons dominate the skyline. Build on the paved street left and right only. Keep the full width of the gate landing free. Leave the low outer ends of the street clear. No interface. \nMost important is a compact stepped city that grows in ascending waves towards the enormous gateway. Occupy BOTH wings of the bridge, with DISTINCT silhouettes. Like the reference 2 when the city is growing. The highest terraces reach about 2/3 up the pylons on one side and halfway up on the other. Everything has weight. Real stone-depth terraces sit tightly on the level below, the sloping shoulders tessellate, there are NO long shelf floors, NO stilts, and NO SKY GAPS IN THE CITY between stacked floors. Do NOT repeat the exposed scaffold or skinny legs from image 4. Every place beneath a terrace is occupied by closely nested miniature dark basalt walls of many different heights stepped around the big workplaces, tiny amber-lit residential galleries, sheltered walkways, occasional sharp angled corbels, warm thin lines of stairs, lit vertical lift channels, small chambers, deep angular shadow, tiny groups of 5-pixel dark robed people. Group the residential architecture in the cracks around the bigger trades. Keep it varied and deeply layered with a calm hierarchy. A few quiet broad planes between small details.\nLEFT wing: two vertically staggered food-growing districts visible as beautifully luminous green, three unequal diagonal jade glass fins each with gold pods behind glass from image 4. The highest building on the inner left is the two parted ivory ceramic moulds of the Mask House in image 4 with a black inset workshop. RIGHT wing: the main focus is the dominant orange iron Foundry exactly like the lower left of image 4, enormous burnished black copper wedge above a hot white-yellow trough with three diagonal glowing vents to its left. Situate it directly atop a substantial taller terrace fronted by tiers of upright carved stone tablets set deep into the walls, glowing gold between blades. Tight stair alleys, hot gold illumination and inhabited dark stone terraces snugly stacked around the two major trades. Preserve silhouette contrast and interesting asymmetry. \nThis is a nonhuman culture. Keep the OLD concept's beauty and density while replacing the earthlike objects with newer alien forms. No pitched tiled roofs, cranes, wheels, chimneys, flags, smoke, trees or ordinary houses. No masks on buildings. No flying objects, no debris, no watermarks, no cut off edges. All figures extremely small. The sky outside and above the city and the atmosphere remain luminous and ethereal like image 1, in dramatic contrast to the dark slate and golden city.",
+      "inputs": [
+        "A61",
+        "A52",
+        "A53",
+        "upper-street.png"
+      ],
+      "notes": "City massing. The proportions, including the oversized Foundry, are illustrative."
+    },
+    {
+      "file": "galleries.png",
+      "subject": "Rear gallery strip with transparent outer edge",
+      "size": [
+        2040,
+        771
+      ],
+      "prompt": "Use case: precise-object-edit. From IMAGE ONE make a new transparent game asset. ISOLATE AND COMPLETE JUST the MIDDLE DISTANCE layers of inhabited galleries, terraces, tiny windows and stone architecture in the style of picture one. The second reference gives a sense of the population and fine pixel detail. I will overlay the three large main buildings in a different pass. Completely REMOVE ALL THREE major buildings (the big ivory arch, the forge machinery and the green greenhouse) and replace them with a continuation of the ordinary small chambers and stairs in the background. Remove lift. NO mountain view, no ground, no sky or bridge, no giant machines, no foreground viaduct, no trade buildings. \nRequired shape: isolated, BROAD LOW RECTANGULAR BACKGROUND WALL in a 2.65:1 wide landscape image. The entire broad asset itself is 8 modules wide by 3 modules high. Draw it straight on, orthographic front elevation, horizontal bottom, no perspectives. Everything below its skyline is solid and opaque. The very top left corner can recede a little as it steps up from the left in two substantial short terraces, but 85% of the width must have a FLUSH FLAT LEVEL UPPER EDGE. This edge is a very thin public walkway at the top. It receives another district above later. Absolutely no parapets or people sticking up over this straight top edge. Keep outside padding minimal. Fully transparent alpha around the object.\nInside that shape imagine a monumental vertical slice through a hand-crafted terraced Akhu city. Fill right up to the very top with beautiful, varied, small-scale stepped galleries of DEEP shadowed blue slate stone recesses, narrow doorways and tiny window slits. Interiors lit by warm amber firelight, occupied by minute groups of tiny dark robed pedestrians, each figure only 1/30 of the overall height. Pull the feeling of life and bustle exactly from the little upper terraces surrounding the three main subjects in image one. The most beautiful, bright and intricate part should be the upper 40 percent of the picture. Irregular terraces with connected rising and falling walks, lively GOLD-lit chambers tucked into deeply recessed shaded alcoves at different heights below the flat top, little stepped routes and warm stone staircases. Layer the silhouettes so it feels three deep, like a densely inhabited cliff cut into the indigo basalt, with occasional broad bevelled buttresses. Delightfully irregular, varied rhythm and sizes. Fine crafted pixel art, heavy solid ink shadows, calm shapes, sparing gold rimlight from upper right, visible pixel clusters. Avoid overly repetitive arcades, uniform colonnades or grids of windows. NO large empty holes or views through, no arches with sky, no skyline towers, no green, no white, no pitched roofs, no trees or earth houses, no torches in rows, no signs, letters, labels, frame or watermark. Just this one contiguous strip of dense inhabited architecture to sit BEHIND other buildings.",
+      "inputs": [
+        "join.png",
+        "A52"
+      ],
+      "notes": "Concept material for the central galleries and two stepped sides. Lights and figures are painted with the masonry."
+    },
+    {
+      "file": "fit.png",
+      "subject": "Measured fit with the original sprites",
+      "size": [
+        1440,
+        1050
+      ],
+      "prompt": "No additional generation. Static assembly of gallery strip, earlier Gate stone sprites and A61 street.",
+      "inputs": [
+        "A61",
+        "frame-and-lift.png",
+        "galleries.png",
+        "foundry.png",
+        "glasshouse.png",
+        "mask-house.png"
+      ],
+      "notes": "Original west wing anchored at x 94, street y 647, deck y 503. Crop x 62, y 337, 480 × 350. Mask House two slots from the left. Side galleries reuse the same end motif."
+    }
+  ]
+}

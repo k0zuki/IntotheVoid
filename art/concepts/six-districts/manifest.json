@@ -1,0 +1,425 @@
+{
+  "job": "Direct request · Archive, Workshop and Hinge House variants and mixed stacks",
+  "method": "Built-in image generation for new façades and gallery recolouring. All pieces share a final sRGB stone ramp. Previous prompts follow the reused art. The new references are building-variants.png and foundry-a.png from the previous study. Gallery references are gallery.png and foundry-a.png.",
+  "previous": "https://github.com/k0zuki/IntotheVoid/tree/5b81dbd9eccff76a784d88bd37068234dfbf844a/art/concepts/stacked-districts",
+  "stone_ramp_srgb": [
+    [
+      7,
+      7,
+      10
+    ],
+    [
+      28,
+      27,
+      34
+    ],
+    [
+      49,
+      47,
+      55
+    ],
+    [
+      70,
+      67,
+      75
+    ],
+    [
+      92,
+      87,
+      94
+    ],
+    [
+      115,
+      109,
+      112
+    ],
+    [
+      138,
+      131,
+      132
+    ],
+    [
+      160,
+      155,
+      154
+    ],
+    [
+      183,
+      177,
+      177
+    ],
+    [
+      204,
+      198,
+      200
+    ],
+    [
+      222,
+      221,
+      220
+    ],
+    [
+      241,
+      241,
+      239
+    ],
+    [
+      255,
+      255,
+      255
+    ]
+  ],
+  "items": [
+    {
+      "file": "glasshouse-a.png",
+      "subject": "glasshouse A · Vaults",
+      "size": [
+        768,
+        384
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "projection_px_at_48": 0,
+      "stone_gain": 0.86,
+      "prompt": "Use case: stylized-concept.\nDraw ONE production-quality transparent cutout sprite of a monumental city DISTRICT for Into the Void, a side-view city building game. Image 1, A52, is the exact visual reference for the way the districts step up from the street, huge sense of scale, warm windows, broken contours, steep terraces and arches, the scale of the architecture and ink-edged fine pixel-art finish. Match the detailing on the clusters of buildings to either side of the great glowing gate in that image. DRAW ONLY THE SPECIFIED DISTRICT. Orthographic front elevation at street level. \nThe most important feature is the irregular OPEN SKYLINE. Several distinct silhouetted masses and receding terraces. Empty transparent space in BOTH upper corners and along the sides. A lush asymmetrical grouping of interlocking different-sized indoor and outdoor spaces. Pieces at the front overlap the pieces behind like the districts in the reference. All the buildings are part of one continuous district on the same flat, thin baseline. A narrow stair of tiny stone treads links the floors. Tall monumental work halls, small branching alley spaces, little galleries with thin brass rails and narrow glowing doors for scale. A few quiet groups of tiny slit windows. Keep the forms clear, with moderate detail focused around the primary glowing workshop. Large planes of blue-black volcanic stone, sharp inky shadows and slender sunlit bronze edges. Light from upper right. Crystal clear silhouette at small size.\nSUBJECT: Glasshouse district. Very WIDE horizontal 2:1 asset. An asymmetrical cascade of connected greenhouse bays. Reference the elevated Glasshouse on the LEFT in A52. Its shape is a low mound with a rising off-centre summit, the upper corners completely open. In the middle, one beautiful, luminous, tall barrel-vaulted conservatory with very fine charcoal-and-bronze ribs and sunlit apricot translucent glass. Beside it are two successively shorter, narrower curved glass wings at different heights offset to either side, with low open growing terraces on the outer ends. Sprays of finely detailed yellow-green bioluminescent buds on slender stems grow in planted beds inside the gleaming glass, two distinct growing levels in the tallest greenhouse. A short thread of pale water spills between the open garden terraces on the left. Keep most of the structure made of glass with a very slim, low foundation, a slender dark archway with an amber doorway at ground centre. No high masonry walls, no freestanding trees. A vivid fresh green centre of life in this city. Highest point of greenhouse is at half the height of the whole cluster's width.\nSingle whole composition. The cluster fills most of the canvas with a little transparent margin. The bottom of the architecture is cut cleanly at one level and extends across the width, with open doors down to street level. Keep both sides visible. Full real alpha transparency around it. No people whatsoever, no silhouettes of people, animals, crowds, faces, characters, statues or mannequins. No frame, text, interface, numbers, banners, flags, icons or labels. No ground or base slab, underside, pavement, pedestal or cast shadow. No rectangular outer enclosure, bounding walls or enclosing arch. No continuous roof across the composition. Do not include any sky, scenery, mountains, central glowing gate, great bridge or foundations from the reference. No steampunk gears or religious ornament. No isometric perspective.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "glasshouse-b.png",
+      "subject": "glasshouse B · Water gardens",
+      "size": [
+        768,
+        424
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "projection_px_at_48": 10,
+      "stone_gain": 0.75,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The first supplied image is the approved direction to match, \"Rooflines\". Reference ONLY its painterly fine pixel art finish, strong silhouettes, sense of scale, warm windows, and select the specified single kind of building to redesign. Image 2 is A52 reference for the dramatic lighting and sense of giant scale of the layered city. Do NOT draw the plate, other buildings, the grid or multiple variants. \nA single monumental self-contained district, seen straight on, orthographic FRONT ELEVATION at street level. Compose an irregular asymmetric mountain of ascending and descending interlocked spaces with a beautiful broken stepped silhouette, several ROOF HEIGHTS, very LOW ends and large wedges of transparent sky in both upper corners. Rich calm dark areas of weathered blue-black stone and tiny clusters of luminous amber slit windows and bevelled edges. Distinct miniature lit doorways, terraces with fine bronze rails, one tiny ascending staircase with many small treads, a couple of smaller arcades, majestic open workrooms, little annexes in front like the reference. Five-pixel residents would walk here. Crisp ink-dark shadows, controlled value grouping, moderate detail. Directional sunlight from upper right catches the gold edges of carved basalt shapes. Details must read clearly at 192 pixels width. \nSUBJECT: GLASSHOUSE district ONLY. Very wide landscape composition. Width almost TWICE the total height. Fresh luminous golden-green or chartreuse alien crops on many short stalks, behind translucent curved glass panes with dark, thin bronze ribs. Slender, small, recessed warm-lit entrances at street level. Growing beds and drifts of tiny blooms behind glass should be the main thing. Different heights, low side terraces, squat residential annexes and little stair flights at either end for scale. DESIGN: WATER GARDENS. Asymmetrical stepping sea-glass roofs in translucent pale turquoise, against the fresh chartreuse glow inside. A cluster of three slanted curved and faceted glazed vaults. The HIGHEST one is on the left third of the picture, with a tall, sharply sloping pale aquamarine curved window. Two lower greenhouses cascade down towards the right in staggered tiers like folds. A slender stream of clear silvery water tumbles down two narrow steps from a high water garden on the left of the tall glass roof to a low terraced pool on the far left. A brilliant patch of yellow-green luminous seedlings grows above the pool. Leave a low spot above the central door. No high houses behind the roof.\nDraw this as one fully integrated connected architectural cluster standing on one completely horizontal thin baseline. A narrow central door reaches the ground. Full asset visible. Full real alpha around it with small clear margins. No cast shadow, foreground ground, platform below, plinth, base slab, scenery, background, tall outer walls, enclosing frame, central gate, lifts, big stairs, bridge to other buildings, UI decorations, text, labels or grid lines. No European gabled houses, gears, wheels, flags, banners, temple or spire ornament. No people whatsoever, crowds, silhouettes of people, statues, faces or animals. No isometric or angled perspective. No smoke, haze, glow or particles outside the silhouette.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "glasshouse-c.png",
+      "subject": "glasshouse C · Lanterns",
+      "size": [
+        768,
+        408
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "projection_px_at_48": 6,
+      "stone_gain": 0.88,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The first supplied image is the approved direction to match, \"Rooflines\". Reference ONLY its painterly fine pixel art finish, strong silhouettes, sense of scale, warm windows, and select the specified single kind of building to redesign. Image 2 is A52 reference for the dramatic lighting and sense of giant scale of the layered city. Do NOT draw the plate, other buildings, the grid or multiple variants. \nA single monumental self-contained district, seen straight on, orthographic FRONT ELEVATION at street level. Compose an irregular asymmetric mountain of ascending and descending interlocked spaces with a beautiful broken stepped silhouette, several ROOF HEIGHTS, very LOW ends and large wedges of transparent sky in both upper corners. Rich calm dark areas of weathered blue-black stone and tiny clusters of luminous amber slit windows and bevelled edges. Distinct miniature lit doorways, terraces with fine bronze rails, one tiny ascending staircase with many small treads, a couple of smaller arcades, majestic open workrooms, little annexes in front like the reference. Five-pixel residents would walk here. Crisp ink-dark shadows, controlled value grouping, moderate detail. Directional sunlight from upper right catches the gold edges of carved basalt shapes. Details must read clearly at 192 pixels width. \nSUBJECT: GLASSHOUSE district ONLY. Very wide landscape composition. Width almost TWICE the total height. Fresh luminous golden-green or chartreuse alien crops on many short stalks, behind translucent curved glass panes with dark, thin bronze ribs. Slender, small, recessed warm-lit entrances at street level. Growing beds and drifts of tiny blooms behind glass should be the main thing. Different heights, low side terraces, squat residential annexes and little stair flights at either end for scale. DESIGN: LANTERN GARDENS. Four asymmetrical rounded, ovoid amber glass roof lanterns of quite different sizes, like beautiful long transparent golden seed-pods with thin bronze ribs and little gold cappings, each emerging from low stone terraces. Deep curving amber glass. The highest one is at two-thirds across on the RIGHT. A lower double cell on the left separated by dark stone service piers, the tiny one near the right edge. A rich orchard of softly luminous, plump, pearly yellow-green buds on vivid green, fine cactus-like stalks fills the bottom half of the glass, little growing tiers in the tallest one. At street level vivid living gardens spill over stepped troughs scattered among low, warm little doors. The top profile undulates. No big plants outside the glass, no pitched roofs behind, no religious buildings.\nDraw this as one fully integrated connected architectural cluster standing on one completely horizontal thin baseline. A narrow central door reaches the ground. Full asset visible. Full real alpha around it with small clear margins. No cast shadow, foreground ground, platform below, plinth, base slab, scenery, background, tall outer walls, enclosing frame, central gate, lifts, big stairs, bridge to other buildings, UI decorations, text, labels or grid lines. No European gabled houses, gears, wheels, flags, banners, temple or spire ornament. No people whatsoever, crowds, silhouettes of people, statues, faces or animals. No isometric or angled perspective. No smoke, haze, glow or particles outside the silhouette.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "foundry-a.png",
+      "subject": "foundry A · Twin flues",
+      "size": [
+        768,
+        672
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 24,
+      "stone_gain": 0.84,
+      "prompt": "Use case: stylized-concept.\nDraw ONE production-quality transparent cutout sprite of a monumental city DISTRICT for Into the Void, a side-view city building game. Image 1, A52, is the exact visual reference for the way the districts step up from the street, huge sense of scale, warm windows, broken contours, steep terraces and arches, the scale of the architecture and ink-edged fine pixel-art finish. Match the detailing on the clusters of buildings to either side of the great glowing gate in that image. DRAW ONLY THE SPECIFIED DISTRICT. Orthographic front elevation at street level. \nThe most important feature is the irregular OPEN SKYLINE. Several distinct silhouetted masses and receding terraces. Empty transparent space in BOTH upper corners and along the sides. A lush asymmetrical grouping of interlocking different-sized indoor and outdoor spaces. Pieces at the front overlap the pieces behind like the districts in the reference. All the buildings are part of one continuous district on the same flat, thin baseline. A narrow stair of tiny stone treads links the floors. Tall monumental work halls, small branching alley spaces, little galleries with thin brass rails and narrow glowing doors for scale. A few quiet groups of tiny slit windows. Keep the forms clear, with moderate detail focused around the primary glowing workshop. Large planes of blue-black volcanic stone, sharp inky shadows and slender sunlit bronze edges. Light from upper right. Crystal clear silhouette at small size.\nSUBJECT: Foundry district. Near square canvas. A staggered group of foundry buildings, a low foreground on the left rising steeply to its main peak about TWO THIRDS across from the left, dropping sharply down again at right edge. Study the tiered heavy firelit buildings on the RIGHT of the reference. The leftmost quarter is only a third of the full height. A single dominant, blistering orange furnace pouring one white-gold molten stream into a shallow trough, under a huge, open blackened-bronze hood. Behind it stand TWO steep, staggered, sloping sawtooth vents above the furnace, each like a heavy tilted dark metal plate with a molten slit, and TWO narrow, close-together, unequal soot-dark exhaust stacks edged in bronze rising above the taller roof near 68% of width. These two stacks with their visible metal cuffs form the highest point and the top FIFTH of the silhouette, no smoke. A low arcaded casting workshop out front, a few stepped ancillary rooms, fine catwalk and metal moulds give the huge furnace scale. Multiple inhabitable levels, the facade breaks up into three or four different roof heights. No greenhouse.\nSingle whole composition. The cluster fills most of the canvas with a little transparent margin. The bottom of the architecture is cut cleanly at one level and extends across the width, with open doors down to street level. Keep both sides visible. Full real alpha transparency around it. No people whatsoever, no silhouettes of people, animals, crowds, faces, characters, statues or mannequins. No frame, text, interface, numbers, banners, flags, icons or labels. No ground or base slab, underside, pavement, pedestal or cast shadow. No rectangular outer enclosure, bounding walls or enclosing arch. No continuous roof across the composition. Do not include any sky, scenery, mountains, central glowing gate, great bridge or foundations from the reference. No steampunk gears or religious ornament. No isometric perspective.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "foundry-b.png",
+      "subject": "foundry B · Spillway",
+      "size": [
+        768,
+        664
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 22,
+      "stone_gain": 0.9,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The first supplied image is the approved direction to match, \"Rooflines\". Reference ONLY its painterly fine pixel art finish, strong silhouettes, sense of scale, warm windows, and select the specified single kind of building to redesign. Image 2 is A52 reference for the dramatic lighting and sense of giant scale of the layered city. Do NOT draw the plate, other buildings, the grid or multiple variants. \nA single monumental self-contained district, seen straight on, orthographic FRONT ELEVATION at street level. Compose an irregular asymmetric mountain of ascending and descending interlocked spaces with a beautiful broken stepped silhouette, several ROOF HEIGHTS, very LOW ends and large wedges of transparent sky in both upper corners. Rich calm dark areas of weathered blue-black stone and tiny clusters of luminous amber slit windows and bevelled edges. Distinct miniature lit doorways, terraces with fine bronze rails, one tiny ascending staircase with many small treads, a couple of smaller arcades, majestic open workrooms, little annexes in front like the reference. Five-pixel residents would walk here. Crisp ink-dark shadows, controlled value grouping, moderate detail. Directional sunlight from upper right catches the gold edges of carved basalt shapes. Details must read clearly at 192 pixels width. \nSUBJECT: FOUNDRY district ONLY. Near square canvas. Overall height about 85 percent of width. Heavy volcanic stone and soot-dark copper sheltering the unmistakable bright white-gold molten iron. Include a very small amount of rust-red and amber against deep slate shadows. A rich, recognizable industrial stepped three-to-five storey skyline. Keep the primary foundry operation clearly visible. DESIGN: SPILLWAY. The silhouette is HIGHEST at the LEFT third of the composition and descends in a long series of terraces to the RIGHT. The uppermost sixth of the silhouette consists of one cluster of THREE narrow, unequal, upswept dark bronze flues with diagonal mouths and gold collars over a steep inclined roof. One spectacular luminous orange RIBBON of molten metal cascades down three stepped dark pouring lips on a diagonal from high left to low right, ending in a long glowing casting trough on a lower level. A slim horizontal gallery with a railing crosses part of the cascade. An open arcaded workshop and narrow dark moulds below. Other than the cascade, keep large areas of the architecture dark and simple with few little lights clustered at the edges.\nDraw this as one fully integrated connected architectural cluster standing on one completely horizontal thin baseline. A narrow central door reaches the ground. Full asset visible. Full real alpha around it with small clear margins. No cast shadow, foreground ground, platform below, plinth, base slab, scenery, background, tall outer walls, enclosing frame, central gate, lifts, big stairs, bridge to other buildings, UI decorations, text, labels or grid lines. No European gabled houses, gears, wheels, flags, banners, temple or spire ornament. No people whatsoever, crowds, silhouettes of people, statues, faces or animals. No isometric or angled perspective. No smoke, haze, glow or particles outside the silhouette.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "foundry-c.png",
+      "subject": "foundry C · Crucible",
+      "size": [
+        768,
+        640
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 16,
+      "stone_gain": 0.93,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The first supplied image is the approved direction to match, \"Rooflines\". Reference ONLY its painterly fine pixel art finish, strong silhouettes, sense of scale, warm windows, and select the specified single kind of building to redesign. Image 2 is A52 reference for the dramatic lighting and sense of giant scale of the layered city. Do NOT draw the plate, other buildings, the grid or multiple variants. \nA single monumental self-contained district, seen straight on, orthographic FRONT ELEVATION at street level. Compose an irregular asymmetric mountain of ascending and descending interlocked spaces with a beautiful broken stepped silhouette, several ROOF HEIGHTS, very LOW ends and large wedges of transparent sky in both upper corners. Rich calm dark areas of weathered blue-black stone and tiny clusters of luminous amber slit windows and bevelled edges. Distinct miniature lit doorways, terraces with fine bronze rails, one tiny ascending staircase with many small treads, a couple of smaller arcades, majestic open workrooms, little annexes in front like the reference. Five-pixel residents would walk here. Crisp ink-dark shadows, controlled value grouping, moderate detail. Directional sunlight from upper right catches the gold edges of carved basalt shapes. Details must read clearly at 192 pixels width. \nSUBJECT: FOUNDRY district ONLY. Near square canvas. Overall height about 85 percent of width. Heavy volcanic stone and soot-dark copper sheltering the unmistakable bright white-gold molten iron. Include a very small amount of rust-red and amber against deep slate shadows. A rich, recognizable industrial stepped three-to-five storey skyline. Keep the primary foundry operation clearly visible. DESIGN: CRUCIBLE. A deep monumental horseshoe-shaped vaulted furnace arch of dark, hammered bronze at the heart of this multi-level foundry, WITH A VISIBLY TIPPED COPPER CRUCIBLE held between two heavy hinged plates in the centre pouring a single bright curved stream of molten iron into one glowing pool. A thin gold rim defines the tilted lip of the vessel. Above the central arch the roof splits, rising toward two uneven high shoulders at different heights either side of the upper roof with a low saddle in the middle, each shoulder ending in a pair of strongly flared, bevelled industrial vent cowls angled toward opposite sides. Many staggered overlapping stairways and galleries on the two MUCH LOWER wings. Its form is tactile, spare and weighty, with elegantly curved, repeating edges. Crisp, legible at small size. Absolutely no mechanical gears or wheels, no pointy horns or spikes. \nDraw this as one fully integrated connected architectural cluster standing on one completely horizontal thin baseline. A narrow central door reaches the ground. Full asset visible. Full real alpha around it with small clear margins. No cast shadow, foreground ground, platform below, plinth, base slab, scenery, background, tall outer walls, enclosing frame, central gate, lifts, big stairs, bridge to other buildings, UI decorations, text, labels or grid lines. No European gabled houses, gears, wheels, flags, banners, temple or spire ornament. No people whatsoever, crowds, silhouettes of people, statues, faces or animals. No isometric or angled perspective. No smoke, haze, glow or particles outside the silhouette.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "mask-house-a.png",
+      "subject": "mask house A · Crescent",
+      "size": [
+        768,
+        648
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 18,
+      "stone_gain": 0.8,
+      "prompt": "Use case: stylized-concept.\nDraw ONE production-quality transparent cutout sprite of a monumental city DISTRICT for Into the Void, a side-view city building game. Image 1, A52, is the exact visual reference for the way the districts step up from the street, huge sense of scale, warm windows, broken contours, steep terraces and arches, the scale of the architecture and ink-edged fine pixel-art finish. Match the detailing on the clusters of buildings to either side of the great glowing gate in that image. DRAW ONLY THE SPECIFIED DISTRICT. Orthographic front elevation at street level. \nThe most important feature is the irregular OPEN SKYLINE. Several distinct silhouetted masses and receding terraces. Empty transparent space in BOTH upper corners and along the sides. A lush asymmetrical grouping of interlocking different-sized indoor and outdoor spaces. Pieces at the front overlap the pieces behind like the districts in the reference. All the buildings are part of one continuous district on the same flat, thin baseline. A narrow stair of tiny stone treads links the floors. Tall monumental work halls, small branching alley spaces, little galleries with thin brass rails and narrow glowing doors for scale. A few quiet groups of tiny slit windows. Keep the forms clear, with moderate detail focused around the primary glowing workshop. Large planes of blue-black volcanic stone, sharp inky shadows and slender sunlit bronze edges. Light from upper right. Crystal clear silhouette at small size.\nSUBJECT: Mask House district. Near square canvas. A city of sculptural porcelain workshops and stone drying galleries. An asymmetrical stepped silhouette peaking about ONE THIRD of the way from the LEFT. Rising from low at left to a cluster of two or three tall overlapping curved roofs and stepping steeply DOWN to the RIGHT, where low side workshops reach just a third of the total height. Keep the ends very low and irregular. Its defining shapes are a few graceful, upswept, ivory ceramic shell canopies with slim gold seams, like overlapping folded porcelain petals over the workrooms. One strong sculptural crescent edge of ivory sweeps UP over the roofline near the left third and forms the very highest point. No pointy spikes. Nest two open tiers of dark indigo vaulted ateliers underneath the lips of these curved awnings with plum-purple shadow and amber pools of light. Behind these, scatter small elevated alcoves in different sizes. At the front artisan benches with a SHORT ROW of six tiny lit almond-shaped ivory mask blanks suspended for glazing. Each is a small smooth tapered white teardrop, absolutely blank and faceless, no eyes. A warmly glowing ceramic kiln in a smaller wing, narrow exterior staircase and beautifully crafted detail for scale. No chimneys, no glasshouse, no giant masks. \nSingle whole composition. The cluster fills most of the canvas with a little transparent margin. The bottom of the architecture is cut cleanly at one level and extends across the width, with open doors down to street level. Keep both sides visible. Full real alpha transparency around it. No people whatsoever, no silhouettes of people, animals, crowds, faces, characters, statues or mannequins. No frame, text, interface, numbers, banners, flags, icons or labels. No ground or base slab, underside, pavement, pedestal or cast shadow. No rectangular outer enclosure, bounding walls or enclosing arch. No continuous roof across the composition. Do not include any sky, scenery, mountains, central glowing gate, great bridge or foundations from the reference. No steampunk gears or religious ornament. No isometric perspective.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "mask-house-b.png",
+      "subject": "mask house B · Jade folds",
+      "size": [
+        768,
+        660
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 21,
+      "stone_gain": 0.8,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The first supplied image is the approved direction to match, \"Rooflines\". Reference ONLY its painterly fine pixel art finish, strong silhouettes, sense of scale, warm windows, and select the specified single kind of building to redesign. Image 2 is A52 reference for the dramatic lighting and sense of giant scale of the layered city. Do NOT draw the plate, other buildings, the grid or multiple variants. \nA single monumental self-contained district, seen straight on, orthographic FRONT ELEVATION at street level. Compose an irregular asymmetric mountain of ascending and descending interlocked spaces with a beautiful broken stepped silhouette, several ROOF HEIGHTS, very LOW ends and large wedges of transparent sky in both upper corners. Rich calm dark areas of weathered blue-black stone and tiny clusters of luminous amber slit windows and bevelled edges. Distinct miniature lit doorways, terraces with fine bronze rails, one tiny ascending staircase with many small treads, a couple of smaller arcades, majestic open workrooms, little annexes in front like the reference. Five-pixel residents would walk here. Crisp ink-dark shadows, controlled value grouping, moderate detail. Directional sunlight from upper right catches the gold edges of carved basalt shapes. Details must read clearly at 192 pixels width. \nSUBJECT: MASK HOUSE district ONLY. Near square canvas. Overall height about 85 percent of width. A working porcelain workshop carved into interlocked deep indigo basalt rooms, with a characteristic warm IVORY ceramic shell roof over a tall upper hall. Lower open workshop has six small elongated smooth pale, pointed, blank porcelain mask forms hanging in a line above a bench. No eyes, no faces. Soft apricot light spills from the openings of a little kiln, through the galleries behind, illuminating the row of fine mask shells against deep blue-purple. No pottery, vases or bottles. DESIGN: FOLDED PORCELAIN. Asymmetrical, higher on the RIGHT third, the LEFT quarter is low. Two flaring pleated cream porcelain canopies laid over one another like open accordion folds or delicate pleated shells, lined with pale jade-turquoise glaze on the inside, hairline gold repairs glowing at their edges. The roof has seams and broad planes like folded ivory fans, in a flowing diagonal, the highest narrow projecting point over the right third only. Two offset levels of dark indigo glazing galleries below. A few tiny jade-blue glaze tiles further below repeating the turquoise. Show the atelier clearly underneath. Sculptural and elegant, part of the architecture itself. NO animal shapes, no full symmetrical fans or round objects, no horns or birds.\nDraw this as one fully integrated connected architectural cluster standing on one completely horizontal thin baseline. A narrow central door reaches the ground. Full asset visible. Full real alpha around it with small clear margins. No cast shadow, foreground ground, platform below, plinth, base slab, scenery, background, tall outer walls, enclosing frame, central gate, lifts, big stairs, bridge to other buildings, UI decorations, text, labels or grid lines. No European gabled houses, gears, wheels, flags, banners, temple or spire ornament. No people whatsoever, crowds, silhouettes of people, statues, faces or animals. No isometric or angled perspective. No smoke, haze, glow or particles outside the silhouette.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "mask-house-c.png",
+      "subject": "mask house C · Ribbon court",
+      "size": [
+        768,
+        608
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 8,
+      "stone_gain": 0.91,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The first supplied image is the approved direction to match, \"Rooflines\". Reference ONLY its painterly fine pixel art finish, strong silhouettes, sense of scale, warm windows, and select the specified single kind of building to redesign. Image 2 is A52 reference for the dramatic lighting and sense of giant scale of the layered city. Do NOT draw the plate, other buildings, the grid or multiple variants. \nA single monumental self-contained district, seen straight on, orthographic FRONT ELEVATION at street level. Compose an irregular asymmetric mountain of ascending and descending interlocked spaces with a beautiful broken stepped silhouette, several ROOF HEIGHTS, very LOW ends and large wedges of transparent sky in both upper corners. Rich calm dark areas of weathered blue-black stone and tiny clusters of luminous amber slit windows and bevelled edges. Distinct miniature lit doorways, terraces with fine bronze rails, one tiny ascending staircase with many small treads, a couple of smaller arcades, majestic open workrooms, little annexes in front like the reference. Five-pixel residents would walk here. Crisp ink-dark shadows, controlled value grouping, moderate detail. Directional sunlight from upper right catches the gold edges of carved basalt shapes. Details must read clearly at 192 pixels width. \nSUBJECT: MASK HOUSE district ONLY. Near square canvas. Overall height about 85 percent of width. A working porcelain workshop carved into interlocked deep indigo basalt rooms, with a characteristic warm IVORY ceramic shell roof over a tall upper hall. Lower open workshop has six small elongated smooth pale, pointed, blank porcelain mask forms hanging in a line above a bench. No eyes, no faces. Soft apricot light spills from the openings of a little kiln, through the galleries behind, illuminating the row of fine mask shells against deep blue-purple. No pottery, vases or bottles. DESIGN: RIBBON COURT. Tall sinuous sheets of pale cream fired porcelain wrap the rooflines like sculptural rippling ribbons, their undersides deep pomegranate-red enamel with slender veins of burnished gold. An asymmetrical wave of ivory cresting on the LEFT quarter, then flowing down to the centre, then rising again at a much lower level over the right wing. Irregular broken skyline. A second much smaller cream wave wraps over the top of the right-hand workshop as a projecting brow. Think of one broad undulating unfurling sheet of ivory vaulting held on tall slim ribs, with deeply shadowed, wine-dark vaulted interiors below. Show a tier of suspended individual ivory mask blanks under this brow, unmistakable and small. Exterior stair with landings leading up from the left to the kiln court at right. No blades, spires or horns.\nDraw this as one fully integrated connected architectural cluster standing on one completely horizontal thin baseline. A narrow central door reaches the ground. Full asset visible. Full real alpha around it with small clear margins. No cast shadow, foreground ground, platform below, plinth, base slab, scenery, background, tall outer walls, enclosing frame, central gate, lifts, big stairs, bridge to other buildings, UI decorations, text, labels or grid lines. No European gabled houses, gears, wheels, flags, banners, temple or spire ornament. No people whatsoever, crowds, silhouettes of people, statues, faces or animals. No isometric or angled perspective. No smoke, haze, glow or particles outside the silhouette.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "archive-a.png",
+      "subject": "archive A · Standing stones",
+      "size": [
+        768,
+        648
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 18,
+      "stone_gain": 0.88,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The ARCHIVE, a district where upright stone memory tablets are stored, studied and taught from. Near-square canvas. Width roughly 1.2 times its overall height. Its very distinct landmark is a steep stepped skyline of grouped, thick upright DARK BASALT TABLETS of unequal heights, each with a clipped top corner and a single luminous amber slot running vertically down one edge. Deep tiers of smaller matching vertical tablets glowing in warm reading chambers in the centre of the structure. Use long, straight narrow openings, sloped lintels and recessed faceted alcoves. The rhythm of repeated tall illuminated slabs must be obvious at a small size. Absolutely NO books, shelves, writing, shelves of bottles, Roman arcades, church, round arched windows, household objects or tools. A quiet monumental institution. DESIGN: CHOIR OF SLABS. A thin solitary highest tablet near the left third with two shorter parallel angled stone tablets either side, stepping down in a long cascade toward the right. Many stair-stepped terraces at different heights and a longer lower gallery of thin glowing vertical tablets. The primary sheltered reading chamber is a broad hexagonal recess sloping in on both sides. One slim open gallery crosses it. \nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "archive-b.png",
+      "subject": "archive B · Split vault",
+      "size": [
+        768,
+        632
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 14,
+      "stone_gain": 0.8,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The ARCHIVE, a district where upright stone memory tablets are stored, studied and taught from. Near-square canvas. Width roughly 1.2 times its overall height. Its very distinct landmark is a steep stepped skyline of grouped, thick upright DARK BASALT TABLETS of unequal heights, each with a clipped top corner and a single luminous amber slot running vertically down one edge. Deep tiers of smaller matching vertical tablets glowing in warm reading chambers in the centre of the structure. Use long, straight narrow openings, sloped lintels and recessed faceted alcoves. The rhythm of repeated tall illuminated slabs must be obvious at a small size. Absolutely NO books, shelves, writing, shelves of bottles, Roman arcades, church, round arched windows, household objects or tools. A quiet monumental institution. DESIGN: SPLIT VAULT. Two different-height dark faceted storehouses, taller at the right, clearly divided by a deep diagonal central alley with a fine exterior staircase that ascends between them. The towers have blunt, slant-cut roof caps and taper into broad inhabited wings at street level. A slender elevated walkway joins the two courts. Groups of three immense standing amber-lit record slabs at varying heights are visible behind the sloping frames. Clear low central notch at the top. \nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "archive-c.png",
+      "subject": "archive C · Tablet fan",
+      "size": [
+        768,
+        624
+      ],
+      "footprint": [
+        4,
+        3
+      ],
+      "projection_px_at_48": 12,
+      "stone_gain": 0.8,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The ARCHIVE, a district where upright stone memory tablets are stored, studied and taught from. Near-square canvas. Width roughly 1.2 times its overall height. Its very distinct landmark is a steep stepped skyline of grouped, thick upright DARK BASALT TABLETS of unequal heights, each with a clipped top corner and a single luminous amber slot running vertically down one edge. Deep tiers of smaller matching vertical tablets glowing in warm reading chambers in the centre of the structure. Use long, straight narrow openings, sloped lintels and recessed faceted alcoves. The rhythm of repeated tall illuminated slabs must be obvious at a small size. Absolutely NO books, shelves, writing, shelves of bottles, Roman arcades, church, round arched windows, household objects or tools. A quiet monumental institution. DESIGN: FAN VAULT. A single spectacular fan of seven enormous upright tablet monoliths evenly splayed like the ribs of a stone hand-fan, the centre one tallest, richly highlighted on a single edge with a line of amber light. They rise behind a broad terraced crescent courtyard of smaller angled tablet recesses, layered and visibly stepping toward us, with a stair climbing at the far right. The skyline is unmistakably fan-like. No symbols or inscriptions.\nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "workshop-a.png",
+      "subject": "workshop A · Wedge press",
+      "size": [
+        768,
+        416
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "projection_px_at_48": 8,
+      "stone_gain": 0.81,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The WORKSHOP, an immense district which fabricates expedition equipment. VERY WIDE horizontal silhouette, twice as wide as high. Cascading terraces rise and fall, a deep OPEN manufacturing floor in the middle under an industrial bronze canopy above the lower front row of miniature living quarters. Its one absolutely clear identifying feature is a matched PAIR of short, broad, opposing, HORIZONTAL bronze clamping jaws on a shared linear track, left jaw pointing RIGHT and right jaw pointing LEFT. They almost touch one small glowing amber faceted workpiece between them at the focal point. These unmistakable aligned warm brass sliding blocks span half the width in the great hall. Distinct from the Foundry. No tall chimneys, no molten streams, no flame, no glass plants, ivory masks, hammers, pincers, gears or wheels. DESIGN: STRAIGHT PRESS. The two movable jaws have broad solid chamfered gold tips. The large assembly chamber sits a little LEFT of centre under a great rising wedge of hammered copper. The roof rises up steeply on the left then steps down towards low neighbourhood terraces at the right. Several tiny warmly lit work niches sit below one slender long service rail and steps climb at the right.\nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "workshop-b.png",
+      "subject": "workshop B · Double hood",
+      "size": [
+        768,
+        384
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "projection_px_at_48": 0,
+      "stone_gain": 0.84,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The WORKSHOP, an immense district which fabricates expedition equipment. VERY WIDE horizontal silhouette, twice as wide as high. Cascading terraces rise and fall, a deep OPEN manufacturing floor in the middle under an industrial bronze canopy above the lower front row of miniature living quarters. Its one absolutely clear identifying feature is a matched PAIR of short, broad, opposing, HORIZONTAL bronze clamping jaws on a shared linear track, left jaw pointing RIGHT and right jaw pointing LEFT. They almost touch one small glowing amber faceted workpiece between them at the focal point. These unmistakable aligned warm brass sliding blocks span half the width in the great hall. Distinct from the Foundry. No tall chimneys, no molten streams, no flame, no glass plants, ivory masks, hammers, pincers, gears or wheels. DESIGN: DOUBLE HOOD. Two distinctive offset overlapping curved bronze hoods of unequal height with bright, very fine ribbing across the roofs bend down over the open work floor like the backs of two sloping shells. The larger and taller one is toward the RIGHT. The gold horizontal jaws have two small matching fingers on each side pinching a bright diamond of hot metal between. The workshop is flanked on the left by stepped dark stone wings with groups of tiny lit apertures. \nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "workshop-c.png",
+      "subject": "workshop C · Suspended jaws",
+      "size": [
+        768,
+        408
+      ],
+      "footprint": [
+        4,
+        2
+      ],
+      "projection_px_at_48": 6,
+      "stone_gain": 0.9,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The WORKSHOP, an immense district which fabricates expedition equipment. VERY WIDE horizontal silhouette, twice as wide as high. Cascading terraces rise and fall, a deep OPEN manufacturing floor in the middle under an industrial bronze canopy above the lower front row of miniature living quarters. Its one absolutely clear identifying feature is a matched PAIR of short, broad, opposing, HORIZONTAL bronze clamping jaws on a shared linear track, left jaw pointing RIGHT and right jaw pointing LEFT. They almost touch one small glowing amber faceted workpiece between them at the focal point. These unmistakable aligned warm brass sliding blocks span half the width in the great hall. Distinct from the Foundry. No tall chimneys, no molten streams, no flame, no glass plants, ivory masks, hammers, pincers, gears or wheels. DESIGN: SUSPENDED PRESS. The two massive opposing bronze jaws are each attached to a broad angular dark metal brace that leans inward from its own shorter bronze overhead beam toward a glowing bar in the central bay. The two inclined braces stand proud above the staggered roofs as an open chevron, visible sky through the frame. Slim tall vents and little terraces mass to one side. A small outside staircase climbs across the left wing.\nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "hinge-house-a.png",
+      "subject": "hinge house A · Pivot court",
+      "size": [
+        384,
+        624
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "projection_px_at_48": 12,
+      "stone_gain": 0.98,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The HINGE HOUSE. A slender NARROW UPRIGHT two-part city building squeezed between two taller districts. Portrait aspect ratio, height 1.7 times the FULL WIDTH. A recognisable architectural landmark. The lower HALF of the structure is visibly OPEN SIDE TO SIDE, an enormous horizontal pivoting work floor in an archway. One thick bronze VERTICAL axle rises out of a wide flattened elliptical amber-rimmed turntable seen almost edge-on, a single clearly visible short projecting golden work deck docks off to one side WITHIN the width of the building. The apparatus is integral to the architecture. Two slim dark load-bearing side piers supporting the inhabited tower above. No wheel seen face-on, no actual door hardware, no clock face, no pendulum, no crane, no gears, no arrows. The upper HALF is a miniature staggered, inhabited cluster of three small stepped dark stone floors, terraces, tiny doors and groups of fine glowing window slots. Narrow low entrance centered in the base under the turning floor. DESIGN: PIVOT COURT. An easy-to-read single open arch dominated by a large brilliant copper spindle with a thick golden horizontal docking blade visibly aimed to the RIGHT, above a dark bronze glowing saucer platform. A slim stack of terraces rises steeply above, ending in an asymmetrical low curved roof rising on the left. A carved staircase on one side.\nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "hinge-house-b.png",
+      "subject": "hinge house B · Split tower",
+      "size": [
+        384,
+        624
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "projection_px_at_48": 12,
+      "stone_gain": 0.84,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The HINGE HOUSE. A slender NARROW UPRIGHT two-part city building squeezed between two taller districts. Portrait aspect ratio, height 1.7 times the FULL WIDTH. A recognisable architectural landmark. The lower HALF of the structure is visibly OPEN SIDE TO SIDE, an enormous horizontal pivoting work floor in an archway. One thick bronze VERTICAL axle rises out of a wide flattened elliptical amber-rimmed turntable seen almost edge-on, a single clearly visible short projecting golden work deck docks off to one side WITHIN the width of the building. The apparatus is integral to the architecture. Two slim dark load-bearing side piers supporting the inhabited tower above. No wheel seen face-on, no actual door hardware, no clock face, no pendulum, no crane, no gears, no arrows. The upper HALF is a miniature staggered, inhabited cluster of three small stepped dark stone floors, terraces, tiny doors and groups of fine glowing window slots. Narrow low entrance centered in the base under the turning floor. DESIGN: SPLIT TOWER. Two slender staggered unequal inhabited piers with lit balconies rise like split fingers over the single open mechanism on a common lintel. Large warm brass capped vertical axle. The wide curved turning deck has a clearly projecting pale gold docking lip toward the LEFT. Emphasise the slit of sky between high towers. \nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "hinge-house-c.png",
+      "subject": "hinge house C · Spiral landing",
+      "size": [
+        384,
+        624
+      ],
+      "footprint": [
+        2,
+        3
+      ],
+      "projection_px_at_48": 12,
+      "stone_gain": 0.8,
+      "prompt": "Use case: stylized-concept. A single isolated, original game sprite on transparent alpha for Into the Void. The supplied reference image 1 is the nine existing building sprites. Study closely their style, scale and GOLD LIGHT ON CHARCOAL BASALT. You are the same artist adding ONE new building to that kit. Image 2, the Foundry, is the master reference for slate hue, stone cut and lighting ONLY. Do not copy the subject, text, multiple variants, grid, windows that resemble people, or sheet. \nDraw just one whole monumental inhabited city district in straight-on FRONT ELEVATION. Same painterly fine pixel art finish, crisp ink-edged shadow, dramatic lighting. Match charcoal basalt surfaces EXACTLY across all your architectural elements. Deep shadow #181921, plain dark faces #2d2c35 and #3e3b43, lit stone #59515a, thin ridges of worn bronze #ba793e and gold #f7bd60, window light #ffb431. The foundations, side wings, pillars, stairs and roofs are made of the exact SAME masonry as the walls in reference 2. Particularly avoid purple or blue stone, pallid stone, green or red stone. Very warm amber light from upper right picks out the top edges only. \nSkyline is a rising and falling irregular asymmetric silhouette against alpha with real empty space at BOTH upper corners and very low outer terraces. Offset monumental workroom, a few stepped receding annexes grouped like an inhabited hill. Chiselled dark masses, restrained detail, clear negative space. Give a feeling of immense scale with several storeys, tiny linear slit windows glowing in small groups, one staircase of very small treads and fine brass rails ascending to a gallery, one narrow glowing entrance at bottom centre. Street door is about one-sixteenth of the height of the building. A real location in the same city as the reference. \nSUBJECT: The HINGE HOUSE. A slender NARROW UPRIGHT two-part city building squeezed between two taller districts. Portrait aspect ratio, height 1.7 times the FULL WIDTH. A recognisable architectural landmark. The lower HALF of the structure is visibly OPEN SIDE TO SIDE, an enormous horizontal pivoting work floor in an archway. One thick bronze VERTICAL axle rises out of a wide flattened elliptical amber-rimmed turntable seen almost edge-on, a single clearly visible short projecting golden work deck docks off to one side WITHIN the width of the building. The apparatus is integral to the architecture. Two slim dark load-bearing side piers supporting the inhabited tower above. No wheel seen face-on, no actual door hardware, no clock face, no pendulum, no crane, no gears, no arrows. The upper HALF is a miniature staggered, inhabited cluster of three small stepped dark stone floors, terraces, tiny doors and groups of fine glowing window slots. Narrow low entrance centered in the base under the turning floor. DESIGN: SPIRAL LANDING. An exterior staircase with a hairline gold rail curls around the upper inhabited tower to form a beautifully sculptural asymmetrical rising silhouette. Short cantilevered room to one side. The drum below has two broad bright brass collars, a gap between them with the upper platform turned to the RIGHT. The single axle can be seen in the gap between the discs. \nKeep a single flat bottom edge across the width, the slim threshold of the lowest floor meets the ground. Leave the entire object visible with a small transparent margin on all sides. Genuine alpha transparency. No projecting foundation, street, plinth, huge feet, floating pieces, background or cast shadow. No continuous flat roof or large enclosing rectangle. No human or alien figures, no people inside or in silhouette, statues, faces, characters, smoke, banners, signs, numbers, glyphs, text, diagrams, UI or grid. No Earth roof tiles, pointy spires, gears, wheels, cranes or steampunk props. No other buildings in the frame. Orthographic side-scrolling game camera at street level. No isometric perspective.",
+      "notes": "New static concept. Interior states and upgrades remain to be tested."
+    },
+    {
+      "file": "gallery.png",
+      "subject": "gallery",
+      "size": [
+        768,
+        576
+      ],
+      "stone_gain": 1.16,
+      "prompt": "Use case: precise-object-edit. COLOR AND MATERIAL MATCH ONLY. Image 1 is the repeating stair gallery wall that must be recoloured. Image 2, the Foundry, is the sole reference for the exact stone and metal colours and texture. The 4:3 image MUST still be a full-frame, edge-to-edge rectangular stone gallery of three floors with exactly the same architecture, balconies, windows and winding stairway in exactly the same positions and size as image 1. Flat front view. Absolutely no new objects, no furnace or roof. It is the same carved worn charcoal basalt as image 2 with warm amber glancing light from upper right on top edges. Remove the conspicuous dusty purple and cold blue cast of image 1 and match the rich dark near-neutral charcoal stone walls, deep shadow #181921, plain faces in #2d2c35 and #3e3b43, lit stone #59515a. Same contrast and highlights as foundry walls, same smoky warm edge bevels, golden bronze rails, amber luminous narrow windows. No human figures, text, labels or border. Fill canvas edge to edge, absolutely no margin, preserve original alignment.",
+      "notes": "Recoloured rear gallery. Match with the Foundry at equal lighting."
+    },
+    {
+      "file": "side-arch.png",
+      "subject": "side-arch",
+      "size": [
+        384,
+        620
+      ],
+      "stone_gain": 0.95,
+      "prompt": "Use case: stylized-concept. A single isolated, highly legible piece of city architecture on a truly transparent background. Study the elevated arcade walkways and the open lattice hoists in the supplied A52 city reference, image 1. Render ONLY one slender, HORIZONTAL elevated walkway supported by huge arcades and ending at a slim open elevator tower at its far RIGHT, in the same style, dramatic inky linework, fine pixel art finish, warm orange light from upper right and indigo-black volcanic stone rimmed with hairline bronze, deep shadows, thin glints. This piece is like a tall ancient aqueduct, with FOUR large evenly spaced open round arches under its continuous straight slender flat top. Very wide landscape, exactly 3 times as wide as tall. Strict front orthographic elevation. At the extreme right end the last ONE NINTH of the width is occupied by a tall NARROW dark metal elevator gantry like the hoist on the left in A52, reaching from the ground to the level of the walkway and just a little higher. Two vertical rails, taut cables, a small suspended open lift cage with glowing gold rim and a single brass pulley at the very top. No crane. The whole composition, walkway and hoist together, is a single, clear, economical form. Keep the architecture subdued, weathered and shadowed, a support piece in the distance behind other districts. The four arch openings are completely open transparent air. The narrow piers are tall and reach a common flat ground line. No ground, plinth or base beneath. Very little margin. Absolutely no figures, silhouettes of people, signs, numbers, text, banners, flags, street lamps, emblems, UI, buildings on top, districts, stairs, background, sky, clouds, mountains or gate. Only the arched colonnade walkway and the one elevator attached at the right. Entire structure fully visible from left edge to right with transparency around and between the arched supports.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "lift.png",
+      "subject": "lift",
+      "size": [
+        192,
+        768
+      ],
+      "stone_gain": 1.04,
+      "prompt": "Use case: stylized-concept. A single isolated, highly legible piece of city architecture on a truly transparent background. Study the elevated arcade walkways and the open lattice hoists in the supplied A52 city reference, image 1. Render ONLY one slender, HORIZONTAL elevated walkway supported by huge arcades and ending at a slim open elevator tower at its far RIGHT, in the same style, dramatic inky linework, fine pixel art finish, warm orange light from upper right and indigo-black volcanic stone rimmed with hairline bronze, deep shadows, thin glints. This piece is like a tall ancient aqueduct, with FOUR large evenly spaced open round arches under its continuous straight slender flat top. Very wide landscape, exactly 3 times as wide as tall. Strict front orthographic elevation. At the extreme right end the last ONE NINTH of the width is occupied by a tall NARROW dark metal elevator gantry like the hoist on the left in A52, reaching from the ground to the level of the walkway and just a little higher. Two vertical rails, taut cables, a small suspended open lift cage with glowing gold rim and a single brass pulley at the very top. No crane. The whole composition, walkway and hoist together, is a single, clear, economical form. Keep the architecture subdued, weathered and shadowed, a support piece in the distance behind other districts. The four arch openings are completely open transparent air. The narrow piers are tall and reach a common flat ground line. No ground, plinth or base beneath. Very little margin. Absolutely no figures, silhouettes of people, signs, numbers, text, banners, flags, street lamps, emblems, UI, buildings on top, districts, stairs, background, sky, clouds, mountains or gate. Only the arched colonnade walkway and the one elevator attached at the right. Entire structure fully visible from left edge to right with transparency around and between the arched supports.",
+      "notes": "Earlier silhouette with shared stone colours. See previous study for source."
+    },
+    {
+      "file": "nine-new-variants.png",
+      "subject": "All nine new concepts at twice normal scale",
+      "size": [
+        1332,
+        1240
+      ],
+      "prompt": null,
+      "notes": "Assembled from the pieces in this folder."
+    },
+    {
+      "file": "six-mixed-stacks.png",
+      "subject": "Studies 01–04 at 1.25× normal scale against A61",
+      "size": [
+        1454,
+        1352
+      ],
+      "prompt": null,
+      "notes": "Assembled from the pieces in this folder."
+    },
+    {
+      "file": "six-city.png",
+      "subject": "Studies 07 and 06 on A61 at 48 px per square",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from the pieces in this folder."
+    }
+  ]
+}

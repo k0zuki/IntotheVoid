@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Six districts · Lif Khuf</title>
+<style>
+:root{color-scheme:dark;--honey:#f5ce90;--bg:#10131e;--line:#373c50;--panel:#1b2030;--cream:#fff2db}
+*{box-sizing:border-box}body{margin:0;color:var(--cream);background:var(--bg);font:15px/1.35 'Segoe UI',sans-serif}main{width:min(95%,1570px);margin:0 auto;padding:24px 0}
+h1{font:400 clamp(29px,3vw,46px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:8px 0 0}
+small,.small,label.under{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--honey);font-weight:600}
+header,.toolbar,.group,.slot,.spread,.tabs,.bar,footer,.style,.layout{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,.toolbar,.spread,.slot,footer,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;gap:15px}
+button,select{font:600 14px/1.25 'Segoe UI',sans-serif;padding:9px 13px;border:1px solid var(--line);border-radius:5px;background:var(--panel);color:#e1e4f1;cursor:pointer;min-width:0}
+select{max-width:100%;padding-right:8px}button:hover,select:hover{border-color:var(--honey)}
+button:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:2px}
+button[aria-pressed=true]{color:#1e1b21;border-color:var(--honey);background:var(--honey)}
+button#back,button#next{font-size:20px;line-height:1;padding:8px 12px}
+.toolbar{padding:16px 0}.group,.tabs{gap:5px}
+#presets{width:278px}#work{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:26px;align-items:start}
+#field{background:#0b0e16;display:grid;place-items:center;min-height:330px;overflow:hidden;border-radius:4px}
+#scene{display:block;width:100%;height:auto;max-height:min(75vh,840px)}
+#visual{min-width:0}
+#note{line-height:1.55;font-size:15px;color:#c1cada;max-width:79ch;margin:14px 0 0}
+aside{min-width:0}
+.bar{margin-bottom:10px}
+.layout{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.layout button{padding:8px 3px;font-size:12px}
+.layout svg{display:block;margin:auto auto 5px;width:40px;height:29px;fill:currentColor}
+.slot{margin:15px 0 8px;gap:6px;flex-wrap:nowrap}
+.slot select{font-size:15px;color:var(--cream);font-weight:600;padding:5px 7px;background:#1a2030;max-width:60%}
+.style{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.style button{padding:4px 3px 6px;font-size:12px;line-height:1.3;font-weight:500;min-width:0}
+.style svg{display:block;width:100%;height:auto;max-height:70px;margin:auto}
+.style [aria-pressed=true]{background:#393129;color:var(--honey);box-shadow:0 0 0 1px var(--honey) inset}
+.choice{padding-bottom:13px;border-bottom:1px solid var(--line)}
+#shuffle,#reset{background:transparent;font-weight:500;font-size:13px;padding:4px 9px}
+#tip{font-size:13px;color:#a6aec4;line-height:1.4;margin:13px 0 0}
+footer{padding-top:18px;font-size:12px;color:#adb5ca;gap:6px}
+#visual #field[data-zoom="1"] svg#scene{max-height:none}
+[hidden]{display:none!important}
+#visual #field[data-zoom="2"] svg#scene,#work.both #scene{max-height:none}
+#work.both{display:block}
+#scene text{font-family:'Segoe UI',sans-serif}
+#order{margin-top:16px;letter-spacing:.02em;color:var(--honey);font-weight:600;font-size:15px}
+#note{margin-top:6px}
+@media(max-width:980px){
+#work{grid-template-columns:minmax(0,1fr) 268px;gap:18px}
+button,select{padding:8px;font-size:13px}.style button{font-size:11px}.layout button{font-size:11px}
+}
+@media(max-width:780px){
+main{padding-top:17px;width:93%}#work{display:flex;flex-direction:column;gap:18px}#visual,aside{width:100%}
+#work.both{display:block}#field{min-height:0}#scene{max-height:min(56vh,480px)}
+header{gap:10px}.toolbar{gap:8px;padding:12px 0}
+#presets{width:calc(100% - 88px);flex-grow:1}.tabs{gap:5px}header .group{width:100%}
+#tabs button,button,select{font-size:12px;padding:8px}
+#order{font-size:14px;margin-top:8px}#note{font-size:13px}
+.layout{max-width:100%}.layout button{font-size:12px;padding:5px}
+.style button{font-size:12px}.choice{padding-bottom:8px}.slot{margin:8px 0}.style svg{max-height:61px}
+#shuffle,#reset{padding:6px 9px}#tip{margin-top:8px}
+}
+
+main{max-width:1530px;padding-top:16px}header{padding-bottom:12px}
+#work{grid-template-columns:minmax(0,1fr) 370px}#work.both{display:block}
+#scene{max-height:73vh}.toolbar{padding:12px 0}
+#places{display:grid;grid-template-columns:1fr;gap:7px}.choice{display:grid;grid-template-columns:128px auto;align-items:center;padding-bottom:7px;gap:8px}.slot{display:grid;gap:2px;margin:0}.slot select{font-size:14px;max-width:100%;width:128px}
+.style button{padding:3px 1px}.style svg{height:46px}.style{gap:4px}.slot small{font-size:10px;letter-spacing:.07em;color:#adb6c9}.slot b{padding-left:8px}.bar{min-height:37px}.bar select{font-size:13px}#reset,#shuffle{padding:6px 9px}
+#visual{position:sticky;top:8px}#cityset{max-width:100%}.secondary{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+@media(min-width:781px) and (max-width:980px){#work{grid-template-columns:minmax(0,1fr) 313px}}
+@media(max-width:780px){#visual{position:static}.style svg{height:39px}#field{min-height:0}#work{display:flex}.choice{grid-template-columns:117px auto}.slot select{width:117px}#scene{max-height:52vh}#work.both #scene{max-height:none}.bar select{font-size:12px}}
+</style></head>
+<body><main><svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><image id="p0" xlink:href="../six-districts/glasshouse-a.png" width="768" height="384"/><image id="p1" xlink:href="../six-districts/glasshouse-b.png" width="768" height="424"/><image id="p2" xlink:href="../six-districts/glasshouse-c.png" width="768" height="408"/><image id="p3" xlink:href="../six-districts/foundry-a.png" width="768" height="672"/><image id="p4" xlink:href="../six-districts/foundry-b.png" width="768" height="664"/><image id="p5" xlink:href="../six-districts/foundry-c.png" width="768" height="640"/><image id="p6" xlink:href="../six-districts/mask-house-a.png" width="768" height="648"/><image id="p7" xlink:href="../six-districts/mask-house-b.png" width="768" height="660"/><image id="p8" xlink:href="../six-districts/mask-house-c.png" width="768" height="608"/><image id="p9" xlink:href="../six-districts/archive-a.png" width="768" height="648"/><image id="p10" xlink:href="../six-districts/archive-b.png" width="768" height="632"/><image id="p11" xlink:href="../six-districts/archive-c.png" width="768" height="624"/><image id="p12" xlink:href="../six-districts/workshop-a.png" width="768" height="416"/><image id="p13" xlink:href="../six-districts/workshop-b.png" width="768" height="384"/><image id="p14" xlink:href="../six-districts/workshop-c.png" width="768" height="408"/><image id="p15" xlink:href="../six-districts/hinge-house-a.png" width="384" height="624"/><image id="p16" xlink:href="../six-districts/hinge-house-b.png" width="384" height="624"/><image id="p17" xlink:href="../six-districts/hinge-house-c.png" width="384" height="624"/><image id="p18" xlink:href="../six-districts/gallery.png" width="768" height="576"/><image id="p19" xlink:href="../six-districts/side-arch.png" width="384" height="620"/><image id="p20" xlink:href="../six-districts/lift.png" width="192" height="768"/><image id="p21" xlink:href="../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png" width="1672" height="941"/></defs></svg>
+<header><div><small>Into the Void &nbsp; / &nbsp; Lif Khuf</small><h1>Six districts</h1></div>
+<div class="group" id="pick"><button id="back" aria-label="Previous study">‹</button><select id="presets" aria-label="Choose a study"><option value="0">01 · Archive above the gardens</option><option value="1">02 · Hinge above the Glasshouse</option><option value="2">03 · Workshop at the summit</option><option value="3">04 · Foundry over the upper street</option><option value="4">05 · Archive on the high deck</option><option value="5">06 · Workshop and Archive below</option><option value="6">07 · Garden beside the Workshop</option><option value="7">08 · Mask House beside the Foundry</option><option value="8">09 · Mask House at the summit</option><option value="9">10 · Workshop above the Foundry</option><option value="10">11 · Archive and Foundry below</option><option value="11">12 · High reading hall</option><option value="-1" disabled>Custom stack</option></select><button id="next" aria-label="Next study">›</button></div></header>
+<div class="toolbar"><nav class="tabs"><button id="solo">One wing</button><button id="both">Two wings</button></nav>
+<div class="tabs"><div class="group" id="scale"><button id="closeup">Close</button><button id="native">48 px cells</button><button id="world">City</button></div>
+<div class="secondary" id="other" hidden><label class="under" for="cityset">Right wing</label><select id="cityset" aria-label="Right wing"><option value="0">01 · Archive above the gardens</option><option value="1">02 · Hinge above the Glasshouse</option><option value="2">03 · Workshop at the summit</option><option value="3">04 · Foundry over the upper street</option><option value="4">05 · Archive on the high deck</option><option value="5">06 · Workshop and Archive below</option><option value="6">07 · Garden beside the Workshop</option><option value="7">08 · Mask House beside the Foundry</option><option value="8">09 · Mask House at the summit</option><option value="9">10 · Workshop above the Foundry</option><option value="10">11 · Archive and Foundry below</option><option value="11">12 · High reading hall</option></select></div>
+<button id="grid">Grid</button></div></div>
+<div id="work"><div id="visual"><div id="field"><svg id="scene" role="img" aria-label="Six stacked buildings" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<div id="order" aria-live="polite"></div><p id="note"></p></div>
+<aside><div class="bar"><label class="under" for="layout">Layout</label><select id="layout" aria-label="Layout"><option value="street">Street hinge</option><option value="upper">Raised hinge</option><option value="rise">Stepped</option><option value="crown">Upper bridge</option></select></div>
+<div id="places"><div class="choice"><div class="slot"><small id="pos4">Summit</small><select id="kind4" aria-label="Summit"><option value="g">Glasshouse</option><option value="f">Foundry</option><option value="m">Mask House</option><option value="a">Archive</option><option value="w">Workshop</option></select></div><div class="style" id="style4"></div></div><div class="choice"><div class="slot"><small id="pos2">Middle left</small><select id="kind2" aria-label="Middle left"><option value="g">Glasshouse</option><option value="f">Foundry</option><option value="m">Mask House</option><option value="a">Archive</option><option value="w">Workshop</option></select></div><div class="style" id="style2"></div></div><div class="choice"><div class="slot"><small id="pos3">Middle right</small><select id="kind3" aria-label="Middle right"><option value="g">Glasshouse</option><option value="f">Foundry</option><option value="m">Mask House</option><option value="a">Archive</option><option value="w">Workshop</option></select></div><div class="style" id="style3"></div></div><div class="choice"><div class="slot"><small id="pos0">Street left</small><select id="kind0" aria-label="Street left"><option value="g">Glasshouse</option><option value="f">Foundry</option><option value="m">Mask House</option><option value="a">Archive</option><option value="w">Workshop</option></select></div><div class="style" id="style0"></div></div><div class="choice"><div class="slot"><small id="pos1">Street right</small><select id="kind1" aria-label="Street right"><option value="g">Glasshouse</option><option value="f">Foundry</option><option value="m">Mask House</option><option value="a">Archive</option><option value="w">Workshop</option></select></div><div class="style" id="style1"></div></div><div class="choice"><div class="slot"><small id="pos5">Hinge</small><b>Hinge House</b></div><div class="style" id="style5"></div></div></div>
+<div class="bar" style="margin-top:8px"><button id="shuffle">Shuffle variants</button><button id="reset">Reset study</button></div>
+<p id="tip">Choose a building to swap places with it. Hover over A, B or C to see each variant’s name. The Hinge House stays between two neighbours.</p></aside></div>
+<footer><span>Art study &nbsp; / &nbsp; 18 façades · 12 starting layouts</span><span>48 px per square at city scale · Static interiors</span></footer>
+</main><script>
+const {presets,tt,ids,labels,heights,modes,layouts,index}={"presets":[["street","fmgwa","baacba","Archive above the gardens"],["upper","gwfam","cbbbaa","Hinge above the Glasshouse"],["rise","magfw","acbacb","Workshop at the summit"],["street","agmwf","bcccac","Foundry over the upper street"],["upper","fmgwa","ccabaa","Archive on the high deck"],["crown","awgfm","cabacb","Workshop and Archive below"],["rise","gwmfa","bccbbc","Garden beside the Workshop"],["upper","wgmfa","abcbcc","Mask House beside the Foundry"],["street","afwgm","abbbcb","Mask House at the summit"],["crown","mafgw","caabac","Workshop above the Foundry"],["rise","fawgm","caacbb","Archive and Foundry below"],["street","wgmfa","accabb","High reading hall"]],"tt":{"g":"Glasshouse","f":"Foundry","m":"Mask House","a":"Archive","w":"Workshop","h":"Hinge House"},"ids":["ga","gb","gc","fa","fb","fc","ma","mb","mc","aa","ab","ac","wa","wb","wc","ha","hb","hc"],"labels":["Vaults","Water gardens","Lanterns","Twin flues","Spillway","Crucible","Crescent","Jade folds","Ribbon court","Standing stones","Split vault","Tablet fan","Wedge press","Double hood","Suspended jaws","Pivot court","Split tower","Spiral landing"],"heights":[96,106,102,168,166,160,162,165,152,162,158,156,104,96,102,156,156,156],"modes":["street","upper","rise","crown"],"layouts":["Street hinge","Raised hinge","Stepped","Upper bridge"],"index":"gfmawh"};
+const panel=function panel(i,b,x,y,w,h){return '<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" viewBox="'+b.join(' ')+'" overflow="hidden" preserveAspectRatio="none"><use xlink:href="#p'+i+'"/></svg>'};
+const group=(x,y,z,s)=>'<g transform="translate('+x+' '+y+') scale('+z+')">'+s+'</g>';
+const rect=(x,y,w,h,fill='#141621',other='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+other+'/>';
+const wide=k=>k[0]==='h'?2:4;
+const tall=k=>'gw'.includes(k[0])?2:3;
+const sprite=(k,x,y)=>{const j=ids.indexOf(k),h=heights[j],w=wide(k)*48;return panel(j,[0,0,w*4,h*4],x,y-h,w,h)};
+const infoFor=function infoFor(mode,seq,styles){
+const k=x=>x+styles[index.indexOf(x)];
+const [p,q,r,s,u]=[...seq].map(k),h=k('h');
+const high=(a,b)=>Math.max(tall(a),tall(b));
+let lower,mid,upper,build,back=[],span=[],lv1,lv2;
+if(mode==='upper'||mode==='crown'){
+ lv1=high(p,q);lv2=lv1+3;
+ lower=[[p,1,0],[q,5,0]];mid=[[r,0,lv1],[h,4,lv1],[s,6,lv1]];
+ back=[[1,0,lv1,''],[5,0,lv1,'']];span=[[0,0,lv1,'l'],[9,0,lv1,'r']];
+}else{
+ lv1=3;lv2=3+high(r,s);lower=[[p,0,0],[h,4,0],[q,6,0]];
+ const x=mode==='rise'?2:1;
+ mid=[[r,x,lv1],[s,x+4,lv1]];back=[[x,0,3,'l'],[x+4,0,3,'']];if(x===1)span.push([9,0,3,'r']);
+}
+const cap=mode==='rise'?6:mode==='crown'?3:4;
+back.push([cap,lv1,lv2-lv1,'l']);
+if(cap===4)span.push([8,lv1,lv2-lv1,'b']);
+if(cap===3)span.push([7,lv1,lv2-lv1,'long']);
+upper=[[u,cap,lv2]];build=lower.concat(mid,upper);
+return {mode,seq,styles,build,back,span,lv1,lv2,top:lv2+tall(u)};
+};
+const wall=function wall(x,y,r,edge){
+let X=x*48,Y=-(y+r)*48,shift=edge==='l'?48:0;
+return (shift?brace(x,y,r,'l'):'')+panel(18,[shift*4,0,768-4*shift,192*r],X+shift,Y,192-shift,48*r);
+};
+const brace=function brace(x,y,r,kind){
+const X=x*48,Y=-(y+r)*48;
+if(kind==='l')return panel(19,[192,44,192,576],X,Y,48,r*48);
+if(kind==='r')return panel(19,[0,44,192,576],X,Y,48,r*48);
+return panel(19,[0,0,384,620],X,Y-10,kind==='long'?144:96,r*48+10);
+};
+const cage=function cage(height,stop){
+const p=(t,start,h,placed=h)=>panel(20,[0,start*4,192,h*4],480,t,48,placed);
+let b=-48*(height+1),edge=-48*stop;
+return p(b,0,60)+p(b+60,60,54,edge-(b+60)-4)+p(edge-4,44,12)+p(edge+8,60,Math.min(54,48*stop-84),48*stop-84)+p(-76,116,76);
+};
+const grid=function grid(info,plus=false){
+const {top,build,lv1,lv2,back,span}=info;
+let s='',w=plus?12:11;
+for(let z=0;z<=w;z++)s+='M'+(z*48)+' 0v-'+top*48;
+for(let z=0;z<=top;z++)s+='M0 '+(-z*48)+'h'+w*48;
+let b='<path d="'+s+'" stroke="#061021" stroke-width="2" opacity=".34"/><path d="'+s+'" fill="none" stroke="#fefbff" stroke-width="0.85" opacity=".48"/>';
+for(let [n,x,y] of build){let h=tall(n)*48;b+=rect(48*x,-48*y-h,wide(n)*48,h,'none','stroke="#ffffef" stroke-width="1.25"')}
+for(let lv of [lv1,lv2]){let left=Math.min(...build.filter(([n,x,y])=>y===lv).map(([,x])=>x));b+='<path d="M'+left*48+' '+(-lv*48)+'H480" stroke="#ffd064" stroke-width="2"/>'}
+return b;
+};
+const piece=function piece(info,show=false,extra=false){
+let b=info.back.map(v=>wall(...v)).join('')+info.span.map(v=>brace(...v)).join('')+cage(info.lv2,info.lv1);
+for(let [n,x,y] of [...info.build].sort((a,b)=>b[2]-a[2]))b+=sprite(n,x*48,-48*y);
+return b+(show?grid(info,extra):'');
+};
+const bg=(crop=[0,0,1672,941])=>panel(21,crop,0,0,crop[2],crop[3]);
+const duo=function duo(i,j,g=false){return bg()+group(94,647,1,piece(i,g))+group(1050,647,1,piece(j,g))};
+const $=id=>document.getElementById(id);
+let pi=0,mode,seq,styles,zoom=0,show=false,both=false;
+function activate(i){pi=(i+presets.length)%presets.length;[mode,seq,styles]=presets[pi];paint()}
+function paint(){
+let i=infoFor(mode,seq,styles),right=infoFor(...presets[+$('cityset').value]),scene=$('scene'),crop=both||zoom===2?[0,0,1672,941]:[zoom===1?70:78,647-i.top*48-44,zoom===1?624:560,i.top*48+64];
+$('work').classList.toggle('both',both);document.querySelector('aside').hidden=both;
+$('other').hidden=!both;$('scale').hidden=both;
+for(let [n,b] of Object.entries({solo:!both,both,grid:show,closeup:zoom===0,native:zoom===1,world:zoom===2}))$(n).setAttribute('aria-pressed',String(b));
+$('presets').value=presets[pi].slice(0,3).join('')===mode+seq+styles?pi:-1;
+$('layout').value=mode;$('field').dataset.zoom=zoom;
+scene.setAttribute('viewBox',crop.join(' '));scene.style.maxWidth=zoom===1&&!both?'624px':'none';
+scene.innerHTML=both?duo(i,right,show):bg()+group(94,647,1,piece(i,show,zoom===1));
+const pair=o=>o.build.filter(v=>v[2]===o.build.find(r=>r[0][0]==='h')[2]).map(([n])=>tt[n[0]]+' '+n[1].toUpperCase()).join('  ·  ');
+$('order').textContent=(both?'Left wing    /    ':'')+pair(i);
+$('note').textContent=both?'Right wing    /    '+pair(right):show?'White outlines mark the occupied cells. The gold lines mark streets. Flues and canopies can overlap the next façade.':'The Hinge House connects the two buildings beside it. The supporting arches and the façades use the same charcoal palette.';
+$('pos5').textContent=i.build.find(r=>r[0][0]==='h')[2]?'Middle centre':'Street centre';
+[...(seq+'h')].forEach((ch,j)=>{
+if(j<5)$('kind'+j).value=ch;
+let target=$('style'+j),id=index.indexOf(ch),v=styles[id];
+if(target.dataset.ch!==ch){
+target.dataset.ch=ch;
+target.innerHTML=[...'abc'].map(l=>{let k=ch+l,n=labels[ids.indexOf(k)];return '<button type="button" title="'+n+'" aria-label="'+tt[ch]+' '+l.toUpperCase()+' · '+n+'"><svg viewBox="0 0 202 174" aria-hidden="true">'+sprite(k,(202-wide(k)*48)/2,172)+'</svg>'+l.toUpperCase()+'</button>'}).join('');
+[...target.children].forEach((el,k)=>el.onclick=()=>{styles=styles.slice(0,id)+'abc'[k]+styles.slice(id+1);paint()});
+}
+[...target.children].forEach((el,k)=>el.setAttribute('aria-pressed',String(v==='abc'[k])));
+});
+}
+for(let j=0;j<5;j++)$('kind'+j).onchange=e=>{let arr=[...seq],k=seq.indexOf(e.target.value);[arr[j],arr[k]]=[arr[k],arr[j]];seq=arr.join('');paint()};
+$('layout').onchange=e=>{mode=e.target.value;paint()};
+$('presets').onchange=e=>activate(+e.target.value);
+$('back').onclick=()=>activate(pi-1);$('next').onclick=()=>activate(pi+1);
+$('shuffle').onclick=()=>{styles=[...styles].map(x=>'abc'[Math.floor(3*Math.random())]).join('');paint()};
+$('reset').onclick=()=>activate(pi);
+$('grid').onclick=()=>{show=!show;paint()};
+['closeup','native','world'].forEach((v,i)=>$(v).onclick=()=>{zoom=i;paint()});
+$('both').onclick=()=>{both=true;paint()};$('solo').onclick=()=>{both=false;paint()};
+$('cityset').value=5;$('cityset').onchange=paint;activate(0);
+</script></body></html>

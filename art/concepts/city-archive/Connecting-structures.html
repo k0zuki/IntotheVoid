@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Weighhouse · Connections</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--amber:#f2c682;--faint:#c4c0bf;--line:#393943;--base:#171821;--ink:#f7ecd5}
+body{margin:0;color:var(--ink);background:#101119;font:15px/1.45 "Segoe UI",sans-serif}button,select{font:inherit;color:var(--faint);background:#22232e;cursor:pointer;border:1px solid #383a46;border-radius:4px;padding:8px 12px;line-height:1.35}button:hover,select:hover{border-color:var(--amber);color:var(--ink)}button:focus-visible,select:focus-visible{outline:2px solid white;outline-offset:3px}
+button[aria-pressed=true]{color:#241b0e;background:var(--amber);border-color:var(--amber)}button:disabled{opacity:.42;cursor:default}
+main{max-width:1536px;margin:0 auto;padding:24px clamp(14px,3vw,42px)}header,.row,.views,nav,footer,.presets,.opt,.cap{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,.row,footer,.cap{justify-content:space-between;gap:12px}h1{font:normal clamp(30px,3vw,43px) Georgia,serif;margin:3px 0}.eyebrow,.cap,.small{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;font-weight:600;color:var(--amber)}
+header{border-bottom:1px solid #796043;padding-bottom:15px;margin-bottom:16px}nav button{font-weight:600}.row{margin-bottom:14px}.stage{display:grid;grid-template-columns: minmax(0,1fr) 316px;gap:19px;align-items:start}
+.plate{overflow:hidden;background:var(--base);border-radius:3px}.cap{background:#242531;padding:11px 15px;min-height:43px}.cap span:last-child{color:#c3bdb5;letter-spacing:.8px;font-size:11px}.stage svg{display:block;width:100%;max-height:min(74vh,900px);min-height:310px}
+aside{background:var(--base);padding:17px 18px;border:1px solid var(--line);border-radius:4px} aside h2{font:26px Georgia,serif;margin:0 0 15px}
+.presets button{flex:1;padding:8px}.opt{padding:9px 0 0;gap:6px}.opt span{display:block;width:100%;font-size:13px;font-weight:600;letter-spacing:.4px;color:#d9d4c9}.opt button{flex:1;padding:8px 2px;font-size:14px}.opt.divider{margin-top:16px;border-top:1px solid var(--line)}.opt i{font-style:normal;color:var(--amber);margin-right:5px;font-size:11px;font-weight:700}.opt button[aria-pressed=true] i{color:#735124}.options{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.options button{flex:auto;font-size:14px}footer{font-size:13px;padding:13px;color:var(--faint);background:var(--base)}b{display:inline-block;width:19px;vertical-align:middle;border-top:3px solid;margin-right:8px}.note{font-size:14px;margin:14px 0 0;color:var(--faint)}.city .stage{grid-template-columns:1fr}.city #variants{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.city aside{display:grid;grid-template-columns:212px 1fr;gap:0 22px}.city .opt{padding-top:0}.city #palette,.city .options{grid-column:span 1;margin-top:10px}.city #palette{border:none}.city #palette span{display:none}.city .options{justify-content:start}.city .options button{flex:none}
+@media(min-width:1450px){.stage{grid-template-columns:minmax(0,1fr) 340px}}
+@media(max-width:1100px){.city #variants{grid-template-columns:repeat(3,1fr)}.stage{grid-template-columns:minmax(0,1fr) 290px}main{padding-inline:16px}.opt button{font-size:13px}}
+@media(max-width:900px){.stage{grid-template-columns:1fr}.city aside{display:block}#variants,.city #variants{display:grid;grid-template-columns:repeat(3,1fr);gap:7px 12px}.city .opt{padding-top:9px}.stage svg{min-height:0}header,.row{gap:12px}.opt button{font-size:14px}nav button{padding:7px 10px}}
+@media(max-width:660px){main{padding:14px 10px}#variants,.city #variants{grid-template-columns:repeat(2,1fr)}button{font-size:13px;padding:7px 9px}aside{padding:11px}.opt button{flex:1 1 85%;padding:6px 1px}.opt span{font-size:12px}#palette button{flex:auto}.cap,.cap span:last-child{font-size:10px}.cap{gap:5px;padding:10px}.note{font-size:13px}.eyebrow{font-size:10px}footer{gap:8px;padding:10px} .options button{font-size:13px}#arrange{width:100%}#arrange button{flex-grow:1}.views{gap:4px}.views button{padding:7px}}
+</style>
+<body>
+<svg style="position:absolute;width:0;height:0" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"><defs><image id="p0" xlink:href="../six-districts/glasshouse-a.png" width="768" height="384"/></defs><defs><image id="p1" xlink:href="../six-districts/glasshouse-b.png" width="768" height="424"/></defs><defs><image id="p2" xlink:href="../six-districts/glasshouse-c.png" width="768" height="408"/></defs><defs><image id="p3" xlink:href="../six-districts/foundry-a.png" width="768" height="672"/></defs><defs><image id="p4" xlink:href="../six-districts/foundry-b.png" width="768" height="664"/></defs><defs><image id="p5" xlink:href="../six-districts/foundry-c.png" width="768" height="640"/></defs><defs><image id="p6" xlink:href="../six-districts/mask-house-a.png" width="768" height="648"/></defs><defs><image id="p7" xlink:href="../six-districts/mask-house-b.png" width="768" height="660"/></defs><defs><image id="p8" xlink:href="../six-districts/mask-house-c.png" width="768" height="608"/></defs><defs><image id="p9" xlink:href="../six-districts/archive-a.png" width="768" height="648"/></defs><defs><image id="p10" xlink:href="../six-districts/archive-b.png" width="768" height="632"/></defs><defs><image id="p11" xlink:href="../six-districts/archive-c.png" width="768" height="624"/></defs><defs><image id="p12" xlink:href="../six-districts/workshop-a.png" width="768" height="416"/></defs><defs><image id="p13" xlink:href="../six-districts/workshop-b.png" width="768" height="384"/></defs><defs><image id="p14" xlink:href="../six-districts/workshop-c.png" width="768" height="408"/></defs><defs><image id="p15" xlink:href="../six-districts/hinge-house-a.png" width="384" height="624"/></defs><defs><image id="p16" xlink:href="../six-districts/hinge-house-b.png" width="384" height="624"/></defs><defs><image id="p17" xlink:href="../six-districts/hinge-house-c.png" width="384" height="624"/></defs><defs><image id="p18" xlink:href="../district-fittings/small-bed-a.png" width="384" height="192"/></defs><defs><image id="p19" xlink:href="../district-fittings/small-bed-b.png" width="384" height="192"/></defs><defs><image id="p20" xlink:href="../district-fittings/akhu-academy-a.png" width="384" height="192"/></defs><defs><image id="p21" xlink:href="../district-fittings/akhu-academy-b.png" width="384" height="192"/></defs><defs><image id="p22" xlink:href="../district-fittings/side-room-a.png" width="384" height="384"/></defs><defs><image id="p23" xlink:href="../district-fittings/side-room-b.png" width="384" height="384"/></defs><defs><image id="p24" xlink:href="../a1-threshold/a1-empty.png" width="1672" height="941"/></defs><defs><image id="p25" xlink:href="../connecting-structures/pier-a.png" width="192" height="576"/></defs><defs><image id="p26" xlink:href="../connecting-structures/pier-b.png" width="192" height="576"/></defs><defs><image id="p27" xlink:href="../connecting-structures/deck-a.png" width="192" height="32"/></defs><defs><image id="p28" xlink:href="../connecting-structures/deck-b.png" width="192" height="32"/></defs><defs><image id="p29" xlink:href="../connecting-structures/bridge-a.png" width="576" height="64"/></defs><defs><image id="p30" xlink:href="../connecting-structures/bridge-b.png" width="576" height="64"/></defs><defs><image id="p31" xlink:href="../connecting-structures/stair-a.png" width="192" height="256"/></defs><defs><image id="p32" xlink:href="../connecting-structures/stair-b.png" width="192" height="256"/></defs><defs><image id="p33" xlink:href="../connecting-structures/lift-a.png" width="192" height="1152"/></defs><defs><image id="p34" xlink:href="../connecting-structures/lift-b.png" width="192" height="1152"/></defs><defs><image id="p35" xlink:href="../six-districts/gallery.png" width="768" height="576"/></defs></svg>
+<main id="main">
+<header><div><div class="eyebrow">Into the Void &nbsp; / &nbsp; The Weighhouse</div><h1>Connecting structures</h1></div><nav id="arrange" aria-label="Choose stack layout"></nav></header>
+<div class="row"><div class="views" id="sceneType"></div><div class="views"><div id="layers" class="views"></div><button id="grid">48 px grid</button></div></div>
+<div class="stage">
+<section><div class="plate"><div class="cap"><span id="heading"></span><span id="dimensions"></span></div>
+<svg id="city" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Stacked building concept"></svg>
+<footer id="legend"><span><b style="color:#ffb545"></b>Weight-bearing deck</span><span><b style="color:#72faee"></b>Passenger routes</span><span><b style="color:#fff7e2"></b>Building footprint</span></footer></div>
+<p class="note" id="note" aria-live="polite"></p></section>
+<aside><div><h2>Choose the parts</h2><div class="presets" id="sets"></div></div><div id="variants"></div>
+<div id="palette" class="opt divider"></div><div class="options"><button id="mirror">Mirror layout</button><button id="fill">Rear galleries</button><button id="reset">Reset</button></div>
+</aside>
+</div></main>
+<script>
+const ids=["ga","gb","gc","fa","fb","fc","ma","mb","mc","aa","ab","ac","wa","wb","wc","ha","hb","hc"];
+const heights=[96,106,102,168,166,160,162,165,152,162,158,156,104,96,102,156,156,156];
+const dims=[[192,576],[192,576],[192,32],[192,32],[576,64],[576,64],[192,256],[192,256],[192,1152],[192,1152]];
+const plans=[{"title":"Crossing","build":[["ac",1,0],["fb",7,0],["gb",1,3],["ma",7,3],["wa",1,5]],"decks":[[1,5,3,[1,4]],[7,12,3,[7,11]],[1,5,5,[1,4]]],"bridges":[[5,7,3]],"stairs":[[7,3,-2]],"shaft":[0,5,[0,3,5],3],"rows":7},{"title":"High bridge","build":[["gc",1,0,1],["ha",5,0],["aa",7,0,3],["mb",1,3],["fc",8,3],["wb",1,6],["ga",8,6]],"decks":[[1,12,3,[1,4,8,11]],[1,5,6,[1,4]],[8,12,6,[8,11]]],"bridges":[[5,8,6]],"stairs":[[5,3,3]],"shaft":[0,6,[0,3,6],3],"rows":8},{"title":"Switchback","build":[["fa",1,0],["ab",5,0],["wc",1,3],["gb",5,3],["mc",5,5],["ac",5,8]],"decks":[[1,9,3,[1,4,5,8]],[1,9,5,[1,4,5,8]],[5,9,8,[5,8]]],"bridges":[],"stairs":[[12,0,-3],[2,5,3]],"shaft":[0,5,[0,3,5],3],"rows":11},{"title":"Hinge court","build":[["ac",1,0,3],["ha",5,0],["gb",7,0,1],["fc",1,3],["wa",8,3],["ma",1,6]],"decks":[[1,5,3,[1,4]],[7,12,3,[7,11]],[1,5,6,[1,4]]],"bridges":[[5,7,3]],"stairs":[[8,3,-3]],"shaft":[0,6,[0,3,6],3],"rows":9}];
+const A=[0,0,0,0,0];
+const B=[1,1,1,1,1];
+const mix=[1,0,1,0,1];
+const words=["Fork","Swept corbel","Plain rim","Slant cut","Fine rail","Twin arcs","Open rail","Pierced stone","Lantern","Ivory cup"];
+const kinds=["Pier","Deck","Bridge","Stair","Lift"];const group=(x,y,z,s)=>'<g transform="translate('+x+' '+y+') scale('+z+')">'+s+'</g>';
+const panel=function panel(i,b,x,y,w,h){return '<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" viewBox="'+b.join(' ')+'" overflow="hidden" preserveAspectRatio="none"><use xlink:href="#p'+i+'"/></svg>'};
+const rect=(x,y,w,h,fill='#141621',other='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+other+'/>';
+const wide=k=>k[0]==='h'?2:4;
+const tall=k=>'gw'.includes(k[0])?2:3;
+const tile=(i,x,y,w=dims[i][0]/4,h=dims[i][1]/4)=>panel(25+i,[0,0,...dims[i]],x,y,w,h);
+const pier=function pier(v,x,y,h=3,flip=false){
+ const H=48*h,head=h===1?25:v?49:32,foot=h===1?10:v?21:10,u=v?206:128,b=v?488:534;
+ const p=(a,b,t,z)=>panel(25+v,[0,a,192,b-a],0,t,48,z);
+ let draw=p(0,u,0,head)+p(u,b,head-.12,H-head-foot+.24)+p(b,576,H-foot,foot);
+ return group(x,y-H,1,flip?'<g transform="translate(48 0) scale(-1 1)">'+draw+'</g>':draw);
+};
+const deck=function deck(v,x,y,n){let s='';for(let j=0;j<n;j++)s+=tile(2+v,x+48*j,y,48.08,8);return s};
+const stair=function stair(v,x,y,count,sign=1){
+ let s='';for(let j=0;j<count;j++)s+=tile(6+v,48*j,-48*(j+1)-5,48.25,64);
+ s+=panel(27,[0,0,124,32],0,0,7,8)+panel(27,[0,0,124,32],count*48-5,-48*count,5,4);
+ return group(x,y,1,sign===1?s:'<g transform="scale(-1 1)">'+s+'</g>');
+};
+const bridge=(v,x,y,w)=>tile(4+v,x-.25,y-7,48*w+.5,16);
+const lift=function lift(v,x,y,h,stops,car,deckV){
+ const H=h*48,hc=v?29.25:18.75,top=v?114.75:125.25,bot=144;
+ let cy=H-car*48;
+ const p=(a,b,t,z)=>z<=0?'':panel(33+v,[0,a*4,192,(b-a)*4],0,t,48,z);
+ let s=p(0,12,0,12)+p(12,top,11.8,cy-hc-11.6)+p(top,bot,cy-hc,hc)+p(bot,278,cy-.08,H-cy-9.8)+p(278,288,H-10,10);
+ for(let t of stops){if(t>0)s+=deck(deckV,0,H-t*48,1);else s+=panel(27+deckV,[0,0,192,21],0,H-2,48,2)}
+ return group(x,y-H,1,s);
+};
+const art=(i,x,y)=>{const h=i<4?48:96;return panel(18+i,[0,0,384,4*h],x,y-h,96,h)};
+const slot=(i,x,y,n)=>(n?panel(22,[0,0,384,207],x+1,y-38,94,42):panel(22,[0,185,384,32],x+1,y-1,94,5))+art(i,x,y);
+const sceneBase=()=>panel(24,[0,0,1672,941],0,0,1672,941);
+const layout=function layout(index,reverse=false,palette=-1){
+ let t=plans[index],out={title:t.title,rows:t.rows};
+ const X=x=>reverse?12-x:x;
+ out.build=t.build.map(([id,x,y,f])=>[palette===-1?id:id[0]+'abc'[palette],reverse?12-x-wide(id):x,y,f]);
+ const orient=([x,e,y])=>reverse?[12-e,12-x,y]:[x,e,y];
+ out.decks=t.decks.map(d=>[...orient(d),d[3].map(x=>reverse?11-x:x).sort((a,b)=>a-b)]);
+ out.bridges=t.bridges.map(orient);
+ out.stairs=t.stairs.map(([x,y,d])=>[X(x),y,reverse?-d:d]);
+ let [l,...rest]=t.shaft;out.shaft=[reverse?11-l:l,...rest];return out;
+};
+const supports=function supports(t){
+ let out=[];
+ for(let [x,e,y,L] of t.decks)for(let p of L){
+ const bottom=Math.max(0,...t.decks.filter(d=>d[2]<y&&d[3].includes(p)).map(d=>d[2]));
+ out.push([p,bottom,y-bottom,p+0.5>(x+e)/2])}
+ return out;
+};
+const mesh=function mesh(t,cut=false){
+ let s='',b='',w=576,y=t.rows*48;
+ for(let j=0;j<=12;j++)s+='M'+(j*48)+' 0v-'+y;
+ for(let j=0;j<=t.rows;j++)s+='M0 '+(-j*48)+'h576';
+ b+='<path d="'+s+'" stroke="#0a1122" stroke-width="1.6" opacity=".34"/><path d="'+s+'" stroke="#f8f6f0" stroke-width=".58" opacity=".65"/>';
+ const box=(x,h,n,m,color,th=1)=>rect(x*48,-(h+m)*48,n*48,m*48,'none','stroke="'+color+'" stroke-width="'+th+'" opacity=".9"');
+ for(let [k,x,h] of t.build)b+=box(x,h,wide(k),tall(k),'#fff7e2',.95);
+ if(cut)for(let [x,h,d] of supports(t))b+=box(x,h,1,d,'#ffb448',1);
+ let [lx,end]=t.shaft;b+=box(lx,0,1,end,'#72faee',1.25);
+ for(let [x,h,d] of t.stairs)for(let j=0;j<Math.abs(d);j++)b+=box(x+(d<0?-1-j:j),h+j,1,1,'#72faee',1.25);
+ for(let [x,e,h] of t.decks)b+=rect(x*48,-h*48,(e-x)*48,2,'#ffb545');
+ for(let [x,e,h] of t.bridges)b+=rect(x*48,-h*48,(e-x)*48,2,'#72faee');
+ return b;
+};
+const street=function street(t,v,grid=false,mode=0,fill=1){
+ const [P,D,B,S,L]=v;
+ let back='',houses='',front='',seat='';
+ for(let [x,h,d,flip] of supports(t)){
+   back+=pier(P,48*x,-48*h,d,flip);
+   let pos=48*x+(P?(flip?34:14):24),y=-48*(h+d);
+   seat+=panel(35,[12,0,43,39],pos-5.5,y,11,10);
+ }
+ for(let [k,x,y,f] of t.build){
+   const w=wide(k),h=tall(k),X=x*48,Y=-48*y,id=ids.indexOf(k),sh=heights[id];
+   let covers=t.decks.filter(([l,r,z])=>z===y+h&&x<r&&x+w>l),under=!!covers.length;
+   let bg='';
+   if(fill)for(let [l,r] of covers){
+     let start=Math.max(x,l),n=Math.min(x+w,r)-start;
+     bg+=panel(35,[0,0,n*192,h*192],48*(start-x),-h*48,n*48,h*48)+rect(48*(start-x),-h*48,n*48,h*48,'#11101b','opacity=".32"');
+   }
+   if(fill&&k[0]==='g'&&y===0&&t.rows>=8)bg=panel(35,[0,0,768,576],0,-144,192,144)+rect(0,-144,192,144,'#11101b','opacity=".32"');
+   let hh=h*48-(under?4:0);
+   let body=panel(id,[0,0,w*192,sh*4],0,-hh,w*48,hh);
+   houses+=group(X,Y,1,bg+body+(f!==undefined?slot(f,48,-48,f>=2):''));
+ }
+ for(let [x,e,y] of t.decks)front+=deck(D,x*48,-y*48,e-x);
+ for(let [x,e,y] of t.bridges)front+=bridge(B,x*48,-y*48,e-x);
+ for(let [x,y,d] of t.stairs)front+=stair(S,x*48,-y*48,Math.abs(d),Math.sign(d));
+ let [u,h,stops,car]=t.shaft;
+ front+=lift(L,u*48,0,h,stops,car,D);
+ return back+(mode===2?'':mode===1?'<g opacity=".17">'+houses+'</g>':houses)+front+seat+(grid?mesh(t,mode!==0):'');
+};
+const wing=(i,v,grid=false,mode=0,reverse=false,pal=-1,fill=1)=>street(layout(i,reverse,pal),v,grid,mode,fill);
+const cropView=(i,v,g=false,mode=0,rev=false,pal=-1,fill=1,H=416)=>group(-78,H-35-647,1,sceneBase()+group(94,647,1,wing(i,v,g,mode,rev,pal,fill)));
+const $=id=>document.getElementById(id);
+let plan=3,scene=0,mode=0,grid=true,rev=false,fill=true,palette=-1,selected=[...B];
+function chooser(name,labels,choose,title=''){
+ const e=$(name);if(title){let label=document.createElement('span');label.textContent=title;e.append(label)}
+ labels.forEach((s,i)=>{const b=document.createElement('button');b.innerHTML=s;b.onclick=()=>{choose(i);paint()};e.append(b)})
+}
+function active(name,choice){$(name).querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===choice))}
+const options=[3,0,1,2];
+chooser('arrange',options.map(n=>plans[n].title),i=>plan=options[i]);
+chooser('sceneType',['One wing','Compare A & B','Whole city'],i=>scene=i);
+chooser('layers',['Buildings','Fade walls','Structure only'],i=>mode=i);
+chooser('sets',['All A','All B','Mix'],i=>selected=[...[A,B,mix][i]]);
+chooser('palette',['Mixed','A','B','C'],i=>palette=i-1,'Building variants');
+for(let i=0;i<5;i++){
+ let e=document.createElement('div');e.className='opt';e.id='type'+i;$('variants').append(e);
+ chooser(e.id,['A','B'].map((l,v)=>'<i>'+l+'</i>'+words[i*2+v]),j=>{selected[i]=j;if(scene===1)scene=0},kinds[i])
+}
+$('grid').onclick=()=>{grid=!grid;paint()};$('mirror').onclick=()=>{rev=!rev;paint()};$('fill').onclick=()=>{fill=!fill;paint()};
+$('reset').onclick=()=>{plan=3;scene=0;mode=0;grid=true;rev=false;fill=true;palette=-1;selected=[...B];paint()};
+const pane=(x,y,w,h,body)=>'<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" overflow="hidden">'+body+'</svg>';
+function paint(){
+ const t=plans[plan],exact=[A,B,mix].findIndex(x=>x.join('')===selected.join('')),H=48*t.rows+68;
+ active('arrange',options.indexOf(plan));active('sceneType',scene);active('layers',mode);active('sets',exact);active('palette',palette+1);
+ $('main').className=scene===2?'city':'';
+ for(let i=0;i<5;i++){active('type'+i,selected[i]);$('type'+i).querySelectorAll('button').forEach(b=>b.disabled=i===2&&t.bridges.length===0)}
+ for(let [k,v] of [['grid',grid],['mirror',rev],['fill',fill]])$(k).setAttribute('aria-pressed',v);
+ $('legend').style.display=grid?'flex':'none';
+ const draw=v=>cropView(plan,v,grid,mode,rev,palette,fill,H);
+ let w=608,h=H,body=draw(selected),tag=exact===0?'Set A':exact===1?'Set B':'Custom mix';
+ let note=['The bridge is two cells wide. The stair starts on the deck at its end and climbs past the Glasshouse.','A three-cell bridge links the top decks. The stair and lift give two ways up.','The two flights climb in opposite directions. All four tiers meet without a bridge.','The Archive and Glasshouse flank the Hinge House. The bridge clears its roof and carries people across the gap.'][plan];
+ if(scene===1){
+  const narrow=window.innerWidth<740;w=narrow?608:1224;h=narrow?H*2+8:H;
+  body=pane(0,0,608,H,draw(A))+pane(narrow?0:616,narrow?H+8:0,608,H,draw(B));tag=narrow?'A above  /  B below':'A on the left  /  B on the right';
+  note+=' Choose an individual part to see it up close.';
+ }else if(scene===2){
+  w=1672;h=941;
+  const other=[2,3,1,0][plan],opposite=selected.map(x=>1-x);
+  body=sceneBase()+group(94,647,1,wing(plan,selected,grid,mode,rev,palette,fill))+group(1006,647,1,wing(other,opposite,grid,mode,!rev,palette,fill));
+  tag+=' on the left';note='Your selection is on the left. The other wing shows '+plans[other].title+' with the opposite connector choices. The seven central columns stay clear.';
+ }
+ $('heading').textContent=t.title+'   /   '+tag;
+ $('dimensions').textContent=scene===2?'A1   /   12 cells per wing':t.build.length+' buildings   /   12 × '+t.rows+' cells';
+ $('city').setAttribute('viewBox','0 0 '+w+' '+h);$('city').setAttribute('aria-label',$('heading').textContent);$('city').innerHTML=body;
+ $('note').textContent=mode===0?note:'Each brass mark on the deck sits over a pier. Follow the support down to the street. '+note;
+}
+$('sets').addEventListener('click',()=>{if(scene===1){scene=0;paint()}});window.addEventListener('resize',()=>{if(scene===1)paint()});paint();
+</script></body></html>

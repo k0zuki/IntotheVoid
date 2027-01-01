@@ -1,0 +1,593 @@
+{
+  "status": "Art study for the director. C with bridges from B. The three illustrations of the gate edge share one building plan.",
+  "canvas": {
+    "pixels": [
+      1672,
+      941
+    ],
+    "cellPixels": 48,
+    "wingSize": [
+      12,
+      12
+    ],
+    "westOrigin": [
+      94,
+      647
+    ],
+    "eastOrigin": [
+      1006,
+      647
+    ],
+    "reservedColumns": 7,
+    "coordinates": "x runs right from the left edge of each wing. Level zero is the street. Heights rise upward. Deck and bridge spans run from one grid line to the other, exclusive of the last cell. Pier positions identify cells. A lift sits on a grid line. All pylon contact positions are in image pixels."
+  },
+  "gate": {
+    "pylonFittings": "Visual pieces on the fixed outer stone. No floor load, route, work or footprint. No upper crossover between wings.",
+    "maximumOpeningPx": 38.4,
+    "shutters": [
+      818.3,
+      856.7
+    ],
+    "keepClear": "Keep the opening, six locks, tread edges and street pulse channels visible. The high counterweights are silhouettes. Their motion remains open."
+  },
+  "wings": [
+    {
+      "side": "west",
+      "buildings": [
+        {
+          "art": "glasshouse-a",
+          "x": 0,
+          "level": 0,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 2,
+          "originalC": true
+        },
+        {
+          "art": "workshop-b",
+          "x": 4,
+          "level": 0,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 6,
+          "originalC": true
+        },
+        {
+          "art": "archive-b",
+          "x": 8,
+          "level": 0,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 10,
+          "originalC": true
+        },
+        {
+          "art": "glasshouse-c",
+          "x": 2,
+          "level": 2,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 4,
+          "originalC": true
+        },
+        {
+          "art": "glasshouse-b",
+          "x": 7,
+          "level": 3,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 9,
+          "originalC": true
+        },
+        {
+          "art": "mask-house-b",
+          "x": 6,
+          "level": 5,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 8,
+          "originalC": true
+        },
+        {
+          "art": "glasshouse-a",
+          "x": 1,
+          "level": 5,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 3,
+          "originalC": false,
+          "fitting": "small-bed-a"
+        },
+        {
+          "art": "glasshouse-b",
+          "x": 1,
+          "level": 8,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 3,
+          "originalC": false
+        },
+        {
+          "art": "archive-c",
+          "x": 8,
+          "level": 8,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 10,
+          "originalC": false,
+          "fitting": "akhu-academy-a"
+        },
+        {
+          "art": "workshop-c",
+          "x": 4,
+          "level": 10,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 6,
+          "originalC": false
+        }
+      ],
+      "decks": [
+        {
+          "left": 1,
+          "right": 6,
+          "level": 2,
+          "piers": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "left": 7,
+          "right": 11,
+          "level": 3,
+          "piers": [
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "level": 5,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "left": 6,
+          "right": 11,
+          "level": 5,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "level": 8,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "left": 7,
+          "right": 12,
+          "level": 8,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "left": 4,
+          "right": 8,
+          "level": 10,
+          "piers": [
+            4,
+            7
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "left": 5,
+          "right": 6,
+          "level": 5
+        },
+        {
+          "left": 5,
+          "right": 7,
+          "level": 8
+        }
+      ],
+      "stairs": [
+        {
+          "from": [
+            6,
+            2
+          ],
+          "to": [
+            7,
+            3
+          ]
+        }
+      ],
+      "lifts": [
+        {
+          "gridLine": 7,
+          "start": 0,
+          "end": 5,
+          "stops": [
+            0,
+            3,
+            5
+          ],
+          "illustratedCabinHeight": 2.08,
+          "buildingCells": 0,
+          "layer": "foreground"
+        },
+        {
+          "gridLine": 4,
+          "start": 5,
+          "end": 10,
+          "stops": [
+            5,
+            8,
+            10
+          ],
+          "illustratedCabinHeight": 7.04,
+          "buildingCells": 0,
+          "layer": "foreground"
+        }
+      ],
+      "pylonFittings": [
+        {
+          "level": 3,
+          "deckX": 622,
+          "pylonX": 708,
+          "y": 503,
+          "wheel": false
+        },
+        {
+          "level": 5,
+          "deckX": 622,
+          "pylonX": 726,
+          "y": 407,
+          "wheel": false
+        },
+        {
+          "level": 8,
+          "deckX": 670,
+          "pylonX": 744,
+          "y": 263,
+          "wheel": true
+        }
+      ]
+    },
+    {
+      "side": "east",
+      "buildings": [
+        {
+          "art": "archive-a",
+          "x": 0,
+          "level": 0,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 2,
+          "originalC": true
+        },
+        {
+          "art": "workshop-a",
+          "x": 4,
+          "level": 0,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 6,
+          "originalC": true
+        },
+        {
+          "art": "glasshouse-a",
+          "x": 8,
+          "level": 0,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 10,
+          "originalC": true
+        },
+        {
+          "art": "workshop-b",
+          "x": 1,
+          "level": 3,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 3,
+          "originalC": true
+        },
+        {
+          "art": "mask-house-c",
+          "x": 6,
+          "level": 2,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 8,
+          "originalC": true
+        },
+        {
+          "art": "foundry-b",
+          "x": 2,
+          "level": 5,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 4,
+          "originalC": true
+        },
+        {
+          "art": "workshop-b",
+          "x": 7,
+          "level": 5,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 9,
+          "originalC": false
+        },
+        {
+          "art": "glasshouse-b",
+          "x": 7,
+          "level": 7,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 9,
+          "originalC": false,
+          "fitting": "small-bed-b"
+        },
+        {
+          "art": "glasshouse-c",
+          "x": 1,
+          "level": 8,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 3,
+          "originalC": false
+        },
+        {
+          "art": "foundry-c",
+          "x": 6,
+          "level": 9,
+          "size": [
+            4,
+            3
+          ],
+          "doorLine": 8,
+          "originalC": false
+        },
+        {
+          "art": "workshop-a",
+          "x": 1,
+          "level": 10,
+          "size": [
+            4,
+            2
+          ],
+          "doorLine": 3,
+          "originalC": false
+        }
+      ],
+      "decks": [
+        {
+          "left": 6,
+          "right": 11,
+          "level": 2,
+          "piers": [
+            6,
+            7,
+            10
+          ]
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "level": 3,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "left": 1,
+          "right": 6,
+          "level": 5,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "left": 7,
+          "right": 11,
+          "level": 5,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "left": 7,
+          "right": 11,
+          "level": 7,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "left": 1,
+          "right": 6,
+          "level": 8,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "left": 6,
+          "right": 11,
+          "level": 9,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "left": 1,
+          "right": 5,
+          "level": 10,
+          "piers": [
+            1,
+            4
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "left": 6,
+          "right": 7,
+          "level": 5
+        }
+      ],
+      "stairs": [
+        {
+          "from": [
+            6,
+            2
+          ],
+          "to": [
+            5,
+            3
+          ]
+        },
+        {
+          "from": [
+            7,
+            7
+          ],
+          "to": [
+            6,
+            8
+          ]
+        },
+        {
+          "from": [
+            6,
+            9
+          ],
+          "to": [
+            5,
+            10
+          ]
+        }
+      ],
+      "lifts": [
+        {
+          "gridLine": 5,
+          "start": 0,
+          "end": 5,
+          "stops": [
+            0,
+            3,
+            5
+          ],
+          "illustratedCabinHeight": 3.54,
+          "buildingCells": 0,
+          "layer": "foreground"
+        },
+        {
+          "gridLine": 7,
+          "start": 5,
+          "end": 9,
+          "stops": [
+            5,
+            7,
+            9
+          ],
+          "illustratedCabinHeight": 6.1,
+          "buildingCells": 0,
+          "layer": "foreground"
+        }
+      ],
+      "pylonFittings": [
+        {
+          "level": 3,
+          "deckX": 1054,
+          "pylonX": 965,
+          "y": 503,
+          "wheel": false
+        },
+        {
+          "level": 5,
+          "deckX": 1054,
+          "pylonX": 950,
+          "y": 407,
+          "wheel": true
+        },
+        {
+          "level": 8,
+          "deckX": 1054,
+          "pylonX": 926,
+          "y": 263,
+          "wheel": false
+        },
+        {
+          "level": 10,
+          "deckX": 1054,
+          "pylonX": 916,
+          "y": 167,
+          "wheel": false
+        }
+      ]
+    }
+  ]
+}

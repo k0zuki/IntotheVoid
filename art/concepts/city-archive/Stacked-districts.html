@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stacked districts · Lif Khuf</title><style>
+:root{color-scheme:dark;--honey:#f5ce90;--bg:#10131e;--line:#373c50;--panel:#1b2030;--cream:#fff2db}
+*{box-sizing:border-box}body{margin:0;color:var(--cream);background:var(--bg);font:15px/1.35 'Segoe UI',sans-serif}main{width:min(95%,1570px);margin:0 auto;padding:24px 0}
+h1{font:400 clamp(29px,3vw,46px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:8px 0 0}
+small,.small,label.under{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--honey);font-weight:600}
+header,.toolbar,.group,.slot,.spread,.tabs,.bar,footer,.style,.layout{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,.toolbar,.spread,.slot,footer,.bar{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;gap:15px}
+button,select{font:600 14px/1.25 'Segoe UI',sans-serif;padding:9px 13px;border:1px solid var(--line);border-radius:5px;background:var(--panel);color:#e1e4f1;cursor:pointer;min-width:0}
+select{max-width:100%;padding-right:8px}button:hover,select:hover{border-color:var(--honey)}
+button:focus-visible,select:focus-visible{outline:2px solid #fff;outline-offset:2px}
+button[aria-pressed=true]{color:#1e1b21;border-color:var(--honey);background:var(--honey)}
+button#back,button#next{font-size:20px;line-height:1;padding:8px 12px}
+.toolbar{padding:16px 0}.group,.tabs{gap:5px}
+#presets{width:278px}#work{display:grid;grid-template-columns:minmax(0,1fr) 325px;gap:26px;align-items:start}
+#field{background:#0b0e16;display:grid;place-items:center;min-height:330px;overflow:hidden;border-radius:4px}
+#scene{display:block;width:100%;height:auto;max-height:min(75vh,840px)}
+#visual{min-width:0}
+#note{line-height:1.55;font-size:15px;color:#c1cada;max-width:79ch;margin:14px 0 0}
+aside{min-width:0}
+.bar{margin-bottom:10px}
+.layout{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.layout button{padding:8px 3px;font-size:12px}
+.layout svg{display:block;margin:auto auto 5px;width:40px;height:29px;fill:currentColor}
+.slot{margin:15px 0 8px;gap:6px;flex-wrap:nowrap}
+.slot select{font-size:15px;color:var(--cream);font-weight:600;padding:5px 7px;background:#1a2030;max-width:60%}
+.style{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.style button{padding:4px 3px 6px;font-size:12px;line-height:1.3;font-weight:500;min-width:0}
+.style svg{display:block;width:100%;height:auto;max-height:70px;margin:auto}
+.style [aria-pressed=true]{background:#393129;color:var(--honey);box-shadow:0 0 0 1px var(--honey) inset}
+.choice{padding-bottom:13px;border-bottom:1px solid var(--line)}
+#shuffle,#reset{background:transparent;font-weight:500;font-size:13px;padding:4px 9px}
+#tip{font-size:13px;color:#a6aec4;line-height:1.4;margin:13px 0 0}
+footer{padding-top:18px;font-size:12px;color:#adb5ca;gap:6px}
+#visual #field[data-zoom="1"] svg#scene{max-height:none}
+[hidden]{display:none!important}
+#visual #field[data-zoom="2"] svg#scene,#work.both #scene{max-height:none}
+#work.both{display:block}
+#scene text{font-family:'Segoe UI',sans-serif}
+#order{margin-top:16px;letter-spacing:.02em;color:var(--honey);font-weight:600;font-size:15px}
+#note{margin-top:6px}
+@media(max-width:980px){
+#work{grid-template-columns:minmax(0,1fr) 268px;gap:18px}
+button,select{padding:8px;font-size:13px}.style button{font-size:11px}.layout button{font-size:11px}
+}
+@media(max-width:780px){
+main{padding-top:17px;width:93%}#work{display:flex;flex-direction:column;gap:18px}#visual,aside{width:100%}
+#work.both{display:block}#field{min-height:0}#scene{max-height:min(56vh,480px)}
+header{gap:10px}.toolbar{gap:8px;padding:12px 0}
+#presets{width:calc(100% - 88px);flex-grow:1}.tabs{gap:5px}header .group{width:100%}
+#tabs button,button,select{font-size:12px;padding:8px}
+#order{font-size:14px;margin-top:8px}#note{font-size:13px}
+.layout{max-width:100%}.layout button{font-size:12px;padding:5px}
+.style button{font-size:12px}.choice{padding-bottom:8px}.slot{margin:8px 0}.style svg{max-height:61px}
+#shuffle,#reset{padding:6px 9px}#tip{margin-top:8px}
+}
+</style></head>
+<body><main><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><image id="p0" xlink:href="../stacked-districts/glasshouse-a.png" width="768" height="384"/><image id="p1" xlink:href="../stacked-districts/glasshouse-b.png" width="768" height="424"/><image id="p2" xlink:href="../stacked-districts/glasshouse-c.png" width="768" height="408"/><image id="p3" xlink:href="../stacked-districts/foundry-a.png" width="768" height="672"/><image id="p4" xlink:href="../stacked-districts/foundry-b.png" width="768" height="664"/><image id="p5" xlink:href="../stacked-districts/foundry-c.png" width="768" height="640"/><image id="p6" xlink:href="../stacked-districts/mask-house-a.png" width="768" height="648"/><image id="p7" xlink:href="../stacked-districts/mask-house-b.png" width="768" height="660"/><image id="p8" xlink:href="../stacked-districts/mask-house-c.png" width="768" height="608"/><image id="p9" xlink:href="../stacked-districts/gallery.png" width="768" height="576"/><image id="p10" xlink:href="../stacked-districts/side-arch.png" width="384" height="620"/><image id="p11" xlink:href="../stacked-districts/lift.png" width="192" height="768"/><image id="p12" xlink:href="../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png" width="1672" height="941"/></defs></svg>
+<header><div><small>Into the Void &nbsp; / &nbsp; Lif Khuf</small><h1>Stacked districts</h1></div>
+<div class="group" id="pick"><button id="back" aria-label="Previous study">‹</button><select id="presets" aria-label="Choose a study"><option value="0">01 · Foundry over Glasshouse</option><option value="1">02 · Mask House over Glasshouse</option><option value="2">03 · Foundry across the join</option><option value="3">04 · Mask House across the join</option><option value="4">05 · Glasshouse over two workshops</option><option value="5">06 · Original rooflines</option><option value="6">07 · Lantern base</option><option value="7">08 · Water gardens below</option><option value="8">09 · Glasshouse in the middle</option><option value="9">10 · Gardens over the Crucible</option><option value="10">11 · Lantern roof</option><option value="11">12 · Vaulted roof</option><option value="12">13 · Foundry terraces</option><option value="13">14 · Mask House terraces</option><option value="14">15 · Middle garden</option><option value="15">16 · Climb to the lanterns</option><option value="-1" disabled>Custom stack</option></select><button id="next" aria-label="Next study">›</button></div>
+<select id="cityset" hidden aria-label="City layout"><option value="0">Garden wing</option><option value="1">Workshop wing</option><option value="2">Twin foundries</option></select></header>
+<div class="toolbar"><nav class="tabs"><button type="button" class="view" data-k="0">One wing</button><button type="button" class="view" data-k="1">Two wings</button></nav><div class="tabs"><div class="group" id="scale"><button type="button" class="zoom" data-k="0">Close</button><button type="button" class="zoom" data-k="1">48 px grid size</button><button type="button" class="zoom" data-k="2">Whole city</button></div><button id="grid">Grid</button></div></div>
+<div id="work"><div id="visual"><div id="field"><svg id="scene" role="img" aria-label="Stack of three modular buildings on the street." xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"></svg></div>
+<div id="order" aria-live="polite"></div><p id="note"></p></div>
+<aside id="controls"><div class="bar"><small>Layout</small><div class="group"><button id="reset">Reset</button><button id="shuffle">Shuffle styles</button></div></div><div class="layout"><button type="button" class="layoutChoice" data-k="0"><svg viewBox="0 0 38 31" aria-hidden="true"><rect x="2" y="15" width="15" height="11" rx="1" opacity="0.56"/><rect x="19" y="15" width="15" height="11" rx="1" opacity="0.56"/><rect x="2" y="2" width="15" height="11" rx="1" opacity="1"/></svg>Left</button><button type="button" class="layoutChoice" data-k="1"><svg viewBox="0 0 38 31" aria-hidden="true"><rect x="2" y="15" width="15" height="11" rx="1" opacity="0.56"/><rect x="19" y="15" width="15" height="11" rx="1" opacity="0.56"/><rect x="10" y="2" width="15" height="11" rx="1" opacity="1"/></svg>Across</button><button type="button" class="layoutChoice" data-k="2"><svg viewBox="0 0 38 31" aria-hidden="true"><rect x="2" y="15" width="15" height="11" rx="1" opacity="0.56"/><rect x="19" y="15" width="15" height="11" rx="1" opacity="0.56"/><rect x="19" y="2" width="15" height="11" rx="1" opacity="1"/></svg>Right</button><button type="button" class="layoutChoice" data-k="3"><svg viewBox="0 0 38 31" aria-hidden="true"><rect x="12" y="21" width="15" height="8" rx="1" opacity="0.56"/><rect x="12" y="11" width="15" height="8" rx="1" opacity="0.56"/><rect x="12" y="1" width="15" height="8" rx="1" opacity="1"/></svg>Tower</button><button type="button" class="layoutChoice" data-k="4"><svg viewBox="0 0 38 31" aria-hidden="true"><rect x="2" y="21" width="15" height="8" rx="1" opacity="0.56"/><rect x="11" y="11" width="15" height="8" rx="1" opacity="0.56"/><rect x="20" y="1" width="15" height="8" rx="1" opacity="1"/></svg>Steps</button></div>
+<div class="choice"><div class="slot"><label class="under" id="loc0" for="kind0"></label><select id="kind0"><option value="f">Foundry</option><option value="g">Glasshouse</option><option value="m">Mask House</option></select></div><div class="style" role="group" id="style0"></div></div><div class="choice"><div class="slot"><label class="under" id="loc1" for="kind1"></label><select id="kind1"><option value="f">Foundry</option><option value="g">Glasshouse</option><option value="m">Mask House</option></select></div><div class="style" role="group" id="style1"></div></div><div class="choice"><div class="slot"><label class="under" id="loc2" for="kind2"></label><select id="kind2"><option value="f">Foundry</option><option value="g">Glasshouse</option><option value="m">Mask House</option></select></div><div class="style" role="group" id="style2"></div></div><p id="tip">Choose a building to swap positions. Select a thumbnail to change its architecture.</p></aside></div>
+<footer><span>Art study &nbsp; / &nbsp; A52</span><span>Glasshouse 4 × 2 &nbsp; · &nbsp; Foundry 4 × 3 &nbsp; · &nbsp; Mask House 4 × 3</span></footer>
+</main><script>
+const {presets,t,ids,names,heights,modes,labels,citySets}={"presets":[["right","mgf","bbb","Foundry over Glasshouse"],["right","fgm","cca","Mask House over Glasshouse"],["span","gmf","bba","Foundry across the join"],["span","gfm","cca","Mask House across the join"],["span","mfg","cbb","Glasshouse over two workshops"],["span","fmg","aaa","Original rooflines"],["tower","gmf","cca","Lantern base"],["tower","gfm","bbc","Water gardens below"],["tower","mgf","bbb","Glasshouse in the middle"],["tower","fgm","aca","Gardens over the Crucible"],["tower","mfg","cba","Lantern roof"],["tower","fmg","abc","Vaulted roof"],["steps","gmf","cbb","Foundry terraces"],["steps","gfm","baa","Mask House terraces"],["steps","fgm","acc","Middle garden"],["steps","fmg","cab","Climb to the lanterns"]],"t":{"f":"Foundry","g":"Glasshouse","m":"Mask House"},"ids":["ga","gb","gc","fa","fb","fc","ma","mb","mc"],"names":["Vaults","Water gardens","Lanterns","Twin flues","Spillway","Crucible","Crescent","Jade folds","Ribbon court"],"heights":[96,106,102,168,166,160,162,165,152],"modes":["left","span","right","tower","steps"],"labels":["Left","Across","Right","Tower","Steps"],"citySets":[[["gb","gc","ma","fa","ga"],["fb","mb","gc","gb","mc"]],[["mc","fa","gc","ga","fb"],["ga","gb","fc","ma","gc"]],[["ga","gc","fa","mb","mc"],["gb","ga","ma","fb","fc"]]]};
+const panel=function panel(i,b,x,y,w,h){return '<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" viewBox="'+b.join(' ')+'" overflow="hidden" preserveAspectRatio="none"><use xlink:href="#p'+i+'"/></svg>'};
+const group=(x,y,z,s)=>'<g transform="translate('+x+' '+y+') scale('+z+')">'+s+'</g>';
+const rect=(x,y,w,h,fill='#141621',other='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+other+'/>';
+const sprite=(k,x,y)=>{const j=ids.indexOf(k),h=heights[j];return panel(j,[0,0,768,4*h],x,y-h,192,h)};
+const details=function details(mode,seq){
+const h=c=>c[0]==='g'?2:3;
+let [a,b,c]=seq,ha=h(a),hb=h(b),hc=h(c),width=9,build=[],gals=[],arches=[],hoist=[],top=0;
+if(mode==='left'){
+build=[[a,1,0],[b,5,0],[c,1,ha]];gals=[[1,0,ha]];hoist=[[0,ha,0]];
+}else if(mode==='right'){
+build=[[a,0,0],[b,4,0],[c,4,hb]];gals=[[4,0,hb]];hoist=[[8,hb,0]];
+}else if(mode==='span'){
+const t=Math.max(ha,hb);build=[[a,0,0],[b,4,0],[c,2,t]];gals=[[2,0,t]];arches=[[6,0,t]];hoist=[[8,t,0]];
+}else if(mode==='tower'){
+width=5;build=[[a,0,0],[b,0,ha],[c,0,ha+hb]];gals=[[0,0,ha],[0,ha,hb]];hoist=[[4,ha+hb,ha]];
+}else if(mode==='steps'){
+width=9;build=[[a,0,0],[b,2,ha],[c,4,ha+hb]];gals=[[2,0,ha],[4,ha,hb]];arches=[[6,0,ha]];hoist=[[8,ha+hb,ha]];
+}else if(mode==='pair'){
+const [l,r,u,v,w]=seq,t=h(l),j=h(u);
+build=[[l,0,0],[r,4,0],[u,0,t],[v,4,t],[w,2,t+j]];
+gals=[[0,0,t],[4,0,t],[2,t,j]];arches=[[6,t,j]];hoist=[[8,t+j,t]];
+}else if(mode==='ridge'){
+const [l,r,u,v,w]=seq,t=h(l),j=h(u);
+build=[[l,1,0],[r,5,0],[u,1,t],[v,5,t],[w,3,t+j]];
+gals=[[1,0,t],[5,0,t],[3,t,j]];arches=[[1,t,j]];hoist=[[0,t+j,t]];
+}
+for(let [n,x,y] of build)top=Math.max(top,y+h(n));
+if(mode==='left')gals[0].push('r');
+if(mode==='right')gals[0].push('l');
+if(mode==='tower')gals[1].push('l');
+if(mode==='pair'||mode==='ridge'){
+gals[0].push(mode==='pair'?'l':'');gals[1].push(mode==='ridge'?'r':'');
+}
+if(mode==='steps'){gals[1].push('l');if(ha===2)gals[0].push('base')}
+return {width,top,build,gals,arches,hoist};
+};
+const gallery=function gallery(x,y,r,t=''){
+let floor=-48*(y+r),X=48*x,l=t.includes('l')?48:0,a=t.includes('r')?48:0;
+const body=t==='base'?panel(9,[0,0,768,20],X,floor,192,5)+panel(9,[0,205,768,371],X,floor+5,192,91):panel(9,[4*l,0,768-4*(a+l),192*r],X+l,floor,192-l-a,48*r);
+const lhs=l?panel(10,[192,44,192,576],X,floor,l,r*48):'';
+const rhs=a?panel(10,[0,44,192,576],X+144,floor,a,r*48):'';
+return body+lhs+rhs;
+};
+const arch=function arch(x,y,r){return panel(10,[0,0,384,620],48*x,-48*(y+r)-11,96,48*r+11)};
+const lift=function lift(x,height,stop){
+if(x===0)return '<g transform="translate(96 0) scale(-1 1)">'+lift(1,height,stop)+'</g>';
+let p=(t,start,h,placed=h)=>panel(11,[0,start*4,192,h*4],x*48,t,48,placed);
+let b=-48*(height+1);
+if(height===2)return p(b,0,63)+p(-81,111,81);
+if(height===3)return p(b,0,192);
+let edge=-48*stop;
+return p(b,0,60)+p(b+60,60,54,edge-(b+60)-4)+p(edge-4,44,12)+p(edge+8,60,Math.min(54,48*stop-84),48*stop-84)+p(-76,116,76);
+};
+const grid=function grid(info,plus=false){
+const {width,top,build,gals,arches,hoist}=info;
+let s='',w=plus?12:width,b='';
+for(let z=0;z<=w;z++)s+='M'+(z*48)+' 0v-'+top*48;
+for(let z=0;z<=top;z++)s+='M0 '+(-z*48)+'h'+w*48;
+b+='<path d="'+s+'" stroke="#061021" stroke-width="1.7" opacity=".38"/><path d="'+s+'" fill="none" stroke="#fefbff" stroke-width="0.85" opacity=".6"/>';
+for(let [n,x,y] of build){let h=n[0]==='g'?96:144;b+=rect(48*x,-48*y-h,192,h,'none','stroke="#ffffef" stroke-width="1.4"')}
+for(let [x,y,t] of gals.concat(arches))b+='<path d="M'+x*48+' '+(-48*(y+t))+'h'+(arches.some(a=>a[0]===x&&a[1]===y)?96:192)+'" fill="none" stroke="#ffc65b" stroke-width="2"/>';
+return b;
+};
+const piece=function piece(info,show=false,extra=false){
+let s='';
+for(let a of info.arches)s+=arch(...a);for(let a of info.gals)s+=gallery(...a);for(let a of info.hoist)s+=lift(...a);
+for(let [n,x,y] of [...info.build].sort((a,b)=>b[2]-a[2]))s+=sprite(n,x*48,-48*y);
+return s+(show?grid(info,extra):'');
+};
+const variant=function variant(seq,abc){return [...seq].map(k=>k+abc['gfm'.indexOf(k)])};
+const bg=(crop=[0,0,1672,941])=>panel(12,crop,0,0,crop[2],crop[3]);
+const city=function city(idx=0,show=false){
+const [ll,rr]=citySets[idx];
+return bg()+group([94,190,238][idx],647,1,piece(details('pair',ll),show))+group([1146,1098,1002][idx],647,1,piece(details('ridge',rr),show));
+};
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+let mode,seq,abc,preset=0,zoom=0,both=false,g=false,custom=false;
+const press=(s,j)=>all(s).forEach((el,k)=>el.setAttribute('aria-pressed',String(j===k)));
+function activate(n){preset=(n+16)%16;[mode,seq,abc]=presets[preset];custom=false;update()}
+function setRows(){
+const pos=['tower','steps'].includes(mode)?['Bottom','Middle','Top']:['Left','Right','Above'];
+[...seq].forEach((k,i)=>{
+$('#loc'+i).textContent=pos[i];$('#kind'+i).value=k;
+const st=$('#style'+i);st.setAttribute('aria-label',t[k]+' design');
+if(st.dataset.key!==k){
+st.innerHTML=[...'abc'].map((v,w)=>{let n=k+v,j=ids.indexOf(n);return '<button data-n="'+w+'" type="button" title="'+t[k]+' · '+names[j]+'"><svg viewBox="0 0 204 178" aria-hidden="true">'+sprite(n,6,173)+'</svg>'+names[j]+'</button>'}).join('');
+st.dataset.key=k;
+Array.from(st.children).forEach((el,n)=>el.onclick=()=>{
+let q=[...abc];q['gfm'.indexOf(k)]='abc'[n];abc=q.join('');custom=true;update()});
+}
+press('#style'+i+' button','abc'.indexOf(abc['gfm'.indexOf(k)]));
+});
+}
+function update(){
+const info=details(mode,variant(seq,abc)),h=info.top*48+60,w=info.width*48+38;
+const whole=both||zoom===2;
+const crop=whole?[0,0,1672,941]:zoom===1?[70,647-h+18,624,h]:[75,647-h+18,w,h];
+const sc=$('#scene');sc.setAttribute('viewBox',crop.join(' '));
+sc.style.width=zoom===1&&!both?'min(100%,624px)':'100%';
+$('#field').dataset.zoom=both?'2':String(zoom);
+$('#work').classList.toggle('both',both);
+sc.innerHTML=both?city(+$('#cityset').value,g):bg()+group(94,647,1,piece(info,g,zoom===1));
+$('#controls').hidden=$('#pick').hidden=$('#scale').hidden=both;
+$('#cityset').hidden=!both;
+press('.view',Number(both));press('.zoom',zoom);press('.layoutChoice',modes.indexOf(mode));$('#grid').setAttribute('aria-pressed',String(g));
+$('#presets').value=custom?-1:preset;
+setRows();
+const namesHere=[...seq].map(k=>t[k]);
+let order=mode==='steps'||mode==='tower'?namesHere.join(' ↑ '):namesHere[0]+' + '+namesHere[1]+'  /  '+namesHere[2]+' above';
+let note=mode==='span'?(seq[2]==='g'?'The Glasshouse spans the two workshops. Their roof tips overlap the side bays.':'A recessed gallery takes up the extra row above the Glasshouse. The deck lines up with the taller workshop.'):mode==='steps'?'Each floor moves two columns to the right. The stair and lift run behind the façades.':mode==='tower'?'All three buildings share the same four columns. The lift connects both upper decks.':'The upper deck sits '+info.hoist[0][1]+' rows above the street, directly over the '+t[mode==='left'?seq[0]:seq[1]]+'.';
+if(both){order='Two wings  /  Ten buildings';note='Each side uses two lower pairs and a single building at the top. The central landing stays open.'}
+$('#order').textContent=order;$('#note').textContent=note;sc.setAttribute('aria-label',order+'. '+note)
+}
+function bind(s,fn){all(s).forEach((el,k)=>el.onclick=()=>{fn(k);update()})}
+bind('.layoutChoice',k=>{mode=modes[k];custom=true});
+bind('.view',k=>both=!!k);bind('.zoom',k=>zoom=k);bind('#grid',()=>g=!g);
+bind('#shuffle',()=>{let next=abc;while(next===abc)next=Array.from(abc,()=>'abc'[Math.floor(3*Math.random())]).join('');abc=next;custom=true});
+$('#presets').onchange=e=>activate(+e.target.value);
+$('#cityset').onchange=update;$('#back').onclick=()=>activate(preset-1);$('#next').onclick=()=>activate(preset+1);
+$('#reset').onclick=()=>activate(preset);
+for(let i=0;i<3;i++)$('#kind'+i).onchange=e=>{let q=[...seq],j=q.indexOf(e.target.value);[q[i],q[j]]=[q[j],q[i]];seq=q.join('');custom=true;update()};
+activate(0);
+</script></body></html>

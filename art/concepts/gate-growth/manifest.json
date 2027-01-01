@@ -1,0 +1,56 @@
+{
+  "job": "Direct request, 1 January 2027. Show the gate growing with the Weighhouse from the three founding buildings to the full city, on the grid. Use fitted galleries with a few open arches.",
+  "method": "Existing transparent project assets composited in fixed 48 px cells. All 19 steps share a camera. The two sheets sample six moments. The video dissolves between gridded states and indicates each new contact with a ring. No new image generation.",
+  "sourceCommits": {
+    "foundation": "f0885b7a7867145868047f122c92831cc9fd72f1",
+    "buildings": "d4a909aba300a1a8606a5d515664f5c3b46fa55a",
+    "fittings": "7b564947ba43ede5e2b8c6c1cbbe8468b0973e3f",
+    "connections": "62b867028ca591c0442d1d5250b87d12d24523c8",
+    "terraces": "484c954b52f7712870ae23d829854e21fe2d5115",
+    "fullHeight": "e06195caf417aa66ef01a8e37a2e6cead539ba6d"
+  },
+  "items": [
+    {
+      "file": "Gate-growth.png",
+      "subject": "A closer view of the developing gate at six stages",
+      "size": [
+        1672,
+        2259
+      ],
+      "prompt": null,
+      "notes": "The west Glasshouse is beyond the edge of this detail."
+    },
+    {
+      "file": "City-growth.png",
+      "subject": "Six matched views of both wings",
+      "size": [
+        1672,
+        1404
+      ],
+      "prompt": null,
+      "notes": "The numbers on the left count buildings. The numbers on the right count gate links."
+    },
+    {
+      "file": "City-at-21.png",
+      "subject": "The mature city at its original scale with a grid key",
+      "size": [
+        1672,
+        1004
+      ],
+      "prompt": null,
+      "notes": "The last view puts the Mask House and Foundry on the street from the start."
+    },
+    {
+      "file": "Gate-growth.mp4",
+      "subject": "19 illustrated stages on the 48 px grid",
+      "size": [
+        1672,
+        1080
+      ],
+      "fps": 24,
+      "durationSeconds": 48.5,
+      "prompt": null,
+      "notes": "Silent concept sequence, 2.5 seconds per building count plus a one second final hold. No gameplay or shutter animation."
+    }
+  ]
+}
