@@ -16,4 +16,9 @@ On paper I traced the supports, door routes and changes between the three layout
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged. Both halves are put together in [T-006](../../design/ideas/T-006-slots-and-ways.md#together).
+
+- **Used:** piers behind the buildings, each exactly above the one below, with a mark on the floor. The walk in front. The seven free slots in the middle. A second lift instead of a fixed highest floor. The order in which the game chooses, and the pins. The condition for the Hinge House.
+- **Changed:** a deck costs 1 for each slot instead of 4 for every started four.
+- **Asked the director:** whether a building may stand without a way (H11), and whether new street gets dearer (H12).
+- **Checked:** Claude recalculated all three cities by hand, the fits, piers, ways and sums. They are right.
