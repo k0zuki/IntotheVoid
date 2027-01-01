@@ -1,5 +1,5 @@
 # T-006 · How do the buildings click together, and how does everything connect?
-STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 wait for the director
+STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 are answered (85 to 87), the other rules are open
 
 - **Problem:** building should feel like Lego. But everything must stand, and everything needs a way to the ground floor (43). Nobody should have to fiddle with single steps.
 - **What you see:** you hold a Foundry over the city. It clicks into place, and everything it still lacks appears around it by itself.
@@ -55,18 +55,18 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 | **How high** | Up to the tips of the Grand Void. Above 6, a second lift | The highest floor is 6, later 9 | **Up to the tips,** 12 slots, with a second lift |
 | **A lift costs** | 12, whether 3 or 6 high | 4 for each level | **12.** Simpler, and it rewards building on above it |
 | **A deck costs** | 4 for every started 4 slots | 1 for each slot | **1 for each slot.** Nobody has to count in fours |
-| **Without a way** | Not possible | Possible, but the building is dark | Question H11 |
-| **New street** | Always the same price | Each stretch dearer | Question H12 |
+| **Without a way** | Not possible | Possible, but the building is dark | ✔ **Possible, but dark** (85) |
+| **New street** | Always the same price | Each stretch dearer | ✔ **Each stretch dearer** (86) |
 
 ### The rules in order
 
 1. **The slots.** 48 × 48 pixels, 12 to each side of the old street, 12 high. The seven slots in the middle stay free at every height, for the gap, the pylons and the stair. They are seen only while you build.
 2. **Fitting.** A building clicks to the nearest place where it fits, less than one slot away. If two are equal: a floor that is already there, then the cheaper connection, then closer to the gate. It never jumps to a distant gap.
 3. **Standing.** Under every slot of a building there is street or deck. A deck rests on at least two piers, at most 4 slots apart, and reaches at most 1 beyond the last. A pier is at most 3 high from floor to floor. Roofs, bridges and stairs carry nothing.
-4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). A bridge needs street or deck at both ends. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count.
+4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). A bridge needs street or deck at both ends. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count. ✔ A building without a way may stand, but it is dark and does not work (85).
 5. **Choosing.** Among all complete plans the game takes the one with the least iron, then the one that uses less street, then the shorter way. It keeps what you have pinned and never changes anything that already stands.
-6. **Saying no.** It marks the one slot that is in the way and says what is missing, such as 2 iron.
-7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. If you take out a pier, you see everything that rests on it.
+6. **Saying no.** It marks the one slot that is in the way and says what is missing, such as 2 iron. A missing way is never a no: you may place the building and connect it later (85).
+7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. If you take out a pier, you see everything that rests on it. If you take out a way, you see which buildings go dark. ✔ Moving a building is free (87).
 8. **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside. A side room or an empty slot between them breaks the pair.
 
 ### Checked by hand
@@ -96,3 +96,14 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 "Yes to the rest" accepts the rules above. The prices stay open in any case.
 
 ## Director
+
+On 1 January 2027: *"h11 B h12 B h13 A"* (85, 86, 87). The rest was not mentioned and stays open.
+
+### What follows from the answers
+
+*Claude's proposals. ChatGPT has not seen them.*
+
+- **A dark building has nobody in it.** Its 200 people move in when the way is there. Until then it brings no crew and eats nothing. Its Danger counts from the day it is built.
+- **Work in progress moves along.** A mask that is half mended stays half mended.
+- **An added part moves for free too.** Until now that was to cost one turn of work. It would be odd if the small part cost more than the whole building.
+- **The Hinge House keeps its neighbour, not its side.** Otherwise one could swap the two neighbours for free instead of turning the floor, and the crew for turning would be pointless. If that neighbour leaves, the floor has to be turned again.

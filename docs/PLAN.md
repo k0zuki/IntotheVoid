@@ -12,7 +12,7 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-011."* It follows two random worlds with somebody in them through [the corrected rules](../design/ideas/C-004-new-worlds.md) | Whenever you like. Nothing is built by it |
-| 3 | [H11 to H13](../design/ideas/T-006-slots-and-ways.md#three-choices-for-the-director): how the buildings connect, grow outward and move | A, B, B |
+| 3 | Are [the other rules for building](../design/ideas/T-006-slots-and-ways.md#the-rules-in-order) right, and [what follows from your last answers](../design/ideas/T-006-slots-and-ways.md#what-follows-from-the-answers)? | Yes |
 | 4 | Draw the buildings with ChatGPT and find the look on the way (67, 83). Everything for it is in [BUILDINGS.md](BUILDINGS.md) | Choose between the [three Glasshouses](../art/concepts/glasshouse-looks/README.md), or ask for more. ChatGPT prefers A |
 | 5 | Are the other rules and sizes in [T-003](../design/ideas/T-003-home-world.md#together) right? | Yes. It can wait |
 
