@@ -1,0 +1,211 @@
+{
+  "job": "Direct request · study the city foundation and the structure of the Grand Void",
+  "method": "Built-in image generation for two foundations and one revised gate. Registered against A61, using a shared charcoal colour ramp on the lower masonry. All combinations and overlays are static layout studies.",
+  "references": {
+    "basis_commit": "4c6f2dffb20411a68cf739ae24647f8ec1355dba",
+    "base": "devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png",
+    "gate": "devkit/Art/04-Threshold/A59-Obsidian-Gate-with-Golden-Slit.png",
+    "districts": "https://github.com/k0zuki/IntotheVoid/tree/d4a909aba300a1a8606a5d515664f5c3b46fa55a/art/concepts/six-districts"
+  },
+  "layout": {
+    "canvas": [
+      1672,
+      941
+    ],
+    "gate_xy": [
+      0,
+      0
+    ],
+    "foundation_xy": [
+      0,
+      636
+    ],
+    "foreground_xy": [
+      0,
+      0
+    ],
+    "street_y": 647,
+    "cell": 48,
+    "wing_start_x": [
+      94,
+      1002
+    ],
+    "columns_per_wing": 12,
+    "original_pylon_inner_x": [
+      818.3,
+      856.7
+    ],
+    "first_turn": [
+      [
+        "glasshouse-b",
+        238,
+        647
+      ],
+      [
+        "mask-house-a",
+        478,
+        647
+      ],
+      [
+        "foundry-a",
+        1050,
+        647
+      ]
+    ],
+    "grown": [
+      {
+        "study": 7,
+        "x": 94,
+        "y": 647
+      },
+      {
+        "study": 6,
+        "x": 1050,
+        "y": 647
+      }
+    ]
+  },
+  "items": [
+    {
+      "file": "gate-1.png",
+      "subject": "Gate 1 · A61 pylons and sky",
+      "size": [
+        1672,
+        636
+      ],
+      "prompt": null,
+      "notes": "Upper part of A61 preserved for comparison."
+    },
+    {
+      "file": "gate-2.png",
+      "subject": "Gate 2 · bladed pylons and sky",
+      "size": [
+        1672,
+        636
+      ],
+      "prompt": "Use case: precise-object-edit. Return one identical wide game artwork at 16:9. The first image is the target to correct. The second reference A61 shows the EXACT required external pylon width. Make ONLY the following architectural correction.\nThe six-bladed monolithic gate in the first image is much too wide at its feet and shoulders. It is currently 32 percent of the whole picture width at the foot and interferes with building space on the empty street. Narrow that silhouette dramatically by bringing the outside edges halfway toward the center on each side. Its entire base may only span the MIDDLE 17 percent of the image width as in image two, i.e. left edge at 41.5 percent image width to right edge at 58.5 percent width, a little wider than the top of the stairway. Make the gate very tall and slender, almost vertical outside faces and with NO flaring plinths or broad base. Each pylon blade group must fit entirely inside the silhouette on its side of reference two, including its foot on the road. Fill in the scenery that was hidden by its excessive width. Maintain the first image's distinctive THREE stepped curved dark stone vanes per side with notches of sky between their tips. Same summit height. Preserve that beautiful narrow EMPTY vertical slit of gold sunlight EXACTLY, inner edges completely vertical and unchanged about 2.3% image width apart. Leave its short steps clear. No structure in or over the slit. The style and charcoal basalt and fine luminous brass seams stay identical.\nNo zoom or reframing. Everything else outside of the two pylons including bridge, mountains, sky, light, approach stair and entire empty level street stays as it is. No new elements, buildings, characters, signs, UI or text.",
+      "initial_prompt": "Use case: precise-object-edit. This is a gate design study for the original game Into the Void. Edit ONLY the two dark upright pylons in the first reference A61, in place. The second image A59 is their current CLOSE UP and only a reference for the warm charcoal-black stone with weathered edges, slot and fine gold inlays. Use the first image as the entire 16:9 frame. Keep the light, dawn sky, distant mountains, clouds, stone bridge, level empty road, threshold stair, whole fore-stair, cliffs and all framing EXACTLY as in A61. No zoom. No side buildings. No UI, people, symbols, inscriptions, hanging items, birds, floating fragments, lights in the air or particles.\nStudy C, the nested blades. Replace the dark pylon faces and the outer profile only, in the same footprint and same exact height, still two monumental monoliths with two straight vertical inner faces separated by a narrow and COMPLETELY EMPTY continuous bar of sunlight. Keep the exact existing clear gap all the way up, at 2.3% of the width of the whole frame. Nothing may connect the pylons. The tips are 6% below top edge and their bases land directly on the pavement, each base no wider than 8% of canvas width. Leave every part of both buildable street wings perfectly flat and empty.\nThe visual idea: imagine both halves of a single ancient cut obsidian blade, each with three staggered gigantic stone vanes that rise out of the same base. Tallest pair bordering the slit straight and severe, two progressively shorter and subtly OUTWARD SWEPT scimitar-like buttress fins on each outside shoulder. Let a narrow crescent of sky peek down between each vane at the very top for an iconic, unmistakable forked sculptural silhouette. Mass and gravity at the bottom with just one or two deeply stepped broad flared folded stone footings linking each pylon to the pavement. A few dark recessed slashes and tiny gold glints give scale. Preserve A59’s diagonally running interlocking joint across the broad solid lower planes. Weathered, lightly chipped, deep charcoal basalt, a narrow line of brass worked into the cut stone picks up the gold light, ink-black contact shadows and exquisitely sharp gold rim light, wear from eons of wind. Match A61 fine hand-painted pixel-art style, stately, beautifully restrained, absolutely alien. No city buildings or windows on this sacred gate, avoid literal feathers, swords, statues, engravings, ring, halo, arch, gothic ornament or neon glow decoration. The ONLY brilliant light is inside the narrow slit.",
+      "notes": "The initial concept was too broad at the foot. The revision was registered against the A61 slit. The first prompt used A61 and A59. The revision used the first result and A61."
+    },
+    {
+      "file": "foundation-a.png",
+      "subject": "Foundation A · old galleries",
+      "size": [
+        1672,
+        305
+      ],
+      "prompt": "Use case: precise-object-edit. Make a beautifully art-directed game environment plate for the original game Into the Void. The first input is the A61 city scene to EDIT. Keep its exact landscape 16:9 composition, same camera and scale. The second image is only a close-up material reference for the cut charcoal basalt, tiny window scale and antique brass, do NOT put this Foundry or any other buildings on the street. Fine pixel art with rich ink shadows and sharp luminous edges, detailed at 1672 by 941 screen size. No captions, labels, UI, people, birds, foreground silhouettes, vehicles or smoke.\nOnly change the lower third of A61, the stonework BELOW the surface of the elevated street plus the foreground stair abutments. Leave the entire top two thirds pixel-identical including the two stationary pylons with the perfectly narrow empty gold vertical slit, threshold stair, mountains, sky and lighting. Keep the two empty buildable wings and their perfectly horizontal level stone pavement extending from 5.5 percent to 94.5 percent width, the same flat street line at 69 percent frame height. NOTHING may rise above that deck. Do not crop or zoom. Preserve the broad central staircase which climbs from the bottom middle up across this road to the glowing gate. Golden light comes from that gate alone. Retain the cloud sea BELOW STREET LEVEL with distant mountains seen through the openings on both sides.\nDesign study A, the Old Galleries. Give enormous scale to the bridge. Its structure is the inhabited, ancient undercity that was built long before the player’s houses. On each side form TWO grand deeply recessed sweeping open masonry vaults with cloudlit sky through them. Cut a very thin inhabited service arcade directly into the front face just below street level, following the two great arch haunches. Little groups of tiny deep-set amber-lit slit windows, thin stair flights that descend the flared piers, dark inset walks, a few dark unlit doors. Keep them very small, quiet, no repeated rows of bright lights. NO separate houses, roofs, turrets or extra decks below. The faceted piers are broad and taper into swirling clouds, deep, weathered warm charcoal blockwork with a few almost hairline brass borders, matching the second photo exactly. A suspended long, dark ribbed stone plumb weight hangs straight down from each outer tip on two thin cables. Echo the paired sliced geometry of the gate in the beautifully angular basalt side walls of the central stair. A pair of warm reflected gold light seams leads the eye upwards on those stair cheeks, restrain overall orange. Aim for fine, legible craft detail inside big severe masses, clear air in both open arches on either side, believable worn masonry softened at the base with mist. The eye should always go to the immense gate above.",
+      "references": [
+        "A61",
+        "Six districts / foundry-a.png"
+      ],
+      "stone_gain": 0.91,
+      "notes": "One broad vault per wing in the rendered concept. The stair flights beneath are visual scale cues."
+    },
+    {
+      "file": "foundation-b.png",
+      "subject": "Foundation B · angular piers",
+      "size": [
+        1672,
+        305
+      ],
+      "prompt": "Use case: precise-object-edit. Make a beautifully art-directed game environment plate for the original game Into the Void. The first input is the A61 city scene to EDIT. Keep its exact landscape 16:9 composition, same camera and scale. The second image is only a close-up material reference for the cut charcoal basalt, tiny window scale and antique brass, do NOT put this Foundry or any other buildings on the street. Fine pixel art with rich ink shadows and sharp luminous edges, detailed at 1672 by 941 screen size. No captions, labels, UI, people, birds, foreground silhouettes, vehicles or smoke.\nOnly change the lower third of A61, the stonework BELOW the surface of the elevated street plus the foreground stair abutments. Leave the entire top two thirds pixel-identical including the two stationary pylons with the perfectly narrow empty gold vertical slit, threshold stair, mountains, sky and lighting. Keep the two empty buildable wings and their perfectly horizontal level stone pavement extending from 5.5 percent to 94.5 percent width, the same flat street line at 69 percent frame height. NOTHING may rise above that deck. Do not crop or zoom. Preserve the broad central staircase which climbs from the bottom middle up across this road to the glowing gate. Golden light comes from that gate alone. Retain the cloud sea BELOW STREET LEVEL with distant mountains seen through the openings on both sides.\nDesign study B, the Keel. Make an arresting and original alien structural silhouette in the bottom third. REPLACE the familiar rounded bridge arches with huge swept, angular cantilevered corbels. A continuous knife-thin dark stone and brass street sits on top of two giant branching angular Y shaped piers per side. These are colossal inverted fans of progressively stepped cut BLACK BASALT beams seen from the front, like the gate itself turned upside down. They cant outward toward the street and plunge straight down into the white cloud sea. Large clean, sharply tapered negative spaces of bright sky and distant lavender mountains show BETWEEN them. Long staggered, perpendicular stone incisions, great chiseled planes which catch the reflected amber light along a few hairline brass seams. Only one knot of tiny inset stairs and very few warm pinprick windows deep inside each pier to give immense scale, keep the faces calm and monolithic. Thin dark bronze hanging plumb bobs on twin vertical cables beneath the two outer tips. In the center the great worn stair should descend toward the viewer between carved angular headwalls with the same stepped diagonal joints. NO repeating roman round arches, no dainty filigree, no castle, no wood, no steampunk or sci-fi neon. The gate is still the star. The bridge should feel as though the same lost civilisation carved the fixed gate and the bridge out of one rock.",
+      "references": [
+        "A61",
+        "Six districts / foundry-a.png"
+      ],
+      "stone_gain": 0.95,
+      "notes": "Two angular supports per wing. Fixed length in this plate."
+    },
+    {
+      "file": "founding.png",
+      "subject": "First turn · transparent foreground",
+      "size": [
+        1672,
+        647
+      ],
+      "prompt": null,
+      "notes": "Flat placement preview assembled from the Six districts study. Use at (0,0)."
+    },
+    {
+      "file": "grown.png",
+      "subject": "Grown city · transparent foreground",
+      "size": [
+        1672,
+        647
+      ],
+      "prompt": null,
+      "notes": "Flat placement preview assembled from the Six districts study. Use at (0,0)."
+    },
+    {
+      "file": "base-options.png",
+      "subject": "Four combinations at half scale",
+      "size": [
+        1714,
+        1080
+      ],
+      "prompt": null,
+      "notes": "One row per pylon design and one column per foundation."
+    },
+    {
+      "file": "b1-full-city.png",
+      "subject": "B1 with a grown city",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from foundation B and gate 1. Grown city · two wings"
+    },
+    {
+      "file": "b1-first-street.png",
+      "subject": "B1 with the first three districts",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from foundation B and gate 1. First turn · three buildings"
+    },
+    {
+      "file": "a1-old-galleries.png",
+      "subject": "Empty A1",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from foundation A and gate 1."
+    },
+    {
+      "file": "a2-old-galleries.png",
+      "subject": "Empty A2",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from foundation A and gate 2."
+    },
+    {
+      "file": "b1-angular-piers.png",
+      "subject": "Empty B1",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from foundation B and gate 1."
+    },
+    {
+      "file": "b2-angular-piers.png",
+      "subject": "Empty B2",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Assembled from foundation B and gate 2."
+    }
+  ]
+}

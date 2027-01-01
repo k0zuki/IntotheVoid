@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Weighhouse · BABBA terraces</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f9eed4;background:#12131c;font:15px/1.5 "Segoe UI",sans-serif}main{max-width:1512px;padding:24px clamp(14px,3vw,40px);margin:auto}header,.line,.group,.top,nav,.cap{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,.line,.cap{justify-content:space-between;gap:12px}h1{font:normal clamp(30px,3vw,43px) Georgia,serif;margin:4px 0 0}.eyebrow,.cap,.small{font-size:12px;letter-spacing:1.75px;text-transform:uppercase;font-weight:600;color:#edc27a}
+header{border-bottom:1px solid #736140;padding-bottom:16px;margin-bottom:16px}
+button{color:#d9d4c8;background:#252632;border:1px solid #41414a;font:inherit;line-height:1.3;padding:8px 13px;border-radius:4px;cursor:pointer}button[aria-pressed=true]{color:#241b0e;background:#f1c47f;border-color:#f1c47f}button:hover{border-color:#f1c47f}button:focus-visible{outline:2px solid #fff;outline-offset:3px}nav button{font-weight:600}button:disabled{opacity:.4;cursor:default}
+.cap{background:#242531;padding:10px 16px}.cap span:last-child{font-size:11px;color:#c5c2be;letter-spacing:.9px}.art{margin-top:15px;overflow:hidden;border-radius:3px;background:#1a1b24}
+svg{display:block;width:100%}#scene{max-height:73vh}.note{font-size:15px;color:#c4c0bd;margin-top:12px}#row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.item{background:#222431;overflow:hidden;border-top:1px solid #89704a;min-width:0}.item svg{background:linear-gradient(160deg,#393d4a,#252733 83%)}h2{font:normal 24px Georgia,serif;margin:15px 15px 4px}p{margin:4px 15px 14px;color:#e6c689}#trade .group{margin-bottom:14px}#trade .line{margin:8px 0 13px}#trade .line button{padding:7px 12px}.bottom{background:#1b1d28;margin-top:18px;border-top:1px solid #4d4950}.bottom .small{padding:11px 15px}.bottom svg{max-height:208px}.top{gap:7px}.tag{color:#ddd3bf;font-size:15px}.cap span{min-width:0}section[hidden]{display:none!important}.motion{margin-left:4px}#overview{max-height:66vh;display:block;width:100%}
+@media(max-width:800px){#row{grid-template-columns:1fr}.item svg{max-height:300px}body{font-size:14px}main{padding:14px}.line{gap:8px}button{padding:8px 10px}#trade .group{gap:5px}.cap{font-size:10px;gap:7px}.cap span:last-child{font-size:10px}.bottom svg{max-height:none}.eyebrow{font-size:10px}.note{font-size:13px}}
+</style>
+<body><svg style="position:absolute;width:0;height:0" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"><defs><image id="p0" xlink:href="../six-districts/glasshouse-a.png" width="768" height="384"/></defs><defs><image id="p1" xlink:href="../six-districts/glasshouse-b.png" width="768" height="424"/></defs><defs><image id="p2" xlink:href="../six-districts/glasshouse-c.png" width="768" height="408"/></defs><defs><image id="p3" xlink:href="../six-districts/foundry-a.png" width="768" height="672"/></defs><defs><image id="p4" xlink:href="../six-districts/foundry-b.png" width="768" height="664"/></defs><defs><image id="p5" xlink:href="../six-districts/foundry-c.png" width="768" height="640"/></defs><defs><image id="p6" xlink:href="../six-districts/mask-house-a.png" width="768" height="648"/></defs><defs><image id="p7" xlink:href="../six-districts/mask-house-b.png" width="768" height="660"/></defs><defs><image id="p8" xlink:href="../six-districts/mask-house-c.png" width="768" height="608"/></defs><defs><image id="p9" xlink:href="../six-districts/archive-a.png" width="768" height="648"/></defs><defs><image id="p10" xlink:href="../six-districts/archive-b.png" width="768" height="632"/></defs><defs><image id="p11" xlink:href="../six-districts/archive-c.png" width="768" height="624"/></defs><defs><image id="p12" xlink:href="../six-districts/workshop-a.png" width="768" height="416"/></defs><defs><image id="p13" xlink:href="../six-districts/workshop-b.png" width="768" height="384"/></defs><defs><image id="p14" xlink:href="../six-districts/workshop-c.png" width="768" height="408"/></defs><defs><image id="p15" xlink:href="../six-districts/hinge-house-a.png" width="384" height="624"/></defs><defs><image id="p16" xlink:href="../six-districts/hinge-house-b.png" width="384" height="624"/></defs><defs><image id="p17" xlink:href="../six-districts/hinge-house-c.png" width="384" height="624"/></defs><defs><image id="p18" xlink:href="../district-fittings/small-bed-a.png" width="384" height="192"/></defs><defs><image id="p19" xlink:href="../district-fittings/small-bed-b.png" width="384" height="192"/></defs><defs><image id="p20" xlink:href="../district-fittings/akhu-academy-a.png" width="384" height="192"/></defs><defs><image id="p21" xlink:href="../district-fittings/akhu-academy-b.png" width="384" height="192"/></defs><defs><image id="p22" xlink:href="../district-fittings/side-room-a.png" width="384" height="384"/></defs><defs><image id="p23" xlink:href="../district-fittings/side-room-b.png" width="384" height="384"/></defs><defs><image id="p24" xlink:href="../a1-threshold/a1-empty.png" width="1672" height="941"/></defs><defs><image id="p25" xlink:href="../connecting-structures/pier-a.png" width="192" height="576"/></defs><defs><image id="p26" xlink:href="../connecting-structures/pier-b.png" width="192" height="576"/></defs><defs><image id="p27" xlink:href="../connecting-structures/deck-a.png" width="192" height="32"/></defs><defs><image id="p28" xlink:href="../connecting-structures/deck-b.png" width="192" height="32"/></defs><defs><image id="p29" xlink:href="../connecting-structures/bridge-a.png" width="576" height="64"/></defs><defs><image id="p30" xlink:href="../connecting-structures/bridge-b.png" width="576" height="64"/></defs><defs><image id="p31" xlink:href="../connecting-structures/stair-a.png" width="192" height="256"/></defs><defs><image id="p32" xlink:href="../connecting-structures/stair-b.png" width="192" height="256"/></defs><defs><image id="p33" xlink:href="../connecting-structures/lift-a.png" width="192" height="1152"/></defs><defs><image id="p34" xlink:href="../connecting-structures/lift-b.png" width="192" height="1152"/></defs><defs><image id="p35" xlink:href="../six-districts/gallery.png" width="768" height="576"/></defs><defs><image id="p36" xlink:href="../six-districts/side-arch.png" width="384" height="620"/></defs><defs><image id="p37" xlink:href="../babba-terraces/vent-fin.png" width="196" height="148"/></defs><defs><image id="p38" xlink:href="../babba-terraces/press.png" width="152" height="172"/></defs><defs><image id="p39" xlink:href="../babba-terraces/mould.png" width="56" height="164"/></defs><defs><image id="p40" xlink:href="../babba-terraces/reader.png" width="60" height="208"/></defs><defs><image id="p41" xlink:href="../babba-terraces/jaw.png" width="172" height="68"/></defs><defs><filter id="night" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".08 .18 .05 0 .022 .09 .18 .055 0 .026 .11 .22 .06 0 .041 0 0 0 1 0"/></filter><filter id="metal" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".39 .25 .09 0 0 .18 .46 .09 0 0 .18 .33 .25 0 0 0 0 0 1 0"/></filter><radialGradient id="warm" cx=".5" cy=".83" r=".75"><stop stop-color="#ffad28"/><stop offset=".25" stop-color="#bd490a"/><stop offset=".55" stop-color="#562517"/><stop offset="1" stop-color="#181522"/></radialGradient><radialGradient id="cold"><stop stop-color="#393341"/><stop offset="1" stop-color="#15131c"/></radialGradient></defs></svg>
+<main><header><div><div class="eyebrow">Into the Void &nbsp; / &nbsp; BABBA</div><h1>The Weighhouse</h1></div><nav id="tabs" aria-label="View"></nav></header>
+<section id="town"><div class="line"><div class="group" id="plans"></div><div class="top"><button id="grid">48 px grid</button><button id="cut">Reveal piers</button><button id="zoom">Street view</button><button id="pause">Pause</button></div></div>
+<div class="art"><div class="cap"><span id="heading"></span><span id="dims"></span></div>
+<svg id="scene" role="img" aria-label="The Weighhouse with BABBA connectors" xmlns:xlink="http://www.w3.org/1999/xlink"></svg></div>
+<div class="note" id="desc"></div></section>
+<section id="trade" hidden><div class="group" id="select"></div>
+<div class="line"><div id="function" class="tag"></div><div><button id="orient">Face left</button> <button id="freeze">Pause</button></div></div>
+<div id="row"></div>
+<div class="bottom"><div class="small">All six trades &nbsp; / &nbsp; Working</div><svg id="overview" role="img" aria-label="The six working building concepts" xmlns:xlink="http://www.w3.org/1999/xlink"></svg></div>
+<div class="note">These are motion studies. Resting buildings keep their household lights. Losing the way to the street darkens the whole building. The Hinge House pauses between neighbours as it turns.</div></section>
+<script>
+const ids=["ga","gb","gc","fa","fb","fc","ma","mb","mc","aa","ab","ac","wa","wb","wc","ha","hb","hc"];
+const heights=[96,106,102,168,166,160,162,165,152,162,158,156,104,96,102,156,156,156];
+const dims=[[192,576],[192,576],[192,32],[192,32],[576,64],[576,64],[192,256],[192,256],[192,1152],[192,1152]];
+const choice=[1,0,1,1,0];
+const oldWest={"title":"Switchback","rows":11,"build":[["fa",1,0,null],["ab",5,0,null],["wc",1,3,null],["gb",5,3,null],["mc",5,5,null],["ac",5,8,null]],"decks":[[1,9,3,[1,4,5,8]],[1,9,5,[1,4,5,8]],[5,9,8,[5,8]]],"bridges":[],"stairs":[[12,0,-3],[2,5,3]],"shaft":[0,5,[0,3,5],3]};
+const oldEast={"title":"High bridge","rows":8,"build":[["gc",1,0,1],["ha",5,0,null],["aa",7,0,3],["mb",1,3,null],["fc",8,3,null],["wb",1,6,null],["ga",8,6,null]],"decks":[[1,12,3,[1,4,8,11]],[1,5,6,[1,4]],[8,12,6,[8,11]]],"bridges":[[5,8,6]],"stairs":[[5,3,3]],"shaft":[0,6,[0,3,6],3]};
+const sets=[{"title":"Gardens","build":[["gc",0,0,1],["ha",4,0],["ac",6,0,2],["mb",2,3],["fa",6,3],["wb",5,6]],"decks":[[2,10,3,[2,5,9]],[5,10,6,[5,9]]],"bridges":[],"stairs":[],"shaft":[10,6,[0,3,6],3],"rows":8},{"title":"Canal","build":[["aa",1,0,3],["hb",5,0],["gb",7,0,0],["wc",1,3],["wa",7,3],["ma",1,5]],"decks":[[1,5,3,[1,4]],[7,11,3,[7,10]],[1,5,5,[1,4]]],"bridges":[[5,7,3]],"stairs":[[7,3,-2]],"shaft":[0,5,[0,3,5],3],"rows":8},{"title":"Cascade","build":[["fc",3,0],["ab",7,0],["ga",3,3],["mc",7,3],["gc",7,6]],"decks":[[3,11,3,[3,7,10]],[7,11,6,[7,10]]],"bridges":[],"stairs":[[0,0,3]],"shaft":[11,6,[0,3,6],3],"rows":8},{"title":"Steps","build":[["fc",1,0],["ma",5,0],["aa",1,3],["gb",5,3],["wa",1,6]],"decks":[[1,9,3,[1,4,8]],[1,5,6,[1,4]]],"bridges":[],"stairs":[[12,0,-3]],"shaft":[0,6,[0,3,6],3],"rows":8},{"title":"Vaults","build":[["ga",0,0],["fc",5,0],["mc",0,2],["wb",5,3],["fa",5,5]],"decks":[[0,4,2,[0,3]],[5,9,3,[5,8]],[5,9,5,[5,8]]],"bridges":[],"stairs":[[12,0,-3]],"shaft":[4,5,[0,2,3,5],3],"rows":8},{"title":"Sun court","build":[["aa",1,0],["fc",5,0],["gb",1,3],["wc",5,3],["ma",1,5],["ac",1,8]],"decks":[[1,9,3,[1,4,8]],[1,9,5,[1,4,8]],[1,5,8,[1,4]]],"bridges":[],"stairs":[[12,0,-3],[8,5,-3]],"shaft":[0,5,[0,3,5],3],"rows":11},{"title":"Rise","build":[["ga",1,0,0],["hc",5,0],["ab",7,0,3],["gc",1,3],["wb",7,3],["mb",7,5]],"decks":[[1,5,3,[1,4]],[7,11,3,[7,10]],[7,11,5,[7,10]]],"bridges":[[5,7,3]],"stairs":[[5,3,2]],"shaft":[11,5,[0,3,5],3],"rows":8},{"title":"Promenade","build":[["gc",1,0,1],["hb",5,0],["ac",7,0,3],["wc",3,3],["fb",7,3],["ma",7,6]],"decks":[[3,11,3,[3,7,10]],[7,11,6,[7,10]]],"bridges":[],"stairs":[],"shaft":[11,6,[0,3,6],3],"rows":9},{"title":"West gardens","build":[["gc",0,0,1],["ha",4,0],["ac",6,0,2],["ga",2,3],["wb",6,3],["mb",5,5]],"decks":[[2,10,3,[2,5,9]],[5,10,5,[5,9]]],"bridges":[],"stairs":[],"shaft":[10,5,[0,3,5],3],"rows":8},{"title":"East forges","build":[["fc",1,0],["mb",6,0],["wa",1,3],["gb",7,3],["aa",1,5]],"decks":[[1,5,3,[1,4]],[7,11,3,[7,10]],[1,5,5,[1,4]]],"bridges":[[5,7,3]],"stairs":[[7,3,-2]],"shaft":[0,5,[0,3,5],3],"rows":8},{"title":"West terraces","build":[["ga",0,0,0],["ha",4,0],["ac",6,0,3],["mb",2,3],["fc",6,3],["gc",6,6]],"decks":[[2,10,3,[2,6,9]],[6,10,6,[6,9]]],"bridges":[],"stairs":[],"shaft":[10,6,[0,3,6],3],"rows":8},{"title":"East terraces","build":[["ac",1,0,2],["ha",5,0],["gb",7,0,1],["wb",1,3],["wa",7,3],["fc",1,5]],"decks":[[1,5,3,[1,4]],[7,11,3,[7,10]],[1,5,5,[1,4]]],"bridges":[[5,7,3]],"stairs":[[7,3,-2]],"shaft":[0,5,[0,3,5],3],"rows":8},{"title":"High gardens","build":[["gc",0,0,1],["ha",4,0],["ac",6,0,2],["mb",2,3],["fc",6,3],["wb",6,6],["ga",6,8]],"decks":[[2,10,3,[2,4,6,9]],[4,10,6,[4,6,9]],[6,10,8,[6,9]]],"bridges":[],"stairs":[[4,6,2]],"shaft":[10,6,[0,3,6],3],"rows":10},{"title":"East span","build":[["fc",0,0],["mc",5,0],["wb",0,3],["gb",6,3],["aa",0,5]],"decks":[[0,4,3,[0,3]],[6,11,3,[6,9]],[0,4,5,[0,3]]],"bridges":[[4,6,3]],"stairs":[[6,3,-2]],"shaft":[11,3,[0,3],1.6],"rows":8},{"title":"East stair","build":[["fc",0,0],["mb",5,0],["aa",0,3],["gb",7,3],["wa",0,6]],"decks":[[0,4,3,[0,3]],[6,11,3,[6,9]],[0,4,6,[0,3]]],"bridges":[[4,6,3]],"stairs":[[7,3,-3]],"shaft":[11,3,[0,3],1.6],"rows":8},{"title":"East bend","build":[["aa",1,0,3],["ha",5,0],["gb",7,0,0],["fc",1,3],["wa",8,3],["mc",1,6]],"decks":[[1,5,3,[1,4]],[7,12,3,[7,10]],[1,5,6,[1,4]]],"bridges":[[5,7,3]],"stairs":[[8,3,-3]],"shaft":[0,6,[0,3,6],3],"rows":9}];
+const sel=["gb","fc","mc","ac","wb","ha"];
+const measures=[[196,148],[152,172],[56,164],[60,208],[172,68]];
+const pairs=[[12,15],[8,13],[10,14]];
+const stages=["High gardens","Lower terraces","Outer lift"];
+const lives=["Glasshouse","Foundry","Mask House","Archive","Workshop","Hinge House"];
+const moves=["Three vents part","The press drops","Two moulds meet","A tablet rises","The jaws close","The floor turns"];
+const quiet=["Vents nested","Press raised","Moulds apart","Tablets level","Jaws open","Floor between trades"];const group=(x,y,z,s)=>'<g transform="translate('+x+' '+y+') scale('+z+')">'+s+'</g>';
+const panel=function panel(i,b,x,y,w,h){return '<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" viewBox="'+b.join(' ')+'" overflow="hidden" preserveAspectRatio="none"><use xlink:href="#p'+i+'"/></svg>'};
+const rect=(x,y,w,h,fill='#141621',other='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+other+'/>';
+const wide=k=>k[0]==='h'?2:4;
+const tall=k=>'gw'.includes(k[0])?2:3;
+const tile=(i,x,y,w=dims[i][0]/4,h=dims[i][1]/4)=>panel(25+i,[0,0,...dims[i]],x,y,w,h);
+const pier=function pier(v,x,y,h=3,flip=false){
+ const H=48*h,head=h===1?25:v?49:32,foot=h===1?10:v?21:10,u=v?206:128,b=v?488:534;
+ const p=(a,b,t,z)=>panel(25+v,[0,a,192,b-a],0,t,48,z);
+ let draw=p(0,u,0,head)+p(u,b,head-.12,H-head-foot+.24)+p(b,576,H-foot,foot);
+ return group(x,y-H,1,flip?'<g transform="translate(48 0) scale(-1 1)">'+draw+'</g>':draw);
+};
+const deck=function deck(v,x,y,n){let s='';for(let j=0;j<n;j++)s+=tile(2+v,x+48*j,y,48.08,8);return s};
+const stair=function stair(v,x,y,count,sign=1){
+ let s='';for(let j=0;j<count;j++)s+=tile(6+v,48*j,-48*(j+1)-5,48.25,64);
+ s+=panel(27,[0,0,124,32],0,0,7,8)+panel(27,[0,0,124,32],count*48-5,-48*count,5,4);
+ return group(x,y,1,sign===1?s:'<g transform="scale(-1 1)">'+s+'</g>');
+};
+const bridge=(v,x,y,w)=>tile(4+v,x-.25,y-7,48*w+.5,16);
+const lift=function lift(v,x,y,h,stops,car,deckV){
+ const H=h*48,hc=v?29.25:18.75,top=v?114.75:125.25,bot=144;
+ let cy=H-car*48;
+ const p=(a,b,t,z)=>z<=0?'':panel(33+v,[0,a*4,192,(b-a)*4],0,t,48,z);
+ let s=p(0,12,0,12)+p(12,top,11.8,cy-hc-11.6)+p(top,bot,cy-hc,hc)+p(bot,278,cy-.08,H-cy-9.8)+p(278,288,H-10,10);
+ for(let t of stops){if(t>0)s+=deck(deckV,0,H-t*48,1);else s+=panel(27+deckV,[0,0,192,21],0,H-2,48,2)}
+ return group(x,y-H,1,s);
+};
+const art=(i,x,y)=>{const h=i<4?48:96;return panel(18+i,[0,0,384,4*h],x,y-h,96,h)};
+const slot=(i,x,y,n)=>(n?panel(22,[0,0,384,207],x+1,y-38,94,42):panel(22,[0,185,384,32],x+1,y-1,94,5))+art(i,x,y);
+const sceneBase=()=>panel(24,[0,0,1672,941],0,0,1672,941);
+const supports=function supports(t){
+ let out=[];
+ for(let [x,e,y,L] of t.decks)for(let p of L){
+ const bottom=Math.max(0,...t.decks.filter(d=>d[2]<y&&d[3].includes(p)).map(d=>d[2]));
+ out.push([p,bottom,y-bottom,p+0.5>(x+e)/2])}
+ return out;
+};
+const mesh=function mesh(t,cut=false){
+ let s='',b='',w=576,y=t.rows*48;
+ for(let j=0;j<=12;j++)s+='M'+(j*48)+' 0v-'+y;
+ for(let j=0;j<=t.rows;j++)s+='M0 '+(-j*48)+'h576';
+ b+='<path d="'+s+'" stroke="#0a1122" stroke-width="1.6" opacity=".34"/><path d="'+s+'" stroke="#f8f6f0" stroke-width=".58" opacity=".65"/>';
+ const box=(x,h,n,m,color,th=1)=>rect(x*48,-(h+m)*48,n*48,m*48,'none','stroke="'+color+'" stroke-width="'+th+'" opacity=".9"');
+ for(let [k,x,h] of t.build)b+=box(x,h,wide(k),tall(k),'#fff7e2',.95);
+ if(cut)for(let [x,h,d] of supports(t))b+=box(x,h,1,d,'#ffb448',1);
+ let [lx,end]=t.shaft;b+=box(lx,0,1,end,'#72faee',1.25);
+ for(let [x,h,d] of t.stairs)for(let j=0;j<Math.abs(d);j++)b+=box(x+(d<0?-1-j:j),h+j,1,1,'#72faee',1.25);
+ for(let [x,e,h] of t.decks)b+=rect(x*48,-h*48,(e-x)*48,2,'#ffb545');
+ for(let [x,e,h] of t.bridges)b+=rect(x*48,-h*48,(e-x)*48,2,'#72faee');
+ return b;
+};
+const street=function street(t,v,grid=false,mode=0,fill=1){
+ const [P,D,B,S,L]=v;
+ let back='',houses='',front='',seat='';
+ for(let [x,h,d,flip] of supports(t)){
+   back+=pier(P,48*x,-48*h,d,flip);
+   let pos=48*x+(P?(flip?34:14):24),y=-48*(h+d);
+   seat+=panel(35,[12,0,43,39],pos-5.5,y,11,10);
+ }
+ for(let [k,x,y,f] of t.build){
+   const w=wide(k),h=tall(k),X=x*48,Y=-48*y,id=ids.indexOf(k),sh=heights[id];
+   let covers=t.decks.filter(([l,r,z])=>z===y+h&&x<r&&x+w>l),under=!!covers.length;
+   let bg='';
+   if(fill)for(let [l,r] of covers){
+     let start=Math.max(x,l),n=Math.min(x+w,r)-start;
+     bg+=panel(35,[0,0,n*192,h*192],48*(start-x),-h*48,n*48,h*48)+rect(48*(start-x),-h*48,n*48,h*48,'#11101b','opacity=".32"');
+   }
+   if(fill&&k[0]==='g'&&y===0&&t.rows>=8)bg=panel(35,[0,0,768,576],0,-144,192,144)+rect(0,-144,192,144,'#11101b','opacity=".32"');
+   let hh=h*48-(under?4:0);
+   let body=panel(id,[0,0,w*192,sh*4],0,-hh,w*48,hh);
+   houses+=group(X,Y,1,bg+body+(f!==undefined?slot(f,48,-48,f>=2):''));
+ }
+ for(let [x,e,y] of t.decks)front+=deck(D,x*48,-y*48,e-x);
+ for(let [x,e,y] of t.bridges)front+=bridge(B,x*48,-y*48,e-x);
+ for(let [x,y,d] of t.stairs)front+=stair(S,x*48,-y*48,Math.abs(d),Math.sign(d));
+ let [u,h,stops,car]=t.shaft;
+ front+=lift(L,u*48,0,h,stops,car,D);
+ return back+(mode===2?'':mode===1?'<g opacity=".17">'+houses+'</g>':houses)+front+seat+(grid?mesh(t,mode!==0):'');
+};
+const makeWing=function makeWing(t,grid=false,mode=0,bg=1,facade=null){
+const [P,D,B,S,L]=choice;
+let back='',houses='',front='',seat='';
+for(let [x,h,d,flip] of supports(t)){
+ back+=pier(P,48*x,-48*h,d,flip);
+ let pos=48*x+(flip?34:14),y=-48*(h+d);
+ seat+=panel(35,[12,0,43,39],pos-5.5,y,11,10)
+}
+for(let [l,r,y,L] of t.decks){
+ const Y=-48*y;
+ if(bg===1||bg===2||bg===4)for(let j=1;j<L.length;j++){
+  const left=L[j-1],right=L[j],w=(right-left)*48+20,X=left*48+14;
+  const h=Math.min((y-Math.max(0,...t.decks.filter(d=>d[2]<y&&d[3].includes(left)).map(d=>d[2])))*48,Math.min(w*.53,84));
+  if(bg===4)back+=panel(36,[0,57,384,305],X,Y+3,w,Math.min(45,h*.68))+panel(36,[0,365,384,245],X,Y+Math.min(45,h*.68)+2,w,48*(y-Math.max(0,...t.decks.filter(d=>d[2]<y&&d[3].includes(left)).map(d=>d[2])))-Math.min(45,h*.68)-2);
+  else back+=panel(36,[0,57,384,305],X,Y+2,w,h);
+ }
+}
+for(let [k,x,y,f] of t.build){
+  const w=wide(k),h=tall(k),X=x*48,Y=-48*y,id=ids.indexOf(k),sh=heights[id],W=w*48;
+  let covers=t.decks.filter(([l,r,z])=>z>=y+h&&z<=y+h+1&&x<r&&x+w>l);
+  let under=covers.some(([l,r,z])=>z===y+h);
+  let base='';
+  for(let [l,r,z] of covers){
+   let start=Math.max(x,l),n=Math.min(x+w,r)-start,H=48*(z-y);
+   if(bg===3)base+=panel(35,[0,0,n*192,576],48*(start-x),-H,n*48,H);
+   if(bg===4){
+    let m=start-x,left=start===l,end=start+n===r;
+    for(let i=0;i<n;i++){
+     let a=m+i,q=k[0],incline='gfm'.includes(q)&&['gb','fb','ma','mc'].includes(k)?-1:['gc','fa','mb','ab'].includes(k)?1:0;
+     let edge=(i===0&&left)||(i===n-1&&end),hh=Math.min(H-9,H*(edge?.53:.72)+(incline?incline*(a-1.5)*12:((a===1||a===2)?9:-7)));
+     hh=Math.round(hh);let b=48*a,g=(Math.abs(x*5+y+a)%4)*192;
+     base+=panel(35,[g,0,192,Math.min(hh*4,576)],b,-hh,48,hh)+rect(b,-hh,48,hh,'#1c1824','opacity=".32"');
+    }
+   }
+   if(bg===2){
+    let left=start===l?.48:0,end=start+n===r?.48:0;
+    let size=(n-left-end)*48,dx=(start-x+left)*48;
+    if(size>=24)base+=panel(35,[0,0,Math.min(768,4*size),576],dx,-H+5,size,H-5)+rect(dx,-H+5,size,H-5,'#12111a','opacity=".37"')
+   }
+  }
+  let hh=under?h*48-3:h*48;
+  if(bg===4)hh=under?h*48-3:h*48;
+  if(k[0]==='h'&&t.bridges.length)hh-=4;
+  let body=facade?facade(k,hh,x,y,f):panel(id,[0,0,w*192,sh*4],0,-hh,w*48,hh)+(f!==undefined?slot(f,48,-48,f>=2):'');
+  houses+=group(X,Y,1,base+body)
+ }
+ for(let [x,e,y] of t.decks)front+=deck(D,x*48,-y*48,e-x);
+ for(let [x,e,y] of t.bridges)front+=bridge(B,x*48,-y*48,e-x);
+ for(let [x,y,d] of t.stairs)front+=stair(S,x*48,-y*48,Math.abs(d),Math.sign(d));
+ let [u,h,stops,car]=t.shaft;
+ front+=lift(L,u*48,0,h,stops,car,D);
+ return back+(mode===2?'':mode===1?'<g opacity=".17">'+houses+'</g>':houses)+front+seat+(grid?mesh(t,mode!==0):'');
+};
+const im=(x,y,target,source)=>'<svg x="'+x+'" y="'+y+'" width="'+target[0]+'" height="'+target[1]+'" overflow="hidden" viewBox="0 0 '+target.join(' ')+'">'+source+'</svg>';
+const under=(filter,s)=>'<g filter="url(#'+filter+')">'+s+'</g>';
+const pieceAt=(i,x,y,w,h,flip=false)=>group(x,y,1,(flip?'<g transform="translate('+w+' 0) scale(-1 1)">':'')+panel(37+i,[0,0,...measures[i]],0,0,w,h)+(flip?'</g>':''));
+const alcove=(d,working)=>'<path d="'+d+'" stroke="#422b22" stroke-width=".58" fill="url(#'+(working?'warm':'cold')+')"/>';
+const chamber=(x,y,w,h,p,rad=0)=>'<rect rx="'+rad+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" stroke="#503421" stroke-width=".55" fill="url(#'+(p?'warm':'cold')+')"/>';
+const metal=(state,s)=>state?s:under('metal',s);
+const mechanism=function mechanism(i,p,phase=1,dir=1){
+ const v=p?phase:0;
+ if(i===0){
+   let s='';
+   for(let j=2;j>=0;j--){
+    let w=[39,33,28][j],h=[35,29,23][j];
+    let x=60+j*(6+18*v),y=64-h;
+    s+=pieceAt(0,x,y,w,h)
+   }
+   return s+panel(27,[0,0,192,32],56,63,79,1.9);
+ }
+ if(i===1){
+   let y=83+13*v;
+   return alcove('M78 122V98Q78 81 96 81Q114 81 114 98V122Z',p)+metal(p,panel(38,[38,17,75,46],91,83,10,y-81)+pieceAt(1,82,y,28,26))+
+   rect(79,121,34,2,p?'#ffcd57':'#433329')+rect(81,121,30,.7,p?'#fffbdc':'#72553a')
+ }
+ if(i===2){
+   let dx=12.4*(1-v);
+   return chamber(102,120,45,17.4,p,1)+panel(27,[0,0,192,32],101,137,47,1.2)+pieceAt(2,115.5-dx,118,9,19.5)+pieceAt(2,124.5+dx,118,9,19.5,true)
+ }
+ if(i===3){
+  let s=alcove('M71 96V78L79 69H113L121 78V96Z',p);
+  for(let j=-2;j<3;j++){
+   let h=11+(j===0?15*v:Math.abs(j)===1?6*v:0);
+   s+=metal(p&&(j===0||Math.abs(j)===1&&v>.3),panel(40,[0,0,60,h*8],92.5+8.6*j,96-h,7.2,h))
+  }
+  return s+panel(27,[0,0,192,32],70,96,52,1.6)
+ }
+ if(i===4){
+  const shift=9*v;
+  return alcove('M61 78V67L68 59H132L139 67V78Z',p)+metal(p,pieceAt(4,62+shift,63,29,11)+pieceAt(4,110-shift,63,29,11,true))+(p?panel(13,[388,257,30,37],97.1,64,6,9):'')+panel(27,[0,0,192,22],59,77,82,1.4)
+ }
+ if(i===5){
+  const ext=28*v,fx=48+(dir===1?0:-ext);
+  return alcove('M19 120V100C19 72 77 72 77 100V120Z',p)+panel(15,[181,362,26,64],44.8,79.7,6.5,40.5)+panel(15,[170,423,44,55],42.5,97,11,12.7)+
+  (ext>0.1?panel(15,[207,420,104,51],fx,96,ext,11):'')+panel(15,[86,493,206,47],22,114.3,52,10.85);
+ }
+};
+const facade=function facade(k,H,x,y,f){
+ const i=sel.indexOf(k),w=wide(k)*48,h=tall(k)*48;
+ if(i<0||f!==undefined)return panel(ids.indexOf(k),[0,0,w*4,heights[ids.indexOf(k)]*4],0,-H,w,H)+(f!==undefined?slot(f,48,-48,f>=2):'');
+ return im(0,-H,[w,H],'<g transform="scale(1 '+H/h+')">'+host(i,2)+'</g>');
+};
+const cityNow=function cityNow(idx=0,grid=false,mode=0,arch=4){
+ let [l,r]=pairs[idx];
+ return sceneBase()+group(94,647,1,makeWing(sets[l],grid,mode,arch,facade))+group(1006,647,1,makeWing(sets[r],grid,mode,arch,facade))
+};
+const previous=function previous(grid=false,mode=0){return sceneBase()+group(94,647,1,street(oldWest,choice,grid,mode))+group(1006,647,1,street(oldEast,choice,grid,mode))};
+const $=id=>document.getElementById(id);
+let tab=0,plan=0,focus=1,showGrid=false,cut=false,zoom=false,playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,time=0,left=false;
+const captions=['Grows food. The glazed fins slide apart across the front of the growing bed.','Makes iron. The press descends onto the lit trough, then lifts away.','Makes specialists and repairs masks. The two ivory moulds meet.','Reads expedition records. The central tablet rises above its neighbours.','Makes equipment and upgrades. The jaws grip a workpiece from either side.','Turns its work floor to face the chosen neighbour. Use the direction button to change sides.'];
+const pauses=['Three vents nested','Press raised','Moulds apart','Tablets level','Jaws open','Between sides'];
+const cues=['Vents spread','Press and trough','Paired moulds','Reading tablets','Moving jaws','Turning floor'];
+function buttons(id,list,change){const o=$(id);list.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>{change(i);draw()};o.append(b)})}
+function press(id,num){$(id).querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===num))}
+buttons('tabs',['City','Buildings at work'],i=>tab=i);
+buttons('plans',[...stages,'Previous layout'],i=>plan=i);
+buttons('select',lives,i=>focus=i);
+$('grid').onclick=()=>{showGrid=!showGrid;draw()};$('cut').onclick=()=>{cut=!cut;draw()};$('zoom').onclick=()=>{zoom=!zoom;draw()};
+let turnAt=-10;
+$('orient').onclick=()=>{left=!left;turnAt=playing?time:-10;draw()};
+function playback(){playing=!playing;sync()}
+$('freeze').onclick=playback;$('pause').onclick=playback;
+function sync(){$('pause').textContent=$('freeze').textContent=playing?'Pause':'Play'}
+function host(i,st=2){
+ const id=ids.indexOf(sel[i]),w=wide(sel[i])*48,h=tall(sel[i])*48;
+ let s=panel(id,[0,0,w*4,heights[id]*4],0,0,w,h);
+ if(st!==2){s+=mechanism(i,false);return st?s:under('night',s)}
+ return s+'<g data-m="'+i+'">'+mechanism(i,true,1,left?-1:1)+'</g>';
+}
+function draw(){
+ $('town').hidden=!!tab;$('trade').hidden=!tab;press('tabs',tab);press('plans',plan);press('select',focus);sync();
+ for(let [k,v] of [['grid',showGrid],['cut',cut],['zoom',zoom]])$(k).setAttribute('aria-pressed',v);
+ if(!tab){
+  $('row').innerHTML='';$('overview').innerHTML='';
+  const prior=plan===3,n=prior?13:pairs[plan].map(i=>sets[i].build.length).reduce((a,b)=>a+b);
+  $('heading').textContent=prior?'Previous layout':stages[plan];$('dims').textContent=n+' buildings    /    12 cells per wing';
+  $('scene').setAttribute('viewBox',zoom?'56 100 1560 592':'0 0 1672 941');
+  $('scene').innerHTML=prior?previous(showGrid,cut?1:0):cityNow(plan,showGrid,cut?1:0);
+  $('pause').disabled=prior||cut;
+  $('desc').textContent=prior?'Earlier stacks with the same BABBA connectors. Compare with High gardens at the same building count.':cut?'Piers line up below the decks. The bridge and stairs carry pedestrians.':'BABBA uses swept piers, plain decks, twin-arc bridges, pierced stairs and lantern lifts. Choose Buildings at work to inspect each mechanism.';
+ }else{
+  $('scene').innerHTML='';$('orient').hidden=focus!==5;$('orient').textContent=left?'Face right':'Face left';$('function').textContent=captions[focus];
+  let h=tall(sel[focus])*48,w=wide(sel[focus])*48;
+  $('row').innerHTML=['Working',focus===5?'Turning':'Resting','Disconnected'].map((name,j)=>'<article class="item"><h2>'+name+'</h2><p>'+[cues[focus],pauses[focus],'All lights out'][j]+'</p><svg role="img" aria-label="'+name+'" viewBox="0 0 216 168">'+group(108-w/2,153-h,1,host(focus,2-j)+deck(0,0,h,w/48))+'</svg></article>').join('');
+  let compact=window.innerWidth<750;
+  $('overview').setAttribute('viewBox',compact?'0 0 624 333':'0 0 1248 170');
+  $('overview').innerHTML=sel.map((k,i)=>{let x=(compact?i%3:i)*208+104-wide(k)*24,y=154+(compact&&i>2?166:0),h=tall(k)*48;return group(x,y-h,1,host(i)+deck(0,0,h,wide(k)))}).join('');
+ }
+ refresh();
+}
+const smooth=x=>x*x*(3-2*x);
+function phase(i,t){
+ const duration=[6,3.8,4.6,4.2,3.35,7][i],s=(t/duration+i*.11)%1;
+ if(i===5){const r=Math.min(1,Math.max(0,(s-.25)/.52));return Math.cos(Math.PI*smooth(r))}
+ if(i===1)return s<.21?0:s<.39?Math.pow((s-.21)/.18,2):s<.56?1:s<.91?1-smooth((s-.56)/.35):0;
+ return s<.33?smooth(s/.33):s<.53?1:s<.87?1-smooth((s-.53)/.34):0;
+}
+function refresh(){document.querySelectorAll('[data-m]').forEach(n=>{
+ const i=+n.dataset.m;let u=phase(i,time);
+ let dir=1;if(i===5){if(tab){u=(left?1:-1)*Math.cos(Math.PI*smooth(Math.min(1,(time-turnAt)/1.5)))}else{u=Math.cos(Math.PI*smooth((1-Math.cos(2*Math.PI*time/9))/2))}dir=u<0?-1:1;u=Math.abs(u)}
+ n.innerHTML=mechanism(i,true,u,dir);
+})}
+let last=0;
+function frame(now){if(now-last>50){if(playing&&!document.hidden&&(!(!tab&&(cut||plan===3)))){time+=Math.min(.1,(now-last)/1000);refresh()}last=now}requestAnimationFrame(frame)}
+window.addEventListener('resize',()=>{if(tab)draw()});
+draw();requestAnimationFrame(frame);
+</script></body></html>

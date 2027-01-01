@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Weighhouse · The city at full height</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff4db;background:#11141e;font:16px/1.48 "Segoe UI",sans-serif}main{max-width:1750px;padding:24px clamp(14px,3vw,42px);margin:auto}header,.line,.group,.top,nav,.cap{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,.line,.cap{justify-content:space-between;gap:12px}h1{font:normal clamp(30px,3vw,43px) Georgia,serif;margin:4px 0 0}.eyebrow,.small{font-size:12px;letter-spacing:1.75px;text-transform:uppercase;font-weight:600;color:#edc27a}
+h2{font:normal 26px Georgia,serif;margin:0 0 9px}button{background:#1b2030;font:inherit;font-size:15px;font-weight:500;cursor:pointer;border:1px solid #474755;color:#e5e3db;padding:8px 14px;border-radius:4px}button[aria-pressed=true]{color:#fff3dc;border-color:#efc985;background:#3e3428}nav button[aria-pressed=true]{background:#eec384;color:#191a22}button:focus-visible,button:hover{outline:2px solid #88efe6;outline-offset:2px}button:disabled{opacity:.42;cursor:default}
+.line{margin:18px 0 12px}.group{gap:5px}.group button{font-size:14px;padding:6px 10px}#city{width:100%;display:block;max-height:68vh;overflow:hidden;background:#0b0d16;border:1px solid #534936}#frame{position:relative}#legend{color:#dcdcd7;display:flex;flex-wrap:wrap;gap:17px;font-size:14px;padding:10px 0}#legend[hidden]{display:none}#legend span{display:inline-flex;align-items:center;gap:7px}i{width:26px;height:2px;background:#fcc756}i.edge{border:1px solid white;height:13px;width:19px;background:transparent}i.gap{background:#a0f7ff}i.rail{width:10px;height:10px;border-radius:50%;border:2px solid #80ffee;background:none}
+p{margin:5px 0;color:#d0d0d5}section{display:grid;grid-template-columns:1fr 1.15fr;gap:5%;border-top:1px solid #43434a;padding-top:18px;margin:12px 0 6px}article{max-width:730px}#stat{display:block;color:#f6cb86;margin-top:12px}#space{display:flex;align-items:center;gap:15px}#sample{display:block;flex-shrink:0;width:44%;max-width:280px}.off{color:#9e9da8}footer{margin-top:16px;color:#a8a6ac;font-size:13px}
+@media(max-width:980px){section{display:block}#space{margin-top:18px}button{font-size:14px;padding:6px 10px}.group button{font-size:13px}body{font-size:15px}}
+@media(max-width:610px){main{padding-top:14px}nav{width:100%}nav button{flex:1;padding:8px 4px}#space{flex-direction:column-reverse;align-items:flex-start}#sample{width:80%;max-width:340px;align-self:center}.group{gap:4px}.group button{padding:7px 8px}#legend{gap:10px;font-size:12px}h2{font-size:22px}}
+</style>
+<body><main>
+<header><div><div class="eyebrow">Into the Void &nbsp; / &nbsp; The Weighhouse</div><h1>The city at full height</h1></div>
+<nav id="plans" aria-label="Gate treatment"><button>1 · Bare edges</button><button>2 · Arches</button><button>3 · Galleries</button></nav></header>
+<div class="line"><div class="group" id="view" aria-label="View"><button>Full city</button><button>Gate</button><button>West</button><button>East</button></div>
+<div class="group"><button id="grid">48 px grid</button><button id="offset">Compare +1 cell</button><button id="early">Earlier C</button><button id="lifts">Lifts</button><button id="cut">Fade buildings</button><button id="play">Pause</button></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><image id="p0" xlink:href="../six-districts/glasshouse-a.png" width="768" height="384"/></defs><defs><image id="p1" xlink:href="../six-districts/glasshouse-b.png" width="768" height="424"/></defs><defs><image id="p2" xlink:href="../six-districts/glasshouse-c.png" width="768" height="408"/></defs><defs><image id="p3" xlink:href="../six-districts/foundry-a.png" width="768" height="672"/></defs><defs><image id="p4" xlink:href="../six-districts/foundry-b.png" width="768" height="664"/></defs><defs><image id="p5" xlink:href="../six-districts/foundry-c.png" width="768" height="640"/></defs><defs><image id="p6" xlink:href="../six-districts/mask-house-a.png" width="768" height="648"/></defs><defs><image id="p7" xlink:href="../six-districts/mask-house-b.png" width="768" height="660"/></defs><defs><image id="p8" xlink:href="../six-districts/mask-house-c.png" width="768" height="608"/></defs><defs><image id="p9" xlink:href="../six-districts/archive-a.png" width="768" height="648"/></defs><defs><image id="p10" xlink:href="../six-districts/archive-b.png" width="768" height="632"/></defs><defs><image id="p11" xlink:href="../six-districts/archive-c.png" width="768" height="624"/></defs><defs><image id="p12" xlink:href="../six-districts/workshop-a.png" width="768" height="416"/></defs><defs><image id="p13" xlink:href="../six-districts/workshop-b.png" width="768" height="384"/></defs><defs><image id="p14" xlink:href="../six-districts/workshop-c.png" width="768" height="408"/></defs><defs><image id="p15" xlink:href="../six-districts/hinge-house-a.png" width="384" height="624"/></defs><defs><image id="p16" xlink:href="../six-districts/hinge-house-b.png" width="384" height="624"/></defs><defs><image id="p17" xlink:href="../six-districts/hinge-house-c.png" width="384" height="624"/></defs><defs><image id="p18" xlink:href="../district-fittings/small-bed-a.png" width="384" height="192"/></defs><defs><image id="p19" xlink:href="../district-fittings/small-bed-b.png" width="384" height="192"/></defs><defs><image id="p20" xlink:href="../district-fittings/akhu-academy-a.png" width="384" height="192"/></defs><defs><image id="p21" xlink:href="../district-fittings/akhu-academy-b.png" width="384" height="192"/></defs><defs><image id="p22" xlink:href="../district-fittings/side-room-a.png" width="384" height="384"/></defs><defs><image id="p23" xlink:href="../district-fittings/side-room-b.png" width="384" height="384"/></defs><defs><image id="p24" xlink:href="../a1-threshold/a1-empty.png" width="1672" height="941"/></defs><defs><image id="p25" xlink:href="../connecting-structures/pier-a.png" width="192" height="576"/></defs><defs><image id="p26" xlink:href="../connecting-structures/pier-b.png" width="192" height="576"/></defs><defs><image id="p27" xlink:href="../connecting-structures/deck-a.png" width="192" height="32"/></defs><defs><image id="p28" xlink:href="../connecting-structures/deck-b.png" width="192" height="32"/></defs><defs><image id="p29" xlink:href="../connecting-structures/bridge-a.png" width="576" height="64"/></defs><defs><image id="p30" xlink:href="../connecting-structures/bridge-b.png" width="576" height="64"/></defs><defs><image id="p31" xlink:href="../connecting-structures/stair-a.png" width="192" height="256"/></defs><defs><image id="p32" xlink:href="../connecting-structures/stair-b.png" width="192" height="256"/></defs><defs><image id="p33" xlink:href="../connecting-structures/lift-a.png" width="192" height="1152"/></defs><defs><image id="p34" xlink:href="../connecting-structures/lift-b.png" width="192" height="1152"/></defs><defs><image id="p35" xlink:href="../six-districts/gallery.png" width="768" height="576"/></defs><defs><image id="p36" xlink:href="../six-districts/side-arch.png" width="384" height="620"/></defs><defs><image id="p37" xlink:href="../facade-lifts/cascade.png" width="416" height="184"/></defs><defs><image id="p38" xlink:href="../facade-lifts/stairfront.png" width="432" height="176"/></defs><defs><image id="p39" xlink:href="../facade-lifts/terrace.png" width="544" height="252"/></defs><defs><image id="p40" xlink:href="../facade-lifts/landing.png" width="160" height="160"/></defs><defs><image id="p41" xlink:href="../weighhouse-at-height/balance.png" width="336" height="1872"/></defs><defs><image id="p42" xlink:href="../weighhouse-at-height/bearing.png" width="512" height="452"/></defs><defs><image id="p43" xlink:href="../weighhouse-at-height/landing-arch.png" width="752" height="312"/></defs><defs><image id="p44" xlink:href="../weighhouse-at-height/pylon-gallery.png" width="280" height="1240"/></defs><defs><image id="p45" xlink:href="../weighhouse-at-height/spillway.png" width="344" height="1056"/></defs><defs><image id="p46" xlink:href="../weighhouse-at-height/furnace-vents.png" width="852" height="396"/></defs></svg>
+<div id="frame"><svg id="city" xmlns:xlink="http://www.w3.org/1999/xlink" role="img"></svg></div>
+<div id="legend"><span><i class="edge"></i>Building</span><span><i></i>Deck</span><span><i class="gap"></i>Bridge or stair</span><span id="fittings"><i style="background:#ff977c"></i>Pylon fitting</span><span id="liftKey"><i class="rail"></i>Lift stop</span></div>
+<section><article><h2 id="title"></h2><p id="desc"></p><span id="stat"></span></article>
+<article><h2 id="sub">Keep the grid in place</h2><p id="why"></p><span id="hint" style="color:#eec384;font-size:14px"></span></article></section>
+<footer>Concept study &nbsp;·&nbsp; A1 foundation &nbsp;·&nbsp; BABBA connecting pieces &nbsp;·&nbsp; Each wing has 12 × 12 cells. Seven central columns are reserved for the gate and stairs.</footer>
+</main>
+<script>
+const ids=["ga","gb","gc","fa","fb","fc","ma","mb","mc","aa","ab","ac","wa","wb","wc","ha","hb","hc"];
+const heights=[96,106,102,168,166,160,162,165,152,162,158,156,104,96,102,156,156,156];
+const dims=[[192,576],[192,576],[192,32],[192,32],[576,64],[576,64],[192,256],[192,256],[192,1152],[192,1152]];
+const sizes=[[416,184],[432,176],[544,252],[160,160]];
+const options=[{"title":"Split levels","tag":"One lift, two different floor heights","pair":[{"build":[["ga",0,0],["gb",4,0],["aa",8,0],["gc",3,2],["wb",8,3],["mb",7,5]],"decks":[[3,8,2,[3,7]],[8,12,3,[8,10]],[7,11,5,[7,10]]],"bridges":[],"stairs":[],"lift":[8,5,[0,2,3,5],2.42],"rows":8},{"build":[["wb",0,0],["ac",4,0],["gb",8,0],["ma",0,2],["fa",4,3],["wa",0,5]],"decks":[[0,4,2,[0,3]],[4,8,3,[4,7]],[0,4,5,[0,3]]],"bridges":[],"stairs":[],"lift":[4,5,[0,2,3,5],3.71],"rows":7}]},{"title":"Bridge courts","tag":"Short spans between low roof gardens","pair":[{"build":[["ga",1,0,1],["ha",5,0],["ac",7,0,3],["gc",1,3],["mb",7,3]],"decks":[[1,5,3,[1,4]],[7,11,3,[7,10]]],"bridges":[[5,7,3]],"stairs":[],"lift":[7,3,[0,3],2.2],"rows":6},{"build":[["mc",0,0],["ac",4,0],["wa",8,0],["wb",0,3],["fa",5,3]],"decks":[[0,4,3,[0,3]],[5,9,3,[5,8]]],"bridges":[[4,5,3]],"stairs":[],"lift":[4,3,[0,3],1.43],"rows":6}]},{"title":"Rising terraces","tag":"A one-cell stair between offset terraces","pair":[{"build":[["ga",0,0],["wb",4,0],["ab",8,0],["gc",2,2],["gb",7,3],["mb",6,5]],"decks":[[2,6,2,[2,5]],[7,11,3,[7,9]],[5,10,5,[5,7,9]]],"bridges":[],"stairs":[[6,2,1]],"lift":[7,5,[0,3,5],3.54],"rows":8},{"build":[["aa",0,0],["wa",4,0],["ga",8,0],["wb",1,3],["mc",6,2],["fb",2,5]],"decks":[[1,5,3,[2,4]],[6,10,2,[6,9]],[2,7,5,[2,4,6]]],"bridges":[],"stairs":[[6,2,-1]],"lift":[5,5,[0,3,5],1.7],"rows":8}]}];
+const extent=[[336,1872],[512,452],[752,312],[280,1240],[344,1056],[852,396]];
+const pair=[{"build":[["ga",0,0],["wb",4,0],["ab",8,0],["gc",2,2],["gb",7,3],["mb",6,5],["ga",1,5,0],["gb",1,8],["ac",8,8,2],["wc",4,10]],"decks":[[1,6,2,[1,4,5]],[7,11,3,[7,9,10]],[1,5,5,[1,4]],[6,11,5,[7,10]],[1,5,8,[1,4]],[7,12,8,[7,10]],[4,8,10,[4,7]]],"bridges":[[5,6,5],[5,7,8]],"stairs":[[6,2,1]],"lifts":[[7,0,5,[0,3,5],2.08],[4,5,10,[5,8,10],7.04]],"rows":12},{"build":[["aa",0,0],["wa",4,0],["ga",8,0],["wb",1,3],["mc",6,2],["fb",2,5],["wb",7,5],["gb",7,7,1],["gc",1,8],["fc",6,9],["wa",1,10]],"decks":[[6,11,2,[6,7,10]],[1,5,3,[1,4]],[1,6,5,[1,4]],[7,11,5,[7,10]],[7,11,7,[7,10]],[1,6,8,[1,4]],[6,11,9,[7,10]],[1,5,10,[1,4]]],"bridges":[[6,7,5]],"stairs":[[6,2,-1],[7,7,-1],[6,9,-1]],"lifts":[[5,0,5,[0,3,5],3.54],[7,5,9,[5,7,9],6.1]],"rows":12}];
+const ports=[[[3,622,708],[5,622,726],[8,670,744]],[[3,1054,965],[5,1054,950],[8,1054,926],[10,1054,916]]];
+const titles=["Bare edges","Open arches","Fitted galleries"];const group=(x,y,z,s)=>'<g transform="translate('+x+' '+y+') scale('+z+')">'+s+'</g>';
+const panel=function panel(i,b,x,y,w,h){return '<svg x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" viewBox="'+b.join(' ')+'" overflow="hidden" preserveAspectRatio="none"><use xlink:href="#p'+i+'"/></svg>'};
+const rect=(x,y,w,h,fill='#141621',other='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" '+other+'/>';
+const wide=k=>k[0]==='h'?2:4;
+const tall=k=>'gw'.includes(k[0])?2:3;
+const tile=(i,x,y,w=dims[i][0]/4,h=dims[i][1]/4)=>panel(25+i,[0,0,...dims[i]],x,y,w,h);
+const pier=function pier(v,x,y,h=3,flip=false){
+ const H=48*h,head=h===1?25:v?49:32,foot=h===1?10:v?21:10,u=v?206:128,b=v?488:534;
+ const p=(a,b,t,z)=>panel(25+v,[0,a,192,b-a],0,t,48,z);
+ let draw=p(0,u,0,head)+p(u,b,head-.12,H-head-foot+.24)+p(b,576,H-foot,foot);
+ return group(x,y-H,1,flip?'<g transform="translate(48 0) scale(-1 1)">'+draw+'</g>':draw);
+};
+const deck=function deck(v,x,y,n){let s='';for(let j=0;j<n;j++)s+=tile(2+v,x+48*j,y,48.08,8);return s};
+const stair=function stair(v,x,y,count,sign=1){
+ let s='';for(let j=0;j<count;j++)s+=tile(6+v,48*j,-48*(j+1)-5,48.25,64);
+ s+=panel(27,[0,0,124,32],0,0,7,8)+panel(27,[0,0,124,32],count*48-5,-48*count,5,4);
+ return group(x,y,1,sign===1?s:'<g transform="scale(-1 1)">'+s+'</g>');
+};
+const bridge=(v,x,y,w)=>tile(4+v,x-.25,y-7,48*w+.5,16);
+const slot=(i,x,y,n)=>(n?panel(22,[0,0,384,207],x+1,y-38,94,42):panel(22,[0,185,384,32],x+1,y-1,94,5))+art(i,x,y);
+const art=(i,x,y)=>{const h=i<4?48:96;return panel(18+i,[0,0,384,4*h],x,y-h,96,h)};
+const sceneBase=()=>panel(24,[0,0,1672,941],0,0,1672,941);
+const supports=function supports(t){
+ let out=[];
+ for(let [x,e,y,L] of t.decks)for(let p of L){
+ const bottom=Math.max(0,...t.decks.filter(d=>d[2]<y&&d[3].includes(p)).map(d=>d[2]));
+ out.push([p,bottom,y-bottom,p+0.5>(x+e)/2])}
+ return out;
+};
+const grid=function grid(t){
+ let lines='',rects='',tag='';for(let j=0;j<=12;j++)lines+='M'+(48*j)+' 0v-'+48*t.rows;
+ for(let h=0;h<=t.rows;h++)lines+='M0 '+(-48*h)+'h576';
+ for(let [k,x,h] of t.build)rects+=rect(x*48,-(h+tall(k))*48,wide(k)*48,tall(k)*48,'none','stroke="#fffbeb" stroke-width="1" opacity=".82"');
+ for(let [l,r,y] of t.decks)rects+=rect(l*48,-48*y-.7,(r-l)*48,2,'#fcc756');
+ for(let [l,r,y] of t.bridges)rects+=rect(l*48,-48*y-.7,(r-l)*48,2,'#a0f7ff');
+ for(let [x,y,n] of t.stairs)rects+=rect(48*(n<0?x-1:x),-48*(y+1),48,48,'#83e3e3','fill-opacity=".13" stroke="#a0f7ff" stroke-width="1.5"');
+ const [x,h,stops]=t.lift;
+ tag+='<path d="M'+(x*48)+' 0v-'+(h*48)+'" fill="none" stroke="#82fdf0" stroke-width="1.9" stroke-dasharray="5 3"/>';
+ for(let z of stops)tag+='<circle cx="'+(x*48)+'" cy="'+(-z*48)+'" r="3.3" fill="#192435" stroke="#80ffee" stroke-width="2"/>';
+ return '<path d="'+lines+'" stroke="#0a1122" stroke-width="1.6" opacity=".31"/><path d="'+lines+'" stroke="#f8f6f0" stroke-width=".58" opacity=".65"/>'+rects+tag
+};
+const add=function add(i,x,y,w,h,rev=false){
+ return group(x,y,1,(rev?'<g transform="translate('+w+' 0) scale(-1 1)">':'')+panel(37+i,[0,0,...sizes[i]],0,0,w,h)+(rev?'</g>':''));
+};
+const rails=function rails(t,position,highlight=false,wing=0){
+ const [x,h,stops,car]=t.lift,H=h*48,w=34;
+ let s='',cx=x*48,cy=-48*(position??car);
+ if(highlight)s+=rect(-14,-H-14,28,H+14,'#24efeb','opacity=".19"');
+ const rod=(a,b)=>panel(33,[0,632,192,429],a,b,w,Math.abs(b));
+ s+=rect(-14.5,-H-9,29,H+9,'#090917','opacity=".44"')+rod(-17,-H-11);
+ for(let c of [-13.5,13.5])s+=rect(c-.5,-H-9,1,H+9,'#efb14d','opacity=".9"');
+ for(let z of stops){
+  const y=-z*48;
+  s+=panel(27,[0,0,192,31],-17,y-(z?1:3),34,4)+panel(35,[12,0,43,39],-17,y-(z?1:4),6,5)+panel(35,[12,0,43,39],11,y-(z?1:4),6,5);
+  if(z!==0){
+    const l=t.decks.some(([a,b,k])=>a<x&&x<=b&&k===z);
+    s+=add(3,l?-39:10,y-21,31,30,!l);
+  }
+ }
+ s+=panel(33,[0,0,192,38],-18,-H-21,36,10)+panel(33,[0,1100,192,52],-18,-7,36,7);
+ s+='<path data-cable="'+wing+'" d="M0 '+(-H-14)+'V'+(cy-15)+'" fill="none" stroke="#fdc360" stroke-width="1"/>';
+ s+='<g data-cabin="'+wing+'" transform="translate(0 '+cy+')">'+rect(-14,-17,28,18,'#20171b','rx="6"')+panel(33,[20,490,152,88],-16,-20,32,21)+'</g>';
+ return group(cx,0,1,s)
+};
+const mass=function mass(t,side,i,showGrid=false,mode=0,front=true){
+ let s='',shell='',aprons='',detail='';
+ for(let [x,y,n,dir] of supports(t))s+=pier(1,x*48,-48*y,n,dir);
+ for(let [l,r,y,L] of t.decks){
+  let x=48*l,Y=-y*48,W=(r-l)*48;
+  for(let j=0;j<r-l;j++){
+    const u=j+l;let bottom=0;
+    for(let d of t.decks)if(d[2]<y&&d[0]<=u&&d[1]>u)bottom=Math.max(bottom,d[2]);
+    const H=(y-bottom)*48;
+    const inset=j===0||j===r-l-1,skew=(j+y+side)%3;
+    let hh=H-(inset?7:0)-skew*3;
+    if(hh>15)shell+=panel(35,[((j+y)%4)*192,0,192,Math.min(576,hh*4)],u*48,Y+H-hh,48,hh)+rect(u*48,Y+H-hh,48,hh,'#130f21','opacity=".32"');
+  }
+  for(let n=1;n<L.length;n++)shell+=panel(36,[0,64,384,294],L[n-1]*48+10,Y+1,(L[n]-L[n-1])*48+28,40);
+  s+=deck(0,x,Y,r-l);
+  for(let [k,u,z] of t.build)if(z===y&&u>=l&&u<r){
+   let c=(u+wide(k)/2)*48;
+   aprons+=panel(27,[0,0,192,32],c-35,Y,70,4.2);
+  }
+ }
+ for(let [l,r,y] of t.bridges)s+=bridge(1,l*48,-y*48,r-l);
+ let flights='';
+ for(let [x,y,n] of t.stairs)flights+=stair(1,x*48,-y*48,Math.abs(n),Math.sign(n));
+ let hse='';
+ for(let [k,x,y,f] of [...t.build].sort((a,b)=>b[2]-a[2])){
+    const id=ids.indexOf(k),sh=heights[id],W=wide(k)*48,H=tall(k)*48,xx=x*48,Y=-48*y;
+    let extra=Math.min(sh-H,14);
+    if(k[0]==='h')extra=-4;
+    hse+=group(xx,Y,1,panel(id,[0,0,4*W,4*sh],0,-H-extra,W,H+extra)+(f!==undefined?slot(f,48,-48,f>=2):''))
+ }
+ for(let [l,r,h] of t.decks){
+  let x=l*48,y=-h*48,w=(r-l)*48,at=t.build.find(([k,m,n])=>n===h&&m>=l&&m<r),cx=at?(at[1]+2)*48:x+w/2;
+  for(let end of [0,1]){
+    let X=x+w*end,dir=!!end,delta=Math.abs(cx-X),w0=Math.min(delta-14,108);
+    if(w0<33)continue;
+    const useGreen=!side&&(h===2||h===3)&&!end;
+    const left=dir?X-w0+3:X-3;
+    detail+=add(2,left,y-26,w0,32,dir);
+    if(useGreen)detail+=add(0,left-18,y-18,w0+16,56,false);
+    else if((h+side+end)%2===0)detail+=add(1,left-3,y-17,w0+8,37,dir)
+  }
+ }
+ if(i===1){
+  if(!side)shell+=add(2,0,-94,165,94)+add(2,417,-112,159,112,true)+add(2,168,-190,173,155);
+  else shell+=add(2,340,-98,224,98,true)+add(2,98,-194,189,143,true)
+ }
+ if(i===0&&!side)shell+=add(2,192,-202,190,126);
+ if(i===0&&side)shell+=add(2,339,-151,166,121,true);
+ if(i===2&&!side)shell+=add(2,151,-229,171,140)+add(2,412,-196,160,91,true);
+ if(i===2&&side)shell+=add(2,16,-202,158,116)+add(2,290,-218,168,132,true);
+ const body=shell+hse+aprons+detail;
+ return s+(mode===2?'':mode===1?'<g opacity=".18">'+body+'</g>':body)+flights+(front?rails(t,null,showGrid,side):'')+(showGrid?grid(t):'');
+};
+const show=(n,grid=false,mode=0,on=true)=>sceneBase()+group(94,647,1,mass(options[n].pair[0],0,n,grid,mode,on))+group(1006,647,1,mass(options[n].pair[1],1,n,grid,mode,on));
+const im=(x,y,target,source)=>'<svg x="'+x+'" y="'+y+'" width="'+target[0]+'" height="'+target[1]+'" overflow="hidden" viewBox="0 0 '+target.join(' ')+'">'+source+'</svg>';
+const part=function part(i,x,y,w,h,rev=false){
+ return group(x,y,1,(rev?'<g transform="translate('+w+' 0) scale(-1 1)">':'')+panel(41+i,[0,0,...extent[i]],0,0,w,h)+(rev?'</g>':''));
+};
+const arch=function arch(x,y,r,h,rev=false){return part(2,x,y-.352*h,r-x,h,rev)};
+const lowLift=function lowLift(t,n){
+ const [x,b,h,stops,car]=t.lifts[n];
+ return {lift:[x,h-b,stops.map(z=>z-b),car-b],decks:t.decks.map(([l,r,y])=>[l,r,y-b])}
+};
+const elevators=function elevators(t,j,lit){
+ return t.lifts.map(([x,b],n)=>group(0,-b*48,1,rails(lowLift(t,n),null,lit,2*j+n))).join('')
+};
+const graph=function graph(t,front){
+ let s=grid({...t,lift:[-99,0,[]]});
+ if(front)for(let [x,b,h,stops] of t.lifts){
+  s+='<path d="M'+(x*48)+' '+(-b*48)+'V'+(-h*48)+'" fill="none" stroke="#82fdf0" stroke-width="2.1" stroke-dasharray="5 3"/>';
+  for(let z of stops)s+='<circle cx="'+(x*48)+'" cy="'+(-z*48)+'" r="3.3" fill="#192435" stroke="#80ffee" stroke-width="2"/>'
+ }
+ return s
+};
+const outsides=function outsides(){
+ let s='';
+ for(let j=0;j<2;j++){
+   let head=arch(115,167,343,135)+panel(36,[0,0,384,294],119,169,214,78)+part(0,20,157,120,467)+panel(43,[652,96,98,216],107,165,32,89);
+   s+=j?'<g transform="translate(1676 0) scale(-1 1)">'+head+'</g>':head
+ }
+ return s
+};
+const seam=function seam(which,behind,showGrid,mode){
+ let s='';
+ if(!which)return s;
+ if(behind){
+  s+=arch(602,503,711,83)+arch(601,407,729,89)+arch(620,263,745,88);
+  s+=arch(961,503,1074,70,true)+arch(948,407,1075,72,true)+arch(920,263,1076,88,true)+arch(915,167,1077,81,true);
+  if(which===2){
+    s+='<g transform="translate(747 158) skewX(-5.4)">'+part(3,-102,0,102,485,true)+'</g>'+'<g transform="translate(929 177) skewX(5.2)">'+part(3,0,0,148,468)+'</g>'+'<g transform="translate(908 105) skewX(5.4)">'+part(3,0,0,74,158)+'</g>'+part(3,665,117,87,144,true)
+     +add(2,608,524,103,121,true)+add(2,963,536,177,109)
+     +add(2,630,437,68,72)+add(2,970,427,103,79,true)
+     +add(2,624,302,63,105,true)+add(2,978,301,126,106)
+     +add(2,620,194,81,69,true)+add(2,935,177,142,88)+part(3,997,254,123,238,true);
+  }
+ }else if(which===2){
+    s+=part(1,628,258,121,108)+part(1,949,403,85,75,true)+arch(913,167,1081,80,true)
+     +add(1,605,487,103,39,true)+add(1,961,487,106,38)
+     +add(0,576,389,86,67)+add(3,691,479,23,29)+add(3,954,480,22,28,true);
+ }
+ return mode?'<g opacity=".43">'+s+'</g>':s
+};
+const district=function district(t,side,i,showGrid=false,mode=0,front=true){
+ let s='',shell='',aprons='',detail='';
+ for(let [x,y,n,dir] of supports(t))s+=pier(1,x*48,-48*y,n,dir);
+ for(let [l,r,y,L] of t.decks){
+  let x=48*l,Y=-y*48,W=(r-l)*48;
+  for(let j=0;j<r-l;j++){
+    const u=j+l;let bottom=0;
+    for(let d of t.decks)if(d[2]<y&&d[0]<=u&&d[1]>u)bottom=Math.max(bottom,d[2]);
+    const H=(y-bottom)*48;
+    const inset=j===0||j===r-l-1,skew=(j+y+side)%3;
+    let hh=H-(inset?7:0)-skew*3;
+    if((!side&&y===10&&[5,6].includes(u))||(!side&&y===8&&u===7)||(!side&&y===5&&u===1)||(side&&y===8&&u===1))continue;
+    if(hh>15)shell+=panel(35,[((j+y)%4)*192,0,192,Math.min(576,hh*4)],u*48,Y+H-hh,48,hh)+rect(u*48,Y+H-hh,48,hh,'#130f21','opacity=".32"');
+  }
+  for(let n=1;n<L.length;n++)shell+=panel(36,[0,64,384,294],L[n-1]*48+10,Y+1,(L[n]-L[n-1])*48+28,40);
+  s+=deck(0,x,Y,r-l);
+  for(let [k,u,z] of t.build)if(z===y&&u>=l&&u<r){
+   let c=(u+wide(k)/2)*48;
+   aprons+=panel(27,[0,0,192,32],c-35,Y,70,4.2);
+  }
+ }
+ for(let [l,r,y] of t.bridges){
+   let d=(r-l)*48,H=d*.33;
+   s+=panel(43,[45,111,668,201],l*48-3,-y*48,d+6,H)+bridge(1,l*48,-y*48,r-l);
+ }
+ let flights='';
+ for(let [x,y,n] of t.stairs)flights+=stair(1,x*48,-y*48,Math.abs(n),Math.sign(n));
+ let hse='';
+ for(let [k,x,y,f] of [...t.build].sort((a,b)=>b[2]-a[2])){
+    const id=ids.indexOf(k),sh=heights[id],W=wide(k)*48,H=tall(k)*48,xx=x*48,Y=-48*y;
+    let extra=Math.min(sh-H,14);
+    if(k[0]==='h')extra=-4;
+    hse+=group(xx,Y,1,panel(id,[0,0,4*W,4*sh],0,-H-extra,W,H+extra)+(f!==undefined?slot(f,48,-48,f>=2):''))
+ }
+ for(let [l,r,h] of t.decks){
+  let x=l*48,y=-h*48,w=(r-l)*48,at=t.build.find(([k,m,n])=>n===h&&m>=l&&m<r),cx=at?(at[1]+2)*48:x+w/2;
+  for(let end of [0,1]){
+    let X=x+w*end,dir=!!end,delta=Math.abs(cx-X),w0=Math.min(delta-14,108);
+    if(w0<33)continue;
+    const useGreen=!side&&(h===2||h===3||h===5||h===8)&&!end;
+    const left=dir?X-w0+3:X-3;
+    detail+=add(2,left,y-26,w0,32,dir);
+    if(useGreen)detail+=add(0,left-18,y-18,w0+16,56,false);
+    else if((h+side+end)%2===0)detail+=add(1,left-3,y-17,w0+8,37,dir)
+  }
+ }
+ if(!side)shell+=add(2,151,-229,171,140)+add(2,412,-196,160,91,true)+add(2,12,-301,130,61)+add(2,355,-408,99,36)+add(2,113,-516,112,64);
+ else shell+=add(2,16,-202,158,116)+add(2,290,-218,168,132,true)+add(2,394,-281,173,79,true)+add(2,126,-455,148,91,true);
+ if(!side){
+    shell+=part(3,193,-541,86,304)+part(3,24,-359,81,262,true)+part(3,176,-480,114,246)+add(2,216,-324,87,82,true)+part(3,61,-509,100,124,true)+add(2,234,-294,107,55,true)+add(2,211,-190,130,103,true);
+    detail+=part(4,14,-398,111,312)+part(4,218,-480,57,230)+add(0,194,-501,115,53)+add(0,153,-356,114,73);
+ }else{
+    shell+=part(3,459,-474,96,223)+part(3,455,-332,117,302)+part(5,381,-630,263,138);
+    detail+=part(3,482,-303,91,224)+add(1,438,-144,108,66,true);
+ }
+ const body=shell+hse+aprons+detail;
+ return s+(mode===2?'':mode===1?'<g opacity=".14">'+body+'</g>':body)+flights+(front?elevators(t,side,showGrid):'')+(showGrid?graph(t,front):'');
+};
+const gateGrid=function gateGrid(n){
+ let str='';
+ if(n)for(let [j,list] of ports.entries())for(let [z,x,r] of list){
+    let y=647-48*z;
+    str+='<path d="M'+x+' '+y+'H'+r+'" fill="none" stroke="#29162c" stroke-width="3"/><path d="M'+x+' '+y+'H'+r+'" fill="none" stroke="#ff977c" stroke-width="2.3" stroke-dasharray="6 3"/><path d="M'+r+' '+(y-5)+'l5 5 -5 5 -5 -5z" fill="#341522" stroke="#ffae87" stroke-width="2"/>';
+ }
+ for(let x of [670,1006])str+='<path d="M'+x+' 71V647" stroke="#fff0d6" stroke-width="1.75" stroke-dasharray="7 4"/>';
+ return str
+};
+const city=function city(n=2,g=false,mode=0,front=true,out=true){
+ let s=sceneBase()+(out?outsides():'')+seam(n,true,g,mode);
+ for(let [j,t] of pair.entries())s+=group(j?1006:94,647,1,district(t,j,0,g,mode,front));
+ return s+seam(n,false,g,mode)+(g?gateGrid(n):'')
+};
+const get=id=>document.getElementById(id),stage=get('city');
+const views=['0 0 1672 941','461 26 755 652','9 23 749 667','914 23 749 667'];
+let plan=2,view=innerWidth<620?1:0,showGrid=false,on=true,mode=0,offset=false,early=false,play=!matchMedia('(prefers-reduced-motion: reduce)').matches,time=0,prev=0;
+const notes=[
+'The last columns stay square as the pylons taper. The air beside the gate widens at the upper floors. This view isolates the gap that the galleries fill.',
+'Open spans leave sightlines through to the mountains. They meet the stationary stone at levels 3, 5 and 8 on both sides, with an extra span at 10 in the east.',
+'Short arches and stepped rooms follow the pylons. The west wheel hangs at level 8 and the east wheel at 5. The centre, stair and shutter tracks stay clear.'
+];
+const mark=(el,val)=>el.setAttribute('aria-pressed',String(val));
+let cars=[],ropes=[];
+function travel(stops,s){
+ const seq=stops.concat(stops.slice(1,-1).reverse(),0);
+ const wait=1.15,sec=z=>1+z*.87;
+ let path=[],d=0;
+ for(let j=1;j<seq.length;j++){let run=sec(Math.abs(seq[j]-seq[j-1]));path.push([seq[j-1],seq[j],run]);d+=run+wait}
+ s=s%d;
+ for(let [a,b,n] of path){if(s<wait)return a;s-=wait;if(s<=n){let t=s/n;return a+(b-a)*t*t*(3-2*t)}s-=n}return 0
+}
+function place(){
+ if(!on)return;
+ (early?options[2].pair:pair.flatMap(t=>t.lifts.map((e,i)=>lowLift(t,i)))).forEach((t,j)=>{
+ const y=-48*travel(t.lift[2],time+3.1+3.3*j);
+ cars[j].setAttribute('transform','translate(0 '+y+')');
+ ropes[j].setAttribute('d','M0 '+(-48*t.lift[1]-14)+'V'+(y-15));
+ })
+}
+function draw(){
+ const o={title:early?'Rising terraces':titles[plan]};
+ [...get('plans').children].forEach((el,j)=>mark(el,!early&&j===plan));
+ [...get('view').children].forEach((el,j)=>mark(el,j===view));
+ mark(get('grid'),showGrid);mark(get('offset'),offset);mark(get('early'),early);mark(get('lifts'),on);mark(get('cut'),mode===1);
+ get('play').disabled=!on;get('play').textContent=play?'Pause':'Play';
+ get('legend').hidden=!showGrid;get('fittings').style.display=plan&&!early?'':'none';get('liftKey').style.display=on?'':'none';
+ get('title').textContent=early?'C · Rising terraces':(plan+1)+' · '+o.title;
+ get('desc').textContent=early?'The first twelve buildings stand in the same cells. Select any gate treatment to see the last nine buildings, upper lifts and bridges.':notes[plan];get('stat').textContent=early?'12 buildings  ·  2 lifts  ·  2 stairs':'21 buildings  ·  4 lifts  ·  3 bridges  ·  4 stairs';
+ get('sub').textContent=offset?'Moving one cell inward':'Keep the grid in place';
+ get('why').textContent=offset?'The coral strips show where the inner edge would move. The dashed lines run into the bases of the pylons but leave the upper gaps open. The buildings stay at their real coordinates for this comparison.':'Build on the two existing wings. Where a deck ends near the gate, add a short arch to the fixed stone. Let a few rooms and the wheel brackets grow around those joins as the city rises.';
+ get('hint').textContent=offset?'Choose a gate treatment to return to the city.':'Try “Compare +1 cell” to see the clearance at the gate.';
+ stage.setAttribute('aria-label',o.title+', '+get('view').children[view].textContent+(showGrid?' on the 48 px grid':''));
+ stage.setAttribute('viewBox',views[view]);
+ stage.innerHTML=(early?show(2,showGrid,mode,on):city(plan,showGrid,mode,on))+(offset?inward():'');
+ cars=[...stage.querySelectorAll('[data-cabin]')];ropes=[...stage.querySelectorAll('[data-cable]')];place()
+}
+function tick(t){if(play&&on){time+=Math.min(.075,(t-prev)/1000);place()}prev=t;requestAnimationFrame(tick)}
+for(let id of ['plans','view'])[...get(id).children].forEach((e,i)=>e.onclick=()=>{if(id==='plans'){const old=view;restore();view=old;plan=i;early=false}else view=i;draw()});
+get('lifts').onclick=()=>{on=!on;draw()};let saved;
+function restore(){if(saved){[plan,view,showGrid,early,mode]=saved;saved=null}offset=false}
+get('offset').onclick=()=>{if(offset){restore()}else{saved=[plan,view,showGrid,early,mode];offset=true;plan=0;view=1;showGrid=true;early=false;mode=0}draw()};
+get('early').onclick=()=>{restore();early=!early;draw()};
+get('grid').onclick=()=>{showGrid=!showGrid;draw()};get('cut').onclick=()=>{mode=1-mode;draw()};
+get('play').onclick=()=>{play=!play;get('play').textContent=play?'Pause':'Play'};
+function inward(){
+ let m='';
+ for(let [x,newX] of [[670,718],[958,958]]){
+ m+=rect(x,71,48,576,'#fe694e','opacity=".21"')+'<path d="M'+newX+' 71V647" fill="none" stroke="#351822" stroke-width="4"/><path d="M'+newX+' 71V647" fill="none" stroke="#ff9e7a" stroke-dasharray="9 4" stroke-width="3"/>';
+ }
+ return m
+}
+draw();requestAnimationFrame(tick);
+</script></body></html>

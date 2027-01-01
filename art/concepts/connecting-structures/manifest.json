@@ -1,0 +1,207 @@
+{
+  "job": "Direct request · two to three connecting designs per type and buildings stacked on the grid, 1 January 2027",
+  "status": "Two concept variants per type. Proposed dimensions, static art.",
+  "method": "Built-in image generation with three existing building references per sprite. Transparent images registered on the 4× grid and harmonised to the same charcoal palette as the buildings. Layouts use the resulting sprites with previous district and foundation art.",
+  "sources": {
+    "buildings": "https://github.com/k0zuki/IntotheVoid/tree/d4a909aba300a1a8606a5d515664f5c3b46fa55a/art/concepts/six-districts",
+    "additions": "https://github.com/k0zuki/IntotheVoid/tree/7b564947ba43ede5e2b8c6c1cbbe8468b0973e3f/art/concepts/district-fittings",
+    "foundation": "https://github.com/k0zuki/IntotheVoid/blob/f0885b7a7867145868047f122c92831cc9fd72f1/art/concepts/a1-threshold/a1-empty.png"
+  },
+  "items": [
+    {
+      "file": "pier-a.png",
+      "subject": "Pier A · Fork",
+      "size": [
+        192,
+        576
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nA massive upright load bearing PIER. Narrow tall portrait canvas. This whole support is exactly THREE times as tall as wide, dead vertical centreline, top and bottom perfectly horizontal and identical widths. A compressed dark stone foot, two long vertical separated flat blades of stone that split apart near the top into a strong fork like a Y with one slender arch-shaped open gap between them. The sky can show through the open vertical slot. Slant-cut inner edges on both blades. A single hairline of antique gold along the load path. The shoulders of the Y join a shallow flat cap stone. The centre third is completely straight in elevation so can repeat. Robust with clean bevels and heavy silhouette. No light strip in centre, no cross ties, no neighbouring arches, no decoration.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The open fork stays visible at an exposed end. The inner aperture has been cleared for the sky."
+    },
+    {
+      "file": "pier-b.png",
+      "subject": "Pier B · Swept corbel",
+      "size": [
+        192,
+        576
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nA monolithic single tapering chisel-like buttress PIER that bears a deck. Portrait canvas. The complete support is THREE times taller than wide. Strong blocky trapezoid foot tapered into one off-centre straight solid blade of stone. One deep thin glowing amber vertical cut down its face like the tablets of the second reference. One long, bold, elegant CURVED corbel on the right, arching up from midway up the pier into the horizontal cap. Make the negative space and silhouette distinctly asymmetrical. One delicate brass edge traces this sweep like the tip on the first ref. Straight edges along centre shaft, horizontal unbroken flat top and level flat bottom. No doors, no side wings, no windows. Keep the column broad and quiet.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "Reverse the corbel when it faces out of the span. Check the lit vertical cut against the lift."
+    },
+    {
+      "file": "deck-a.png",
+      "subject": "Deck A · Plain rim",
+      "size": [
+        192,
+        32
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nOne very long straight, exceptionally SHALLOW lintel from a street. Very wide landscape canvas, isolate a single perfectly horizontal side elevation of a horizontal weight bearing DECK facing strip, SIX times wider than tall, square vertical cut ends. Full constant rectangular cross section along entire length, no projections, no supports, no rail. Quiet monumental dressed charcoal stone blocks. A thin polished gold line bevel at the perfectly flat upper walk surface runs unbroken between both ends. Two widely spaced seam lines, worn recessed plain graphite band beneath the continuous thin top brass edge. A thin bottom shadow. No brackets or cap details at either end. Restrained broad plain dark surface can join another identical strip seamlessly.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "A single cell of the plain lintel. The deck edge carries a small seat mark over each pier in the studies."
+    },
+    {
+      "file": "deck-b.png",
+      "subject": "Deck B · Slant cut",
+      "size": [
+        192,
+        32
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nOne perfectly horizontal weight bearing DECK in thin side elevation, a very long narrow strip SIX times wider than tall, landscape. A heavy charcoal stone beam with perfectly flat unbroken walking surface running along the top edge, exactly straight vertical cut ends. A high contrast rhythm of broad overlapping bevelled dark basal stone scales angled the same way, like the chiselled tablets from ref 2 turned sideways into a frieze, forming a continuous, hefty horizontal lintel rather than mini-buildings. A narrow, bright warm brass walking line runs on top the entire length. Black shadow under the bottom edge. Restrained weathered surfaces. No supports, brackets, side caps, pillars, rail or projections above. No lighted windows.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The difference between deck faces is subtle at 1×. Check the bevels under a lit district."
+    },
+    {
+      "file": "bridge-a.png",
+      "subject": "Bridge A · Fine rail",
+      "size": [
+        576,
+        64
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nOne extremely slender filigree WALKING FOOTBRIDGE. A side-on, straight horizontal shape spanning almost the full width of a wide landscape canvas, at least 7 times as long as tall. Exquisitely light, much thinner than a heavy platform. A flat straight level dark basalt walking surface with a very slim lit brass edge right across at midheight. A low fine handrail in antique gold on three thin uprights above this floor, open through air between. Under the walk a single very shallow scooped arch outlined in brass, thickening just a little into two black chamfered end shoes. Very open negative space underneath. Top and bottom ends must meet two adjacent straight decks. No suspension towers, no pillars, no cables, no lamps, no surrounding architecture.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The exposed handrail is thin at full city scale."
+    },
+    {
+      "file": "bridge-b.png",
+      "subject": "Bridge B · Twin arcs",
+      "size": [
+        576,
+        64
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nOne extremely slender pedestrian WALKING BRIDGE. Wide landscape canvas. A single elegant light horizontal walkway at least 7 times as long as tall in flat side elevation. The walking surface must be a dead straight, perfectly horizontal hairline of lit brass the entire length at the centre height between ends. An open air balustrade above formed by two elongated sweeping shallow crescent ribs in dark graphite and brass meeting at the middle, cutouts of transparent air down to walk. Two subtle tiny amber glints at inside joint. Very thin black stone underside, a shallow pointed fin beneath each outer end, otherwise pared back to a razor edge. No supports below, no arches below, no towers or cables, no scenery or ornaments. Negative space must be transparent.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The arched rail gives a distinct walking silhouette. Check short spans before final art."
+    },
+    {
+      "file": "stair-a.png",
+      "subject": "Stair A · Open rail",
+      "size": [
+        192,
+        256
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nOne STAIR FLIGHT alone in side elevation. Perfect square framing. Starts exactly at lower LEFT corner and ends at upper RIGHT, slope 45 degrees. A free-standing diagonal slab only, very thin, a dark narrow parallel beam beneath a long row of 26 tiny regular distinct steps with brass nosings, hair-fine straight golden handrail running parallel just above them on a handful of very fine posts. Air visible through. Short flush connection at each end. Simple, feather-light, readable, as on first reference. Space BELOW AND ABOVE the narrow diagonal stair is fully transparent. No wall, ground line, support, pillar, landing extension, no zig zag, no return, no solid triangle. EXACTLY SIDE ON with tiniest treads seen in profile and no step tops visible.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "A one-cell repeat with room for its handrail. Use a separate shoe at each landing."
+    },
+    {
+      "file": "stair-b.png",
+      "subject": "Stair B · Pierced stone",
+      "size": [
+        192,
+        256
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nA single intentionally substantial processional STAIR FLIGHT cut in dark stone in strictly flat side elevation. Square framing, starts exactly at bottom LEFT and ends at top RIGHT. 45 degree diagonal. A long procession of 24 distinct tiny even lit brass edged footsteps rising over a bold slanting graphite blade. Its dark side is pierced with three long narrow pointed lancet gaps at intervals following the sloped run of the stair, slim amber bevels along their tops. An elegant solid, low dark parapet follows the steps like a long single diagonal slash, brass edged, no railings or posts. Distinct from a metal staircase. About 80 percent of the frame is transparent negative space. Slim unimpeded SLOPING underside. No solid triangular wall extending to ground, pillars, landing, return or other building. EXACTLY SIDE ON 2D with no visible step tops.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The narrow openings can disappear at 1×. A heavier silhouette remains."
+    },
+    {
+      "file": "lift-a.png",
+      "subject": "Lift A · Lantern",
+      "size": [
+        192,
+        1152
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nAn Akhu vertical LIFT tower for passengers, in one piece. Narrow portrait, THREE times taller than wide. A beautiful open architectural mechanical guideway of TWO thin perfectly vertical straight graphite stone guide blades, close to the left and right edges, with delicate parallel brass inlays all the way up. Empty transparent open air in the middle between them except for the distinctive suspended elevator CAR at EXACT half height. Car is a small, bright golden amber translucent lantern with a chisel-cut octagonal shape, a luminous open slit, dark basalt thin top and flat bottom, considerably WIDER than tall, boldly readable between the rails. Car comes to both guide rails. One thin vertical suspension line. Both guide rails joined by a very low flat lintel at the top and flat foot at bottom. Leave much of upper and lower portions clear and straight to allow repeating the rails vertically. No protrusions outside the guide, wings, buildings, wheels, cables above, gears or other floors.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The car is fixed at row 3 for this study. The guide and car need separate layers for motion."
+    },
+    {
+      "file": "lift-b.png",
+      "subject": "Lift B · Ivory cup",
+      "size": [
+        192,
+        1152
+      ],
+      "prompt": "Use case: stylized-concept. A single isolated, original masonry part for the Akhu city in Into the Void. The attached building sprites are scale, texture, colour and edge references only. Reproduce their material exactly. Draw only the described new connector. It is an element in a very large monumental dark city, not a whole building. Crisp orthographic side-scrolling game art in dead flat front elevation, no perspective, no top or side planes, broad calm dark masses, precise fine pixel art shading with heavy ink shadows, very subtle wear on warm charcoal graphite basalt, near-black undercuts, restrained thin aged brass arrises catching amber. Deep, neutral stone, no blue or purple stone. Focus on the silhouette. No fantasy emblems, lettering, patterns, logos, faces, figures, signs, gems, pipes, wheels, gears, plants, surrounding buildings or ground. Genuine transparent alpha background including all holes. One whole element only, centred in a close-fitting frame with a small clear margin at all sides. Nothing cropped, no floor or cast shadow. No labels or watermark.\nAn extravagant and distinctly alien one-piece passenger LIFT in narrow portrait format, exactly THREE times taller than wide, perfectly vertical. A slim solid monolithic black stone SPINE down centre with one thin bright golden groove, recalling the tapering tablets of reference 2. A very thin fine brass guide on each side set well apart like tall strings. At exact mid-height the unmistakable moving CAR wraps round the spine in front as two symmetrical PALE IVORY swept shell blades forming an upward facing rounded cup with a small luminous amber interior. It should be wider than tall and fill full width of shaft at the middle only. Dark little flat sill under car. Strong ivory crescent silhouette, simple enough to see from far. The lift has a dark low truncated head, plain level bottom foot at base, a lot of empty transparent air around the shaft. Thin, slender, calm. No cross struts, ornament or doors except on the one car, towers, wheels, pulleys or props.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-c.png",
+        "workshop-a.png"
+      ],
+      "notes": "The car is fixed at row 3. Check how the ivory reads beside the Mask House before separating car and guide."
+    },
+    {
+      "file": "connector-study.png",
+      "subject": "Connector comparison",
+      "size": [
+        1540,
+        1044
+      ],
+      "prompt": null,
+      "references": [
+        "connector sprites"
+      ],
+      "notes": "The two sets shown by function. Enlargements vary by component."
+    },
+    {
+      "file": "stacked-grid.png",
+      "subject": "Hinge court at grid scale",
+      "size": [
+        1628,
+        1512
+      ],
+      "prompt": null,
+      "references": [
+        "connector sprites",
+        "six districts",
+        "district additions",
+        "A1 foundation"
+      ],
+      "notes": "Same six buildings, same piers and routes. Only the connecting designs change. Lower panels fade the buildings."
+    },
+    {
+      "file": "weighhouse-connections.png",
+      "subject": "Two wings of the Weighhouse",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "references": [
+        "connector sprites",
+        "six districts",
+        "district additions",
+        "A1 foundation"
+      ],
+      "notes": "Switchback on the west wing, High bridge on the east. No changes to the A1 foundation."
+    }
+  ]
+}

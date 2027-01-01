@@ -1,0 +1,768 @@
+{
+  "purpose": "One possible order of construction. Counts label the pictures only. Appearance follows the local deck edges on each wing.",
+  "canvas": {
+    "pixels": [
+      1672,
+      941
+    ],
+    "cellPixels": 48,
+    "wingSize": [
+      12,
+      12
+    ],
+    "westOrigin": [
+      94,
+      647
+    ],
+    "eastOrigin": [
+      1006,
+      647
+    ],
+    "reservedColumns": 7,
+    "coordinates": "x runs right from the left edge of each wing. Level zero is the street. Heights rise upward. Deck and bridge spans run from one grid line to the other, exclusive of the last cell. Pier positions identify cells. Lift positions are grid lines. Pylon contacts use absolute image pixels."
+  },
+  "wings": [
+    {
+      "side": "west",
+      "buildings": [
+        {
+          "fromCount": 3,
+          "art": "glasshouse-a",
+          "x": 0,
+          "level": 0,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 3,
+          "art": "mask-house-c",
+          "x": 8,
+          "level": 0,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "fromCount": 5,
+          "art": "workshop-b",
+          "x": 4,
+          "level": 0,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 7,
+          "art": "glasshouse-b",
+          "x": 7,
+          "level": 3,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 9,
+          "art": "glasshouse-c",
+          "x": 2,
+          "level": 2,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 12,
+          "art": "mask-house-b",
+          "x": 6,
+          "level": 5,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "fromCount": 13,
+          "art": "glasshouse-a",
+          "x": 1,
+          "level": 5,
+          "width": 4,
+          "height": 2,
+          "fitting": "small-bed-a"
+        },
+        {
+          "fromCount": 16,
+          "art": "glasshouse-b",
+          "x": 1,
+          "level": 8,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 17,
+          "art": "archive-c",
+          "x": 8,
+          "level": 8,
+          "width": 4,
+          "height": 3,
+          "fitting": "akhu-academy-a"
+        },
+        {
+          "fromCount": 20,
+          "art": "workshop-c",
+          "x": 4,
+          "level": 10,
+          "width": 4,
+          "height": 2
+        }
+      ],
+      "decks": [
+        {
+          "fromCount": 9,
+          "left": 1,
+          "right": 6,
+          "level": 2,
+          "piers": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "fromCount": 7,
+          "left": 7,
+          "right": 11,
+          "level": 3,
+          "piers": [
+            7,
+            9,
+            10
+          ]
+        },
+        {
+          "fromCount": 13,
+          "left": 1,
+          "right": 5,
+          "level": 5,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "fromCount": 12,
+          "left": 6,
+          "right": 11,
+          "level": 5,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "fromCount": 16,
+          "left": 1,
+          "right": 5,
+          "level": 8,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "fromCount": 17,
+          "left": 7,
+          "right": 12,
+          "level": 8,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "fromCount": 20,
+          "left": 4,
+          "right": 8,
+          "level": 10,
+          "piers": [
+            4,
+            7
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "fromCount": 13,
+          "left": 5,
+          "right": 6,
+          "level": 5
+        },
+        {
+          "fromCount": 17,
+          "left": 5,
+          "right": 7,
+          "level": 8
+        }
+      ],
+      "stairs": [
+        {
+          "fromCount": 9,
+          "from": [
+            6,
+            2
+          ],
+          "to": [
+            7,
+            3
+          ]
+        }
+      ],
+      "lifts": [
+        {
+          "fromCount": 7,
+          "extendAt": 12,
+          "line": 7,
+          "base": 0,
+          "initialTop": 3,
+          "top": 5,
+          "stops": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "fromCount": 16,
+          "extendAt": 20,
+          "line": 4,
+          "base": 5,
+          "initialTop": 8,
+          "top": 10,
+          "stops": [
+            5,
+            8,
+            10
+          ]
+        }
+      ],
+      "pylonContacts": [
+        {
+          "fromCount": 7,
+          "level": 3,
+          "deckX": 622,
+          "pylonX": 708,
+          "y": 503
+        },
+        {
+          "fromCount": 12,
+          "level": 5,
+          "deckX": 622,
+          "pylonX": 726,
+          "y": 407
+        },
+        {
+          "fromCount": 17,
+          "level": 8,
+          "deckX": 670,
+          "pylonX": 744,
+          "y": 263
+        }
+      ]
+    },
+    {
+      "side": "east",
+      "buildings": [
+        {
+          "fromCount": 3,
+          "art": "foundry-b",
+          "x": 0,
+          "level": 0,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "fromCount": 4,
+          "art": "glasshouse-a",
+          "x": 8,
+          "level": 0,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 6,
+          "art": "workshop-a",
+          "x": 4,
+          "level": 0,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 8,
+          "art": "workshop-b",
+          "x": 1,
+          "level": 3,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 10,
+          "art": "archive-b",
+          "x": 6,
+          "level": 2,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "fromCount": 11,
+          "art": "archive-a",
+          "x": 2,
+          "level": 5,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "fromCount": 14,
+          "art": "workshop-b",
+          "x": 7,
+          "level": 5,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 15,
+          "art": "glasshouse-b",
+          "x": 7,
+          "level": 7,
+          "width": 4,
+          "height": 2,
+          "fitting": "small-bed-b"
+        },
+        {
+          "fromCount": 18,
+          "art": "glasshouse-c",
+          "x": 1,
+          "level": 8,
+          "width": 4,
+          "height": 2
+        },
+        {
+          "fromCount": 19,
+          "art": "foundry-c",
+          "x": 6,
+          "level": 9,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "fromCount": 21,
+          "art": "workshop-a",
+          "x": 1,
+          "level": 10,
+          "width": 4,
+          "height": 2
+        }
+      ],
+      "decks": [
+        {
+          "fromCount": 10,
+          "left": 6,
+          "right": 11,
+          "level": 2,
+          "piers": [
+            6,
+            7,
+            10
+          ]
+        },
+        {
+          "fromCount": 8,
+          "left": 1,
+          "right": 5,
+          "level": 3,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "fromCount": 11,
+          "left": 1,
+          "right": 6,
+          "level": 5,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "fromCount": 14,
+          "left": 7,
+          "right": 11,
+          "level": 5,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "fromCount": 15,
+          "left": 7,
+          "right": 11,
+          "level": 7,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "fromCount": 18,
+          "left": 1,
+          "right": 6,
+          "level": 8,
+          "piers": [
+            1,
+            4
+          ]
+        },
+        {
+          "fromCount": 19,
+          "left": 6,
+          "right": 11,
+          "level": 9,
+          "piers": [
+            7,
+            10
+          ]
+        },
+        {
+          "fromCount": 21,
+          "left": 1,
+          "right": 5,
+          "level": 10,
+          "piers": [
+            1,
+            4
+          ]
+        }
+      ],
+      "bridges": [
+        {
+          "fromCount": 14,
+          "left": 6,
+          "right": 7,
+          "level": 5
+        }
+      ],
+      "stairs": [
+        {
+          "fromCount": 10,
+          "from": [
+            6,
+            2
+          ],
+          "to": [
+            5,
+            3
+          ]
+        },
+        {
+          "fromCount": 18,
+          "from": [
+            7,
+            7
+          ],
+          "to": [
+            6,
+            8
+          ]
+        },
+        {
+          "fromCount": 21,
+          "from": [
+            6,
+            9
+          ],
+          "to": [
+            5,
+            10
+          ]
+        }
+      ],
+      "lifts": [
+        {
+          "fromCount": 8,
+          "extendAt": 11,
+          "line": 5,
+          "base": 0,
+          "initialTop": 3,
+          "top": 5,
+          "stops": [
+            0,
+            3,
+            5
+          ]
+        },
+        {
+          "fromCount": 15,
+          "extendAt": 19,
+          "line": 7,
+          "base": 5,
+          "initialTop": 7,
+          "top": 9,
+          "stops": [
+            5,
+            7,
+            9
+          ]
+        }
+      ],
+      "pylonContacts": [
+        {
+          "fromCount": 8,
+          "level": 3,
+          "deckX": 1054,
+          "pylonX": 965,
+          "y": 503
+        },
+        {
+          "fromCount": 11,
+          "level": 5,
+          "deckX": 1054,
+          "pylonX": 950,
+          "y": 407
+        },
+        {
+          "fromCount": 18,
+          "level": 8,
+          "deckX": 1054,
+          "pylonX": 926,
+          "y": 263
+        },
+        {
+          "fromCount": 21,
+          "level": 10,
+          "deckX": 1054,
+          "pylonX": 916,
+          "y": 167
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "buildings": 3,
+      "title": "Founding day",
+      "note": "The Glasshouse, Mask House and Foundry stand on the old street. Both pylons are bare.",
+      "west": [],
+      "east": []
+    },
+    {
+      "buildings": 4,
+      "title": "A second Glasshouse",
+      "note": "The east end of the street fills in. No deck has reached a pylon yet.",
+      "west": [],
+      "east": []
+    },
+    {
+      "buildings": 5,
+      "title": "West Workshop",
+      "note": "The Workshop fills the gap on the west street. The gate stays clear.",
+      "west": [],
+      "east": []
+    },
+    {
+      "buildings": 6,
+      "title": "The street fills up",
+      "note": "All six street sites are in use. The two sides can now climb independently.",
+      "west": [],
+      "east": []
+    },
+    {
+      "buildings": 7,
+      "title": "The first arch",
+      "note": "A Glasshouse reaches level 3 in the west. A single arch meets the fixed stone.",
+      "west": [
+        3
+      ],
+      "east": []
+    },
+    {
+      "buildings": 8,
+      "title": "Arches on both sides",
+      "note": "The east Workshop gets its own level 3 arch. There is still sky below each span.",
+      "west": [
+        3
+      ],
+      "east": [
+        3
+      ]
+    },
+    {
+      "buildings": 9,
+      "title": "West landing",
+      "note": "A one-cell stair connects the lower Glasshouse. A shelter marks the west landing.",
+      "west": [
+        3
+      ],
+      "east": [
+        3
+      ]
+    },
+    {
+      "buildings": 10,
+      "title": "East landing",
+      "note": "The first Archive joins the east walk. A matching shelter appears above the street.",
+      "west": [
+        3
+      ],
+      "east": [
+        3
+      ]
+    },
+    {
+      "buildings": 11,
+      "title": "The east gallery",
+      "note": "A second Archive opens an east arch at level 5. Rooms fill in beneath the older arch.",
+      "west": [
+        3
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 12,
+      "title": "Two rising galleries",
+      "note": "The west Mask House reaches level 5. The lower west arch gains rooms while the upper spans stay open.",
+      "west": [
+        3,
+        5
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 13,
+      "title": "A bridge in the west",
+      "note": "The western Glasshouse connects across the first short bridge. A planted ledge follows the walk to the gate.",
+      "west": [
+        3,
+        5
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 14,
+      "title": "A bridge in the east",
+      "note": "The east Workshop joins level 5 by bridge. A bracket and wheel fit under its pylon landing.",
+      "west": [
+        3,
+        5
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 15,
+      "title": "The second east lift",
+      "note": "The east Glasshouse climbs to level 7. The upper lift starts at 5, away from the gate.",
+      "west": [
+        3,
+        5
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 16,
+      "title": "The high gardens",
+      "note": "The western gardens reach level 8 with a second lift. The deck still ends well short of the pylon.",
+      "west": [
+        3,
+        5
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 17,
+      "title": "The high west arch",
+      "note": "The Archive and its bridge reach the western pylon at level 8. The level 5 gallery grows up the stone.",
+      "west": [
+        3,
+        5,
+        8
+      ],
+      "east": [
+        3,
+        5
+      ]
+    },
+    {
+      "buildings": 18,
+      "title": "The upper court",
+      "note": "The west wheel sits under the high arch. A new east span at level 8 frames an open court.",
+      "west": [
+        3,
+        5,
+        8
+      ],
+      "east": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "buildings": 19,
+      "title": "The high Foundry",
+      "note": "The east Foundry reaches level 9 on the outer terraces. The gate keeps the same six connections.",
+      "west": [
+        3,
+        5,
+        8
+      ],
+      "east": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "buildings": 20,
+      "title": "The west crown",
+      "note": "The upper Workshop and counterweights complete the western skyline. Small rooms climb above the wheel.",
+      "west": [
+        3,
+        5,
+        8
+      ],
+      "east": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "buildings": 21,
+      "title": "The seventh connection",
+      "note": "The last Workshop reaches level 10 in the east. Its arch stays open above the galleries. Both wings reach row 12.",
+      "west": [
+        3,
+        5,
+        8
+      ],
+      "east": [
+        3,
+        5,
+        8,
+        10
+      ]
+    }
+  ]
+}
+

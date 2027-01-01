@@ -1,0 +1,1212 @@
+{
+  "version": 1,
+  "grid": {
+    "pixels": [
+      1672,
+      941
+    ],
+    "cellPixels": 48,
+    "wingSize": [
+      12,
+      12
+    ],
+    "westOrigin": [
+      94,
+      647
+    ],
+    "eastOrigin": [
+      1006,
+      647
+    ],
+    "reservedColumns": 7,
+    "coordinates": "x runs right from the left edge of each wing. Level zero is the street. Heights rise upward. Deck and bridge spans run from one grid line to the other, exclusive of the last cell. Pier positions identify cells. Lift positions are grid lines. Pylon contacts use absolute image pixels."
+  },
+  "sourcePixelsPerCell": 192,
+  "units": "Px suffix means unscaled source pixels from upper left. Boxes are x,y,width,height. Cell levels rise from zero.",
+  "placement": "Snap bottom left to wing origin + (48*x, -48*level). All five layers share one origin. Draw above-footprint pixels over the next row without claiming it.",
+  "drawOrder": [
+    "threshold",
+    "distant counterweights",
+    "rear gate connections",
+    "piers and infill",
+    "decks, bridges and stairs",
+    "buildings high to low, each with lights and one mechanism",
+    "fittings",
+    "terrace edges",
+    "exterior lifts",
+    "front gate connections"
+  ],
+  "states": {
+    "working": [
+      "shell",
+      "windows if occupied",
+      "door if connected",
+      "work-light",
+      "working atlas at current frame"
+    ],
+    "dark": [
+      "shell",
+      "unlit atlas at held frame"
+    ],
+    "rest": [
+      "shell",
+      "windows if occupied",
+      "door if connected",
+      "mechanism"
+    ],
+    "blend": "normal source-over, no whole-building tint. The registered mechanism PNG is a fallback for the stationary pose. Never layer it under a moving atlas."
+  },
+  "sequence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "forms": [
+    {
+      "id": "glasshouse",
+      "name": "Glasshouse",
+      "working": "mechanisms/glasshouse/working.png",
+      "unlit": "mechanisms/glasshouse/unlit.png",
+      "columns": 4,
+      "rows": 4,
+      "framePx": [
+        224,
+        128
+      ],
+      "effect": "Three unequal glass vents slide apart",
+      "restFrame": 0
+    },
+    {
+      "id": "foundry",
+      "name": "Foundry",
+      "working": "mechanisms/foundry/working.png",
+      "unlit": "mechanisms/foundry/unlit.png",
+      "columns": 4,
+      "rows": 4,
+      "framePx": [
+        144,
+        144
+      ],
+      "effect": "The suspended wedge strikes a hot trough",
+      "restFrame": 0
+    },
+    {
+      "id": "mask-house",
+      "name": "Mask House",
+      "working": "mechanisms/mask-house/working.png",
+      "unlit": "mechanisms/mask-house/unlit.png",
+      "columns": 4,
+      "rows": 4,
+      "framePx": [
+        176,
+        96
+      ],
+      "effect": "Opposing ivory moulds meet and part",
+      "restFrame": 0
+    },
+    {
+      "id": "archive",
+      "name": "Archive",
+      "working": "mechanisms/archive/working.png",
+      "unlit": "mechanisms/archive/unlit.png",
+      "columns": 4,
+      "rows": 4,
+      "framePx": [
+        176,
+        128
+      ],
+      "effect": "A reading wave crosses five tablets",
+      "restFrame": 0
+    },
+    {
+      "id": "workshop",
+      "name": "Workshop",
+      "working": "mechanisms/workshop/working.png",
+      "unlit": "mechanisms/workshop/unlit.png",
+      "columns": 4,
+      "rows": 4,
+      "framePx": [
+        280,
+        80
+      ],
+      "effect": "A pair of jaws closes on a workpiece",
+      "restFrame": 0
+    },
+    {
+      "id": "hinge-house",
+      "name": "Hinge House",
+      "working": "mechanisms/hinge-house/working.png",
+      "unlit": "mechanisms/hinge-house/unlit.png",
+      "columns": 4,
+      "rows": 4,
+      "framePx": [
+        288,
+        88
+      ],
+      "effect": "The lower floor swings between neighbours",
+      "restFrame": 7
+    }
+  ],
+  "buildings": [
+    {
+      "id": "glasshouse-a",
+      "family": "glasshouse",
+      "variant": "A",
+      "name": "Vaults",
+      "cells": [
+        4,
+        2
+      ],
+      "imagePx": [
+        768,
+        384
+      ],
+      "anchorPx": [
+        0,
+        384
+      ],
+      "aboveFootprintPx": 0,
+      "doorAtPx": [
+        408,
+        384
+      ],
+      "socketPx": [
+        192,
+        0,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/glasshouse-a/shell.png",
+        "windows": "buildings/glasshouse-a/windows.png",
+        "door": "buildings/glasshouse-a/door.png",
+        "work-light": "buildings/glasshouse-a/work-light.png",
+        "mechanism": "buildings/glasshouse-a/mechanism.png"
+      },
+      "motion": {
+        "atlas": "glasshouse",
+        "boxPx": [
+          320,
+          184,
+          224,
+          128
+        ],
+        "stepMs": 110,
+        "durationMs": 3300
+      },
+      "proof": {
+        "working": "previews/glasshouse-a.webp",
+        "restUnlit": "previews/glasshouse-a-dark.png"
+      }
+    },
+    {
+      "id": "glasshouse-b",
+      "family": "glasshouse",
+      "variant": "B",
+      "name": "Water gardens",
+      "cells": [
+        4,
+        2
+      ],
+      "imagePx": [
+        768,
+        424
+      ],
+      "anchorPx": [
+        0,
+        424
+      ],
+      "aboveFootprintPx": 40,
+      "doorAtPx": [
+        364,
+        424
+      ],
+      "socketPx": [
+        192,
+        40,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/glasshouse-b/shell.png",
+        "windows": "buildings/glasshouse-b/windows.png",
+        "door": "buildings/glasshouse-b/door.png",
+        "work-light": "buildings/glasshouse-b/work-light.png",
+        "mechanism": "buildings/glasshouse-b/mechanism.png"
+      },
+      "motion": {
+        "atlas": "glasshouse",
+        "boxPx": [
+          268,
+          172,
+          224,
+          128
+        ],
+        "stepMs": 120,
+        "durationMs": 3600
+      },
+      "proof": {
+        "working": "previews/glasshouse-b.webp",
+        "restUnlit": "previews/glasshouse-b-dark.png"
+      }
+    },
+    {
+      "id": "glasshouse-c",
+      "family": "glasshouse",
+      "variant": "C",
+      "name": "Lanterns",
+      "cells": [
+        4,
+        2
+      ],
+      "imagePx": [
+        768,
+        408
+      ],
+      "anchorPx": [
+        0,
+        408
+      ],
+      "aboveFootprintPx": 24,
+      "doorAtPx": [
+        392,
+        408
+      ],
+      "socketPx": [
+        192,
+        24,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/glasshouse-c/shell.png",
+        "windows": "buildings/glasshouse-c/windows.png",
+        "door": "buildings/glasshouse-c/door.png",
+        "work-light": "buildings/glasshouse-c/work-light.png",
+        "mechanism": "buildings/glasshouse-c/mechanism.png"
+      },
+      "motion": {
+        "atlas": "glasshouse",
+        "boxPx": [
+          396,
+          124,
+          224,
+          128
+        ],
+        "stepMs": 104,
+        "durationMs": 3120
+      },
+      "proof": {
+        "working": "previews/glasshouse-c.webp",
+        "restUnlit": "previews/glasshouse-c-dark.png"
+      }
+    },
+    {
+      "id": "foundry-a",
+      "family": "foundry",
+      "variant": "A",
+      "name": "Twin flues",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        672
+      ],
+      "anchorPx": [
+        0,
+        672
+      ],
+      "aboveFootprintPx": 96,
+      "doorAtPx": [
+        536,
+        672
+      ],
+      "socketPx": [
+        192,
+        288,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/foundry-a/shell.png",
+        "windows": "buildings/foundry-a/windows.png",
+        "door": "buildings/foundry-a/door.png",
+        "work-light": "buildings/foundry-a/work-light.png",
+        "mechanism": "buildings/foundry-a/mechanism.png"
+      },
+      "motion": {
+        "atlas": "foundry",
+        "boxPx": [
+          444,
+          472,
+          144,
+          144
+        ],
+        "stepMs": 74,
+        "durationMs": 2220
+      },
+      "proof": {
+        "working": "previews/foundry-a.webp",
+        "restUnlit": "previews/foundry-a-dark.png"
+      }
+    },
+    {
+      "id": "foundry-b",
+      "family": "foundry",
+      "variant": "B",
+      "name": "Spillway",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        664
+      ],
+      "anchorPx": [
+        0,
+        664
+      ],
+      "aboveFootprintPx": 88,
+      "doorAtPx": [
+        392,
+        664
+      ],
+      "socketPx": [
+        192,
+        280,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/foundry-b/shell.png",
+        "windows": "buildings/foundry-b/windows.png",
+        "door": "buildings/foundry-b/door.png",
+        "work-light": "buildings/foundry-b/work-light.png",
+        "mechanism": "buildings/foundry-b/mechanism.png"
+      },
+      "motion": {
+        "atlas": "foundry",
+        "boxPx": [
+          180,
+          420,
+          144,
+          144
+        ],
+        "stepMs": 84,
+        "durationMs": 2520
+      },
+      "proof": {
+        "working": "previews/foundry-b.webp",
+        "restUnlit": "previews/foundry-b-dark.png"
+      }
+    },
+    {
+      "id": "foundry-c",
+      "family": "foundry",
+      "variant": "C",
+      "name": "Crucible",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        640
+      ],
+      "anchorPx": [
+        0,
+        640
+      ],
+      "aboveFootprintPx": 64,
+      "doorAtPx": [
+        380,
+        640
+      ],
+      "socketPx": [
+        192,
+        256,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/foundry-c/shell.png",
+        "windows": "buildings/foundry-c/windows.png",
+        "door": "buildings/foundry-c/door.png",
+        "work-light": "buildings/foundry-c/work-light.png",
+        "mechanism": "buildings/foundry-c/mechanism.png"
+      },
+      "motion": {
+        "atlas": "foundry",
+        "boxPx": [
+          304,
+          404,
+          144,
+          144
+        ],
+        "stepMs": 68,
+        "durationMs": 2040
+      },
+      "proof": {
+        "working": "previews/foundry-c.webp",
+        "restUnlit": "previews/foundry-c-dark.png"
+      }
+    },
+    {
+      "id": "mask-house-a",
+      "family": "mask-house",
+      "variant": "A",
+      "name": "Crescent",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        648
+      ],
+      "anchorPx": [
+        0,
+        648
+      ],
+      "aboveFootprintPx": 72,
+      "doorAtPx": [
+        264,
+        648
+      ],
+      "socketPx": [
+        192,
+        264,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/mask-house-a/shell.png",
+        "windows": "buildings/mask-house-a/windows.png",
+        "door": "buildings/mask-house-a/door.png",
+        "work-light": "buildings/mask-house-a/work-light.png",
+        "mechanism": "buildings/mask-house-a/mechanism.png"
+      },
+      "motion": {
+        "atlas": "mask-house",
+        "boxPx": [
+          308,
+          520,
+          176,
+          96
+        ],
+        "stepMs": 96,
+        "durationMs": 2880
+      },
+      "proof": {
+        "working": "previews/mask-house-a.webp",
+        "restUnlit": "previews/mask-house-a-dark.png"
+      }
+    },
+    {
+      "id": "mask-house-b",
+      "family": "mask-house",
+      "variant": "B",
+      "name": "Jade folds",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        660
+      ],
+      "anchorPx": [
+        0,
+        660
+      ],
+      "aboveFootprintPx": 84,
+      "doorAtPx": [
+        468,
+        660
+      ],
+      "socketPx": [
+        192,
+        276,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/mask-house-b/shell.png",
+        "windows": "buildings/mask-house-b/windows.png",
+        "door": "buildings/mask-house-b/door.png",
+        "work-light": "buildings/mask-house-b/work-light.png",
+        "mechanism": "buildings/mask-house-b/mechanism.png"
+      },
+      "motion": {
+        "atlas": "mask-house",
+        "boxPx": [
+          244,
+          524,
+          176,
+          96
+        ],
+        "stepMs": 106,
+        "durationMs": 3180
+      },
+      "proof": {
+        "working": "previews/mask-house-b.webp",
+        "restUnlit": "previews/mask-house-b-dark.png"
+      }
+    },
+    {
+      "id": "mask-house-c",
+      "family": "mask-house",
+      "variant": "C",
+      "name": "Ribbon court",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        608
+      ],
+      "anchorPx": [
+        0,
+        608
+      ],
+      "aboveFootprintPx": 32,
+      "doorAtPx": [
+        368,
+        608
+      ],
+      "socketPx": [
+        192,
+        224,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/mask-house-c/shell.png",
+        "windows": "buildings/mask-house-c/windows.png",
+        "door": "buildings/mask-house-c/door.png",
+        "work-light": "buildings/mask-house-c/work-light.png",
+        "mechanism": "buildings/mask-house-c/mechanism.png"
+      },
+      "motion": {
+        "atlas": "mask-house",
+        "boxPx": [
+          408,
+          488,
+          176,
+          96
+        ],
+        "stepMs": 90,
+        "durationMs": 2700
+      },
+      "proof": {
+        "working": "previews/mask-house-c.webp",
+        "restUnlit": "previews/mask-house-c-dark.png"
+      }
+    },
+    {
+      "id": "archive-a",
+      "family": "archive",
+      "variant": "A",
+      "name": "Standing stones",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        648
+      ],
+      "anchorPx": [
+        0,
+        648
+      ],
+      "aboveFootprintPx": 72,
+      "doorAtPx": [
+        380,
+        648
+      ],
+      "socketPx": [
+        192,
+        264,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/archive-a/shell.png",
+        "windows": "buildings/archive-a/windows.png",
+        "door": "buildings/archive-a/door.png",
+        "work-light": "buildings/archive-a/work-light.png",
+        "mechanism": "buildings/archive-a/mechanism.png"
+      },
+      "motion": {
+        "atlas": "archive",
+        "boxPx": [
+          240,
+          356,
+          176,
+          128
+        ],
+        "stepMs": 106,
+        "durationMs": 3180
+      },
+      "proof": {
+        "working": "previews/archive-a.webp",
+        "restUnlit": "previews/archive-a-dark.png"
+      }
+    },
+    {
+      "id": "archive-b",
+      "family": "archive",
+      "variant": "B",
+      "name": "Split vault",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        632
+      ],
+      "anchorPx": [
+        0,
+        632
+      ],
+      "aboveFootprintPx": 56,
+      "doorAtPx": [
+        364,
+        632
+      ],
+      "socketPx": [
+        192,
+        248,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/archive-b/shell.png",
+        "windows": "buildings/archive-b/windows.png",
+        "door": "buildings/archive-b/door.png",
+        "work-light": "buildings/archive-b/work-light.png",
+        "mechanism": "buildings/archive-b/mechanism.png"
+      },
+      "motion": {
+        "atlas": "archive",
+        "boxPx": [
+          468,
+          292,
+          176,
+          128
+        ],
+        "stepMs": 116,
+        "durationMs": 3480
+      },
+      "proof": {
+        "working": "previews/archive-b.webp",
+        "restUnlit": "previews/archive-b-dark.png"
+      }
+    },
+    {
+      "id": "archive-c",
+      "family": "archive",
+      "variant": "C",
+      "name": "Tablet fan",
+      "cells": [
+        4,
+        3
+      ],
+      "imagePx": [
+        768,
+        624
+      ],
+      "anchorPx": [
+        0,
+        624
+      ],
+      "aboveFootprintPx": 48,
+      "doorAtPx": [
+        376,
+        624
+      ],
+      "socketPx": [
+        192,
+        240,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/archive-c/shell.png",
+        "windows": "buildings/archive-c/windows.png",
+        "door": "buildings/archive-c/door.png",
+        "work-light": "buildings/archive-c/work-light.png",
+        "mechanism": "buildings/archive-c/mechanism.png"
+      },
+      "motion": {
+        "atlas": "archive",
+        "boxPx": [
+          296,
+          288,
+          176,
+          128
+        ],
+        "stepMs": 100,
+        "durationMs": 3000
+      },
+      "proof": {
+        "working": "previews/archive-c.webp",
+        "restUnlit": "previews/archive-c-dark.png"
+      }
+    },
+    {
+      "id": "workshop-a",
+      "family": "workshop",
+      "variant": "A",
+      "name": "Wedge press",
+      "cells": [
+        4,
+        2
+      ],
+      "imagePx": [
+        768,
+        416
+      ],
+      "anchorPx": [
+        0,
+        416
+      ],
+      "aboveFootprintPx": 32,
+      "doorAtPx": [
+        320,
+        416
+      ],
+      "socketPx": [
+        192,
+        32,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/workshop-a/shell.png",
+        "windows": "buildings/workshop-a/windows.png",
+        "door": "buildings/workshop-a/door.png",
+        "work-light": "buildings/workshop-a/work-light.png",
+        "mechanism": "buildings/workshop-a/mechanism.png"
+      },
+      "motion": {
+        "atlas": "workshop",
+        "boxPx": [
+          168,
+          240,
+          280,
+          80
+        ],
+        "stepMs": 82,
+        "durationMs": 2460
+      },
+      "proof": {
+        "working": "previews/workshop-a.webp",
+        "restUnlit": "previews/workshop-a-dark.png"
+      }
+    },
+    {
+      "id": "workshop-b",
+      "family": "workshop",
+      "variant": "B",
+      "name": "Double hood",
+      "cells": [
+        4,
+        2
+      ],
+      "imagePx": [
+        768,
+        384
+      ],
+      "anchorPx": [
+        0,
+        384
+      ],
+      "aboveFootprintPx": 0,
+      "doorAtPx": [
+        404,
+        384
+      ],
+      "socketPx": [
+        192,
+        0,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/workshop-b/shell.png",
+        "windows": "buildings/workshop-b/windows.png",
+        "door": "buildings/workshop-b/door.png",
+        "work-light": "buildings/workshop-b/work-light.png",
+        "mechanism": "buildings/workshop-b/mechanism.png"
+      },
+      "motion": {
+        "atlas": "workshop",
+        "boxPx": [
+          264,
+          196,
+          280,
+          80
+        ],
+        "stepMs": 92,
+        "durationMs": 2760
+      },
+      "proof": {
+        "working": "previews/workshop-b.webp",
+        "restUnlit": "previews/workshop-b-dark.png"
+      }
+    },
+    {
+      "id": "workshop-c",
+      "family": "workshop",
+      "variant": "C",
+      "name": "Suspended jaws",
+      "cells": [
+        4,
+        2
+      ],
+      "imagePx": [
+        768,
+        408
+      ],
+      "anchorPx": [
+        0,
+        408
+      ],
+      "aboveFootprintPx": 24,
+      "doorAtPx": [
+        384,
+        408
+      ],
+      "socketPx": [
+        192,
+        24,
+        384,
+        192
+      ],
+      "layers": {
+        "shell": "buildings/workshop-c/shell.png",
+        "windows": "buildings/workshop-c/windows.png",
+        "door": "buildings/workshop-c/door.png",
+        "work-light": "buildings/workshop-c/work-light.png",
+        "mechanism": "buildings/workshop-c/mechanism.png"
+      },
+      "motion": {
+        "atlas": "workshop",
+        "boxPx": [
+          244,
+          220,
+          280,
+          80
+        ],
+        "stepMs": 76,
+        "durationMs": 2280
+      },
+      "proof": {
+        "working": "previews/workshop-c.webp",
+        "restUnlit": "previews/workshop-c-dark.png"
+      }
+    },
+    {
+      "id": "hinge-house-a",
+      "family": "hinge-house",
+      "variant": "A",
+      "name": "Pivot court",
+      "cells": [
+        2,
+        3
+      ],
+      "imagePx": [
+        384,
+        624
+      ],
+      "anchorPx": [
+        0,
+        624
+      ],
+      "aboveFootprintPx": 48,
+      "doorAtPx": [
+        192,
+        624
+      ],
+      "socketPx": null,
+      "layers": {
+        "shell": "buildings/hinge-house-a/shell.png",
+        "windows": "buildings/hinge-house-a/windows.png",
+        "door": "buildings/hinge-house-a/door.png",
+        "work-light": "buildings/hinge-house-a/work-light.png",
+        "mechanism": "buildings/hinge-house-a/mechanism.png"
+      },
+      "motion": {
+        "atlas": "hinge-house",
+        "boxPx": [
+          48,
+          372,
+          288,
+          88
+        ],
+        "stepMs": 125,
+        "durationMs": 3750
+      },
+      "proof": {
+        "working": "previews/hinge-house-a.webp",
+        "restUnlit": "previews/hinge-house-a-dark.png"
+      }
+    },
+    {
+      "id": "hinge-house-b",
+      "family": "hinge-house",
+      "variant": "B",
+      "name": "Split tower",
+      "cells": [
+        2,
+        3
+      ],
+      "imagePx": [
+        384,
+        624
+      ],
+      "anchorPx": [
+        0,
+        624
+      ],
+      "aboveFootprintPx": 48,
+      "doorAtPx": [
+        192,
+        624
+      ],
+      "socketPx": null,
+      "layers": {
+        "shell": "buildings/hinge-house-b/shell.png",
+        "windows": "buildings/hinge-house-b/windows.png",
+        "door": "buildings/hinge-house-b/door.png",
+        "work-light": "buildings/hinge-house-b/work-light.png",
+        "mechanism": "buildings/hinge-house-b/mechanism.png"
+      },
+      "motion": {
+        "atlas": "hinge-house",
+        "boxPx": [
+          48,
+          396,
+          288,
+          88
+        ],
+        "stepMs": 135,
+        "durationMs": 4050
+      },
+      "proof": {
+        "working": "previews/hinge-house-b.webp",
+        "restUnlit": "previews/hinge-house-b-dark.png"
+      }
+    },
+    {
+      "id": "hinge-house-c",
+      "family": "hinge-house",
+      "variant": "C",
+      "name": "Spiral landing",
+      "cells": [
+        2,
+        3
+      ],
+      "imagePx": [
+        384,
+        624
+      ],
+      "anchorPx": [
+        0,
+        624
+      ],
+      "aboveFootprintPx": 48,
+      "doorAtPx": [
+        192,
+        624
+      ],
+      "socketPx": null,
+      "layers": {
+        "shell": "buildings/hinge-house-c/shell.png",
+        "windows": "buildings/hinge-house-c/windows.png",
+        "door": "buildings/hinge-house-c/door.png",
+        "work-light": "buildings/hinge-house-c/work-light.png",
+        "mechanism": "buildings/hinge-house-c/mechanism.png"
+      },
+      "motion": {
+        "atlas": "hinge-house",
+        "boxPx": [
+          48,
+          408,
+          288,
+          88
+        ],
+        "stepMs": 119,
+        "durationMs": 3570
+      },
+      "proof": {
+        "working": "previews/hinge-house-c.webp",
+        "restUnlit": "previews/hinge-house-c-dark.png"
+      }
+    }
+  ],
+  "connectors": {
+    "pier": {
+      "default": "pier-b",
+      "cellsWide": 1,
+      "maxCellsHigh": 3,
+      "placement": "back",
+      "stretchSection": "shaft",
+      "heightsDisplay": {
+        "single": [
+          25,
+          10
+        ],
+        "multiA": [
+          32,
+          10
+        ],
+        "multiB": [
+          49,
+          21
+        ]
+      }
+    },
+    "deck": {
+      "default": "deck-a",
+      "repeatX": 192,
+      "anchorPx": [
+        0,
+        0
+      ]
+    },
+    "bridge": {
+      "default": "bridge-b",
+      "maxSpan": 3,
+      "startPx": [
+        0,
+        28
+      ],
+      "endPx": [
+        576,
+        28
+      ],
+      "load": "pedestrians"
+    },
+    "stair": {
+      "default": "stair-b",
+      "startPx": [
+        0,
+        212
+      ],
+      "endPx": [
+        192,
+        20
+      ],
+      "repeatPx": [
+        192,
+        -192
+      ],
+      "mirror": "horizontal"
+    },
+    "lift": {
+      "default": "lift-a",
+      "placement": "front",
+      "axis": "grid line",
+      "cellsWide": 0,
+      "maxCellsHigh": 6,
+      "units": "display pixels relative to grid line at the lower floor. H is 48 times the number of levels. Y is the negative offset to a stop. C is the negative offset to the moving floor.",
+      "boxes": {
+        "head": [
+          -18,
+          "-H-21",
+          36,
+          10
+        ],
+        "guide": [
+          -17,
+          "-H-11",
+          34,
+          "H+11"
+        ],
+        "foot": [
+          -18,
+          -7,
+          36,
+          7
+        ],
+        "stop": [
+          -17,
+          "Y-1",
+          34,
+          4
+        ],
+        "cable": [
+          -0.5,
+          "-H-14",
+          1,
+          "H+C+1"
+        ],
+        "car": [
+          -15,
+          "C-19",
+          30,
+          19
+        ],
+        "car-light": [
+          -15,
+          "C-19",
+          30,
+          19
+        ],
+        "landingLeft": [
+          -39,
+          "Y-21",
+          31,
+          30
+        ],
+        "landingRight": [
+          10,
+          "Y-21",
+          31,
+          30
+        ]
+      }
+    }
+  },
+  "files": {
+    "modules": "layout/modules.json",
+    "growth": "layout/growth.json",
+    "gate": "layout/shoulders.json",
+    "pulse": "threshold/pulse-layout.json"
+  }
+}

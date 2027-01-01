@@ -1,0 +1,767 @@
+{
+  "unitPx": 48,
+  "artScale": 4,
+  "scenes": [
+    {
+      "id": 1,
+      "label": "Foundry over Glasshouse",
+      "layout": "right",
+      "width": 9,
+      "top": 5,
+      "build": [
+        [
+          "mb",
+          0,
+          0
+        ],
+        [
+          "gb",
+          4,
+          0
+        ],
+        [
+          "fb",
+          4,
+          2
+        ]
+      ],
+      "gals": [
+        [
+          4,
+          0,
+          2,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          8,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Mask House over Glasshouse",
+      "layout": "right",
+      "width": 9,
+      "top": 5,
+      "build": [
+        [
+          "fc",
+          0,
+          0
+        ],
+        [
+          "gc",
+          4,
+          0
+        ],
+        [
+          "ma",
+          4,
+          2
+        ]
+      ],
+      "gals": [
+        [
+          4,
+          0,
+          2,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          8,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Foundry across the join",
+      "layout": "span",
+      "width": 9,
+      "top": 6,
+      "build": [
+        [
+          "gb",
+          0,
+          0
+        ],
+        [
+          "ma",
+          4,
+          0
+        ],
+        [
+          "fb",
+          2,
+          3
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Mask House across the join",
+      "layout": "span",
+      "width": 9,
+      "top": 6,
+      "build": [
+        [
+          "gc",
+          0,
+          0
+        ],
+        [
+          "fc",
+          4,
+          0
+        ],
+        [
+          "ma",
+          2,
+          3
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Glasshouse over two workshops",
+      "layout": "span",
+      "width": 9,
+      "top": 5,
+      "build": [
+        [
+          "mb",
+          0,
+          0
+        ],
+        [
+          "fb",
+          4,
+          0
+        ],
+        [
+          "gc",
+          2,
+          3
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Original rooflines",
+      "layout": "span",
+      "width": 9,
+      "top": 5,
+      "build": [
+        [
+          "fa",
+          0,
+          0
+        ],
+        [
+          "ma",
+          4,
+          0
+        ],
+        [
+          "ga",
+          2,
+          3
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Lantern base",
+      "layout": "tower",
+      "width": 5,
+      "top": 8,
+      "build": [
+        [
+          "gc",
+          0,
+          0
+        ],
+        [
+          "ma",
+          0,
+          2
+        ],
+        [
+          "fc",
+          0,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          4,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Water gardens below",
+      "layout": "tower",
+      "width": 5,
+      "top": 8,
+      "build": [
+        [
+          "gb",
+          0,
+          0
+        ],
+        [
+          "fb",
+          0,
+          2
+        ],
+        [
+          "mc",
+          0,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          4,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Glasshouse in the middle",
+      "layout": "tower",
+      "width": 5,
+      "top": 8,
+      "build": [
+        [
+          "mb",
+          0,
+          0
+        ],
+        [
+          "gb",
+          0,
+          3
+        ],
+        [
+          "fb",
+          0,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          4,
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Gardens over the Crucible",
+      "layout": "tower",
+      "width": 5,
+      "top": 8,
+      "build": [
+        [
+          "fc",
+          0,
+          0
+        ],
+        [
+          "ga",
+          0,
+          3
+        ],
+        [
+          "ma",
+          0,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          2,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          4,
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "label": "Lantern roof",
+      "layout": "tower",
+      "width": 5,
+      "top": 8,
+      "build": [
+        [
+          "ma",
+          0,
+          0
+        ],
+        [
+          "fb",
+          0,
+          3
+        ],
+        [
+          "gc",
+          0,
+          6
+        ]
+      ],
+      "gals": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          4,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "label": "Vaulted roof",
+      "layout": "tower",
+      "width": 5,
+      "top": 8,
+      "build": [
+        [
+          "fb",
+          0,
+          0
+        ],
+        [
+          "mc",
+          0,
+          3
+        ],
+        [
+          "ga",
+          0,
+          6
+        ]
+      ],
+      "gals": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [],
+      "hoist": [
+        [
+          4,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "label": "Foundry terraces",
+      "layout": "steps",
+      "width": 9,
+      "top": 8,
+      "build": [
+        [
+          "gc",
+          0,
+          0
+        ],
+        [
+          "mb",
+          2,
+          2
+        ],
+        [
+          "fb",
+          4,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          2,
+          "base"
+        ],
+        [
+          4,
+          2,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "label": "Mask House terraces",
+      "layout": "steps",
+      "width": 9,
+      "top": 8,
+      "build": [
+        [
+          "gb",
+          0,
+          0
+        ],
+        [
+          "fa",
+          2,
+          2
+        ],
+        [
+          "ma",
+          4,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          2,
+          "base"
+        ],
+        [
+          4,
+          2,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          2
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "label": "Middle garden",
+      "layout": "steps",
+      "width": 9,
+      "top": 8,
+      "build": [
+        [
+          "fc",
+          0,
+          0
+        ],
+        [
+          "ga",
+          2,
+          3
+        ],
+        [
+          "mc",
+          4,
+          5
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          2,
+          "l"
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          5,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "label": "Climb to the lanterns",
+      "layout": "steps",
+      "width": 9,
+      "top": 8,
+      "build": [
+        [
+          "fa",
+          0,
+          0
+        ],
+        [
+          "mb",
+          2,
+          3
+        ],
+        [
+          "gc",
+          4,
+          6
+        ]
+      ],
+      "gals": [
+        [
+          2,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          3,
+          "l"
+        ]
+      ],
+      "arches": [
+        [
+          6,
+          0,
+          3
+        ]
+      ],
+      "hoist": [
+        [
+          8,
+          6,
+          3
+        ]
+      ]
+    }
+  ],
+  "cityStudy": {
+    "leftOrigin": [
+      190,
+      647
+    ],
+    "rightOrigin": [
+      1098,
+      647
+    ],
+    "left": [
+      "mc",
+      "fa",
+      "gc",
+      "ga",
+      "fb"
+    ],
+    "right": [
+      "ga",
+      "gb",
+      "fc",
+      "ma",
+      "gc"
+    ],
+    "order": "Street pair left to right, middle pair left to right, highest building"
+  }
+}

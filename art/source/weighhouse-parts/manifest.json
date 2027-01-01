@@ -1,0 +1,2594 @@
+{
+  "job": "Direct request · The Weighhouse · modular city artwork and working buildings",
+  "method": "Derived from the existing project artwork. Separate alpha layers, hand-positioned mechanical sequences, matched lit and unlit frames, registered crops and cutouts. No new image generation. Original generation prompts remain in the source manifests on this branch.",
+  "sourceManifests": [
+    "art/concepts/a1-threshold/manifest.json",
+    "art/concepts/babba-terraces/manifest.json",
+    "art/concepts/base-city/manifest.json",
+    "art/concepts/connecting-structures/manifest.json",
+    "art/concepts/district-fittings/manifest.json",
+    "art/concepts/facade-lifts/manifest.json",
+    "art/concepts/gate-growth/manifest.json",
+    "art/concepts/six-districts/manifest.json",
+    "art/concepts/weighhouse-at-height/manifest.json"
+  ],
+  "items": [
+    {
+      "file": "additions/akhu-academy-a.png",
+      "subject": "additions · akhu academy a",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "aebf7e4ab2eaf743490a40e541e02c0287a13a7b37e744b9bd2b543cd1303725"
+    },
+    {
+      "file": "additions/akhu-academy-b.png",
+      "subject": "additions · akhu academy b",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "10c82d646ee62181fb935cd9481c7b8439567d8350144785f27fe017da60b63f"
+    },
+    {
+      "file": "additions/side-room-a.png",
+      "subject": "additions · side room a",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "236b135c8abbf5f5f96b6321716a16d1d50a0d8e88f310e15f8b77dc4214df4d"
+    },
+    {
+      "file": "additions/side-room-b.png",
+      "subject": "additions · side room b",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "e76b08a80c9636ffdae763e51cf4f92ec8d7e4d533dc592871a8522a787ce5de"
+    },
+    {
+      "file": "additions/small-bed-a.png",
+      "subject": "additions · small bed a",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "ef0070aa8560fc6b0c3062bf31e9b5365dd5652093c8741b25e827f9fb861d6d"
+    },
+    {
+      "file": "additions/small-bed-b.png",
+      "subject": "additions · small bed b",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "64c8261a8097d9665f95824d79fd774baf588fc4b20ea31dc56b51f23143aeb7"
+    },
+    {
+      "file": "connectors/bridge-a.png",
+      "subject": "connectors · bridge a",
+      "size": [
+        576,
+        64
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "77e8c92b98d555dd174d174120ea854bb065a1cd9ceeb4ea81110f8f28796e91"
+    },
+    {
+      "file": "connectors/bridge-b.png",
+      "subject": "connectors · bridge b",
+      "size": [
+        576,
+        64
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "21d3dd2256d717e41f49dab9849fce622c9897cfb87be8736e534ec9e5b89000"
+    },
+    {
+      "file": "connectors/deck-a.png",
+      "subject": "connectors · deck a",
+      "size": [
+        192,
+        32
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "82da31716f5add8a4f84be981aa724175c60653d8b68c9a71c983e0ed4a0df24"
+    },
+    {
+      "file": "connectors/deck-b.png",
+      "subject": "connectors · deck b",
+      "size": [
+        192,
+        32
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "a4cf6a8ab6941aba3516a8bde82f7663d0bc5d038ebe65b9ce5ecbae50878f2c"
+    },
+    {
+      "file": "connectors/lift-a.png",
+      "subject": "connectors · lift a",
+      "size": [
+        192,
+        1152
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "79cb4353b572e2b01805a3848c981b478370fd3a0f4e14df7e22feb2629f1614"
+    },
+    {
+      "file": "connectors/lift-b.png",
+      "subject": "connectors · lift b",
+      "size": [
+        192,
+        1152
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "62f417db99cf98b268a21f6a242cd02f7a7ebd020d1e38b43533f8333968a577"
+    },
+    {
+      "file": "connectors/pier-a.png",
+      "subject": "connectors · pier a",
+      "size": [
+        192,
+        576
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "7f35e8321b0a8fafa1f7d34bd3be23bdfe57ff9815028e972f2271c5afd8eaf6"
+    },
+    {
+      "file": "connectors/pier-b.png",
+      "subject": "connectors · pier b",
+      "size": [
+        192,
+        576
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "44ac9fccacedaaf9aef657e12fa9538382f97429ffd25a2cc979ded4eb79e70a"
+    },
+    {
+      "file": "connectors/stair-a.png",
+      "subject": "connectors · stair a",
+      "size": [
+        192,
+        256
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "12a4ab2f51e78116e67f03f61c7c88f4d574e5e5b88b70fdefb804d8129ff7b4"
+    },
+    {
+      "file": "connectors/stair-b.png",
+      "subject": "connectors · stair b",
+      "size": [
+        192,
+        256
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "d6f4086aa1803f0161c45e9613379154e3e43d867bdc1ee93e7297a122bd9821"
+    },
+    {
+      "file": "edges/cascade.png",
+      "subject": "edges · cascade",
+      "size": [
+        416,
+        184
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "e9707f7386f4088a8d2430ae64c17bbdc36924b227ddee311b38ce9de6962a1d"
+    },
+    {
+      "file": "edges/landing.png",
+      "subject": "edges · landing",
+      "size": [
+        160,
+        160
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "53279d893f922b354f546ce8f2a76b25d4689bb63b196133f51e373f99b0d978"
+    },
+    {
+      "file": "edges/stairfront.png",
+      "subject": "edges · stairfront",
+      "size": [
+        432,
+        176
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "b6171fa2f2ca775f87439f5a89311ac59324e7f06ec94b55d2f133a857aa0bf0"
+    },
+    {
+      "file": "edges/terrace.png",
+      "subject": "edges · terrace",
+      "size": [
+        544,
+        252
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "8c89ad6397fe3332fde0cff6c7ca2f6152e5c61ca9cc6095d2dbc338745c1ad8"
+    },
+    {
+      "file": "masonry/gallery.png",
+      "subject": "masonry · gallery",
+      "size": [
+        768,
+        576
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "536db4751fd30e641f2c20a062503fc57d6955d2333b654e470b760cb330ce62"
+    },
+    {
+      "file": "masonry/lift.png",
+      "subject": "masonry · lift",
+      "size": [
+        192,
+        768
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "c71d1b04ba8e1041633846c37343d0abd0655e3a89e951befc49543a201a0a70"
+    },
+    {
+      "file": "masonry/side-arch.png",
+      "subject": "masonry · side arch",
+      "size": [
+        384,
+        620
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "bb33ebac24bec473210066bbbd42d0f7f2f57a8615413664c5fb852e6cbe5ff7"
+    },
+    {
+      "file": "previews/archive-a-dark.png",
+      "subject": "previews · archive a dark",
+      "size": [
+        192,
+        162
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "7a870c59d9d32efb61ea7d9b072e46d2759bcaaaa346d52377956e0cf09ff206"
+    },
+    {
+      "file": "previews/archive-a.webp",
+      "subject": "previews · archive a",
+      "size": [
+        192,
+        162
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "7621b56a7b7466fd2409b07f9b213351079364738146e508bda400aec5a71104",
+      "frames": 30,
+      "stepMs": 106
+    },
+    {
+      "file": "previews/archive-b-dark.png",
+      "subject": "previews · archive b dark",
+      "size": [
+        192,
+        158
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "f6037fe08de5a18b223efa49a8835f170ffd91c78becd6f34b41db33786804d4"
+    },
+    {
+      "file": "previews/archive-b.webp",
+      "subject": "previews · archive b",
+      "size": [
+        192,
+        158
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "8291bd0fb11a81df039d8b2ec8552a78d7d9e6066d9ed3bc49f68dacabbb30ca",
+      "frames": 30,
+      "stepMs": 116
+    },
+    {
+      "file": "previews/archive-c-dark.png",
+      "subject": "previews · archive c dark",
+      "size": [
+        192,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "9eaa880889f8187f01d8d6057a06af5fa1ff0da774c15d9f2f9d9405b82f547d"
+    },
+    {
+      "file": "previews/archive-c.webp",
+      "subject": "previews · archive c",
+      "size": [
+        192,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "5455ba008c282d47f6828be052280abe275a1c02f88594674895f7bac72feaf4",
+      "frames": 30,
+      "stepMs": 100
+    },
+    {
+      "file": "previews/foundry-a-dark.png",
+      "subject": "previews · foundry a dark",
+      "size": [
+        192,
+        168
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "a460e5bfe733198e3245f45e6fc7318bd197fad4c91f62356942f291b13d041c"
+    },
+    {
+      "file": "previews/foundry-a.webp",
+      "subject": "previews · foundry a",
+      "size": [
+        192,
+        168
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "e68ff86fed70e86334488f92d8de0a80f88540d96f7011535e44161b249ad97f",
+      "frames": 30,
+      "stepMs": 74
+    },
+    {
+      "file": "previews/foundry-b-dark.png",
+      "subject": "previews · foundry b dark",
+      "size": [
+        192,
+        166
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "671b43bdf183fe338faa6c42edf8f2f48f91289af71bfeee98498dd1e72949f9"
+    },
+    {
+      "file": "previews/foundry-b.webp",
+      "subject": "previews · foundry b",
+      "size": [
+        192,
+        166
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "2f83a34d9fe664c5fae2bcc55cc5887a52610ad9c0a5d3d64718e52c9c62eea0",
+      "frames": 30,
+      "stepMs": 84
+    },
+    {
+      "file": "previews/foundry-c-dark.png",
+      "subject": "previews · foundry c dark",
+      "size": [
+        192,
+        160
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "f4091937bb7913f033b1819c78f0c09516394f858f7d0815cdf4bc145ba93acc"
+    },
+    {
+      "file": "previews/foundry-c.webp",
+      "subject": "previews · foundry c",
+      "size": [
+        192,
+        160
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "fa01049e300172024080251dc34dd8dc4ab9c332f4f714090d8e7b56f0b2f2e3",
+      "frames": 30,
+      "stepMs": 68
+    },
+    {
+      "file": "previews/glasshouse-a-dark.png",
+      "subject": "previews · glasshouse a dark",
+      "size": [
+        192,
+        96
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "0a4e75869fb5db2b2fcc789adfe2da41ab9dd5a4af0b2d58f3ed3c1b17c79fd9"
+    },
+    {
+      "file": "previews/glasshouse-a.webp",
+      "subject": "previews · glasshouse a",
+      "size": [
+        192,
+        96
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "84dc47bedde7ef3af34f98eaf4142139cd1611b06f30f5ab675be0ca226e198f",
+      "frames": 30,
+      "stepMs": 110
+    },
+    {
+      "file": "previews/glasshouse-b-dark.png",
+      "subject": "previews · glasshouse b dark",
+      "size": [
+        192,
+        106
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "acd8cd55c66e56cd6ad04fce4b36e0d3df0e11b6ac2e8b8e175f2d6a81552317"
+    },
+    {
+      "file": "previews/glasshouse-b.webp",
+      "subject": "previews · glasshouse b",
+      "size": [
+        192,
+        106
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "b64fe014a2fe6e0d88922562fd24b54919a0bed5eb43c980d85e7d9a81328b99",
+      "frames": 30,
+      "stepMs": 120
+    },
+    {
+      "file": "previews/glasshouse-c-dark.png",
+      "subject": "previews · glasshouse c dark",
+      "size": [
+        192,
+        102
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "53bf7d3bcfe2781b7ee2fbd5cac01ab185af12b8b5290e3618a8557358166f31"
+    },
+    {
+      "file": "previews/glasshouse-c.webp",
+      "subject": "previews · glasshouse c",
+      "size": [
+        192,
+        102
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "a4a9167b959ad9e289cea7624825accb7a579c4c6191c8d004583360418a8f73",
+      "frames": 30,
+      "stepMs": 104
+    },
+    {
+      "file": "previews/hinge-house-a-dark.png",
+      "subject": "previews · hinge house a dark",
+      "size": [
+        96,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "ae109a57973049baff1ac985836e051cac6fe77ecad62ccddc8b86b8a145b2e2"
+    },
+    {
+      "file": "previews/hinge-house-a.webp",
+      "subject": "previews · hinge house a",
+      "size": [
+        96,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "7fe68cea2bb7d18adde2cbb099efa62656a889871d184ecb9198dde4a3b8e5f9",
+      "frames": 30,
+      "stepMs": 125
+    },
+    {
+      "file": "previews/hinge-house-b-dark.png",
+      "subject": "previews · hinge house b dark",
+      "size": [
+        96,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "a20450adc1d76f42c37ec0d41078c55b0f1d1e5de43e197224aa5bc2464d9347"
+    },
+    {
+      "file": "previews/hinge-house-b.webp",
+      "subject": "previews · hinge house b",
+      "size": [
+        96,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "cb9026ea32fe1814d587707690c7e748ddef5852efff56f932cda68a18ec6fff",
+      "frames": 30,
+      "stepMs": 135
+    },
+    {
+      "file": "previews/hinge-house-c-dark.png",
+      "subject": "previews · hinge house c dark",
+      "size": [
+        96,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "17aa8ec9dc32bd14c84b0c57ba13197032b610aa6633cf5c64730af362c2e81a"
+    },
+    {
+      "file": "previews/hinge-house-c.webp",
+      "subject": "previews · hinge house c",
+      "size": [
+        96,
+        156
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "a26d3cc14ab28b2f5ecbfd8f32581c82b41868b13c81e7113234bc058c0fc3b2",
+      "frames": 30,
+      "stepMs": 119
+    },
+    {
+      "file": "previews/mask-house-a-dark.png",
+      "subject": "previews · mask house a dark",
+      "size": [
+        192,
+        162
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "e6ebd21a52a5ab09d07e362a353e0e774b3d7311b09ce2e01a0d79453d7b1112"
+    },
+    {
+      "file": "previews/mask-house-a.webp",
+      "subject": "previews · mask house a",
+      "size": [
+        192,
+        162
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "a77b028c093e46364637965f42813809d8040e79bd52404a88029cf8c0965865",
+      "frames": 30,
+      "stepMs": 96
+    },
+    {
+      "file": "previews/mask-house-b-dark.png",
+      "subject": "previews · mask house b dark",
+      "size": [
+        192,
+        165
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "4ebb9a5a6dbd61dd5fc0d0e1e5e64a4ba67bd621bf9041d5d956119016102569"
+    },
+    {
+      "file": "previews/mask-house-b.webp",
+      "subject": "previews · mask house b",
+      "size": [
+        192,
+        165
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "1ec2f90beef69d3666ca3fac1343d1a13106aa5d75acc51bc557aabdbafc4c5e",
+      "frames": 30,
+      "stepMs": 106
+    },
+    {
+      "file": "previews/mask-house-c-dark.png",
+      "subject": "previews · mask house c dark",
+      "size": [
+        192,
+        152
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "87abd4b398cd855debd168960767d23fff335d879e1b6fd53ec68ff8e4efe0c6"
+    },
+    {
+      "file": "previews/mask-house-c.webp",
+      "subject": "previews · mask house c",
+      "size": [
+        192,
+        152
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "096ca800b2d2acd9da717fd5967958296467062da8b05f95665396becc42661f",
+      "frames": 30,
+      "stepMs": 90
+    },
+    {
+      "file": "previews/workshop-a-dark.png",
+      "subject": "previews · workshop a dark",
+      "size": [
+        192,
+        104
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "67a2a9254c5219b3534afd3a8e86df32539ee2b3bc3dc6e61bba66ded4491cd6"
+    },
+    {
+      "file": "previews/workshop-a.webp",
+      "subject": "previews · workshop a",
+      "size": [
+        192,
+        104
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "f729ab17c17b01084cc398a084a93b977afd2be17af0113720ba03a562f20419",
+      "frames": 30,
+      "stepMs": 82
+    },
+    {
+      "file": "previews/workshop-b-dark.png",
+      "subject": "previews · workshop b dark",
+      "size": [
+        192,
+        96
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "0c7a9df3838791453fbe20a82399458525c95d5fbae14f8e9da227835d0eb1dd"
+    },
+    {
+      "file": "previews/workshop-b.webp",
+      "subject": "previews · workshop b",
+      "size": [
+        192,
+        96
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "1058f0ea2f52216d7a2e47d6b83cf4eb72d916a5b55e301eec508c7952c80a2e",
+      "frames": 30,
+      "stepMs": 92
+    },
+    {
+      "file": "previews/workshop-c-dark.png",
+      "subject": "previews · workshop c dark",
+      "size": [
+        192,
+        102
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "b7a7448c9565f22723802f12fb5885e27c3e05478e821f93a910279f0f855fb1"
+    },
+    {
+      "file": "previews/workshop-c.webp",
+      "subject": "previews · workshop c",
+      "size": [
+        192,
+        102
+      ],
+      "prompt": null,
+      "notes": "Game-size proof only. Use layered pieces to vary the state.",
+      "sha256": "7ae2e4af49e5efe12d63f38cdaba7f4806aa2b6e457644fffd1e83563ece2603",
+      "frames": 30,
+      "stepMs": 76
+    },
+    {
+      "file": "shoulders/balance.png",
+      "subject": "shoulders · balance",
+      "size": [
+        336,
+        1872
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "d9002dd06f143645b549065766358dabbacb5d0768f739fde40912a6a66a660a"
+    },
+    {
+      "file": "shoulders/bearing.png",
+      "subject": "shoulders · bearing",
+      "size": [
+        512,
+        452
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "62bf39140783c962ebbf34b6b2a7bd84aaaa068fbaf7effc85b6a1e2436e2ac9"
+    },
+    {
+      "file": "shoulders/furnace-vents.png",
+      "subject": "shoulders · furnace vents",
+      "size": [
+        852,
+        396
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "9c71d26b16dbb0f120e6042c100d44967e010b209f63876edb2f2c6b76df05ea"
+    },
+    {
+      "file": "shoulders/landing-arch.png",
+      "subject": "shoulders · landing arch",
+      "size": [
+        752,
+        312
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "85b87f65cb140274d626003632b649ae62fc8b56114b3a0d17424d6d9303b2cd"
+    },
+    {
+      "file": "shoulders/pylon-gallery.png",
+      "subject": "shoulders · pylon gallery",
+      "size": [
+        280,
+        1240
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "9a74daf32a12c9d2caeace1e703c365126c099aabb3fe68816397dd5bf6cb810"
+    },
+    {
+      "file": "shoulders/spillway.png",
+      "subject": "shoulders · spillway",
+      "size": [
+        344,
+        1056
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "f6ea4334dd0c7be0ce886b15a229636df1783726f244bb9eb028a6331e38c40d"
+    },
+    {
+      "file": "threshold/base.png",
+      "subject": "threshold · base",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "567281be531402684f30dd211f09340e00bf813e00b5ea62c63be068a98ef2fd"
+    },
+    {
+      "file": "threshold/inlays.png",
+      "subject": "threshold · inlays",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "4d9b3d28320d4b944755f368c6a3a0d41fa0e700411955a430d5bc355d82047b"
+    },
+    {
+      "file": "threshold/lock-light.png",
+      "subject": "threshold · lock light",
+      "size": [
+        32,
+        84
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "680b65a87e164265a176e4914c0a030a6cfefbb855eacfeff54d43ca2944697e"
+    },
+    {
+      "file": "threshold/lock-seat.png",
+      "subject": "threshold · lock seat",
+      "size": [
+        11,
+        37
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "fb2c5878a434e10de79f63c13e31aa9f35552cbcf2a4e6c3f81934b0e005159b"
+    },
+    {
+      "file": "threshold/lock-slide.png",
+      "subject": "threshold · lock slide",
+      "size": [
+        32,
+        84
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "70bf97372fd78502af2d954f003214e67923855f1f7a1167fd5f8dbbb3f0d3d5"
+    },
+    {
+      "file": "threshold/rail-east.png",
+      "subject": "threshold · rail east",
+      "size": [
+        712,
+        66
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "21636c61afff2a6c49d8a65d34a67de91badc5f2ec2585a657c205de9774ad4a"
+    },
+    {
+      "file": "threshold/rail-west.png",
+      "subject": "threshold · rail west",
+      "size": [
+        711,
+        66
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "f6a9c180a91952be361fc0d32aeef68a2607905ef236ff2d48baa61fd834bf68"
+    },
+    {
+      "file": "threshold/shutter-east.png",
+      "subject": "threshold · shutter east",
+      "size": [
+        77,
+        2088
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "118e0335023a683027b44bb2bb3f69781259613c19f7ab28f1e86a4ed2601ecb"
+    },
+    {
+      "file": "threshold/shutter-west.png",
+      "subject": "threshold · shutter west",
+      "size": [
+        77,
+        2088
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "28aacb7347032e7585714b956636be484c7d64494d798f26be164c9920308389"
+    },
+    {
+      "file": "threshold/treads.png",
+      "subject": "threshold · treads",
+      "size": [
+        122,
+        64
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "7c75990981eb4bd094865e397534fef1f97bafd65c93203c1cfe2cbe15271754"
+    },
+    {
+      "file": "threshold/weight-cable.png",
+      "subject": "threshold · weight cable",
+      "size": [
+        12,
+        232
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "c589250a3927f369f6dacb77b094eec40b222df637b15286c47271770d46a6b6"
+    },
+    {
+      "file": "threshold/weight-east.png",
+      "subject": "threshold · weight east",
+      "size": [
+        34,
+        103
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "838e4706e2a71a5486c3cf3830af53a528fc77a1fb033574a3480a973128c513"
+    },
+    {
+      "file": "threshold/weight-west.png",
+      "subject": "threshold · weight west",
+      "size": [
+        34,
+        103
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "6b7431998070a3eafae8eee3a2fd54b9e8000485a62d93046a285d54a809f6b4"
+    },
+    {
+      "file": "tools/jaw.png",
+      "subject": "tools · jaw",
+      "size": [
+        172,
+        68
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "aaaf0a2b0dd0a79d58a5e20bf973be5c1668ddcbc402c92e2fad7f93742bb4d3"
+    },
+    {
+      "file": "tools/mould.png",
+      "subject": "tools · mould",
+      "size": [
+        56,
+        164
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "e4b7c05de62c6cd0a775fc0fb3700a2042922965028fae6fd2c44877c199bde6"
+    },
+    {
+      "file": "tools/press.png",
+      "subject": "tools · press",
+      "size": [
+        152,
+        172
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "575aa4557668f01060dfe1552db43a1529835f00134164c2d7196d979bebfb3f"
+    },
+    {
+      "file": "tools/reader.png",
+      "subject": "tools · reader",
+      "size": [
+        60,
+        208
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "95291ac4a3f67c7e2896641937a16f300fce90fb7c85331f9308e892f4ee7b90"
+    },
+    {
+      "file": "tools/vent-fin.png",
+      "subject": "tools · vent fin",
+      "size": [
+        196,
+        148
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "ccf6679b6b2d4e2ce193a7990d30861b4c6a40b9d5cdc8e6b25078a9e91e2a36"
+    },
+    {
+      "file": "additions/layers/akhu-academy-a-light.png",
+      "subject": "additions · layers · akhu academy a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "ffb1294eefafcbe959d4b9fa3b7d5e4f2484790d1a58a9a9781f181a89b6eeab"
+    },
+    {
+      "file": "additions/layers/akhu-academy-a-shell.png",
+      "subject": "additions · layers · akhu academy a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "74d3db9b90e77541a120d993634e20f74bcb80fd6f4e272e94614b5eb3ec1d89"
+    },
+    {
+      "file": "additions/layers/akhu-academy-b-light.png",
+      "subject": "additions · layers · akhu academy b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "312ef56e638de5eace1f7a04cb6233bca83cc51385d458d9d0e48f4754ff4346"
+    },
+    {
+      "file": "additions/layers/akhu-academy-b-shell.png",
+      "subject": "additions · layers · akhu academy b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "950b2bfde752f6cbbcc32cea4a4ab22fa2dfc99ade59a43d1701d69d703ad3d0"
+    },
+    {
+      "file": "additions/layers/side-room-a-light.png",
+      "subject": "additions · layers · side room a light",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "507dcb48d14392c356df09243e0199c8d022b34bb26bc286be63a08c413667ab"
+    },
+    {
+      "file": "additions/layers/side-room-a-shell.png",
+      "subject": "additions · layers · side room a shell",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "2b265b3db282c94ef693895a391da1237c86415fd8ec502777271b26f2ca71c9"
+    },
+    {
+      "file": "additions/layers/side-room-b-light.png",
+      "subject": "additions · layers · side room b light",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "232aa62625986a87f43b7d4e38782344e3da65d43c779abbd84f89f9ded96331"
+    },
+    {
+      "file": "additions/layers/side-room-b-shell.png",
+      "subject": "additions · layers · side room b shell",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "fab88900353bb2272308782c09b87762f2ba04501a7831cc0bc3d891f7ea8e41"
+    },
+    {
+      "file": "additions/layers/small-bed-a-light.png",
+      "subject": "additions · layers · small bed a light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "8d292ba8afffc01336cd9bcc3fd5301f99d0b855a59b6a33feaab77b020154b2"
+    },
+    {
+      "file": "additions/layers/small-bed-a-shell.png",
+      "subject": "additions · layers · small bed a shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "60f6e027152ca78806da4119a68bb6a8f4eeb8e6f77c6f4d66e685569f8fb0d6"
+    },
+    {
+      "file": "additions/layers/small-bed-b-light.png",
+      "subject": "additions · layers · small bed b light",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "b42df69ef5cb382db1cefdc109b8e6b959a90847713ee7a8a9b304111fef8c62"
+    },
+    {
+      "file": "additions/layers/small-bed-b-shell.png",
+      "subject": "additions · layers · small bed b shell",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": null,
+      "notes": "Check for overlap with host work cues.",
+      "sha256": "f030feafdf8bcf52b3e573b49a75acdff4def8a128ceb7e8b80ee03e1e899c5d"
+    },
+    {
+      "file": "buildings/archive-a/door.png",
+      "subject": "buildings · archive a · door",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "4ce8d8bec24fdc32bb1169a02b325f5c73d6b1ba65b827dd561bfb0d6f1c0277"
+    },
+    {
+      "file": "buildings/archive-a/mechanism.png",
+      "subject": "buildings · archive a · mechanism",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "0b8b195e984c5337ddb448841a80041f7209172a7196a51ca51950274a5899dc"
+    },
+    {
+      "file": "buildings/archive-a/shell.png",
+      "subject": "buildings · archive a · shell",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "e378cb2d625e44accddda754c56aa418b0e841778f92638c4c3c7fd9e1a93d47"
+    },
+    {
+      "file": "buildings/archive-a/windows.png",
+      "subject": "buildings · archive a · windows",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ee81d1b487124299d48984a8b231d1705211f1a2fd278c160deff22291a008af"
+    },
+    {
+      "file": "buildings/archive-a/work-light.png",
+      "subject": "buildings · archive a · work light",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "d8c96b176e6aff9174c93073cb53ce865e4118987d1faa5aab01ac11eb119b0d"
+    },
+    {
+      "file": "buildings/archive-b/door.png",
+      "subject": "buildings · archive b · door",
+      "size": [
+        768,
+        632
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a20811d47fd4a1e41656fc772b32cfc576f5c9773f8589caa36f32f93a290ea2"
+    },
+    {
+      "file": "buildings/archive-b/mechanism.png",
+      "subject": "buildings · archive b · mechanism",
+      "size": [
+        768,
+        632
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ff72365c82600b54871b1011d69c8d3b2f4e18afe7cea28ac2dd1de51a2caeb1"
+    },
+    {
+      "file": "buildings/archive-b/shell.png",
+      "subject": "buildings · archive b · shell",
+      "size": [
+        768,
+        632
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "75bc82726e2ee62aea7b32e754c681c6413c53eb4e6feb3c0f2081afa2d83e32"
+    },
+    {
+      "file": "buildings/archive-b/windows.png",
+      "subject": "buildings · archive b · windows",
+      "size": [
+        768,
+        632
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "e3fd3eeb26d8d96a6d95a4cd4be8921c90ddb6758fa19c8abb4368ac00c00757"
+    },
+    {
+      "file": "buildings/archive-b/work-light.png",
+      "subject": "buildings · archive b · work light",
+      "size": [
+        768,
+        632
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "391677fa46b780a4197f61303949c0a8ff7424858ecbb4b85bb93cf2e85c3f74"
+    },
+    {
+      "file": "buildings/archive-c/door.png",
+      "subject": "buildings · archive c · door",
+      "size": [
+        768,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a16f8e8d133e1b57afb30a5703dea3a1008e55d0135dd2413734b5746ca058df"
+    },
+    {
+      "file": "buildings/archive-c/mechanism.png",
+      "subject": "buildings · archive c · mechanism",
+      "size": [
+        768,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "9e441613c0f66cc2a31adc0950a75519a6be891de15607dcbd9f312ecbff460d"
+    },
+    {
+      "file": "buildings/archive-c/shell.png",
+      "subject": "buildings · archive c · shell",
+      "size": [
+        768,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "34d5ec3567500e8191f18a65836851e458f83c2f05abaffdf721f0c875ec81f7"
+    },
+    {
+      "file": "buildings/archive-c/windows.png",
+      "subject": "buildings · archive c · windows",
+      "size": [
+        768,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ff026c9e152a20a0c310cac94917fef93779eb0d7ee50cede708fd45ce877bb0"
+    },
+    {
+      "file": "buildings/archive-c/work-light.png",
+      "subject": "buildings · archive c · work light",
+      "size": [
+        768,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "91a0ad4f27a0a72075d467e59c8316d50f61756b66e434ef3540e582849f4b9c"
+    },
+    {
+      "file": "buildings/foundry-a/door.png",
+      "subject": "buildings · foundry a · door",
+      "size": [
+        768,
+        672
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "f483e4fdce45c8fe0a6db31ae9addb3c3e7e1bb0b5271974938b12baa5412eb6"
+    },
+    {
+      "file": "buildings/foundry-a/mechanism.png",
+      "subject": "buildings · foundry a · mechanism",
+      "size": [
+        768,
+        672
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "c5e4441ff2675c1cf663268af38ec65307cf67b6cd90075f750348d365ae2f42"
+    },
+    {
+      "file": "buildings/foundry-a/shell.png",
+      "subject": "buildings · foundry a · shell",
+      "size": [
+        768,
+        672
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "531da6c220ad120f3c56948be2ad6c77123739fd8e8c7d2798f3803a7534d8fe"
+    },
+    {
+      "file": "buildings/foundry-a/windows.png",
+      "subject": "buildings · foundry a · windows",
+      "size": [
+        768,
+        672
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "66c8d23f3605a4a75f0239cf24bc859aaebfde0732e33080b6fc47dd412b02a2"
+    },
+    {
+      "file": "buildings/foundry-a/work-light.png",
+      "subject": "buildings · foundry a · work light",
+      "size": [
+        768,
+        672
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ea954dbe80d2e070fdbb5d346afe2a3b8365353b92e3e2ed6508947bf72aaea4"
+    },
+    {
+      "file": "buildings/foundry-b/door.png",
+      "subject": "buildings · foundry b · door",
+      "size": [
+        768,
+        664
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "2e97660908a0623f3cd2aeb4de1b735dae0ba6aaef2eccdfdbba699074eab9c6"
+    },
+    {
+      "file": "buildings/foundry-b/mechanism.png",
+      "subject": "buildings · foundry b · mechanism",
+      "size": [
+        768,
+        664
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "efd11c00e44564c352a2cc6dc0247edfdcf8c3f6347e88c25c08eecc70f69af7"
+    },
+    {
+      "file": "buildings/foundry-b/shell.png",
+      "subject": "buildings · foundry b · shell",
+      "size": [
+        768,
+        664
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "447c03bb0e4a108da2a74df82502e56452ba3a2c29f7bad9727da02504859900"
+    },
+    {
+      "file": "buildings/foundry-b/windows.png",
+      "subject": "buildings · foundry b · windows",
+      "size": [
+        768,
+        664
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "b934653032bbdbea9823226e1b2858918401d4099d8f3a2507afe9887159bf36"
+    },
+    {
+      "file": "buildings/foundry-b/work-light.png",
+      "subject": "buildings · foundry b · work light",
+      "size": [
+        768,
+        664
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "da4942ff8730c1836478f1669aefb7a5617dc7e450c3ba45bd5780d1badc360d"
+    },
+    {
+      "file": "buildings/foundry-c/door.png",
+      "subject": "buildings · foundry c · door",
+      "size": [
+        768,
+        640
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a1b1806a42767b19e6ba8e0d076cbfd425ecb012517460f7a15144493f8bad8a"
+    },
+    {
+      "file": "buildings/foundry-c/mechanism.png",
+      "subject": "buildings · foundry c · mechanism",
+      "size": [
+        768,
+        640
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "e2eecad965dd5116cdff33ed5fcd2b23c4043cebd76d17916715a52dacaa3952"
+    },
+    {
+      "file": "buildings/foundry-c/shell.png",
+      "subject": "buildings · foundry c · shell",
+      "size": [
+        768,
+        640
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "cabd7d35f1e65d153e07d1e1e3b11fdbef1b735444ced35c0d900138b4255482"
+    },
+    {
+      "file": "buildings/foundry-c/windows.png",
+      "subject": "buildings · foundry c · windows",
+      "size": [
+        768,
+        640
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "09990fa867de42d171a48074010abcfa5719e47589359c110affcb0dd8cf5343"
+    },
+    {
+      "file": "buildings/foundry-c/work-light.png",
+      "subject": "buildings · foundry c · work light",
+      "size": [
+        768,
+        640
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a4bb6873bb72c6375f77a43b6bf2cfd931f3e95509771b43d93a8e047134984d"
+    },
+    {
+      "file": "buildings/glasshouse-a/door.png",
+      "subject": "buildings · glasshouse a · door",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "eace6fbf2caf0d74f69cd40c91934b31e3a67a17a683b8e9924cc65ce244a0f2"
+    },
+    {
+      "file": "buildings/glasshouse-a/mechanism.png",
+      "subject": "buildings · glasshouse a · mechanism",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "00bea65844feb124ef6ddd99933b7dd02a72efac41908bb0b0f6cbb0ff520fd9"
+    },
+    {
+      "file": "buildings/glasshouse-a/shell.png",
+      "subject": "buildings · glasshouse a · shell",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "e25b8470da880844217456e4159dcd5f76c7fffe14e4e1ebd9da8346f414963c"
+    },
+    {
+      "file": "buildings/glasshouse-a/windows.png",
+      "subject": "buildings · glasshouse a · windows",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "583dc477b395256bd3de05e90e098d8e7134bdbad16661b039dcbaa96a048b6e"
+    },
+    {
+      "file": "buildings/glasshouse-a/work-light.png",
+      "subject": "buildings · glasshouse a · work light",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "8e6715011ee78dbf778e09f6dcc74bc951671930956c6c7755566064c6ccc14b"
+    },
+    {
+      "file": "buildings/glasshouse-b/door.png",
+      "subject": "buildings · glasshouse b · door",
+      "size": [
+        768,
+        424
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ce2e0efef696b87242ddb586ae1ad4e7ddc17c5f6b4e863151ae55f261fb499c"
+    },
+    {
+      "file": "buildings/glasshouse-b/mechanism.png",
+      "subject": "buildings · glasshouse b · mechanism",
+      "size": [
+        768,
+        424
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "c000af88716ad1c7e4a6a1fc834cb8cbba4576a1cfb81b5c91586cf2851256ba"
+    },
+    {
+      "file": "buildings/glasshouse-b/shell.png",
+      "subject": "buildings · glasshouse b · shell",
+      "size": [
+        768,
+        424
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "4ae9ca37376b75ace399561f34e4715af14a04fa5a0990848e0f92538ecfc3fb"
+    },
+    {
+      "file": "buildings/glasshouse-b/windows.png",
+      "subject": "buildings · glasshouse b · windows",
+      "size": [
+        768,
+        424
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "9ce77aa43832a9847134df3a62d731154e58ab13dcb1e952a2593dc37c481c94"
+    },
+    {
+      "file": "buildings/glasshouse-b/work-light.png",
+      "subject": "buildings · glasshouse b · work light",
+      "size": [
+        768,
+        424
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "7ac46c4ab5d468f5745ca6155949a3d4adb70a7bdc6aa6dc5a38615c5bb54ea8"
+    },
+    {
+      "file": "buildings/glasshouse-c/door.png",
+      "subject": "buildings · glasshouse c · door",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "359e17dccc54a332ce6e67712ed029c6cecc5ad5cb49b636cec5aa175ab4eebc"
+    },
+    {
+      "file": "buildings/glasshouse-c/mechanism.png",
+      "subject": "buildings · glasshouse c · mechanism",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "dff34b09029818683b315e9c129c7a64a8c9e1c5ca449ac3bb0c7081a33d9ebd"
+    },
+    {
+      "file": "buildings/glasshouse-c/shell.png",
+      "subject": "buildings · glasshouse c · shell",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "297bdaffcf503f2ef4f9f1e243bdc2d837d6438ce72d7ec105934c2b6c07c932"
+    },
+    {
+      "file": "buildings/glasshouse-c/windows.png",
+      "subject": "buildings · glasshouse c · windows",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "4adb0b20c287ef07c225e009f895b8546ad9c92c82fd4dd9b187431dfb1f726d"
+    },
+    {
+      "file": "buildings/glasshouse-c/work-light.png",
+      "subject": "buildings · glasshouse c · work light",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ea0cb355a469d9c6c663037cfd491f72c07f5bfe90f7a2f7aacb53e77505c51b"
+    },
+    {
+      "file": "buildings/hinge-house-a/door.png",
+      "subject": "buildings · hinge house a · door",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "de1b508a56df85ff54cbf5a7d0d4d1603a52295a86a608f4a6f812bc0b6d1344"
+    },
+    {
+      "file": "buildings/hinge-house-a/mechanism.png",
+      "subject": "buildings · hinge house a · mechanism",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "4058a1e423ca894a65cfad341c4145d4a2336b4f1918c29309e360b3ade2276d"
+    },
+    {
+      "file": "buildings/hinge-house-a/shell.png",
+      "subject": "buildings · hinge house a · shell",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "5ad02bef1c1f036ababa5f0ddbd6dcd1c487b99e3b0ced39b160f8d9b8596dc7"
+    },
+    {
+      "file": "buildings/hinge-house-a/windows.png",
+      "subject": "buildings · hinge house a · windows",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "93bf8ef835e42a4ca34edfe6eb1c99160eace8376812d780d5b3ba7f0cb85827"
+    },
+    {
+      "file": "buildings/hinge-house-a/work-light.png",
+      "subject": "buildings · hinge house a · work light",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "26f192410e14b00b7d11f1e1bfa4296ff99149560b0914f3fc8a2590f6519a23"
+    },
+    {
+      "file": "buildings/hinge-house-b/door.png",
+      "subject": "buildings · hinge house b · door",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "b604d7447300be7ceb9a2a39ccac83335d2d2fbca47b48f205eda3d316d2ecd0"
+    },
+    {
+      "file": "buildings/hinge-house-b/mechanism.png",
+      "subject": "buildings · hinge house b · mechanism",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "c951a964007dba642aff9ce48d91366d236f1b8178b80f1b5459ba7d9d59d214"
+    },
+    {
+      "file": "buildings/hinge-house-b/shell.png",
+      "subject": "buildings · hinge house b · shell",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "2d3b4a588b1ff9b7a417e4cb3c3a74b203ff6d0d87d10362257b011a79a773f2"
+    },
+    {
+      "file": "buildings/hinge-house-b/windows.png",
+      "subject": "buildings · hinge house b · windows",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "15d43896b92d0380d6ae8aa7834be9717f3f182b974aa9402dbe63e648e52853"
+    },
+    {
+      "file": "buildings/hinge-house-b/work-light.png",
+      "subject": "buildings · hinge house b · work light",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ce62629109e1a4ba39111b3d69bda04508bedab5497be5b479ca33bee3705cd8"
+    },
+    {
+      "file": "buildings/hinge-house-c/door.png",
+      "subject": "buildings · hinge house c · door",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "bf85ba4449e05a375f5bbf145a669e8697adcfa4e39d44155fddda02e389b551"
+    },
+    {
+      "file": "buildings/hinge-house-c/mechanism.png",
+      "subject": "buildings · hinge house c · mechanism",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "dad2b576441c637b0d2d81948fb0e66e6903e20289f6db537db6a971c39ef8ef"
+    },
+    {
+      "file": "buildings/hinge-house-c/shell.png",
+      "subject": "buildings · hinge house c · shell",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "59e5fda6037bf70c221dd1e10ef030e7a5f18ad77638afbae45a61662da9118f"
+    },
+    {
+      "file": "buildings/hinge-house-c/windows.png",
+      "subject": "buildings · hinge house c · windows",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "f1eaaecfe26dbf77f2f23c84e3782d9ca06cffc7329559d23467eea12a3042db"
+    },
+    {
+      "file": "buildings/hinge-house-c/work-light.png",
+      "subject": "buildings · hinge house c · work light",
+      "size": [
+        384,
+        624
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ad2011f0e4da8bcc90a03a845bc5efbc2a10c4451d1340a093c46129e02cb38e"
+    },
+    {
+      "file": "buildings/mask-house-a/door.png",
+      "subject": "buildings · mask house a · door",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "92d73052fda4bad55cac3da7f2c76f18779b5a371b56092fcd25c0125b90a1c0"
+    },
+    {
+      "file": "buildings/mask-house-a/mechanism.png",
+      "subject": "buildings · mask house a · mechanism",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "478e538175edb95fa597db26dd35351036fbf215b82600822eff43a0fc1597a4"
+    },
+    {
+      "file": "buildings/mask-house-a/shell.png",
+      "subject": "buildings · mask house a · shell",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "25aaee4b867dec5bbc97a7c331e4094ae62af161da5fb68be19d4426bba2d96d"
+    },
+    {
+      "file": "buildings/mask-house-a/windows.png",
+      "subject": "buildings · mask house a · windows",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "cd0722727d2d3ab20f2eb002bf466639bdad934a9a6ef50fc82b6e297caaf14d"
+    },
+    {
+      "file": "buildings/mask-house-a/work-light.png",
+      "subject": "buildings · mask house a · work light",
+      "size": [
+        768,
+        648
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "37d656634a570804146aaf85a38f2f7e9a1b540a45bc06b835088f5cc08d262a"
+    },
+    {
+      "file": "buildings/mask-house-b/door.png",
+      "subject": "buildings · mask house b · door",
+      "size": [
+        768,
+        660
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "b937ee370e93422663a37a9a5c37157b68461f800133185a16494d561ea36357"
+    },
+    {
+      "file": "buildings/mask-house-b/mechanism.png",
+      "subject": "buildings · mask house b · mechanism",
+      "size": [
+        768,
+        660
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "482291ec4f86aba36ca529aec05fe64b77eb011f27fca507fbe99584f65a82dd"
+    },
+    {
+      "file": "buildings/mask-house-b/shell.png",
+      "subject": "buildings · mask house b · shell",
+      "size": [
+        768,
+        660
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "abc084f116345cf5a129cc63e731d44391e72af52d36028491001ea11dd02263"
+    },
+    {
+      "file": "buildings/mask-house-b/windows.png",
+      "subject": "buildings · mask house b · windows",
+      "size": [
+        768,
+        660
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "193012b9e488cd510999ca515b2ff75e006963cbcd90c02ca6cd977c57b1bb63"
+    },
+    {
+      "file": "buildings/mask-house-b/work-light.png",
+      "subject": "buildings · mask house b · work light",
+      "size": [
+        768,
+        660
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "cac3fda79466e0c25945bbef4d7e4bcd7eb109166914956a0b98a9b3061e517e"
+    },
+    {
+      "file": "buildings/mask-house-c/door.png",
+      "subject": "buildings · mask house c · door",
+      "size": [
+        768,
+        608
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "689aca1ef8c2d04d2393e24acae759f848465cdf7e4285d3a1e59dc19e788ff2"
+    },
+    {
+      "file": "buildings/mask-house-c/mechanism.png",
+      "subject": "buildings · mask house c · mechanism",
+      "size": [
+        768,
+        608
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "fa7613367b3efa276c90e9814f8b20d6c7462b30b03f5674e514e7ba247bd0d8"
+    },
+    {
+      "file": "buildings/mask-house-c/shell.png",
+      "subject": "buildings · mask house c · shell",
+      "size": [
+        768,
+        608
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "bcbe79c6c40471c9e0e7a135f9f0cc108aa64fedae17e2d7f6b12a264a429a5c"
+    },
+    {
+      "file": "buildings/mask-house-c/windows.png",
+      "subject": "buildings · mask house c · windows",
+      "size": [
+        768,
+        608
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ae76039f3c452022559f61ce24aba78e88abe54d43fdd2655d0c6a8ebb4e056d"
+    },
+    {
+      "file": "buildings/mask-house-c/work-light.png",
+      "subject": "buildings · mask house c · work light",
+      "size": [
+        768,
+        608
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ff8461deb11fc500da9048242f9f4d8b8c9c31fd2c590345ddc1c9c4fdd27e62"
+    },
+    {
+      "file": "buildings/workshop-a/door.png",
+      "subject": "buildings · workshop a · door",
+      "size": [
+        768,
+        416
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a1b9bef45a2c36c0f39bc3dea227655cf37a4169cac7dd7bc84c44a06b29937b"
+    },
+    {
+      "file": "buildings/workshop-a/mechanism.png",
+      "subject": "buildings · workshop a · mechanism",
+      "size": [
+        768,
+        416
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "d69af60d90150999dc739b2125462ae60ce26c2346f938649a8a043bca40813a"
+    },
+    {
+      "file": "buildings/workshop-a/shell.png",
+      "subject": "buildings · workshop a · shell",
+      "size": [
+        768,
+        416
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "74f44676af6cfe3de967adc397638da63189fd56af1704ac8a3f8b2443943105"
+    },
+    {
+      "file": "buildings/workshop-a/windows.png",
+      "subject": "buildings · workshop a · windows",
+      "size": [
+        768,
+        416
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "372d43eabf382477daba1b0a4b8479cf8fbf03a393eec637ddcc5a083dd5474a"
+    },
+    {
+      "file": "buildings/workshop-a/work-light.png",
+      "subject": "buildings · workshop a · work light",
+      "size": [
+        768,
+        416
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a45c91da6e2bd5cb081e4ccf39ae8084e7ceb081df97541bff95581ec73bc8c4"
+    },
+    {
+      "file": "buildings/workshop-b/door.png",
+      "subject": "buildings · workshop b · door",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "2f7b28cf85f9cd72959678b4ebb9fec465e740686c9f1efe50974c1115465291"
+    },
+    {
+      "file": "buildings/workshop-b/mechanism.png",
+      "subject": "buildings · workshop b · mechanism",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a07f21340f10c2ed53542311c458618b1213ba397413b5abf69287ff36f3b790"
+    },
+    {
+      "file": "buildings/workshop-b/shell.png",
+      "subject": "buildings · workshop b · shell",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "16970b9560a692dd3b06d56ae5a32967bdd1ed85a34f84a483cf1c427fba873b"
+    },
+    {
+      "file": "buildings/workshop-b/windows.png",
+      "subject": "buildings · workshop b · windows",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "5175022a155e8e6afe5c3bc8df2a1fa7ff424744d922f9fbfedb24d70fb81c82"
+    },
+    {
+      "file": "buildings/workshop-b/work-light.png",
+      "subject": "buildings · workshop b · work light",
+      "size": [
+        768,
+        384
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "0d9879f38961dbc5e2d8366e7819b2e98dc8dba377d5846d127e24f20032675f"
+    },
+    {
+      "file": "buildings/workshop-c/door.png",
+      "subject": "buildings · workshop c · door",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "ab35bf6a73bd63215c328de0a6b39c0f2c9fbf0fbb777d4ea64fa472d2704e1a"
+    },
+    {
+      "file": "buildings/workshop-c/mechanism.png",
+      "subject": "buildings · workshop c · mechanism",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "4f1903fc884c83148e805d04fa1ca41ef318d4126a3351950a395beccf3d34e2"
+    },
+    {
+      "file": "buildings/workshop-c/shell.png",
+      "subject": "buildings · workshop c · shell",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "41b2be2b3e7b86b6a645dd16ac83535baa16a821b8458575433b7e9595db903f"
+    },
+    {
+      "file": "buildings/workshop-c/windows.png",
+      "subject": "buildings · workshop c · windows",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "c5238d4071ed34234ef3a971ad22fb8e42806be7c00cc467f7748df8797d6a1b"
+    },
+    {
+      "file": "buildings/workshop-c/work-light.png",
+      "subject": "buildings · workshop c · work light",
+      "size": [
+        768,
+        408
+      ],
+      "prompt": null,
+      "notes": "Preserve common margins. Check sockets and roof overlap at game size.",
+      "sha256": "a365816a6fc3ecfc22db447f111aef16c1e21aa107e7fe1c22816bb0d3a5fc17"
+    },
+    {
+      "file": "connectors/lift-a/cable.png",
+      "subject": "connectors · lift a · cable",
+      "size": [
+        10,
+        96
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "9a1a839365d0043fe3a1c2c96097888d4401256b001773f0523a2c6f8c090336"
+    },
+    {
+      "file": "connectors/lift-a/car-light.png",
+      "subject": "connectors · lift a · car light",
+      "size": [
+        138,
+        79
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "5c440fa5239c4cd84c1ca8262e7c35ac55779cd7df6feeb6387fcf07c61fedf7"
+    },
+    {
+      "file": "connectors/lift-a/car.png",
+      "subject": "connectors · lift a · car",
+      "size": [
+        138,
+        79
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "9163e81eb06275c903be426b8b2d0a4e9ab8b8b49d5f0ed8904758b707932017"
+    },
+    {
+      "file": "connectors/lift-a/foot.png",
+      "subject": "connectors · lift a · foot",
+      "size": [
+        192,
+        52
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "c5d27b5970d7c2a07e0efa586d73d7607720af107a0d8e387f18f55091c8235c"
+    },
+    {
+      "file": "connectors/lift-a/guide.png",
+      "subject": "connectors · lift a · guide",
+      "size": [
+        192,
+        429
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "2033436b0928146ee2c933334d40064cb37cf1a85000ad94a223d58bba0493e6"
+    },
+    {
+      "file": "connectors/lift-a/head.png",
+      "subject": "connectors · lift a · head",
+      "size": [
+        192,
+        50
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "2775621d5fa2114389a53ac28dda3e6c2b0261647e85ce00ad97b6687ba02288"
+    },
+    {
+      "file": "connectors/lift-a/stop.png",
+      "subject": "connectors · lift a · stop",
+      "size": [
+        192,
+        32
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "b0db8f415ba8fccd12dd5c0f2c7b1437b4f4697b8adc98cb0ee7ae6b28c03553"
+    },
+    {
+      "file": "connectors/lift-b/cable.png",
+      "subject": "connectors · lift b · cable",
+      "size": [
+        8,
+        96
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "e81e7e583554ca7c8952ef7faca59cafb1b3d9c07f49a91eadd0a14342dc80d3"
+    },
+    {
+      "file": "connectors/lift-b/car-light.png",
+      "subject": "connectors · lift b · car light",
+      "size": [
+        152,
+        112
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "7560f2b067dc36ccfd8ecbff502b1dc958e9052c3ad96e4c062b57711103d739"
+    },
+    {
+      "file": "connectors/lift-b/car.png",
+      "subject": "connectors · lift b · car",
+      "size": [
+        152,
+        112
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "6cd88919a82163afc2a564b3218e37216796ae045f478e6cf2fdea15f9109ca0"
+    },
+    {
+      "file": "connectors/lift-b/foot.png",
+      "subject": "connectors · lift b · foot",
+      "size": [
+        192,
+        52
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "286adfeca92bf88b5db24a22cf5ef598f800e1f4060d3c49966ac0defbd13bd7"
+    },
+    {
+      "file": "connectors/lift-b/guide.png",
+      "subject": "connectors · lift b · guide",
+      "size": [
+        192,
+        429
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "10473b1976a1ce5a30cdcd39331dd1922c30b6d8194d203b405d4c8633c2d283"
+    },
+    {
+      "file": "connectors/lift-b/head.png",
+      "subject": "connectors · lift b · head",
+      "size": [
+        192,
+        50
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "ca3e18d9bc850e5776d7b4389cb8d9e9771018c79ea98deb360b766ec13f8588"
+    },
+    {
+      "file": "connectors/lift-b/stop.png",
+      "subject": "connectors · lift b · stop",
+      "size": [
+        192,
+        32
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "b0db8f415ba8fccd12dd5c0f2c7b1437b4f4697b8adc98cb0ee7ae6b28c03553"
+    },
+    {
+      "file": "connectors/pier-a/foot.png",
+      "subject": "connectors · pier a · foot",
+      "size": [
+        192,
+        42
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "bbd932a07f8189098149412628f8299df0d628b794731a4f80e9abe55d67ed5b"
+    },
+    {
+      "file": "connectors/pier-a/head.png",
+      "subject": "connectors · pier a · head",
+      "size": [
+        192,
+        128
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "49500dec251031b3c558ead8b5f67d48385fe3f46bb5034040246e1b3cdb3b1a"
+    },
+    {
+      "file": "connectors/pier-a/shaft.png",
+      "subject": "connectors · pier a · shaft",
+      "size": [
+        192,
+        406
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "2d2bb740495f72f4acf2b38b40aee7f3612871383b2a8eaa8b9a76f70b5f8f73"
+    },
+    {
+      "file": "connectors/pier-b/foot.png",
+      "subject": "connectors · pier b · foot",
+      "size": [
+        192,
+        88
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "b08c5aea55f73fd4dd3946f3ef3f3d25a21af7e97fd6c7f88af61f954cee6a05"
+    },
+    {
+      "file": "connectors/pier-b/head.png",
+      "subject": "connectors · pier b · head",
+      "size": [
+        192,
+        206
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "b2bd9802df0f3f02810fba02eea5032d76f3bd441476729c5eb4f8a546c3c11e"
+    },
+    {
+      "file": "connectors/pier-b/shaft.png",
+      "subject": "connectors · pier b · shaft",
+      "size": [
+        192,
+        282
+      ],
+      "prompt": null,
+      "notes": "Select complete example or loose matching pieces. Check joins and contrast in play.",
+      "sha256": "6810d32c5388b1c3ca31e067b231d28909c1eaab2b7d2bfae81ec552d38065d8"
+    },
+    {
+      "file": "mechanisms/archive/unlit.png",
+      "subject": "mechanisms · archive · unlit",
+      "size": [
+        704,
+        512
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "500599e7148fa63c8d0b280857faddab0bf80fa14e17df70a15bf0806b978950"
+    },
+    {
+      "file": "mechanisms/archive/working.png",
+      "subject": "mechanisms · archive · working",
+      "size": [
+        704,
+        512
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "54a6f4789739d343351895f5bc78c2db8273e51aa5cd03be4a7b9202d668f1e1"
+    },
+    {
+      "file": "mechanisms/foundry/unlit.png",
+      "subject": "mechanisms · foundry · unlit",
+      "size": [
+        576,
+        576
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "4d4ade35f5266ed0d3121681b74fe58f738dd79dea56c33edba787611bb9a70d"
+    },
+    {
+      "file": "mechanisms/foundry/working.png",
+      "subject": "mechanisms · foundry · working",
+      "size": [
+        576,
+        576
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "4a70eeb18b22aecdc627db81bdcef0170fc1567cd7d6f2bb40fe02467579383b"
+    },
+    {
+      "file": "mechanisms/glasshouse/unlit.png",
+      "subject": "mechanisms · glasshouse · unlit",
+      "size": [
+        896,
+        512
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "bd39e03da8dcb99cc56e0ca8a185710469e1838479285ddcb0c550111dcc955c"
+    },
+    {
+      "file": "mechanisms/glasshouse/working.png",
+      "subject": "mechanisms · glasshouse · working",
+      "size": [
+        896,
+        512
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "90a296eb967fc77f4f0554b70f46ad61a2be26e173f636406906418b61bd9bd8"
+    },
+    {
+      "file": "mechanisms/hinge-house/unlit.png",
+      "subject": "mechanisms · hinge house · unlit",
+      "size": [
+        1152,
+        352
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "129432b5d82fbc34390a3919de6f0e51b81698276249372c9897f926cae6f9f0"
+    },
+    {
+      "file": "mechanisms/hinge-house/working.png",
+      "subject": "mechanisms · hinge house · working",
+      "size": [
+        1152,
+        352
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "a6192e59b08924eecad0bf1be5834025d524c9e7cf0bf9f86f0a8b5bad4ef2c8"
+    },
+    {
+      "file": "mechanisms/mask-house/unlit.png",
+      "subject": "mechanisms · mask house · unlit",
+      "size": [
+        704,
+        384
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "a4247bac0bba06c3e1c21d0abf921d7618f7e8f21ef674e488531923077db14a"
+    },
+    {
+      "file": "mechanisms/mask-house/working.png",
+      "subject": "mechanisms · mask house · working",
+      "size": [
+        704,
+        384
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "d5bd2f145c5831614b3ad3a844e893de078a052a713603932af928019a85cb1a"
+    },
+    {
+      "file": "mechanisms/workshop/unlit.png",
+      "subject": "mechanisms · workshop · unlit",
+      "size": [
+        1120,
+        320
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "b76d1dc8db381c767c96f9006ad1a634e8ca1cd11740600d5ac95adeba81a6f0"
+    },
+    {
+      "file": "mechanisms/workshop/working.png",
+      "subject": "mechanisms · workshop · working",
+      "size": [
+        1120,
+        320
+      ],
+      "prompt": null,
+      "notes": "Sixteen poses, four across. Timing and visual weight are provisional.",
+      "sha256": "bce0d9c1bffa98c3d3fe23e9f3e8bbf007939415cf2bc7e146671378fe60c6ae"
+    },
+    {
+      "file": "shoulders/balance/beam.png",
+      "subject": "shoulders · balance · beam",
+      "size": [
+        336,
+        220
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "3eb10b8cbbec24ad070d8dd673bfe308ae7a21bf347a447aa2838f118d759289"
+    },
+    {
+      "file": "shoulders/balance/rope.png",
+      "subject": "shoulders · balance · rope",
+      "size": [
+        12,
+        350
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "fa5628d7e99f6e5d39a08b2f1ec539239944bbc2d4c4b0e599abdfa9ba05ff6c"
+    },
+    {
+      "file": "shoulders/balance/weight-long.png",
+      "subject": "shoulders · balance · weight long",
+      "size": [
+        87,
+        477
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "d460c169b441dcc953ea0e5e02977e4b6f4d896dde6e8f6fa1975ff11e34d740"
+    },
+    {
+      "file": "shoulders/balance/weight-short.png",
+      "subject": "shoulders · balance · weight short",
+      "size": [
+        80,
+        417
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "a8f099742a99d9df8b934e92950135bb5d925d4a949fe5a8c8a39f9806f74037"
+    },
+    {
+      "file": "shoulders/bearing/bracket.png",
+      "subject": "shoulders · bearing · bracket",
+      "size": [
+        512,
+        452
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "777915cc000d499d9f2b7c8f3f81118b7dcfd87ef700de60f61407bb81c547c2"
+    },
+    {
+      "file": "shoulders/bearing/wheel.png",
+      "subject": "shoulders · bearing · wheel",
+      "size": [
+        512,
+        452
+      ],
+      "prompt": null,
+      "notes": "Trial art. Confirm at 48 px per cell in the assembled city.",
+      "sha256": "c078798375206605da106844e55fbe6c71e81c95459901e55e5780d7435b817a"
+    },
+    {
+      "file": "threshold/fixed/aperture.png",
+      "subject": "threshold · fixed · aperture",
+      "size": [
+        39,
+        521
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "7d49e0392ffdf8efc9fd12a5389be0303b66787fb320611eb19b3d930aa8b850"
+    },
+    {
+      "file": "threshold/fixed/approach.png",
+      "subject": "threshold · fixed · approach",
+      "size": [
+        642,
+        290
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "87fe5b7f42097e0bf0d55ef8829d7e8e4e6c7c79bcefb30a78a29270bb5dae1a"
+    },
+    {
+      "file": "threshold/fixed/background.png",
+      "subject": "threshold · fixed · background",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "8756a2e42d760260f9028c6e7f45b78c33b24245f15b7ee2fa36aba59e999639"
+    },
+    {
+      "file": "threshold/fixed/east-pylon.png",
+      "subject": "threshold · fixed · east pylon",
+      "size": [
+        129,
+        579
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "8242d483f043097d7fecbd8deae98ed8111b907ac0cdc4118a314fe1ed37df21"
+    },
+    {
+      "file": "threshold/fixed/east-vault.png",
+      "subject": "threshold · fixed · east vault",
+      "size": [
+        753,
+        283
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "d830864b0bf555cf8598830e8ac07fc83c69c1cc3aa4aff9310a5f87920e41f9"
+    },
+    {
+      "file": "threshold/fixed/landing.png",
+      "subject": "threshold · fixed · landing",
+      "size": [
+        118,
+        64
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "11ee7c44be34d1a6daa6999155d074974b6bd355fdfc4d2ffd9e03c48c9a6574"
+    },
+    {
+      "file": "threshold/fixed/west-pylon.png",
+      "subject": "threshold · fixed · west pylon",
+      "size": [
+        133,
+        585
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "f72649574749ac80008b0a3007aa5b66c94409a944c17e67d837acbfb3928c31"
+    },
+    {
+      "file": "threshold/fixed/west-vault.png",
+      "subject": "threshold · fixed · west vault",
+      "size": [
+        758,
+        280
+      ],
+      "prompt": null,
+      "notes": "Use the recorded transforms. Opening and camera transition still require engine review.",
+      "sha256": "5e4f725a6158970fd56f315e289621c89bdea8e1f5daf9e6285b60e069819bd8"
+    }
+  ]
+}

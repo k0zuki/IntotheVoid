@@ -1,0 +1,478 @@
+{
+  "units": "Absolute display pixels. Look up asset in modules.json. Scale to box then flip in place. Apply any skew from the top of the box. In clipY pairs use the latest eligible count and keep only rows at or below that screen Y. The construction sequence illustrates local deck triggers.",
+  "outerArms": {
+    "westAt": 20,
+    "eastAt": 21,
+    "mirrorEastAboutX": 838,
+    "drawBeforeRear": [
+      {
+        "asset": "shoulders/landing-arch",
+        "box": [
+          115,
+          119.48,
+          228,
+          135
+        ]
+      },
+      {
+        "asset": "masonry/side-arch",
+        "crop": [
+          0,
+          0,
+          384,
+          294
+        ],
+        "box": [
+          119,
+          169,
+          214,
+          78
+        ]
+      },
+      {
+        "asset": "shoulders/balance",
+        "box": [
+          20,
+          157,
+          120,
+          467
+        ]
+      },
+      {
+        "asset": "shoulders/landing-arch",
+        "crop": [
+          652,
+          96,
+          98,
+          216
+        ],
+        "box": [
+          107,
+          165,
+          32,
+          89
+        ]
+      }
+    ]
+  },
+  "joins": [
+    {
+      "fromCount": 7,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        602,
+        473.784,
+        109,
+        83
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 8,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        961,
+        478.36,
+        113,
+        70
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 11,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        948,
+        381.656,
+        127,
+        72
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 12,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        601,
+        375.672,
+        128,
+        89
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 17,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        620,
+        232.024,
+        125,
+        88
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 18,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        920,
+        232.024,
+        156,
+        88
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 21,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        915,
+        138.488,
+        162,
+        81
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 11,
+      "asset": "shoulders/pylon-gallery",
+      "box": [
+        929,
+        177,
+        148,
+        468
+      ],
+      "flipX": false,
+      "skewXDeg": 5.2,
+      "clipY": [
+        [
+          11,
+          504
+        ],
+        [
+          14,
+          409
+        ],
+        [
+          18,
+          269
+        ]
+      ],
+      "layer": "rear"
+    },
+    {
+      "fromCount": 12,
+      "asset": "shoulders/pylon-gallery",
+      "box": [
+        645,
+        158,
+        102,
+        485
+      ],
+      "flipX": true,
+      "skewXDeg": -5.4,
+      "clipY": [
+        [
+          12,
+          504
+        ],
+        [
+          17,
+          410
+        ],
+        [
+          20,
+          158
+        ]
+      ],
+      "layer": "rear"
+    },
+    {
+      "fromCount": 18,
+      "asset": "shoulders/pylon-gallery",
+      "box": [
+        997,
+        254,
+        123,
+        238
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 20,
+      "asset": "shoulders/pylon-gallery",
+      "box": [
+        665,
+        117,
+        87,
+        144
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 21,
+      "asset": "shoulders/pylon-gallery",
+      "box": [
+        908,
+        105,
+        74,
+        158
+      ],
+      "flipX": false,
+      "skewXDeg": 5.4,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 11,
+      "asset": "edges/terrace",
+      "box": [
+        963,
+        536,
+        177,
+        109
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 14,
+      "asset": "edges/terrace",
+      "box": [
+        970,
+        427,
+        103,
+        79
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 18,
+      "asset": "edges/terrace",
+      "box": [
+        978,
+        301,
+        126,
+        106
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 21,
+      "asset": "edges/terrace",
+      "box": [
+        935,
+        177,
+        142,
+        88
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 12,
+      "asset": "edges/terrace",
+      "box": [
+        608,
+        524,
+        103,
+        121
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 17,
+      "asset": "edges/terrace",
+      "box": [
+        630,
+        437,
+        68,
+        72
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 17,
+      "asset": "edges/terrace",
+      "box": [
+        624,
+        302,
+        63,
+        105
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 20,
+      "asset": "edges/terrace",
+      "box": [
+        620,
+        194,
+        81,
+        69
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "rear"
+    },
+    {
+      "fromCount": 9,
+      "asset": "edges/landing",
+      "box": [
+        691,
+        479,
+        23,
+        29
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 10,
+      "asset": "edges/landing",
+      "box": [
+        954,
+        480,
+        22,
+        28
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 11,
+      "asset": "edges/stairfront",
+      "box": [
+        961,
+        487,
+        106,
+        38
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 12,
+      "asset": "edges/stairfront",
+      "box": [
+        605,
+        487,
+        103,
+        39
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 13,
+      "asset": "edges/cascade",
+      "box": [
+        576,
+        389,
+        86,
+        67
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 14,
+      "asset": "shoulders/bearing",
+      "box": [
+        949,
+        403,
+        85,
+        75
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 18,
+      "asset": "shoulders/bearing",
+      "box": [
+        628,
+        258,
+        121,
+        108
+      ],
+      "flipX": false,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    },
+    {
+      "fromCount": 21,
+      "asset": "shoulders/landing-arch",
+      "box": [
+        913,
+        138.84,
+        168,
+        80
+      ],
+      "flipX": true,
+      "skewXDeg": 0,
+      "clipY": null,
+      "layer": "front"
+    }
+  ]
+}

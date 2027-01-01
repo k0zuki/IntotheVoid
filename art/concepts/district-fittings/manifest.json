@@ -1,0 +1,123 @@
+{
+  "job": "Direct request · remaining building designs, 1 January 2027",
+  "status": "Concepts for visual review. All variants retained.",
+  "method": "Six separate images made with built-in image generation. Registered on transparent 4× canvases with a shared charcoal stone palette. The two comparison images use the resulting sprites with earlier city art.",
+  "buildings": "https://github.com/k0zuki/IntotheVoid/tree/d4a909aba300a1a8606a5d515664f5c3b46fa55a/art/concepts/six-districts",
+  "foundation": "https://github.com/k0zuki/IntotheVoid/blob/f0885b7a7867145868047f122c92831cc9fd72f1/art/concepts/a1-threshold/a1-empty.png",
+  "items": [
+    {
+      "file": "small-bed-a.png",
+      "subject": "Small Bed A · Jade fins",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": "Use case: stylized-concept. A single whole game art component on genuine transparent alpha for Into the Void, an original side-view city builder. The two attached images are EXISTING separate district sprites for material, visual scale and lighting reference only. Create the missing attachment, do not depict the reference buildings themselves. Orthographic, exactly straight-on side-scrolling elevation, no visible side faces, perfectly horizontal base. Fine painterly pixel art with rich ink outlines, calm planes, subtle wear. Very dark warm charcoal graphite basalt, NOT bluish or purple. Deep thin black seams, delicate aged brass edges, warm amber inner light. Same sharpness and mark-making as the supplied sprites. Strong simple silhouette readable at very small city scale and unmistakable focal shape. Show only ONE object with a small transparent margin on every side, nothing cropped, no floor or ground plane, no ground shadow, particles, sky or background. No text, numbers, UI or diagram. No people, faces, silhouettes, statues, symbols or Earth props.\nMake a LOW HORIZONTAL INSERT with aspect ratio around 2.45 wide to 1 high, centered in a landscape canvas. It is an upper floor work mechanism sitting on a single shallow, straight, thin dark sill, seen through the open front of a larger building. No separate room, doorway, façade, roof, structural arch, pedestal, legs, support pier, ground floor, architectural frame or tall base. The entire insert should have the same finish as the buildings. It will be about 76 x 30 pixels at game size. Have the horizontal ends taper down from the center. Use large readable forms and VERY few tiny details. Leave the space around and between forms transparent.\nThe first reference is the Glasshouse. The second sets the graphite stonework and brass. Paint ONLY a compact secondary growing bed for strange edible plants, which must be instantly distinct from the main Glasshouse. One shallow graphite trough with fine polished bronze rim. Living, luminous, hydroponic. No Earth trees, flowers, fields, ordinary planters or entire greenhouses.\nDesign A. A folding array of FIVE broad, asymmetrical, overlapping ribbed green-glass cultivation fins. One tall near the center, two medium, two shorter near the ends, like curved translucent emerald sails fanning to the right, with strands of vivid lime-yellow grains visible inside, strongly defined brass spines and tips. They grow out of the shallow charcoal-and-bronze basin. A thin teal waterline runs along its lip. Distinct from a greenhouse dome. Strong jade and yellow-green, avoid blue.",
+      "references": [
+        "glasshouse-b.png",
+        "archive-a.png"
+      ],
+      "notes": "The green on green can disappear against the curved glass at full view."
+    },
+    {
+      "file": "small-bed-b.png",
+      "subject": "Small Bed B · Seed pendants",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": "Use case: stylized-concept. A single whole game art component on genuine transparent alpha for Into the Void, an original side-view city builder. The two attached images are EXISTING separate district sprites for material, visual scale and lighting reference only. Create the missing attachment, do not depict the reference buildings themselves. Orthographic, exactly straight-on side-scrolling elevation, no visible side faces, perfectly horizontal base. Fine painterly pixel art with rich ink outlines, calm planes, subtle wear. Very dark warm charcoal graphite basalt, NOT bluish or purple. Deep thin black seams, delicate aged brass edges, warm amber inner light. Same sharpness and mark-making as the supplied sprites. Strong simple silhouette readable at very small city scale and unmistakable focal shape. Show only ONE object with a small transparent margin on every side, nothing cropped, no floor or ground plane, no ground shadow, particles, sky or background. No text, numbers, UI or diagram. No people, faces, silhouettes, statues, symbols or Earth props.\nMake a LOW HORIZONTAL INSERT with aspect ratio around 2.45 wide to 1 high, centered in a landscape canvas. It is an upper floor work mechanism sitting on a single shallow, straight, thin dark sill, seen through the open front of a larger building. No separate room, doorway, façade, roof, structural arch, pedestal, legs, support pier, ground floor, architectural frame or tall base. The entire insert should have the same finish as the buildings. It will be about 76 x 30 pixels at game size. Have the horizontal ends taper down from the center. Use large readable forms and VERY few tiny details. Leave the space around and between forms transparent.\nThe first reference is the Glasshouse. The second sets the graphite stonework and brass. Paint ONLY a compact secondary growing bed for strange edible plants, which must be instantly distinct from the main Glasshouse. One shallow graphite trough with fine polished bronze rim. Living, luminous, hydroponic. No Earth trees, flowers, fields, ordinary planters or entire greenhouses.\nDesign B. A shallow crescent-shaped brass cradle with two sweeping, arched thin pipes feeding three FAT translucent citron-yellow seed bladders, suspended like big glowing alien droplets over the trough, a larger central pod, two smaller ones at either end. Inside them are clustered chartreuse grains and strong lime yellow bioluminescent cores. Tiny tufts of low dark emerald curling foliage at the water's edge. The distinctive silhouette is a luminous string of three pendant glass seed sacs dipped above the base. Colors reminiscent of sunlit grapes but do not paint grapes. No drawn water streams, no outside glow.",
+      "references": [
+        "glasshouse-b.png",
+        "archive-a.png"
+      ],
+      "notes": "The three luminous pods read well on glass. Check that the open sill feels supported."
+    },
+    {
+      "file": "akhu-academy-a.png",
+      "subject": "Akhu Academy A · Standing tablets",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": "Use case: stylized-concept. A single whole game art component on genuine transparent alpha for Into the Void, an original side-view city builder. The two attached images are EXISTING separate district sprites for material, visual scale and lighting reference only. Create the missing attachment, do not depict the reference buildings themselves. Orthographic, exactly straight-on side-scrolling elevation, no visible side faces, perfectly horizontal base. Fine painterly pixel art with rich ink outlines, calm planes, subtle wear. Very dark warm charcoal graphite basalt, NOT bluish or purple. Deep thin black seams, delicate aged brass edges, warm amber inner light. Same sharpness and mark-making as the supplied sprites. Strong simple silhouette readable at very small city scale and unmistakable focal shape. Show only ONE object with a small transparent margin on every side, nothing cropped, no floor or ground plane, no ground shadow, particles, sky or background. No text, numbers, UI or diagram. No people, faces, silhouettes, statues, symbols or Earth props.\nMake a LOW HORIZONTAL INSERT with aspect ratio around 2.45 wide to 1 high, centered in a landscape canvas. It is an upper floor work mechanism sitting on a single shallow, straight, thin dark sill, seen through the open front of a larger building. No separate room, doorway, façade, roof, structural arch, pedestal, legs, support pier, ground floor, architectural frame or tall base. The entire insert should have the same finish as the buildings. It will be about 76 x 30 pixels at game size. Have the horizontal ends taper down from the center. Use large readable forms and VERY few tiny details. Leave the space around and between forms transparent.\nThe first image is the Archive with upright dark stone tablets. The second gives stone and ivory shell accents. Paint ONLY a compact interior fitting for the Akhu Academy which teaches the community from one discovered memory. The upright asymmetric chisel-cut tablet in the Archive is sacred. Reinterpret it on a miniature scale in a scene of knowledge propagating. No books, earth school props, university architecture, scrolls, text, glyphs, writing, flames, sun rays, crowns, stars, screens or holograms. No loose floating parts. No people. Warm brass against soot-black with deliberately PALE BONE-IVORY edges to distinguish the teaching positions from the dark Archive tablets.\nDesign A. A central double-height dark obsidian master tablet with a brilliant amber upright split. TWO BIG translucent bone-ivory sail-like stone lamellae rise behind and curve gently OUTWARD, distinct bold pale shapes like two elegant curling panels. Four much smaller matching dark chamfered echo tablets take the same slim upright amber seam one after another, descending in height either side on a shallow, low, stepped dark basalt dais. Precise cut brass fillets link all six positions horizontally. No feathers, wings, shrine or emblems. All elements firmly seated on the sill.",
+      "references": [
+        "archive-c.png",
+        "mask-house-a.png"
+      ],
+      "notes": "The tablet echoes the Archive. The two ivory curves have to read at 96 px."
+    },
+    {
+      "file": "akhu-academy-b.png",
+      "subject": "Akhu Academy B · Teaching tiers",
+      "size": [
+        384,
+        192
+      ],
+      "prompt": "Use case: stylized-concept. A single whole game art component on genuine transparent alpha for Into the Void, an original side-view city builder. The two attached images are EXISTING separate district sprites for material, visual scale and lighting reference only. Create the missing attachment, do not depict the reference buildings themselves. Orthographic, exactly straight-on side-scrolling elevation, no visible side faces, perfectly horizontal base. Fine painterly pixel art with rich ink outlines, calm planes, subtle wear. Very dark warm charcoal graphite basalt, NOT bluish or purple. Deep thin black seams, delicate aged brass edges, warm amber inner light. Same sharpness and mark-making as the supplied sprites. Strong simple silhouette readable at very small city scale and unmistakable focal shape. Show only ONE object with a small transparent margin on every side, nothing cropped, no floor or ground plane, no ground shadow, particles, sky or background. No text, numbers, UI or diagram. No people, faces, silhouettes, statues, symbols or Earth props.\nMake a LOW HORIZONTAL INSERT with aspect ratio around 2.45 wide to 1 high, centered in a landscape canvas. It is an upper floor work mechanism sitting on a single shallow, straight, thin dark sill, seen through the open front of a larger building. No separate room, doorway, façade, roof, structural arch, pedestal, legs, support pier, ground floor, architectural frame or tall base. The entire insert should have the same finish as the buildings. It will be about 76 x 30 pixels at game size. Have the horizontal ends taper down from the center. Use large readable forms and VERY few tiny details. Leave the space around and between forms transparent.\nThe first image is the Archive with upright dark stone tablets. The second gives stone and ivory shell accents. Paint ONLY a compact interior fitting for the Akhu Academy which teaches the community from one discovered memory. The upright asymmetric chisel-cut tablet in the Archive is sacred. Reinterpret it on a miniature scale in a scene of knowledge propagating. No books, earth school props, university architecture, scrolls, text, glyphs, writing, flames, sun rays, crowns, stars, screens or holograms. No loose floating parts. No people. Warm brass against soot-black with deliberately PALE BONE-IVORY edges to distinguish the teaching positions from the dark Archive tablets.\nDesign B. A LOW, STEPPED amphitheatre in profile. Two matched banks of angular dark stone seats in three ascending ranks at the outer edges, their upright narrow IVORY curved vanes tilted INWARD towards a SHORT brilliant gold standing prism at the center. A narrow bright gold band of light runs up both sets of carved stepped edges to a row of tiny golden glints. The bright focal point is the solitary squat amber teaching prism seated on a central dark socket. At a glance a shallow V-shaped collection of six angular ivory ears listening to one gold stone. Wide, almost flat, open in the middle. Do not add a tall central monument.",
+      "references": [
+        "archive-c.png",
+        "mask-house-a.png"
+      ],
+      "notes": "At full view, check whether the split tiers still suggest a teaching space."
+    },
+    {
+      "file": "side-room-a.png",
+      "subject": "Side Room A · Cut stone",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": "Use case: stylized-concept. A single whole game art component on genuine transparent alpha for Into the Void, an original side-view city builder. The two attached images are EXISTING separate district sprites for material, visual scale and lighting reference only. Create the missing attachment, do not depict the reference buildings themselves. Orthographic, exactly straight-on side-scrolling elevation, no visible side faces, perfectly horizontal base. Fine painterly pixel art with rich ink outlines, calm planes, subtle wear. Very dark warm charcoal graphite basalt, NOT bluish or purple. Deep thin black seams, delicate aged brass edges, warm amber inner light. Same sharpness and mark-making as the supplied sprites. Strong simple silhouette readable at very small city scale and unmistakable focal shape. Show only ONE object with a small transparent margin on every side, nothing cropped, no floor or ground plane, no ground shadow, particles, sky or background. No text, numbers, UI or diagram. No people, faces, silhouettes, statues, symbols or Earth props.\nDraw just the empty SIDE ROOM attachment, a modest masonry frame that shares the continuous pavement and materials of these buildings. It is half the width of the second building. Compact near-SQUARE object, as wide as it is high. It will be 96 by 96 pixels on screen. Its upper HALF is for holding a 2:1 drop-in work module. The entire upper half must be ONE EMPTY ROOM seen straight through an enormous opening. A dark flat deeply recessed unlit, shadowed graphite back wall in that opening. The opening must occupy nearly the ENTIRE width from left jamb to right jamb, at least 83 percent of the unit width. Make this an exceptionally WIDE clear and simple hollow. Do not divide, fill, decorate or light the upper room. No machinery, no columns in the opening, no window, no glass. A level horizontal brass edged shelf runs from left to right at the middle of the object, precisely halfway up, below the opening.\nThe lower half is the occupied street level of the adjoining host. It must come right up to both outer edges at the bottom, so pieces placed adjacent to this one sit perfectly flush. Use small deeply cut slits with a few tiny warm amber-lit windows and a slender brass-edged through walk. No independent front entrance, road, plinth or separate block foundation, no ornament. Use deep graphite basalt matching reference 1. Do not show any extra asset.\nDesign A. Cut both upper outer corners back diagonally to form a very shallow faceted lintel. The enormous dark upper opening has two small chamfered corners and a fine brass inner frame. Only two very thin piers. The lower row looks like part of an A1 vaulted gallery. At the base a few small lit windows grouped into threes, separated by recessed dark stone buttresses, cut back and stepped on either side beneath the ledge. Keep the object compact, chiselled, simple, readably a small companion wing. No tall roof, clock, dome, decorations or extra buildings.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-a.png"
+      ],
+      "notes": "The quiet frame might be too rectangular in repeated rows."
+    },
+    {
+      "file": "side-room-b.png",
+      "subject": "Side Room B · Crescent stair",
+      "size": [
+        384,
+        384
+      ],
+      "prompt": "Use case: stylized-concept. A single whole game art component on genuine transparent alpha for Into the Void, an original side-view city builder. The two attached images are EXISTING separate district sprites for material, visual scale and lighting reference only. Create the missing attachment, do not depict the reference buildings themselves. Orthographic, exactly straight-on side-scrolling elevation, no visible side faces, perfectly horizontal base. Fine painterly pixel art with rich ink outlines, calm planes, subtle wear. Very dark warm charcoal graphite basalt, NOT bluish or purple. Deep thin black seams, delicate aged brass edges, warm amber inner light. Same sharpness and mark-making as the supplied sprites. Strong simple silhouette readable at very small city scale and unmistakable focal shape. Show only ONE object with a small transparent margin on every side, nothing cropped, no floor or ground plane, no ground shadow, particles, sky or background. No text, numbers, UI or diagram. No people, faces, silhouettes, statues, symbols or Earth props.\nDraw just the empty SIDE ROOM attachment, a modest masonry frame that shares the continuous pavement and materials of these buildings. It is half the width of the second building. Compact near-SQUARE object, as wide as it is high. It will be 96 by 96 pixels on screen. Its upper HALF is for holding a 2:1 drop-in work module. The entire upper half must be ONE EMPTY ROOM seen straight through an enormous opening. A dark flat deeply recessed unlit, shadowed graphite back wall in that opening. The opening must occupy nearly the ENTIRE width from left jamb to right jamb, at least 83 percent of the unit width. Make this an exceptionally WIDE clear and simple hollow. Do not divide, fill, decorate or light the upper room. No machinery, no columns in the opening, no window, no glass. A level horizontal brass edged shelf runs from left to right at the middle of the object, precisely halfway up, below the opening.\nThe lower half is the occupied street level of the adjoining host. It must come right up to both outer edges at the bottom, so pieces placed adjacent to this one sit perfectly flush. Use small deeply cut slits with a few tiny warm amber-lit windows and a slender brass-edged through walk. No independent front entrance, road, plinth or separate block foundation, no ornament. Use deep graphite basalt matching reference 1. Do not show any extra asset.\nDesign B. The slender rim above the empty work area sweeps up at the left into a small pointed crest, like a curved overlapping bronze leaf or a single fine half-moon sliver. Keep the centre of the aperture open. The opposite top corner is cut back. This should still have a 1:1 silhouette. Below the sill, carve a shallow single sweeping outside stair from the low right to the upper left over a short recessed arcade with only four glowing narrow windows. Brass handrail fine as a hair, the scale of the reference. A calm asymmetrical composition for this modular wing.",
+      "references": [
+        "hinge-house-a.png",
+        "archive-a.png"
+      ],
+      "notes": "The crest and stair are directional. Check the left and right joins before settling a handed version."
+    },
+    {
+      "file": "district-additions.png",
+      "subject": "Two alternatives for each of the three additions",
+      "size": [
+        1440,
+        1516
+      ],
+      "prompt": null,
+      "references": [
+        "glasshouse-b.png",
+        "archive-c.png"
+      ],
+      "notes": "The host recesses and sill are temporary composites. These are static studies."
+    },
+    {
+      "file": "additions-at-city-scale.png",
+      "subject": "Grid test on the A1 foundation",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "references": [
+        "a1-empty.png",
+        "glasshouse-b.png",
+        "archive-c.png",
+        "hinge-house-a.png"
+      ],
+      "notes": "The left wing shows the internal fittings. The right wing shows them in Side Rooms. Earlier building crowns extend above their logical footprints."
+    }
+  ]
+}

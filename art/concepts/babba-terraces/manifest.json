@@ -1,0 +1,145 @@
+{
+  "job": "Direct request · BABBA, a less rectangular built-up city and the next functional building pass, 1 January 2027",
+  "selection": "BABBA",
+  "status": "The connector combination is the director’s selection. The new layouts and functional signs are studies.",
+  "method": "Five separate moving pieces made with built-in image generation and registered on transparent canvases. The Hinge House uses its existing pivot and floor. Existing sprites, masonry, shading and mechanical layers were composed into the studies.",
+  "sources": {
+    "buildings": "https://github.com/k0zuki/IntotheVoid/tree/d4a909aba300a1a8606a5d515664f5c3b46fa55a/art/concepts/six-districts",
+    "additions": "https://github.com/k0zuki/IntotheVoid/tree/7b564947ba43ede5e2b8c6c1cbbe8468b0973e3f/art/concepts/district-fittings",
+    "foundation": "https://github.com/k0zuki/IntotheVoid/blob/f0885b7a7867145868047f122c92831cc9fd72f1/art/concepts/a1-threshold/a1-empty.png",
+    "connectors": "https://github.com/k0zuki/IntotheVoid/tree/62b867028ca591c0442d1d5250b87d12d24523c8/art/concepts/connecting-structures"
+  },
+  "items": [
+    {
+      "file": "vent-fin.png",
+      "subject": "Glasshouse vent blade",
+      "size": [
+        196,
+        148
+      ],
+      "prompt": "Use case: stylized-concept. A tiny SEPARATE MOVABLE PART to install inside the attached existing hand-painted side-view city sprite for the original game Into the Void. Reference image #1 shows the host for scale, style and materials only. Generate the single described machine part alone, NOT the house. Rich fine pixel art with heavy warm ink shadows and a near-black contour and very restrained fine worn brass on charcoal stone, delicate warm amber edge-light from below. Strictly flat orthographic front elevation. No perspective or 3D view, quite simple and iconic as this will be seen very small. Isolated with genuine transparent alpha all round it and through openings. Clear silhouette, minimal margin around all sides, no axes, labels, frame, background, floor, shadow, people, text, letters, glyphs, logos, cables or props. Opaque solid object and clean cropped-in-air edges. Do not depict any cityscape or buildings.\nONE single golden-green stained glass VENT BLADE like an asymmetrical curved luminous crescent-shaped fin in the exact glass and gold divisions of the attached greenhouse. A broad almost square leaf of curved segmented jade glass with four long greenish glass panes glowing from deep emerald green to warm yellow-green at the base. Its left edge rises and sweeps up to a tall tip pointing to upper left, its right edge slopes down in a curve to far lower right. Dense delicately ribbed amber outline. An absolutely straight flat brass bottom edge which acts as its base pivot. No stem or growth, no foliage, no surroundings. Only the small bright fin.",
+      "references": [
+        "glasshouse-b.png"
+      ],
+      "notes": "Reuse three times on a rail. The green profiles need more contrast at city scale."
+    },
+    {
+      "file": "press.png",
+      "subject": "Foundry press",
+      "size": [
+        152,
+        172
+      ],
+      "prompt": "Use case: stylized-concept. A tiny SEPARATE MOVABLE PART to install inside the attached existing hand-painted side-view city sprite for the original game Into the Void. Reference image #1 shows the host for scale, style and materials only. Generate the single described machine part alone, NOT the house. Rich fine pixel art with heavy warm ink shadows and a near-black contour and very restrained fine worn brass on charcoal stone, delicate warm amber edge-light from below. Strictly flat orthographic front elevation. No perspective or 3D view, quite simple and iconic as this will be seen very small. Isolated with genuine transparent alpha all round it and through openings. Clear silhouette, minimal margin around all sides, no axes, labels, frame, background, floor, shadow, people, text, letters, glyphs, logos, cables or props. Opaque solid object and clean cropped-in-air edges. Do not depict any cityscape or buildings.\nOne chunky vertical striking PUNCH of a colossal alien forge press replacing the pouring crucible. Compact width and height in roughly equal proportion. A short thick neck of graphite iron cut flat at top, rising out the middle of a very heavy broad wedge-shaped stone hammerhead which tapers slightly DOWNWARD towards a short horizontal edge along the flat bottom. Only the extreme bottom edge is white-hot amber. Heavy dark shadows, few broad planes, short polished brass band around the middle, hard bevelled chamfers. No handle or arms, no press housing, no trough or sparks, no anvil. Only the hanging central weight in the air. Upper end flat, lower end flat. The point that hits is straight down.",
+      "references": [
+        "foundry-c.png"
+      ],
+      "notes": "The working edge of the lowered weight meets the bright trough. The press position is illustrative."
+    },
+    {
+      "file": "mould.png",
+      "subject": "One Mask House mould",
+      "size": [
+        56,
+        164
+      ],
+      "prompt": "Use case: stylized-concept. A tiny SEPARATE MOVABLE PART to install inside the attached existing hand-painted side-view city sprite for the original game Into the Void. Reference image #1 shows the host for scale, style and materials only. Generate the single described machine part alone, NOT the house. Rich fine pixel art with heavy warm ink shadows and a near-black contour and very restrained fine worn brass on charcoal stone, delicate warm amber edge-light from below. Strictly flat orthographic front elevation. No perspective or 3D view, quite simple and iconic as this will be seen very small. Isolated with genuine transparent alpha all round it and through openings. Clear silhouette, minimal margin around all sides, no axes, labels, frame, background, floor, shadow, people, text, letters, glyphs, logos, cables or props. Opaque solid object and clean cropped-in-air edges. Do not depict any cityscape or buildings.\nOne single pale IVORY mask mould half seen edge-on. A tall compact shape, almost double as high as wide. One unbroken pearl-ivory gently curved carapace with a tapered petal point at the top, convex on the left, its right edge nearly straight vertical like a very gently curved blade edge, lightly gilded vertical seam facing right, ready to meet an opposing half. A short flat foot in dark brass. The pale ceramic is the same material as the sail in the image. No human or animal resemblance, absolutely no eyes, mouth, slit, markings or face, no statue. One half only. Nothing else.",
+      "references": [
+        "mask-house-c.png"
+      ],
+      "notes": "Mirror the mould for the other half. The final seam needs an in-game size test."
+    },
+    {
+      "file": "reader.png",
+      "subject": "An Archive tablet",
+      "size": [
+        60,
+        208
+      ],
+      "prompt": "Use case: stylized-concept. A tiny SEPARATE MOVABLE PART to install inside the attached existing hand-painted side-view city sprite for the original game Into the Void. Reference image #1 shows the host for scale, style and materials only. Generate the single described machine part alone, NOT the house. Rich fine pixel art with heavy warm ink shadows and a near-black contour and very restrained fine worn brass on charcoal stone, delicate warm amber edge-light from below. Strictly flat orthographic front elevation. No perspective or 3D view, quite simple and iconic as this will be seen very small. Isolated with genuine transparent alpha all round it and through openings. Clear silhouette, minimal margin around all sides, no axes, labels, frame, background, floor, shadow, people, text, letters, glyphs, logos, cables or props. Opaque solid object and clean cropped-in-air edges. Do not depict any cityscape or buildings.\nOne single upright chisel-cut Akhu memory tablet taken out of the supplied Archive's crown. A thick tall dark basalt shard, narrow aspect about three times tall as wide, flat blunt base, a bevelled top that is cut diagonally rising to the right, one thin straight vertical split of amber light along the right bevel almost all the way from the top to the bottom. Dark left plane and burnished golden edge. Full length, no platform, no holder or writing. A single slender tablet only.",
+      "references": [
+        "archive-c.png"
+      ],
+      "notes": "A proposal for reading an account. Show the top of each tablet above the sill as the centre rises."
+    },
+    {
+      "file": "jaw.png",
+      "subject": "Workshop jaw",
+      "size": [
+        172,
+        68
+      ],
+      "prompt": "Use case: stylized-concept. A tiny SEPARATE MOVABLE PART to install inside the attached existing hand-painted side-view city sprite for the original game Into the Void. Reference image #1 shows the host for scale, style and materials only. Generate the single described machine part alone, NOT the house. Rich fine pixel art with heavy warm ink shadows and a near-black contour and very restrained fine worn brass on charcoal stone, delicate warm amber edge-light from below. Strictly flat orthographic front elevation. No perspective or 3D view, quite simple and iconic as this will be seen very small. Isolated with genuine transparent alpha all round it and through openings. Clear silhouette, minimal margin around all sides, no axes, labels, frame, background, floor, shadow, people, text, letters, glyphs, logos, cables or props. Opaque solid object and clean cropped-in-air edges. Do not depict any cityscape or buildings.\nIsolate just ONE LEFT clamping jaw from the attached brass workshop machinery. A very short broad horizontal golden ram, extending to the right. Two horizontal brass rods enter from the left, then pass through a heavy single thick chamfered cast brass collar, then divide into a pair of opposed angular short solid GOLD fork tips, separated vertically by a very fine dark gap, pointing to the RIGHT, like the end of one of the opposing clamps in the reference image. Aspect about two and a half times as wide as high. Both prongs part of one piece. No glowing stone, no second jaw, no jewel or object between the jaws, no building, no handle, no extra pieces.",
+      "references": [
+        "workshop-b.png"
+      ],
+      "notes": "Reused in opposite directions. The workshop closes around a single workpiece."
+    },
+    {
+      "file": "BABBA-city.png",
+      "subject": "High gardens",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "references": [
+        "districts",
+        "BABBA connectors",
+        "mechanical parts",
+        "district additions",
+        "A1 foundation"
+      ],
+      "notes": "A1 city with seven districts to the west and six to the east. Several trades repeat."
+    },
+    {
+      "file": "BABBA-grid.png",
+      "subject": "High gardens grid",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "references": [
+        "districts",
+        "BABBA connectors",
+        "mechanical parts",
+        "district additions",
+        "A1 foundation"
+      ],
+      "notes": "The same layout at 48 px per cell, showing the building bounds, bearing floors and ways."
+    },
+    {
+      "file": "Building-states.png",
+      "subject": "Functional building studies",
+      "size": [
+        1672,
+        1450
+      ],
+      "prompt": null,
+      "references": [
+        "districts",
+        "BABBA connectors",
+        "mechanical parts"
+      ],
+      "notes": "Three illustrative states of each trade. The Hinge House middle pose is an intermediate position."
+    },
+    {
+      "file": "BABBA-before-after.png",
+      "subject": "Skyline comparison",
+      "size": [
+        1488,
+        1930
+      ],
+      "prompt": null,
+      "references": [
+        "districts",
+        "BABBA connectors",
+        "mechanical parts",
+        "district additions",
+        "A1 foundation"
+      ],
+      "notes": "Previous and new massing, with BABBA on both. Both layouts contain thirteen buildings, with different placements and building variants."
+    }
+  ]
+}

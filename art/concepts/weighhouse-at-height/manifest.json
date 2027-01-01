@@ -1,0 +1,129 @@
+{
+  "job": "Direct request, 1 January 2027. Show the mature city at the scale of A53 on the grid, using C with some B bridges. Compare ways to join buildings to the gate.",
+  "status": "Concept study for review. No game code.",
+  "method": "Six transparent pieces from built-in image generation were trimmed and scaled. The stone uses the shared charcoal palette. All views are compositions of the project art with the new pieces. Comparison captions and plan marks are separate from the city art.",
+  "sources": {
+    "reference": "A53-The-Weighhouse-at-Full-Scale.png",
+    "foundation": "f0885b7a7867145868047f122c92831cc9fd72f1",
+    "buildings": "d4a909aba300a1a8606a5d515664f5c3b46fa55a",
+    "fittings": "7b564947ba43ede5e2b8c6c1cbbe8468b0973e3f",
+    "connections": "62b867028ca591c0442d1d5250b87d12d24523c8",
+    "terraces": "484c954b52f7712870ae23d829854e21fe2d5115"
+  },
+  "items": [
+    {
+      "file": "balance.png",
+      "subject": "Suspended counterweights on an upper arm",
+      "size": [
+        336,
+        1872
+      ],
+      "prompt": "Use case: stylized-concept. A TRANSPARENT modular sprite for the original game Into the Void. Reference #1 A53 is a scale, theme and composition guide. Reference #2 is the current approved city. Match the exact material, PALETTE, scale of detail, zoom, light and style of reference #2. Draw JUST the requested component, no surrounding scene or unrelated props. Flat straight-on orthographic 2D game elevation, fine hand-painted pixel art with heavy shadows of black ink, mellow weathered graphite charcoal basalt with delicate chipping and thin brass on just the sunlit edges, tiny amber lights. Small details in clusters against areas of calm. Neutral, dark shadows and honey gold light coming from upper right. No text, signs, UI, people, letters, logos, background, stones underneath, ground plane, haze or baked shadow. Keep the piece whole within a narrow transparent margin, no cropping. Real transparent alpha through and around the object. No perspective. A single tall narrow COUNTERWEIGHT ASSEMBLY that hangs off the upper left tip of the city, based closely on the large suspended weights at the FAR LEFT edge of A53. Portrait. At the top ONLY, a short sturdy horizontal cantilever of dark stone projecting TO THE LEFT out of an unseen tower to its right, like the end of a bridge. Its cut right end is square and vertical. A reinforced brass pulley drum under its projecting LEFT end, seen square on from its cylindrical side. Then a LOT of empty space through the middle with only three taut very long near-vertical fine dark steel cables, dropping from the pulley drum to support TWO slightly different lengths of long heavy suspended weights in the lowest third. They hang side by side, one lower than its neighbour. Each one is a tall slender plumb bob of faceted dark stone with a collar of bronze, a slim gold line, a lightly pointed base, like the two much smaller plumb weights hanging in the bottom corners of reference 2. Must read small. Tall thin silhouette. No long supporting pole, no wall, no floor, no cross bars, no surrounding structures or towers. The weight assembly reaches almost five times as tall as it is wide.",
+      "references": [
+        "A53-The-Weighhouse-at-Full-Scale.png",
+        "C-Rising-terraces.png"
+      ],
+      "notes": "Late skyline piece. The static study does not prescribe additional weight travel."
+    },
+    {
+      "file": "bearing.png",
+      "subject": "Spoked gate wheel in its bracket",
+      "size": [
+        512,
+        452
+      ],
+      "prompt": "Use case: stylized-concept. A TRANSPARENT modular sprite for the original game Into the Void. Reference #1 A53 is a scale, theme and composition guide. Reference #2 is the current approved city. Match the exact material, PALETTE, scale of detail, zoom, light and style of reference #2. Draw JUST the requested component, no surrounding scene or unrelated props. Flat straight-on orthographic 2D game elevation, fine hand-painted pixel art with heavy shadows of black ink, mellow weathered graphite charcoal basalt with delicate chipping and thin brass on just the sunlit edges, tiny amber lights. Small details in clusters against areas of calm. Neutral, dark shadows and honey gold light coming from upper right. No text, signs, UI, people, letters, logos, background, stones underneath, ground plane, haze or baked shadow. Keep the piece whole within a narrow transparent margin, no cropping. Real transparent alpha through and around the object. No perspective. A single openwork WHEEL BRACKET for the outside of a monumental gate, inspired by the striking bronze spoked balance wheel at the left shoulder of the central pylon in reference 1. Square canvas. Large FRONT-FACING slender antique brass circular rim, a small smooth bronze circular hub, exactly eight simple slender radial spokes, NO teeth or markings, a sunlit glint on the right. Hollow spaces are transparent. It is fixed under and to the right of a single narrow horizontal stone lintel which extends across the top towards the LEFT. The wheel is held in an asymmetric flying buttress of black stone at the extreme RIGHT, tapering to a long downward pointing tip, meant to nestle against a wall at the right. Include ONE small warm slit-light and a diagonal gold edge on the dark stone to match the large pylon surface. Nothing to left of wheel except top lintel, no shaft, no supports to ground. Avoid a frame around the wheel. Wheel diameter about 70% of sprite width. Emphasise an elegant, well balanced open silhouette of bearing and wheel from a distance, not steampunk clutter. No wall, room, building or surrounding imagery. Readable at 96 by 96 pixels.",
+      "references": [
+        "A53-The-Weighhouse-at-Full-Scale.png",
+        "C-Rising-terraces.png"
+      ],
+      "notes": "Wheel sizes and functions are open for review."
+    },
+    {
+      "file": "landing-arch.png",
+      "subject": "Arch meeting the outer face of a pylon",
+      "size": [
+        752,
+        312
+      ],
+      "prompt": "Use case: stylized-concept. A TRANSPARENT modular sprite for the original game Into the Void. Reference #1 A53 is a scale, theme and composition guide. Reference #2 is the current approved city. Match the exact material, PALETTE, scale of detail, zoom, light and style of reference #2. Draw JUST the requested component, no surrounding scene or unrelated props. Flat straight-on orthographic 2D game elevation, fine hand-painted pixel art with heavy shadows of black ink, mellow weathered graphite charcoal basalt with delicate chipping and thin brass on just the sunlit edges, tiny amber lights. Small details in clusters against areas of calm. Neutral, dark shadows and honey gold light coming from upper right. No text, signs, UI, people, letters, logos, background, stones underneath, ground plane, haze or baked shadow. Keep the piece whole within a narrow transparent margin, no cropping. Real transparent alpha through and around the object. No perspective. One very distinctive architectural SPRINGER ARCH for joining the city on the LEFT to the flank of a gate on the RIGHT. The shape of a single off-centre high flying buttress with ONE LARGE arch opening below it, supports only hanging from the two ends of the arch, the rest empty sky (transparent). Landscape canvas around twice as wide as tall. Top is a slim walkable bridge with a needle thin low brass rail, and near its RIGHT end an asymmetrical cluster of tiered very small lit arched watch rooms with a blade shaped gold sunshade, hugging a tapered dark buttress whose right edge is cut. Very small scale, each lit slit the size of a pinprick. Long elegant sweep of the basalt arch. A narrow tapering dark garnet cloth pennant with just a slim brass border from the RIGHT abutment. No symbols or writing. The left end is just the slim beginning of the arch. Single arch only, through the arch and below the path is TRANSPARENT air. No buildings around or below it, no supporting wall slab, no massive pillar at either end. Airy and very light at a glance. Will be drawn as a delicate transition about 125 pixels wide.",
+      "references": [
+        "A53-The-Weighhouse-at-Full-Scale.png",
+        "C-Rising-terraces.png"
+      ],
+      "notes": "Part of the visual treatment at the gate. The three buildable bridges use the existing arced crossing."
+    },
+    {
+      "file": "pylon-gallery.png",
+      "subject": "Stepped chambers along the fixed stone",
+      "size": [
+        280,
+        1240
+      ],
+      "prompt": "Use case: stylized-concept. A TRANSPARENT modular sprite for the original game Into the Void. Reference #1 A53 is a scale, theme and composition guide. Reference #2 is the current approved city. Match the exact material, PALETTE, scale of detail, zoom, light and style of reference #2. Draw JUST the requested component, no surrounding scene or unrelated props. Flat straight-on orthographic 2D game elevation, fine hand-painted pixel art with heavy shadows of black ink, mellow weathered graphite charcoal basalt with delicate chipping and thin brass on just the sunlit edges, tiny amber lights. Small details in clusters against areas of calm. Neutral, dark shadows and honey gold light coming from upper right. No text, signs, UI, people, letters, logos, background, stones underneath, ground plane, haze or baked shadow. Keep the piece whole within a narrow transparent margin, no cropping. Real transparent alpha through and around the object. No perspective. A single tall tapering architectural relief on the stationary outer side of a monumental gate. This is a gate-side INHABITED GALLERY piece to blend the inner irregular edge of a busy city into the sloped flank of its black pylon. Portrait canvas. The silhouette is a tall, very slender irregular flying buttress, THREE TIMES as tall as wide, broader at its foot and rising steeply to its tip, hard straight cut flat vertical edge on the LEFT, cut flat bottom base, and an irregularly stepped right-hand edge. The stone tower has a series of varied airy amber-lit vaults and little ledges seen against dark stone. On the RIGHT side a delicate continuous cascade of rising crooked narrow external diagonal stair flights between tiny staggered sunlit terraces, set back from each other as they rise, curving shelters like a series of small waves, trailing brass pennons in one place. A fine upright fin with a light at the top. At least six groups of inhabited chambers, hundreds of tiny lit window marks in clusters on otherwise dark, calm charcoal-masonry faces. Air visible around ledges. No floor goes all the way across. The piece must read as the exposed tapering uneven EDGE of a vertical city at 110x360 pixels. Avoid a square tower, spires, a palace, church or domes. Do not depict the gate or buildings beyond this edge.",
+      "references": [
+        "A53-The-Weighhouse-at-Full-Scale.png",
+        "C-Rising-terraces.png"
+      ],
+      "notes": "Aligned to the taper and kept clear of the six lock seats. This is part of the gate art."
+    },
+    {
+      "file": "spillway.png",
+      "subject": "Planted spillway beside the Glasshouses",
+      "size": [
+        344,
+        1056
+      ],
+      "prompt": "Use case: stylized-concept. A TRANSPARENT modular sprite for the original game Into the Void. Reference #1 A53 is a scale, theme and composition guide. Reference #2 is the current approved city. Match the exact material, PALETTE, scale of detail, zoom, light and style of reference #2. Draw JUST the requested component, no surrounding scene or unrelated props. Flat straight-on orthographic 2D game elevation, fine hand-painted pixel art with heavy shadows of black ink, mellow weathered graphite charcoal basalt with delicate chipping and thin brass on just the sunlit edges, tiny amber lights. Small details in clusters against areas of calm. Neutral, dark shadows and honey gold light coming from upper right. No text, signs, UI, people, letters, logos, background, stones underneath, ground plane, haze or baked shadow. Keep the piece whole within a narrow transparent margin, no cropping. Real transparent alpha through and around the object. No perspective. A tall vertical slim terraced WATERFALL piece with three interconnected planted terraces from the left wing of #1, at an aspect ratio 1 wide to 2.8 high. Seen from the front. Cool white and icy duck egg blue streams glitter and ribbon down a steep uneven wall of charcoal basalt on its way from a little glowing overgrown reservoir rim at the TOP RIGHT, down three successive falls to a final pool on the bottom LEFT. Slender, tall, SILKY cascades with pools of white foam, thin vertical strands and little glints where the light catches it. Three distinct lengths of drop, seen on charcoal. Important silhouette: top right tiny leafy ledge, first vertical fall, second larger mid-right terrace with spill and droplets falling on to a third ledge further LEFT, then falling down to bottom. Keep the rock behind the water dark and narrow. Tiny irregular stair flights and brass railings around the stepped pools, draped with iridescent golden yellow and deep green foliage like the Glasshouses from reference #2. The piece reads as a vertical ribbon of falling WATER from a distance, thin and irregular and airy. Transparent air around this piece. No other objects, ground, natural cliffs, trees or mountains, no buildings. Designed to appear at only 98 by 260 pixels.",
+      "references": [
+        "A53-The-Weighhouse-at-Full-Scale.png",
+        "C-Rising-terraces.png"
+      ],
+      "notes": "Two different drops in the west. Water is still in this concept."
+    },
+    {
+      "file": "furnace-vents.png",
+      "subject": "High furnace vents above the Foundry",
+      "size": [
+        852,
+        396
+      ],
+      "prompt": "Use case: stylized-concept. A TRANSPARENT modular sprite for the original game Into the Void. Reference #1 A53 is a scale, theme and composition guide. Reference #2 is the current approved city. Match the exact material, PALETTE, scale of detail, zoom, light and style of reference #2. Draw JUST the requested component, no surrounding scene or unrelated props. Flat straight-on orthographic 2D game elevation, fine hand-painted pixel art with heavy shadows of black ink, mellow weathered graphite charcoal basalt with delicate chipping and thin brass on just the sunlit edges, tiny amber lights. Small details in clusters against areas of calm. Neutral, dark shadows and honey gold light coming from upper right. No text, signs, UI, people, letters, logos, background, stones underneath, ground plane, haze or baked shadow. Keep the piece whole within a narrow transparent margin, no cropping. Real transparent alpha through and around the object. No perspective. A narrow strip of industrial bronze and charcoal flues above the foundry and the clusters of dark smoke swept to the right by the wind, inspired by the top RIGHT section of reference 1. This is a transparent ROOF DETAIL piece. Landscape canvas. Starting at the bottom LEFT quarter, a cluster of five tall, elegant slender, varied heights, flat faceted kiln flues, distinct from Earth chimneys. Natural shape like narrow organ pipes of black stone with fine bronze lines, deep amber lighting through slits, slanted openings cut like the tops of the basalt fins of the Grand Void. Tiny brass railings where they meet. No foundation below, no building, no wires. From the tips of the first three flues, three smoky charcoal-blue plumes curl up and to the right, joining and spreading out in the remaining two thirds of the canvas to their RIGHT, transparent wispy edges, trailing off to nothing at the very top right. Distinct masses of ink-edged lilac, violet-grey and near charcoal with a little amber rim light in hand-painted fine-pixel style, NOT a flat black smudge. Isolated on transparent background. Flues only in left quarter and no ground or building under any part. Readable at 230 pixels wide by 130 pixels high.",
+      "references": [
+        "A53-The-Weighhouse-at-Full-Scale.png",
+        "C-Rising-terraces.png"
+      ],
+      "notes": "Smoke is a still reference. Keep it outside the aperture."
+    },
+    {
+      "file": "Full-city.png",
+      "subject": "The mature Weighhouse with fitted galleries",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "21 buildings on the A1 foundation. The 12 earlier C buildings retain their cells."
+    },
+    {
+      "file": "Full-city-grid.png",
+      "subject": "The same layout on the 48 px grid",
+      "size": [
+        1672,
+        1004
+      ],
+      "prompt": null,
+      "notes": "Coral marks the proposed pylon contacts. White boxes are the building footprints."
+    },
+    {
+      "file": "Gate-choices.png",
+      "subject": "Three treatments of the gate on the same plan",
+      "size": [
+        1776,
+        782
+      ],
+      "prompt": null,
+      "notes": "Only the gate connections change. The third option is the recommendation."
+    }
+  ]
+}

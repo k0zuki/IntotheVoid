@@ -1,0 +1,620 @@
+{
+  "job": "Direct request to preserve the city art, earlier views, and functional building studies together for Claude.",
+  "method": "Previously authored project artwork and previews. Embedded images are referenced by their repository paths. No new image generation.",
+  "studies": [
+    {
+      "name": "chatgpt/2027-01-01-a1-threshold",
+      "commit": "f0885b7a7867145868047f122c92831cc9fd72f1"
+    },
+    {
+      "name": "chatgpt/2027-01-01-babba-terraces",
+      "commit": "01079014880b25174e242e9befaa6012c56f5716"
+    },
+    {
+      "name": "chatgpt/2027-01-01-base-city",
+      "commit": "52c3997bd277d1cfcf60d1051247e563962378ad"
+    },
+    {
+      "name": "chatgpt/2027-01-01-connecting-structures",
+      "commit": "62b867028ca591c0442d1d5250b87d12d24523c8"
+    },
+    {
+      "name": "chatgpt/2027-01-01-district-fittings",
+      "commit": "7b564947ba43ede5e2b8c6c1cbbe8468b0973e3f"
+    },
+    {
+      "name": "chatgpt/2027-01-01-facade-lifts",
+      "commit": "484c954b52f7712870ae23d829854e21fe2d5115"
+    },
+    {
+      "name": "chatgpt/2027-01-01-gate-growth",
+      "commit": "ccfa2c3a7e9ae87b3b6b24eeab6cd377d5709e2a"
+    },
+    {
+      "name": "chatgpt/2027-01-01-gate-stone-street",
+      "commit": "3723ae207d4f36006a58dc4195004c841ffe0e54"
+    },
+    {
+      "name": "chatgpt/2027-01-01-grid-studies",
+      "commit": "dcac8ada765a91971d9d362f7a0e529c0e6fad17"
+    },
+    {
+      "name": "chatgpt/2027-01-01-inhabited-terraces",
+      "commit": "c02a3ea83e9faed0bf0964099150d973fdc8f23f"
+    },
+    {
+      "name": "chatgpt/2027-01-01-rooflines",
+      "commit": "89858a5af886fef5d2891a79bac8de2c27517c74"
+    },
+    {
+      "name": "chatgpt/2027-01-01-six-districts",
+      "commit": "d4a909aba300a1a8606a5d515664f5c3b46fa55a"
+    },
+    {
+      "name": "chatgpt/2027-01-01-stacked-districts",
+      "commit": "5b81dbd9eccff76a784d88bd37068234dfbf844a"
+    },
+    {
+      "name": "chatgpt/2027-01-01-weighhouse-at-height",
+      "commit": "e06195caf417aa66ef01a8e37a2e6cead539ba6d"
+    }
+  ],
+  "items": [
+    {
+      "file": "A52-city-scale.png",
+      "size": [
+        1672,
+        941
+      ],
+      "subject": "A52 city scale",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "A52-stacks.png",
+      "size": [
+        928,
+        1696
+      ],
+      "subject": "A52 stacks",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "sky.png",
+      "size": [
+        1672,
+        305
+      ],
+      "subject": "Historical base scene foreground strip",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "Gate-stone-city.png",
+      "size": [
+        1672,
+        941
+      ],
+      "subject": "Gate stone city",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "Rooflines-city.png",
+      "size": [
+        1672,
+        941
+      ],
+      "subject": "Rooflines city",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "foundry-trim.png",
+      "size": [
+        768,
+        100
+      ],
+      "subject": "foundry trim",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "mask-house-trim.png",
+      "size": [
+        768,
+        76
+      ],
+      "subject": "mask house trim",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "Stacking-grid.png",
+      "size": [
+        1920,
+        1032
+      ],
+      "subject": "Stacking grid",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "Stacking-grid.svg",
+      "size": [
+        640,
+        344
+      ],
+      "subject": "Stacking grid",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "Upper-street-city.png",
+      "size": [
+        1672,
+        941
+      ],
+      "subject": "Upper street city",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "Upper-street-overlap.png",
+      "size": [
+        1392,
+        828
+      ],
+      "subject": "Upper street overlap",
+      "prompt": null,
+      "notes": "Earlier study kept at original size."
+    },
+    {
+      "file": "A1-opening.mp4",
+      "size": [
+        1672,
+        940
+      ],
+      "subject": "A1 opening",
+      "prompt": null,
+      "notes": "Full resolution of the original motion study."
+    },
+    {
+      "file": "A1-opening.html",
+      "subject": "Offline preview",
+      "references": [
+        "../a1-threshold/base.png",
+        "../a1-threshold/inlays.png",
+        "../a1-threshold/weight-west.png",
+        "../a1-threshold/weight-east.png",
+        "../base-city/founding.png",
+        "../base-city/grown.png",
+        "../../../devkit/Source/Crossings/art/threshold.webp",
+        "../../../devkit/Source/Crossings/art/red-thread.webp",
+        "../../../devkit/Source/Crossings/art/fittings.webp",
+        "../../../devkit/Source/Akhu-F/Expedition-01/05-Siv-Envoy/sprites.png",
+        "../base-city/a1-old-galleries.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "BABBA.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/foundry-a.png",
+        "../six-districts/foundry-b.png",
+        "../six-districts/foundry-c.png",
+        "../six-districts/mask-house-a.png",
+        "../six-districts/mask-house-b.png",
+        "../six-districts/mask-house-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/workshop-a.png",
+        "../six-districts/workshop-b.png",
+        "../six-districts/workshop-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../six-districts/hinge-house-b.png",
+        "../six-districts/hinge-house-c.png",
+        "../district-fittings/small-bed-a.png",
+        "../district-fittings/small-bed-b.png",
+        "../district-fittings/akhu-academy-a.png",
+        "../district-fittings/akhu-academy-b.png",
+        "../district-fittings/side-room-a.png",
+        "../district-fittings/side-room-b.png",
+        "../a1-threshold/a1-empty.png",
+        "../connecting-structures/pier-a.png",
+        "../connecting-structures/pier-b.png",
+        "../connecting-structures/deck-a.png",
+        "../connecting-structures/deck-b.png",
+        "../connecting-structures/bridge-a.png",
+        "../connecting-structures/bridge-b.png",
+        "../connecting-structures/stair-a.png",
+        "../connecting-structures/stair-b.png",
+        "../connecting-structures/lift-a.png",
+        "../connecting-structures/lift-b.png",
+        "../six-districts/gallery.png",
+        "../six-districts/side-arch.png",
+        "../babba-terraces/vent-fin.png",
+        "../babba-terraces/press.png",
+        "../babba-terraces/mould.png",
+        "../babba-terraces/reader.png",
+        "../babba-terraces/jaw.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Base-city.html",
+      "subject": "Offline preview",
+      "references": [
+        "../base-city/gate-1.png",
+        "../base-city/gate-2.png",
+        "../base-city/foundation-a.png",
+        "../base-city/foundation-b.png",
+        "../base-city/founding.png",
+        "../base-city/grown.png",
+        "sky.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Connecting-structures.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/foundry-a.png",
+        "../six-districts/foundry-b.png",
+        "../six-districts/foundry-c.png",
+        "../six-districts/mask-house-a.png",
+        "../six-districts/mask-house-b.png",
+        "../six-districts/mask-house-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/workshop-a.png",
+        "../six-districts/workshop-b.png",
+        "../six-districts/workshop-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../six-districts/hinge-house-b.png",
+        "../six-districts/hinge-house-c.png",
+        "../district-fittings/small-bed-a.png",
+        "../district-fittings/small-bed-b.png",
+        "../district-fittings/akhu-academy-a.png",
+        "../district-fittings/akhu-academy-b.png",
+        "../district-fittings/side-room-a.png",
+        "../district-fittings/side-room-b.png",
+        "../a1-threshold/a1-empty.png",
+        "../connecting-structures/pier-a.png",
+        "../connecting-structures/pier-b.png",
+        "../connecting-structures/deck-a.png",
+        "../connecting-structures/deck-b.png",
+        "../connecting-structures/bridge-a.png",
+        "../connecting-structures/bridge-b.png",
+        "../connecting-structures/stair-a.png",
+        "../connecting-structures/stair-b.png",
+        "../connecting-structures/lift-a.png",
+        "../connecting-structures/lift-b.png",
+        "../six-districts/gallery.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "District-fittings.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../district-fittings/small-bed-a.png",
+        "../district-fittings/small-bed-b.png",
+        "../district-fittings/akhu-academy-a.png",
+        "../district-fittings/akhu-academy-b.png",
+        "../district-fittings/side-room-a.png",
+        "../district-fittings/side-room-b.png",
+        "../a1-threshold/a1-empty.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Facade-lifts.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/foundry-a.png",
+        "../six-districts/foundry-b.png",
+        "../six-districts/foundry-c.png",
+        "../six-districts/mask-house-a.png",
+        "../six-districts/mask-house-b.png",
+        "../six-districts/mask-house-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/workshop-a.png",
+        "../six-districts/workshop-b.png",
+        "../six-districts/workshop-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../six-districts/hinge-house-b.png",
+        "../six-districts/hinge-house-c.png",
+        "../district-fittings/small-bed-a.png",
+        "../district-fittings/small-bed-b.png",
+        "../district-fittings/akhu-academy-a.png",
+        "../district-fittings/akhu-academy-b.png",
+        "../district-fittings/side-room-a.png",
+        "../district-fittings/side-room-b.png",
+        "../a1-threshold/a1-empty.png",
+        "../connecting-structures/pier-a.png",
+        "../connecting-structures/pier-b.png",
+        "../connecting-structures/deck-a.png",
+        "../connecting-structures/deck-b.png",
+        "../connecting-structures/bridge-a.png",
+        "../connecting-structures/bridge-b.png",
+        "../connecting-structures/stair-a.png",
+        "../connecting-structures/stair-b.png",
+        "../connecting-structures/lift-a.png",
+        "../connecting-structures/lift-b.png",
+        "../six-districts/gallery.png",
+        "../six-districts/side-arch.png",
+        "../facade-lifts/cascade.png",
+        "../facade-lifts/stairfront.png",
+        "../facade-lifts/terrace.png",
+        "../facade-lifts/landing.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Full-city.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/foundry-a.png",
+        "../six-districts/foundry-b.png",
+        "../six-districts/foundry-c.png",
+        "../six-districts/mask-house-a.png",
+        "../six-districts/mask-house-b.png",
+        "../six-districts/mask-house-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/workshop-a.png",
+        "../six-districts/workshop-b.png",
+        "../six-districts/workshop-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../six-districts/hinge-house-b.png",
+        "../six-districts/hinge-house-c.png",
+        "../district-fittings/small-bed-a.png",
+        "../district-fittings/small-bed-b.png",
+        "../district-fittings/akhu-academy-a.png",
+        "../district-fittings/akhu-academy-b.png",
+        "../district-fittings/side-room-a.png",
+        "../district-fittings/side-room-b.png",
+        "../a1-threshold/a1-empty.png",
+        "../connecting-structures/pier-a.png",
+        "../connecting-structures/pier-b.png",
+        "../connecting-structures/deck-a.png",
+        "../connecting-structures/deck-b.png",
+        "../connecting-structures/bridge-a.png",
+        "../connecting-structures/bridge-b.png",
+        "../connecting-structures/stair-a.png",
+        "../connecting-structures/stair-b.png",
+        "../connecting-structures/lift-a.png",
+        "../connecting-structures/lift-b.png",
+        "../six-districts/gallery.png",
+        "../six-districts/side-arch.png",
+        "../facade-lifts/cascade.png",
+        "../facade-lifts/stairfront.png",
+        "../facade-lifts/terrace.png",
+        "../facade-lifts/landing.png",
+        "../weighhouse-at-height/balance.png",
+        "../weighhouse-at-height/bearing.png",
+        "../weighhouse-at-height/landing-arch.png",
+        "../weighhouse-at-height/pylon-gallery.png",
+        "../weighhouse-at-height/spillway.png",
+        "../weighhouse-at-height/furnace-vents.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Gate-growth.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/foundry-a.png",
+        "../six-districts/foundry-b.png",
+        "../six-districts/foundry-c.png",
+        "../six-districts/mask-house-a.png",
+        "../six-districts/mask-house-b.png",
+        "../six-districts/mask-house-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/workshop-a.png",
+        "../six-districts/workshop-b.png",
+        "../six-districts/workshop-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../six-districts/hinge-house-b.png",
+        "../six-districts/hinge-house-c.png",
+        "../district-fittings/small-bed-a.png",
+        "../district-fittings/small-bed-b.png",
+        "../district-fittings/akhu-academy-a.png",
+        "../district-fittings/akhu-academy-b.png",
+        "../district-fittings/side-room-a.png",
+        "../district-fittings/side-room-b.png",
+        "../a1-threshold/a1-empty.png",
+        "../connecting-structures/pier-a.png",
+        "../connecting-structures/pier-b.png",
+        "../connecting-structures/deck-a.png",
+        "../connecting-structures/deck-b.png",
+        "../connecting-structures/bridge-a.png",
+        "../connecting-structures/bridge-b.png",
+        "../connecting-structures/stair-a.png",
+        "../connecting-structures/stair-b.png",
+        "../connecting-structures/lift-a.png",
+        "../connecting-structures/lift-b.png",
+        "../six-districts/gallery.png",
+        "../six-districts/side-arch.png",
+        "../facade-lifts/cascade.png",
+        "../facade-lifts/stairfront.png",
+        "../facade-lifts/terrace.png",
+        "../facade-lifts/landing.png",
+        "../weighhouse-at-height/balance.png",
+        "../weighhouse-at-height/bearing.png",
+        "../weighhouse-at-height/landing-arch.png",
+        "../weighhouse-at-height/pylon-gallery.png",
+        "../weighhouse-at-height/spillway.png",
+        "../weighhouse-at-height/furnace-vents.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Glasshouse.html",
+      "subject": "Offline preview",
+      "references": [
+        "../glasshouse-looks/a-gate-stone.png",
+        "../glasshouse-looks/b-ceramic-mantle.png",
+        "../glasshouse-looks/c-violet-cisterns.png",
+        "../glasshouse-looks/small-bed.png",
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Grid-studies.html",
+      "subject": "Offline preview",
+      "references": [
+        "../grid-studies/a-foundry.png",
+        "../grid-studies/a-mask-house.png",
+        "../grid-studies/a-glasshouse.png",
+        "../grid-studies/b-foundry.png",
+        "../grid-studies/b-mask-house.png",
+        "../grid-studies/b-glasshouse.png",
+        "../grid-studies/c-foundry.png",
+        "../grid-studies/c-mask-house.png",
+        "../grid-studies/c-glasshouse.png",
+        "../grid-studies/walk-and-lift.png",
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Inhabited-terraces.html",
+      "subject": "Offline preview",
+      "references": [
+        "../gate-stone-street/foundry.png",
+        "../gate-stone-street/glasshouse.png",
+        "../gate-stone-street/mask-house.png",
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png",
+        "../gate-stone-street/frame-and-lift.png",
+        "../inhabited-terraces/galleries.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Rooflines.html",
+      "subject": "Offline preview",
+      "references": [
+        "../rooflines/foundry.png",
+        "../rooflines/mask-house.png",
+        "foundry-trim.png",
+        "mask-house-trim.png",
+        "../stacked-districts/glasshouse-a.png",
+        "../stacked-districts/gallery.png",
+        "../stacked-districts/side-arch.png",
+        "../stacked-districts/lift.png",
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Six-districts.html",
+      "subject": "Offline preview",
+      "references": [
+        "../six-districts/glasshouse-a.png",
+        "../six-districts/glasshouse-b.png",
+        "../six-districts/glasshouse-c.png",
+        "../six-districts/foundry-a.png",
+        "../six-districts/foundry-b.png",
+        "../six-districts/foundry-c.png",
+        "../six-districts/mask-house-a.png",
+        "../six-districts/mask-house-b.png",
+        "../six-districts/mask-house-c.png",
+        "../six-districts/archive-a.png",
+        "../six-districts/archive-b.png",
+        "../six-districts/archive-c.png",
+        "../six-districts/workshop-a.png",
+        "../six-districts/workshop-b.png",
+        "../six-districts/workshop-c.png",
+        "../six-districts/hinge-house-a.png",
+        "../six-districts/hinge-house-b.png",
+        "../six-districts/hinge-house-c.png",
+        "../six-districts/gallery.png",
+        "../six-districts/side-arch.png",
+        "../six-districts/lift.png",
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Stacked-districts.html",
+      "subject": "Offline preview",
+      "references": [
+        "../stacked-districts/glasshouse-a.png",
+        "../stacked-districts/glasshouse-b.png",
+        "../stacked-districts/glasshouse-c.png",
+        "../stacked-districts/foundry-a.png",
+        "../stacked-districts/foundry-b.png",
+        "../stacked-districts/foundry-c.png",
+        "../stacked-districts/mask-house-a.png",
+        "../stacked-districts/mask-house-b.png",
+        "../stacked-districts/mask-house-c.png",
+        "../stacked-districts/gallery.png",
+        "../stacked-districts/side-arch.png",
+        "../stacked-districts/lift.png",
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    },
+    {
+      "file": "Upper-street.html",
+      "subject": "Offline preview",
+      "references": [
+        "../../../devkit/Art/04-Threshold/A61-Empty-Golden-Viaduct-Beneath-Mountain-Peaks.png",
+        "../gate-stone-street/frame-and-lift.png",
+        "../gate-stone-street/foundry.png",
+        "../gate-stone-street/glasshouse.png",
+        "../gate-stone-street/mask-house.png"
+      ],
+      "prompt": null,
+      "notes": "Open from a complete checkout of the art branch."
+    }
+  ]
+}

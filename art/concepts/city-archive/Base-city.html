@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lif Khuf · Foundation and gate</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10131e;color:#ffeeda;font:15px/1.35 "Segoe UI",sans-serif}main{width:min(96vw,1672px,calc(max(440px,100vh - 218px) * 1.7768));margin:auto;padding:16px 0}
+header,footer,.toolbar,.box,.controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}header,footer,.toolbar{justify-content:space-between}
+header{margin-bottom:15px}h1{font:400 clamp(24px,2.4vw,36px)/1.1 Georgia,serif;letter-spacing:-.02em;margin:3px 0 0}
+small,.label{font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:#f5ca91}
+.label{margin-bottom:5px}.toolbar{margin-bottom:13px;gap:12px}
+button{color:#e0e5f4;font:600 14px/1.25 "Segoe UI",sans-serif;background:#1a2030;border:1px solid #3c4355;border-radius:5px;padding:8px 13px;cursor:pointer}
+button:hover{border-color:#f8cf95}button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+button[aria-pressed=true]{color:#1d1b20;background:#f4cd90;border-color:#f4cd90}
+canvas{display:block;width:100%;height:auto;border-radius:4px}footer{margin-top:11px;font-size:13px;color:#a9b5ce}
+#state{color:#ffdcaa;font-size:15px;font-weight:600}#save{background:transparent}
+@media(max-width:1000px){main{width:96vw}button{font-size:13px;padding:8px}.box{gap:4px}}
+@media(max-width:785px){main{display:flex;flex-direction:column;padding-top:10px}canvas{order:1}header{order:0}footer{order:2;margin:8px 0 15px}.toolbar{order:3;justify-content:start;gap:14px 30px}.controls{margin-top:6px}footer span{font-size:12px}#state{font-size:14px}}
+</style></head>
+<body><main>
+<header><div><small>Into the Void &nbsp; / &nbsp; Lif Khuf</small><h1>Foundation &amp; gate</h1></div>
+<div class="controls"><button id="grid" aria-pressed="false">Grid</button><button id="closer" aria-pressed="false">Street detail</button><button id="save">Save PNG ↓</button></div></header>
+<div class="toolbar">
+<div class="picks" role="group" aria-label="Foundation"><div class="label">Foundation</div><div class="box"><button type="button" data-key="f" data-ix="6">A61</button><button type="button" data-key="f" data-ix="2">A · Old galleries</button><button type="button" data-key="f" data-ix="3">B · Angular piers</button></div></div>
+<div class="picks" role="group" aria-label="Grand Void"><div class="label">Grand Void</div><div class="box"><button type="button" data-key="g" data-ix="0">1 · Original</button><button type="button" data-key="g" data-ix="1">2 · Bladed</button></div></div>
+<div class="picks" role="group" aria-label="Districts"><div class="label">Districts</div><div class="box"><button type="button" data-key="c" data-ix="0">Empty</button><button type="button" data-key="c" data-ix="1">First turn</button><button type="button" data-key="c" data-ix="2">Grown city</button></div></div>
+</div><canvas id="art" width="1672" height="941" role="img" aria-label="Lif Khuf at dawn"></canvas>
+<footer><span id="state" aria-live="polite"></span><span id="notes">12 columns per wing &nbsp; / &nbsp; 48 px per square &nbsp; / &nbsp; 1,672 × 941</span></footer>
+</main><div hidden><img id="p0" alt="" src="../base-city/gate-1.png"><img id="p1" alt="" src="../base-city/gate-2.png"><img id="p2" alt="" src="../base-city/foundation-a.png"><img id="p3" alt="" src="../base-city/foundation-b.png"><img id="p4" alt="" src="../base-city/founding.png"><img id="p5" alt="" src="../base-city/grown.png"><img id="p6" alt="" src="sky.png"></div>
+<script>
+const $=k=>document.getElementById(k),art=$('art'),s={f:3,g:0,c:0},picture=i=>$('p'+i),ctx=art.getContext('2d');
+let grid=false,detail=false;
+function scene(){
+const name=({6:'A61',2:'A',3:'B'})[s.f]+(s.f===6?' / ':'')+(s.g+1);
+const title=name+'   ·   '+({6:'Original bridge',2:'Old galleries',3:'Angular piers'})[s.f]+'   /   '+(s.g?'Bladed gate':'Original gate')+'   /   '+['Empty','First turn','Grown city'][s.c];
+$('state').textContent=title;art.setAttribute('aria-label',title);
+document.querySelectorAll('button[data-key]').forEach(b=>b.setAttribute('aria-pressed',String(s[b.dataset.key]===Number(b.dataset.ix))));
+$('grid').setAttribute('aria-pressed',String(grid));$('closer').setAttribute('aria-pressed',String(detail));
+art.width=1672;art.height=detail?462:941;
+ctx.save();if(detail)ctx.translate(0,-479);
+ctx.drawImage(picture(s.g),0,0);ctx.drawImage(picture(s.f),0,636);
+if(s.c)ctx.drawImage(picture(s.c+3),0,0);
+if(grid){
+for(let x of [94,1002]){ctx.beginPath();
+for(let i=0;i<13;i++){ctx.moveTo(x+i*48,647);ctx.lineTo(x+i*48,71);ctx.moveTo(x,647-i*48);ctx.lineTo(x+576,647-i*48)}
+ctx.lineWidth=2.4;ctx.strokeStyle='rgba(8,15,34,.5)';ctx.stroke();ctx.lineWidth=.95;ctx.strokeStyle='rgba(255,251,238,.78)';ctx.stroke();
+ctx.lineWidth=2.4;ctx.strokeStyle='#ffcb54';ctx.strokeRect(x,71,576,576);
+}}
+ctx.restore();
+$('notes').textContent=grid?'48 px squares · Gold outlines show the two wings. The central landing stays clear.':(detail?'Street detail · 1,672 × 462':'12 columns per wing · 48 px per square · 1,672 × 941');
+}
+document.querySelectorAll('button[data-key]').forEach(b=>b.onclick=()=>{s[b.dataset.key]=Number(b.dataset.ix);scene()});
+$('grid').onclick=()=>{grid=!grid;scene()};$('closer').onclick=()=>{detail=!detail;scene()};
+$('save').onclick=()=>art.toBlob(blob=>{let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Lif-Khuf-'+({6:'A61-',2:'A',3:'B'})[s.f]+(s.g+1)+'-'+['empty','first','grown'][s.c]+(detail?'-detail':'')+(grid?'-grid':'')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)});
+Promise.all([...document.images].map(x=>x.decode())).then(scene);
+</script></body></html>

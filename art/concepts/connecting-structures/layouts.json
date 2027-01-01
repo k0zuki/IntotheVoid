@@ -1,0 +1,427 @@
+{
+  "status": "Four concept layouts. Coordinates refer to a single wing, counting to the right from its left edge. Mirroring reverses placement and stair direction.",
+  "registration": {
+    "gridPixels": 48,
+    "artScale": 4,
+    "wingWidth": 12,
+    "streetY": 647,
+    "westX": 94,
+    "eastX": 1006,
+    "scene": [
+      1672,
+      941
+    ]
+  },
+  "fields": {
+    "build": "[building ID, left column, floor height, optional internal part ID]. The bottom row is height 0.",
+    "decks": "[start line, end line, floor height, pier columns]. End line is exclusive. Each pier starts directly on the next pier or the street below.",
+    "bridges": "[start line, end line, floor height]",
+    "stairs": "[foot line, foot height, signed run]. Absolute run equals rise. Negative goes left.",
+    "shaft": "[column, top height, list of stops, car height]"
+  },
+  "buildings": {
+    "ga": "glasshouse-a.png",
+    "gb": "glasshouse-b.png",
+    "gc": "glasshouse-c.png",
+    "fa": "foundry-a.png",
+    "fb": "foundry-b.png",
+    "fc": "foundry-c.png",
+    "ma": "mask-house-a.png",
+    "mb": "mask-house-b.png",
+    "mc": "mask-house-c.png",
+    "aa": "archive-a.png",
+    "ab": "archive-b.png",
+    "ac": "archive-c.png",
+    "wa": "workshop-a.png",
+    "wb": "workshop-b.png",
+    "wc": "workshop-c.png",
+    "ha": "hinge-house-a.png",
+    "hb": "hinge-house-b.png",
+    "hc": "hinge-house-c.png"
+  },
+  "internalParts": [
+    "small-bed-a.png",
+    "small-bed-b.png",
+    "akhu-academy-a.png",
+    "akhu-academy-b.png"
+  ],
+  "sets": {
+    "order": [
+      "Pier",
+      "Deck",
+      "Bridge",
+      "Stair",
+      "Lift"
+    ],
+    "A": "AAAAA",
+    "B": "BBBBB",
+    "mix": "BABAB"
+  },
+  "scenes": [
+    {
+      "title": "Crossing",
+      "build": [
+        [
+          "ac",
+          1,
+          0
+        ],
+        [
+          "fb",
+          7,
+          0
+        ],
+        [
+          "gb",
+          1,
+          3
+        ],
+        [
+          "ma",
+          7,
+          3
+        ],
+        [
+          "wa",
+          1,
+          5
+        ]
+      ],
+      "decks": [
+        [
+          1,
+          5,
+          3,
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          7,
+          12,
+          3,
+          [
+            7,
+            11
+          ]
+        ],
+        [
+          1,
+          5,
+          5,
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "bridges": [
+        [
+          5,
+          7,
+          3
+        ]
+      ],
+      "stairs": [
+        [
+          7,
+          3,
+          -2
+        ]
+      ],
+      "shaft": [
+        0,
+        5,
+        [
+          0,
+          3,
+          5
+        ],
+        3
+      ],
+      "rows": 7
+    },
+    {
+      "title": "High bridge",
+      "build": [
+        [
+          "gc",
+          1,
+          0,
+          1
+        ],
+        [
+          "ha",
+          5,
+          0
+        ],
+        [
+          "aa",
+          7,
+          0,
+          3
+        ],
+        [
+          "mb",
+          1,
+          3
+        ],
+        [
+          "fc",
+          8,
+          3
+        ],
+        [
+          "wb",
+          1,
+          6
+        ],
+        [
+          "ga",
+          8,
+          6
+        ]
+      ],
+      "decks": [
+        [
+          1,
+          12,
+          3,
+          [
+            1,
+            4,
+            8,
+            11
+          ]
+        ],
+        [
+          1,
+          5,
+          6,
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          8,
+          12,
+          6,
+          [
+            8,
+            11
+          ]
+        ]
+      ],
+      "bridges": [
+        [
+          5,
+          8,
+          6
+        ]
+      ],
+      "stairs": [
+        [
+          5,
+          3,
+          3
+        ]
+      ],
+      "shaft": [
+        0,
+        6,
+        [
+          0,
+          3,
+          6
+        ],
+        3
+      ],
+      "rows": 8
+    },
+    {
+      "title": "Switchback",
+      "build": [
+        [
+          "fa",
+          1,
+          0
+        ],
+        [
+          "ab",
+          5,
+          0
+        ],
+        [
+          "wc",
+          1,
+          3
+        ],
+        [
+          "gb",
+          5,
+          3
+        ],
+        [
+          "mc",
+          5,
+          5
+        ],
+        [
+          "ac",
+          5,
+          8
+        ]
+      ],
+      "decks": [
+        [
+          1,
+          9,
+          3,
+          [
+            1,
+            4,
+            5,
+            8
+          ]
+        ],
+        [
+          1,
+          9,
+          5,
+          [
+            1,
+            4,
+            5,
+            8
+          ]
+        ],
+        [
+          5,
+          9,
+          8,
+          [
+            5,
+            8
+          ]
+        ]
+      ],
+      "bridges": [],
+      "stairs": [
+        [
+          12,
+          0,
+          -3
+        ],
+        [
+          2,
+          5,
+          3
+        ]
+      ],
+      "shaft": [
+        0,
+        5,
+        [
+          0,
+          3,
+          5
+        ],
+        3
+      ],
+      "rows": 11
+    },
+    {
+      "title": "Hinge court",
+      "build": [
+        [
+          "ac",
+          1,
+          0,
+          3
+        ],
+        [
+          "ha",
+          5,
+          0
+        ],
+        [
+          "gb",
+          7,
+          0,
+          1
+        ],
+        [
+          "fc",
+          1,
+          3
+        ],
+        [
+          "wa",
+          8,
+          3
+        ],
+        [
+          "ma",
+          1,
+          6
+        ]
+      ],
+      "decks": [
+        [
+          1,
+          5,
+          3,
+          [
+            1,
+            4
+          ]
+        ],
+        [
+          7,
+          12,
+          3,
+          [
+            7,
+            11
+          ]
+        ],
+        [
+          1,
+          5,
+          6,
+          [
+            1,
+            4
+          ]
+        ]
+      ],
+      "bridges": [
+        [
+          5,
+          7,
+          3
+        ]
+      ],
+      "stairs": [
+        [
+          8,
+          3,
+          -3
+        ]
+      ],
+      "shaft": [
+        0,
+        6,
+        [
+          0,
+          3,
+          6
+        ],
+        3
+      ],
+      "rows": 9
+    }
+  ]
+}

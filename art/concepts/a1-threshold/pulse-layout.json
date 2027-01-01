@@ -1,0 +1,436 @@
+{
+  "units": "Pixels from the upper left of the unscaled city painting, time in seconds.",
+  "canvas": [
+    1672,
+    941
+  ],
+  "street": {
+    "baseline_y": 647,
+    "cell": 48,
+    "wing_ranges": [
+      [
+        94,
+        670
+      ],
+      [
+        1002,
+        1578
+      ]
+    ],
+    "pulse_y": 656,
+    "contact_x": [
+      [
+        211,
+        413,
+        616
+      ],
+      [
+        1468,
+        1266,
+        1057
+      ]
+    ],
+    "rails": [
+      [
+        [
+          94,
+          656
+        ],
+        [
+          788.5,
+          656
+        ],
+        [
+          792.5,
+          647
+        ],
+        [
+          783.5,
+          637
+        ],
+        [
+          783.5,
+          617
+        ]
+      ],
+      [
+        [
+          1579,
+          656
+        ],
+        [
+          886.5,
+          656
+        ],
+        [
+          882.5,
+          647
+        ],
+        [
+          891.5,
+          637
+        ],
+        [
+          891.5,
+          617
+        ]
+      ]
+    ]
+  },
+  "gate": {
+    "centre_x": 837.5,
+    "faces_x": [
+      818.3,
+      856.7
+    ],
+    "max_opening": 38.4,
+    "travel_per_shutter": 19.2,
+    "shutter_y": [
+      53,
+      575
+    ],
+    "ground_slots": [
+      [
+        785,
+        602,
+        3,
+        16
+      ],
+      [
+        890,
+        602,
+        3,
+        16
+      ]
+    ],
+    "upper_stair": {
+      "bounds": [
+        [
+          817,
+          574
+        ],
+        [
+          858,
+          574
+        ],
+        [
+          897,
+          637.5
+        ],
+        [
+          778,
+          637.5
+        ]
+      ],
+      "tread_highlights_y": [
+        575,
+        578,
+        580,
+        583,
+        585,
+        587,
+        589,
+        591,
+        593,
+        595,
+        598,
+        601,
+        603,
+        605,
+        607,
+        609,
+        612,
+        614,
+        616,
+        619,
+        621,
+        623,
+        625,
+        628,
+        630,
+        634
+      ],
+      "upward_light_s": [
+        2.46,
+        3.09
+      ],
+      "echo_s": [
+        4.91,
+        5.14
+      ]
+    },
+    "foreground_flights": [
+      {
+        "foot_y": 720,
+        "head_y": 654
+      },
+      {
+        "foot_y": 798,
+        "head_y": 729
+      },
+      {
+        "foot_y": 941,
+        "head_y": 816
+      }
+    ],
+    "landings_y": [
+      [
+        720,
+        729
+      ],
+      [
+        798,
+        816
+      ]
+    ],
+    "lock_pairs": [
+      {
+        "x": [
+          752.3,
+          922.7
+        ],
+        "y": 430,
+        "rise": 13,
+        "release_s": [
+          3.07,
+          3.66
+        ]
+      },
+      {
+        "x": [
+          765.3,
+          909.7
+        ],
+        "y": 302,
+        "rise": 13,
+        "release_s": [
+          3.31,
+          3.9
+        ]
+      },
+      {
+        "x": [
+          786.3,
+          888.7
+        ],
+        "y": 163,
+        "rise": 13,
+        "release_s": [
+          3.55,
+          4.14
+        ]
+      }
+    ]
+  },
+  "arches": [
+    [
+      [
+        275,
+        794
+      ],
+      [
+        282,
+        769
+      ],
+      [
+        292,
+        750
+      ],
+      [
+        312,
+        727
+      ],
+      [
+        342,
+        709
+      ],
+      [
+        375,
+        697
+      ],
+      [
+        412,
+        689
+      ],
+      [
+        453,
+        685
+      ],
+      [
+        493,
+        689
+      ],
+      [
+        535,
+        699
+      ],
+      [
+        573,
+        715
+      ],
+      [
+        597,
+        734
+      ],
+      [
+        611,
+        754
+      ]
+    ],
+    [
+      [
+        1045,
+        769
+      ],
+      [
+        1058,
+        748
+      ],
+      [
+        1073,
+        729
+      ],
+      [
+        1098,
+        711
+      ],
+      [
+        1136,
+        697
+      ],
+      [
+        1174,
+        689
+      ],
+      [
+        1214,
+        686
+      ],
+      [
+        1254,
+        689
+      ],
+      [
+        1299,
+        698
+      ],
+      [
+        1328,
+        712
+      ],
+      [
+        1353,
+        729
+      ],
+      [
+        1371,
+        752
+      ],
+      [
+        1386,
+        789
+      ]
+    ]
+  ],
+  "weights": [
+    {
+      "file": "weight-west.png",
+      "rest_xy": [
+        81,
+        717
+      ],
+      "cable_origin": [
+        97,
+        666
+      ],
+      "hub": [
+        90,
+        653
+      ],
+      "drop": 102,
+      "motion_s": [
+        0.5,
+        1.54
+      ]
+    },
+    {
+      "file": "weight-east.png",
+      "rest_xy": [
+        1557,
+        717
+      ],
+      "cable_origin": [
+        1574,
+        666
+      ],
+      "hub": [
+        1581,
+        653
+      ],
+      "drop": 102,
+      "motion_s": [
+        0.66,
+        1.7
+      ]
+    }
+  ],
+  "cable_offsets_x": [
+    -2.7,
+    2.7
+  ],
+  "cable_end_y_at_rest": 724,
+  "sequence_s": [
+    {
+      "at": 0,
+      "action": "At rest"
+    },
+    {
+      "at": 1.46,
+      "action": "Left street begins to light"
+    },
+    {
+      "at": 1.6,
+      "action": "Right street begins to light"
+    },
+    {
+      "at": 2.46,
+      "action": "Light meets at the street landing"
+    },
+    {
+      "at": 2.82,
+      "action": "Upward pulse"
+    },
+    {
+      "at": 4.09,
+      "action": "Descending pulse"
+    },
+    {
+      "at": 4.5,
+      "action": "Light travels outward over the vaults"
+    },
+    {
+      "at": 5.2,
+      "action": "Shutters start closing"
+    },
+    {
+      "at": 5.85,
+      "action": "Impact and dust"
+    },
+    {
+      "at": 6.96,
+      "action": "Reopen"
+    },
+    {
+      "at": 7.47,
+      "action": "Light spills from the aperture"
+    },
+    {
+      "at": 9.45,
+      "action": "Shutters reach the stops"
+    },
+    {
+      "at": 9.75,
+      "action": "End of this study before camera travel at 9.80"
+    }
+  ]
+}
