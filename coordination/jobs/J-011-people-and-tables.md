@@ -17,7 +17,11 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [the full roll record and two ten-rule walkthroughs](../../design/ideas/C-004-gpt-people.md) and [a second-round answer](../../design/ideas/C-004-new-worlds.md#second-round--j-011). The first two draws supplied both kinds of world. None were skipped. The animal draw gave neither a story nor a puzzle. The people gave a timing puzzle.
+
+I checked the 60 rolls, both sets of inferences, Academy triggers and carrying arithmetic against the printed proposals. The same file gives appearances for all 36 existing things, body checks, two new places with six things apiece, six new effect halves with deeds, and ten paired fragments. The original tables are unchanged.
+
+Rule 10 counts offers by §3. Both pass if opening the bonded pair counts once and waiting for the force counts once. Neither establishes three useful, reachable outcomes. No party or return was drawn. Lessons and yields are conditional. Two forests with the same bond tell us little about frequency. No game tests, written situations, expeditions, code or pictures.
 
 ## Answer
 

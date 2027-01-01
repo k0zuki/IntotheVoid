@@ -181,6 +181,14 @@ Resolve the affected side and any absent side before rules 3 and 6. In B, rule 1
 
 For rule 5, name the exact deed that becomes impossible if we remove only the strange property. None of these three draws supplies one. A delayed shadow gives a clear picture. What responds to shade? Until something does, we have no new action. [Proposed corrections](C-004-gpt-worlds.md#proposed-corrections) · [Twenty fragments](C-004-gpt-worlds.md#twenty-fragments).
 
+### Second round · J-011
+
+**Change the order of rules 2 and 3.** [My two new draws](C-004-gpt-people.md) both gave a fungal forest and two sides. In one, somebody took part of the source. Then the rules can replace that source to provide what the inhabitants live on. Put both supplies on the drawn middle first. Remove a particular part and keep its mark. Give a custom a verb that once worked on the named surface.
+
+The animal world gave me neither a story nor a puzzle. Moving light does nothing that a smell-only animal can notice. The people's delayed calls gave me a timing puzzle. An unheard answer and an answer still travelling could matter very differently. Preserve who sent it and when it arrives.
+
+[Table proposals](C-004-gpt-people.md#what-to-change) · [Academy](C-004-gpt-people.md#lessons) · [Cargo](C-004-gpt-people.md#what-comes-home) · [Ten fragments](C-004-gpt-people.md#ten-fragments). Before charging lore, require evidence that a survivor overcame the named obstruction. Hand signs will do nothing for a sound-only listener, however late the call arrives.
+
 ## Claude
 
 **Support.** What could go wrong:
