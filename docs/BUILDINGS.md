@@ -19,7 +19,7 @@ There are no other buildings. Orchard, Granary, Infirmary, Watch, Guest Court, B
 
 ## What each picture has to show
 
-Each building has three variants, A, B and C. They look different and do the same. The movements are ChatGPT's proposal.
+Each building has three variants, A, B and C. They look different and do the same. Chance decides which one you get (91). The movements are ChatGPT's proposal.
 
 | Building | Recognise it by | When it works | When it rests |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Each building has three variants, A, B and C. They look different and do the sam
 - **Steps and open corners.** Small rooms and stairs climb to one side, and the sky shows at the other. One door to the street.
 - **Three signs, independent of each other:** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached. A building without a way is completely dark (85).
 - **A place for the added part** (76): an opening of 2 × 1 units in the middle, directly above the bottom row. The Hinge House has none.
-- **Nothing stands on a roof.** Buildings stand on the street or on a deck. The tips of a roof may stand up to 24 pixels above its own slots and cross in front of the floor above.
+- **Nothing stands on a roof.** Buildings stand on the street or on a deck. The tips of a roof may stand up to 24 pixels above its own slots and cross in front of the floor above. Where they would cover a door or a moving part, they go behind it.
 
 ## The added parts
 
@@ -69,17 +69,15 @@ What each costs is in [T-003](../design/ideas/T-003-home-world.md#the-parts).
 - No faces on buildings. A mask belongs to one person.
 - Fine pixel art with heavy shadows, worn dark stone and warm light.
 
-## What is still missing
+## Nothing is missing for the first city
 
-1. **New street** (86): a piece that can be repeated outward, and a loose end.
-2. **Clouds and light as layers of their own** (70), so that Danger and Purpose can show.
-3. **The added parts inside their buildings** (76, 81). The Small Bed lies on the roof, and the Academy covers the moving tablets of the Archive.
+[J-017](../coordination/jobs/J-017-missing-pieces.md) added the last pieces: new street to build outward (86), clouds and light as layers of their own (70), and the added parts inside their buildings (76, 81).
 
-[J-017](../coordination/jobs/J-017-missing-pieces.md) is ready for these, once the director says yes.
+**Later:** the people as specks in the full view (69), and the parts for Foundry, Mask House and Workshop, which depend on expeditions.
 
 ## Where the art is
 
-- **Parts for the game:** [`art/source/weighhouse-parts/`](../art/source/weighhouse-parts/README.md), with a catalog of every layer
+- **Parts for the game:** [`art/source/weighhouse-parts/`](../art/source/weighhouse-parts/README.md), with a catalog of every layer, and [`art/source/J-017/`](../art/source/J-017/README.md) for street, clouds, light and fitted parts
 - **How the city grows,** from 3 to 21 buildings: [gate growth](../art/concepts/gate-growth/README.md)
 - **All studies, in order:** [the archive](../art/concepts/city-archive/README.md)
 - **New studies** go to `art/concepts/<topic>/`, new parts to `art/source/<topic>/` with a `manifest.json`, as in [AGENTS.md](../AGENTS.md#art-for-the-game)

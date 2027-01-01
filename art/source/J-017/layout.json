@@ -1,0 +1,448 @@
+{
+  "grid": {
+    "world": [
+      1672,
+      941
+    ],
+    "unit": 48,
+    "streetY": 647,
+    "west": [
+      94,
+      670
+    ],
+    "east": [
+      1006,
+      1582
+    ],
+    "reserved": [
+      670,
+      1006
+    ],
+    "origin": "Top left of the original painting. Positive y points down. Positions below are top left in display pixels unless marked otherwise."
+  },
+  "layers": [
+    {
+      "file": "light/west-horizon.png",
+      "origin": [
+        -576,
+        0
+      ],
+      "control": "fixed"
+    },
+    {
+      "file": "light/sky.png",
+      "origin": [
+        0,
+        0
+      ],
+      "control": "fixed"
+    },
+    {
+      "file": "light/east-horizon.png",
+      "origin": [
+        1672,
+        0
+      ],
+      "control": "fixed"
+    },
+    {
+      "file": "light/sky-glow.png",
+      "origin": [
+        0,
+        0
+      ],
+      "control": "purpose"
+    },
+    {
+      "file": "street/old-vaults.png",
+      "origin": [
+        144,
+        636
+      ],
+      "control": "fixed"
+    },
+    {
+      "file": "street/west-end.png",
+      "origin": [
+        80,
+        636
+      ],
+      "control": "west offset"
+    },
+    {
+      "file": "street/east-end.png",
+      "origin": [
+        1532,
+        636
+      ],
+      "control": "east offset"
+    },
+    {
+      "file": "street/weight-west.png",
+      "origin": [
+        81,
+        717
+      ],
+      "control": "west offset and drop"
+    },
+    {
+      "file": "street/weight-east.png",
+      "origin": [
+        1557,
+        717
+      ],
+      "control": "east offset and drop"
+    },
+    {
+      "file": "clouds/west-bank.png",
+      "origin": [
+        -576,
+        757
+      ],
+      "control": "danger"
+    },
+    {
+      "file": "clouds/bank.png",
+      "origin": [
+        0,
+        757
+      ],
+      "control": "danger"
+    },
+    {
+      "file": "clouds/east-bank.png",
+      "origin": [
+        1672,
+        757
+      ],
+      "control": "danger"
+    },
+    {
+      "file": "light/stair.png",
+      "origin": [
+        516,
+        574
+      ],
+      "control": "fixed"
+    },
+    {
+      "file": "light/stair-glow.png",
+      "origin": [
+        516,
+        574
+      ],
+      "control": "purpose"
+    }
+  ],
+  "street": {
+    "piece": "street/span.png",
+    "cells": 4,
+    "joinY": 636,
+    "walkYInPiece": 11,
+    "channel": "street/channel.png",
+    "cable": "street/cable.png",
+    "cableDisplayWidth": 3,
+    "cableStartY": 666,
+    "cableEndAtRestY": 724,
+    "cableOffsetsX": [
+      -2.7,
+      2.7
+    ],
+    "maxDrop": 102,
+    "west": {
+      "joinX": 144,
+      "firstSpan": [
+        -48,
+        636
+      ],
+      "firstChannel": [
+        -98,
+        650
+      ],
+      "firstBuildX": -98,
+      "perSpanX": -192,
+      "hub": [
+        90,
+        653
+      ],
+      "cableCentreX": 97,
+      "railEnd": [
+        94,
+        656
+      ]
+    },
+    "east": {
+      "joinX": 1532,
+      "firstSpan": [
+        1532,
+        636
+      ],
+      "firstChannel": [
+        1579,
+        650
+      ],
+      "firstBuildX": 1582,
+      "perSpanX": 192,
+      "hub": [
+        1581,
+        653
+      ],
+      "cableCentreX": 1574,
+      "railEnd": [
+        1579,
+        656
+      ]
+    },
+    "onExtension": "Translate the end, weight, hub, both cables and rail endpoint by perSpanX on that wing. The next span and channel repeat at that same interval. Keep the centre assembly fixed.",
+    "extraScenery": {
+      "width": 576,
+      "innerSeamsX": [
+        0,
+        1672
+      ],
+      "afterFirstStrip": "alternate reflected and normal strips from the outside edge"
+    }
+  },
+  "controls": {
+    "danger": {
+      "lowTop": 757,
+      "highTop": 643,
+      "firstVisibleRow": 4,
+      "clipMinY": 647,
+      "drawAfter": "vaults and weights",
+      "drawBefore": "stair and buildings"
+    },
+    "purpose": {
+      "off": 0,
+      "full": 1,
+      "blend": "source-over",
+      "applyTo": [
+        "light/sky-glow.png",
+        "light/stair-glow.png"
+      ]
+    }
+  },
+  "existing": {
+    "inlays": "../weighhouse-parts/threshold/inlays.png",
+    "pulse": "../weighhouse-parts/threshold/pulse-layout.json",
+    "catalog": "../weighhouse-parts/catalog.json"
+  },
+  "fittings": [
+    {
+      "host": "glasshouse-a",
+      "part": "small-bed-a",
+      "shell": "insets/glasshouse-a--small-bed-a-shell.png",
+      "light": "insets/glasshouse-a--small-bed-a-light.png",
+      "socketPx": [
+        192,
+        0,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        320,
+        184,
+        224,
+        128
+      ]
+    },
+    {
+      "host": "glasshouse-a",
+      "part": "small-bed-b",
+      "shell": "insets/glasshouse-a--small-bed-b-shell.png",
+      "light": "insets/glasshouse-a--small-bed-b-light.png",
+      "socketPx": [
+        192,
+        0,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        320,
+        184,
+        224,
+        128
+      ]
+    },
+    {
+      "host": "glasshouse-b",
+      "part": "small-bed-a",
+      "shell": "insets/glasshouse-b--small-bed-a-shell.png",
+      "light": "insets/glasshouse-b--small-bed-a-light.png",
+      "socketPx": [
+        192,
+        40,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        268,
+        172,
+        224,
+        128
+      ]
+    },
+    {
+      "host": "glasshouse-b",
+      "part": "small-bed-b",
+      "shell": "insets/glasshouse-b--small-bed-b-shell.png",
+      "light": "insets/glasshouse-b--small-bed-b-light.png",
+      "socketPx": [
+        192,
+        40,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        268,
+        172,
+        224,
+        128
+      ]
+    },
+    {
+      "host": "glasshouse-c",
+      "part": "small-bed-a",
+      "shell": "insets/glasshouse-c--small-bed-a-shell.png",
+      "light": "insets/glasshouse-c--small-bed-a-light.png",
+      "socketPx": [
+        192,
+        24,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        396,
+        124,
+        224,
+        128
+      ]
+    },
+    {
+      "host": "glasshouse-c",
+      "part": "small-bed-b",
+      "shell": "insets/glasshouse-c--small-bed-b-shell.png",
+      "light": "insets/glasshouse-c--small-bed-b-light.png",
+      "socketPx": [
+        192,
+        24,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        396,
+        124,
+        224,
+        128
+      ]
+    },
+    {
+      "host": "archive-a",
+      "part": "akhu-academy-a",
+      "shell": "insets/archive-a--akhu-academy-a-shell.png",
+      "light": "insets/archive-a--akhu-academy-a-light.png",
+      "socketPx": [
+        192,
+        264,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        240,
+        356,
+        176,
+        128
+      ]
+    },
+    {
+      "host": "archive-a",
+      "part": "akhu-academy-b",
+      "shell": "insets/archive-a--akhu-academy-b-shell.png",
+      "light": "insets/archive-a--akhu-academy-b-light.png",
+      "socketPx": [
+        192,
+        264,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        240,
+        356,
+        176,
+        128
+      ]
+    },
+    {
+      "host": "archive-b",
+      "part": "akhu-academy-a",
+      "shell": "insets/archive-b--akhu-academy-a-shell.png",
+      "light": "insets/archive-b--akhu-academy-a-light.png",
+      "socketPx": [
+        192,
+        248,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        468,
+        292,
+        176,
+        128
+      ]
+    },
+    {
+      "host": "archive-b",
+      "part": "akhu-academy-b",
+      "shell": "insets/archive-b--akhu-academy-b-shell.png",
+      "light": "insets/archive-b--akhu-academy-b-light.png",
+      "socketPx": [
+        192,
+        248,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        468,
+        292,
+        176,
+        128
+      ]
+    },
+    {
+      "host": "archive-c",
+      "part": "akhu-academy-a",
+      "shell": "insets/archive-c--akhu-academy-a-shell.png",
+      "light": "insets/archive-c--akhu-academy-a-light.png",
+      "socketPx": [
+        192,
+        240,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        296,
+        288,
+        176,
+        128
+      ]
+    },
+    {
+      "host": "archive-c",
+      "part": "akhu-academy-b",
+      "shell": "insets/archive-c--akhu-academy-b-shell.png",
+      "light": "insets/archive-c--akhu-academy-b-light.png",
+      "socketPx": [
+        192,
+        240,
+        384,
+        192
+      ],
+      "motionBoxPx": [
+        296,
+        288,
+        176,
+        128
+      ]
+    }
+  ]
+}
