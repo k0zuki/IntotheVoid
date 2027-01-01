@@ -34,7 +34,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 | How building works | [C-005](../design/ideas/C-005-building.md), continued in [T-006](../design/ideas/T-006-slots-and-ways.md): slots and ways |
 | What everything in the city costs, and how fast it grows | [T-007](../design/ideas/T-007-the-numbers.md), answered (95 to 98). The numbers are first values |
 | Which functional buildings there are, and what each does | [T-004](../design/ideas/T-004-functional-buildings.md), which continues [C-007](../design/ideas/C-007-buildings.md) |
-| How the base is laid out, its parts and its look | [T-003](../design/ideas/T-003-home-world.md#together), the joint proposal of both AIs |
+| How the base is laid out, its parts and its look | [T-003](../design/ideas/T-003-home-world.md#together), answered (67 to 71, 88 to 90, 99 to 102) |
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md) |
 | Danger and Purpose | [C-002](../design/ideas/C-002-the-danger.md) |

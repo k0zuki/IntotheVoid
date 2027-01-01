@@ -12,7 +12,6 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-011."* It follows two random worlds with somebody in them through [the corrected rules](../design/ideas/C-004-new-worlds.md) | Whenever you like. Nothing is built by it |
-| 3 | Are the other rules and sizes in [T-003](../design/ideas/T-003-home-world.md#together) right? | Yes. It can wait |
 
 Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
 

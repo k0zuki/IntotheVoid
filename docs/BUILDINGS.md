@@ -34,7 +34,7 @@ Each building has three variants, A, B and C. They look different and do the sam
 
 - **People live in it.** There are no separate houses (53). About 200 Akhu live and work in each. In the full view one of them is about 5 pixels high, so doors and windows are tiny.
 - **Steps and open corners.** Small rooms and stairs climb to one side, and the sky shows at the other. One door to the street.
-- **Three signs, independent of each other:** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached. A building without a way is completely dark (85).
+- **Three signs, independent of each other (101):** small lights when somebody lives there, a moving part when it works, an open door on a bright walk when it can be reached. A building without a way is completely dark (85).
 - **A place for the added part** (76): an opening of 2 × 1 units in the middle, directly above the bottom row. The Hinge House has none.
 - **Nothing stands on a roof.** Buildings stand on the street or on a deck. The tips of a roof may stand up to 24 pixels above its own slots and cross in front of the floor above. They always do, also where they cover a door or a moving part (93).
 
@@ -60,11 +60,11 @@ Parts for the Foundry, the Mask House and the Workshop depend on what an expedit
 | **Stair** | 1 across for 1 up | Leads up. Both directions are needed |
 | **Lift** | On a line of the grid, up to 6 high. Takes no slot | Runs in front of the buildings, with a stop at every deck. Must not cover a door or a moving part |
 
-What each costs is in [T-003](../design/ideas/T-003-home-world.md#the-parts).
+What each costs is in [T-007](../design/ideas/T-007-the-numbers.md#the-numbers). Special materials improve them later (102).
 
 ## What always holds
 
-- The Grand Void stays empty and no wider than it is (14, 16). The main stair, its landing and the pylons stay free. Nothing is taller than the Grand Void (proposed).
+- The Grand Void stays empty and no wider than it is (14, 16). The main stair, its landing and the pylons stay free. Nothing is taller than the Grand Void (99).
 - The Akhu and their tools recall nothing from Earth (19). For the city, the chosen look counts, with its arches, gardens and wheels (88, 90).
 - No faces on buildings. A mask belongs to one person.
 - Fine pixel art with heavy shadows, worn dark stone and warm light.
