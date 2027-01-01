@@ -61,7 +61,7 @@ Its buildings are heavy, overlap like the robes of the Akhu, and each trade has 
 | **What carries a building** | Decks on piers pass above the roofs. Roofs carry only at marked places | Buildings stand on each other | **The street or a deck, never a roof.** One rule, and the city becomes one mass instead of toys on shelves |
 | **Height** | What a lift can reach: 6, later 10 | A line at 6, 9 and 12 | **The reach of the lift.** And nothing rises above the tips of the Grand Void |
 | **Steps** | Half units | Whole units | **Whole units.** Half ones create small stairs that nobody asked for |
-| **Neighbours** | One: a Foundry warms one Glasshouse | Three | **The one.** You see a copper line under the walk, and it gives 1 food |
+| **Neighbours** | One: a Foundry warms one Glasshouse | Three | **The one.** You see a copper line under the walk, and it gives 1 food. *Left out for now, because food is to be tighter (97)* |
 | **Growing** | One added part, inside or beside ([G-002](G-002-modular-upgrades.md)) | Buildings do not grow. You build a second one | ✔ **One added part,** inside or beside (76) |
 
 ### The parts

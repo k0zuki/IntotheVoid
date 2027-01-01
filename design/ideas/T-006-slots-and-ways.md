@@ -54,7 +54,7 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 | **Seeing the piers** | A small mark on the floor above each. While you build, walls fade | They stand in the open | **ChatGPT's mark,** and in empty slots one sees the pier itself |
 | **How high** | Up to the tips of the Grand Void. Above 6, a second lift | The highest floor is 6, later 9 | **Up to the tips,** 12 slots, with a second lift |
 | **A lift costs** | 12, whether 3 or 6 high | 4 for each level | **12.** Simpler, and it rewards building on above it |
-| **A deck costs** | 4 for every started 4 slots | 1 for each slot | **1 for each slot.** Nobody has to count in fours |
+| **A deck costs** | 4 for every started 4 slots | 1 for each slot | ✔ **2 for each slot** (96). Nobody has to count in fours |
 | **Without a way** | Not possible | Possible, but the building is dark | ✔ **Possible, but dark** (85) |
 | **New street** | Always the same price | Each stretch dearer | ✔ **Each stretch dearer** (86) |
 
@@ -64,7 +64,7 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 2. **Fitting.** A building clicks to the nearest place where it fits, less than one slot away. If two are equal, the one closer to the gate, then the lower one. If that place is blocked, it stays there and shows what is in the way. Floors, piers, bridges, stairs and lifts click in the same way. Nothing jumps to a distant gap.
 3. **Standing.** Under every slot of a building there is street or deck. A deck rests on at least two piers, at most 4 slots apart, and reaches at most 1 beyond the last. A pier is at most 3 high from floor to floor. Roofs, bridges and stairs carry nothing.
 4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). ✔ A lift runs in front of the buildings on a line of the grid and takes no slot (89). It must not cover a door or a moving part. A bridge or a stair needs street or deck at both ends, a lift is not enough. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count. ✔ A building without a way may stand, but it is dark and does not work (85).
-5. **Placing.** ✔ You place every part yourself. The game never adds, chooses or pays for one (92). You draw a part in one stroke: a pier up from the floor, a deck from its one outer end to the other, a bridge, a stair or a lift from floor to floor. Ends that meet join at once. ✔ You build from below (94): first piers, then the deck, then the building. The way can come before or after. All strokes together are one plan: the tool stays in your hand, you can undo each stroke, and you pay the whole sum once.
+5. **Placing.** ✔ You place every part yourself. The game never adds, chooses or pays for one (92). You draw a part in one stroke: a pier up from the floor, a deck from its one outer end to the other, a bridge, a stair or a lift from floor to floor. Ends that meet join at once. ✔ You build from below (94): first piers, then the deck, then the building. The way can come before or after. ✔ All strokes together are one plan (98): the tool stays in your hand, you can undo each stroke, and you pay the whole sum once.
 6. **Saying no.** It marks the slot that is in the way, or the place where a pier or a deck is missing, and the iron you lack. It only shows this and builds nothing. A missing way is never a no: you may place the building and connect it later (85). Neither is a roof tip over a door (93): a small mark on the walk shows where the door is.
 7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. ✔ A pier or a deck cannot be taken out while something rests on it, and the game shows what does (94). If you take out a way, you see which buildings go dark. ✔ Moving a building is free (87). Its new place needs street or deck first, and its old parts stay where they are until you take them out (94). You can also swap two buildings that both stand.
 8. **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside. A side room or an empty slot between them breaks the pair.
@@ -72,7 +72,7 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 ### Checked by hand
 
 - **ChatGPT's three cities are right:** Claude recalculated the fits, piers, ways and sums. They cost 0, 101 and 332 iron, including the buildings.
-- **The late one in the picture,** by the joint prices: decks 28, eleven piers 22, one lift 12, one bridge 3, one stair 3. That is **68 iron for parts** for ten buildings. ChatGPT counted 72.
+- **The late one in the picture,** by the joint prices of that day, with a deck at 1: decks 28, eleven piers 22, one lift 12, one bridge 3, one stair 3. That is **68 iron for parts** for ten buildings. ChatGPT counted 72.
 - **Claude's own diagrams** have the piers between the buildings. With the piers behind, they stand too, with one exception: in the late city the bridge in the east begins at a lift. By the joint rule it needs a piece of floor there.
 
 ### For the art
