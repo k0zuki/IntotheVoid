@@ -1,6 +1,6 @@
 # A day over the Weighhouse
 
-The director chose Last light for the backdrop and asked to see the city at different times of day. This is a lighting study. The clock, pace and colours are proposals for review. The game and its simulation are unchanged.
+The director chose Last light, a day and night cycle, and longer dawn and twilight. This preview gives dawn (04:45–07:45) and twilight (17:45–20:45) nine seconds each in a 48-second day. Each used to last six seconds. The other hours run a little faster to keep the total length. Exact times and the 50% extension are working values. The game and its simulation are unchanged.
 
 ![The 11-building city at dawn, morning, high day, low sun, last light and midnight](six-hours.jpg)
 

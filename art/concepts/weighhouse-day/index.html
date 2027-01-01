@@ -218,6 +218,18 @@ const trails=[
  [0,250,176,488,10.8,.43],[3,821,170,445,9.5,.28],[1,1660,139,513,10.2,.34],[1,2550,210,405,9.9,.45],
  [2,6,290,378,13.2,.57],[1,872,232,472,13.7,.5],[2,1520,198,613,13.1,.6],[1,2160,324,475,14,.62]
 ];
+// Keep the full playback length while giving each three-hour shoulder 50% more screen time.
+const spans=[[4.75,5/6],[7.75,1.5],[17.75,5/6],[20.75,1.5],[24,5/6]];
+function clockMap(value,reverse=false){
+ let elapsed=0,from=0;
+ for(const [to,weight] of spans){
+  const next=elapsed+(to-from)*weight;
+  if(reverse?value<=next:value<=to)return reverse?from+(value-elapsed)/weight:elapsed+(value-from)*weight;
+  from=to;elapsed=next
+ }
+ return 24
+}
+function advanceHour(hour,delta){return clockMap((clockMap(hour)+delta)%24,true)}
 function expose(t,id,stage,danger,purpose){
  const left=197,m=getAir(id),light=keyframes[id][8];
  draw(m.sky);
@@ -276,7 +288,7 @@ function tick(now){
  if(prev&&ready&&(state.wind||state.cycle)&&!document.hidden){
    const dt=Math.max(0,Math.min(140,now-prev))*.001;
    if(state.wind)state.t+=dt;
-   if(state.cycle){state.hour=(state.hour+dt*24/48)%24;timebar()}
+   if(state.cycle){state.hour=advanceHour(state.hour,dt*24/48);timebar()}
    paint()
  }
  prev=now;requestAnimationFrame(tick)
@@ -289,6 +301,8 @@ all('[data-stage]').forEach(b=>b.onclick=()=>{state.stage=+b.dataset.stage;refre
 for(let id of ['danger','purpose'])el(id).oninput=e=>{state[id]=+e.target.value/100;refresh()};
 el('play').onclick=()=>{state.cycle=!state.cycle;refresh()};
 el('clouds').onclick=()=>{state.wind=!state.wind;refresh()};
+
+
 
 if(!document.fullscreenEnabled)el('expand').style.display='none';
 el('expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():el('art').requestFullscreen();
