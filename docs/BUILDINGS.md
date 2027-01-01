@@ -50,6 +50,8 @@ Parts for the Foundry, the Mask House and the Workshop depend on what an expedit
 
 ## Connecting parts
 
+**Draw these last.** How they lie in the grid is being worked out in [T-006](../design/ideas/T-006-slots-and-ways.md) (84), and their sizes may still change.
+
 | Part | Units | What it does |
 |---|---|---|
 | **Pier** | 1 wide, in pieces of 1, up to 3 high | Carries a deck |
@@ -71,7 +73,7 @@ What each costs is in [T-003](../design/ideas/T-003-home-world.md#the-parts).
 
 ## Order and delivery
 
-**Proposed order:** the Glasshouse alone, until the look is right. Then the shared base with the Foundry and the Mask House, which completes the first turn. Then the connecting parts, the Archive, the Workshop, the added parts and last the Hinge House.
+**Proposed order:** the Glasshouse alone, until the look is right. Then the shared base with the Foundry and the Mask House, which completes the first turn. Then the Archive, the Workshop, the added parts and the Hinge House. The connecting parts follow when T-006 is settled.
 
 - **Trying out looks:** `art/concepts/<topic>/`, on a branch `chatgpt/YYYY-MM-DD-topic`, with one line on what the director likes about it.
 - **Finished pictures:** `art/source/<topic>/` with a `manifest.json`, as in [AGENTS.md](../AGENTS.md#art-for-the-game). One PNG for each building, whole, transparent, without text or ground shadow. Moving parts, window lights and doors are separate pictures of the same size.
