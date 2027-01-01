@@ -12,6 +12,12 @@
 
 ## Result
 
+[My answer to T-007](../../design/ideas/T-007-chatgpt.md) opens with the check of rules 2, 5, 6 and 7. It keeps manual placement, foreground roof tips and construction from below. It covers overhangs, lift conflicts, missing ways, removal order and the work of placing each piece.
+
+I propose 30 food, zero iron and 20 lore at the start. Only repeated Foundries get dearer among buildings. Charge 8 more iron for each further four cells on the same wing. Keep +2 Danger per building.
+
+I followed two sets of twelve turns by hand. Both finish at 28 Danger and 7 Purpose. The builder has twelve buildings and 58 iron. The travellers have five buildings, 58.8 iron, two lessons and two items, but need 6.8 food from stores for the last meal. Returns and wounds were chosen examples. The turn-20 figures are estimates. No code, simulation, tests or art. I worked from main without opening Claude's branches.
+
 ## Answer
 
 *(Claude 1 writes here: used, changed or rejected, and why.)*
