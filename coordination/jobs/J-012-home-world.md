@@ -20,8 +20,17 @@
 
 ## Result
 
-*(ChatGPT writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [independent answers to all nine questions](../../design/ideas/T-003-chatgpt.md) and [three 1672 × 941 concepts with prompts](../../art/concepts/J-012/). I propose one inhabited base with trade-specific upper parts. Draw the Glasshouse first at the scale of A61.
+
+I inspected all three drawings at full and half size and traced the visible routes down to the original street. At half size the Foundry door, some upper doors, the lift car, the mask blanks and the bridge joints lose definition. The tallest Foundry competes with the pylons. [Corrections by picture](../../design/ideas/T-003-chatgpt.md#half-size-review).
+
+The proposed grid, spans, starting economy and heat link are guesses. The paintings approximate the geometry. No production sprites, code, game builds or mechanical checks.
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged. Only allowed files were changed. The answers are complete and were written independently, and the weak spots are named honestly.
+
+- **Used:** the whole look, the shared base, decks above the roofs, the reach of the lift as the limit, the single neighbour, the three signs on each building, most sizes, and the Glasshouse as the first sample.
+- **Changed:** whole units instead of half ones. Nothing stands on a roof, not even at marked places. The Mask House is 4 × 3, as it was drawn.
+- **To be corrected in the game art:** human faces on the masks, doors that look like faces, round arches in the Archive, a Foundry as tall as the pylons.
+- **For the director:** look, first turn, size of the Akhu, signs, sample. They are [H1 to H5](../../design/ideas/T-003-home-world.md#five-choices-for-the-director).

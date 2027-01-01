@@ -1,5 +1,5 @@
 # C-005 · Building freely, with a way to the ground floor
-STATUS: OPEN
+STATUS: OPEN. Sizes, parts and supports continue in [T-003](T-003-home-world.md#together), which counts where they differ
 
 Decided: functional buildings need a fixed amount of space. Supports, bridges, stairs, lifts and the like connect them, and everything needs a way to the ground floor (43). **The rest is Claude's proposal, and every number is a first guess.**
 
