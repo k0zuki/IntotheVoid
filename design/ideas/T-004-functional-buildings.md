@@ -39,9 +39,10 @@ STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76).
 | ✔ **Mask House** | 4 × 3 | Gets one person ready | Somebody new, or mend the veteran? | 1 crew and 20 food or 10 lore | ✔ A mended mask after 2 turns, or somebody new after 3 |
 | ✔ **Archive** | 4 × 3 | Reads what came home | Read now, or make iron? | 1 crew and one unread discovery | 20 lore, once for each discovery |
 | ✔ **Workshop**, later (54) | 4 × 2 | Makes one thing | Equip somebody, or build a better part? | 1 crew, 10 iron, and lore or a special material | One thing to carry, or one better part |
-| ✔ **One more**, later (75) | | | | | [T-005](T-005-later-building.md) |
+| ✔ **Hinge House**, later (79) | 2 × 3 | Lends its room to one of two neighbours | Who gets the room today? | 1 crew, only to turn it | The neighbour that it faces does two jobs at once |
 
-- **Cost:** 30 iron each, the Workshop 40 iron and 20 lore.
+- **Cost:** 30 iron each, the Workshop 40. ✔ No building costs lore (80).
+- **Lore at the start:** 20 proposed, enough for two masks. Without any, the first mask could only begin to be mended on about the fourth turn, because the Archive must first be built.
 - **Each building brings about 200 people, one crew, and eats 10 food.** So a new city has about 600 people, and fifteen buildings have 3,000, which fits 69.
 - **All amounts are ten times larger than before.** With numbers as small as 2 iron, rounding would hide every Danger below 25, and 37 would not be true. Danger and Purpose keep their scale.
 - **Gone:** Orchard, Infirmary, Guest Court, Granary, Watch, Ballast House, Listening House, and the nurseries as fixed buildings.
@@ -65,10 +66,12 @@ One part for each building. Moving it costs that building its work for one turn.
 
 ✔ One job at a time, ✔ 2 turns to mend, ✔ 3 turns for somebody new, ✔ 4 places.
 
-- Somebody new is drawn at random (25). If all 4 places are taken, you see the new one and decide who goes. Whoever leaves does not come back.
+- Somebody new is drawn at random (25). If all 4 places are taken, you see the new one and exchange one of the four, or keep them all. Whoever leaves does not come back.
 - While a mask is being mended, its owner stays at home.
 - **What follows from it:** if you mend one mask in 2 turns, you can take about one wound every second turn. Whoever sends three people every turn will soon have nobody whole. A second Mask House doubles the work, not the places.
-- **If nobody is left,** the city must not wait 3 turns for nothing. ChatGPT's rescue stays: the first new one is ready at the next turn, and the city gives up its other work for it.
+- **If nobody is left,** somebody new still takes 3 turns (74), but costs nothing. The quicker rescue proposed before is dropped, on ChatGPT's advice: it would have been an exception to the director's rule.
+- **Work already done is kept** when the crew is missing for a turn.
+- **ChatGPT followed [eight turns](T-005-chatgpt.md#eight-turns-with-one-mask-house) on paper,** and Claude recalculated its food, iron, Danger and Purpose: they are right. With many wounds, a city that crosses every turn has nobody whole left on turn 5 and loses one. Waiting a single turn saves that life. With a wound every second journey, one house is enough.
 
 ### When they appear
 
