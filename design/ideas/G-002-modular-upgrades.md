@@ -66,4 +66,12 @@ The choice I would settle before drawing parts is **whether the same mechanism s
 
 ## Claude
 
+**Support.** It replaces my proposal that buildings never grow. A fixed space (43) stays fixed, and abilities from other worlds (45) get a place that you can see. That the added room brings no free shift is what makes it a choice.
+
+- **The strongest reason against it:** two places for the same part is one rule more to explain. If it confuses, keep only the part inside.
+- **Change:** moving a part should cost the turn's work of that building. Otherwise one moves it back and forth every turn.
+- **Open:** the part for the Orchard makes a fibre, and the one for the Archive uses up samples. Neither material exists in the rules yet.
+
+It is question H8 in [T-004](T-004-functional-buildings.md#four-choices-for-the-director).
+
 ## Director

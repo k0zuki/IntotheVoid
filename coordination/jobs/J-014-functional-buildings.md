@@ -21,4 +21,10 @@ The opening, workforce, costs, yields, pressure effects and unlocks are guesses.
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged. Only allowed files were changed. Claude recalculated both turns, the three alternatives and both late cities: all sums are right.
+
+- **Used:** the six buildings with their jobs and questions, recruiting and mending in one house, one account for each discovery, the order of appearance, the opening with three buildings, and the rule for what comes from other worlds.
+- **Changed:** about 200 people for each building instead of 100, because of decision 69.
+- **Found:** the Orchard wins as long as there is room, and rounding hides the Danger below 25. Both are written down in T-004.
+- **Passed on:** that a safe return without a discovery restores no Purpose, and that the roster has a fixed limit of six. These belong to C-001 and C-002.
+- **For the director:** [H6 to H9](../../design/ideas/T-004-functional-buildings.md#four-choices-for-the-director).

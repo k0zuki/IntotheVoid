@@ -1,6 +1,6 @@
 # T-004 · Claude's answer: which functional buildings are there
 
-> Written before ChatGPT delivered J-014, and not merged until then. **All of it is a proposal, and every number is a guess.** Nothing was built or played.
+> Written before ChatGPT delivered J-014, and merged only together with it. Not changed since. The joint list is in [T-004](T-004-functional-buildings.md#together). **All of it is a proposal, and every number is a guess.** Nothing was built or played.
 
 ## 1. The needs
 

@@ -62,7 +62,7 @@ Its buildings are heavy, overlap like the robes of the Akhu, and each trade has 
 | **Height** | What a lift can reach: 6, later 10 | A line at 6, 9 and 12 | **The reach of the lift.** And nothing rises above the tips of the Grand Void |
 | **Steps** | Half units | Whole units | **Whole units.** Half ones create small stairs that nobody asked for |
 | **Neighbours** | One: a Foundry warms one Glasshouse | Three | **The one.** You see a copper line under the walk, and it gives 1 food |
-| **Growing** | Not mentioned | Buildings do not grow. You build a second one | **Claude's,** because the space of a building is fixed (43) |
+| **Growing** | One added part, inside or beside ([G-002](G-002-modular-upgrades.md)) | Buildings do not grow. You build a second one | Question H8 in [T-004](T-004-functional-buildings.md#four-choices-for-the-director) |
 
 ### The parts
 
