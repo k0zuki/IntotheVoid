@@ -4,8 +4,8 @@ STATUS: OPEN
 Decided: the Danger grows through what the city does (32), and the higher it is, the worse everything slowly gets, without a single blow (37). The Purpose sinks every turn, only discoveries fill it, and when it runs out people give up and districts empty (36). Each find opens a larger search, and there is no last one (38). **Everything else is Claude's proposal, every number is a first guess, and both names are working names.**
 
 - **Problem:** the city needs a reason to go out, a reason to be careful, and a way to fall.
-- **What you see:** two bars. One fills when you act. The other empties when you wait.
-- **Touches:** 5, 27, 28, 30, 32, 33, 36, 37, 38, 40.
+- **What you see:** the clouds below the city rise with the Danger, and the light in the Grand Void fades with the Purpose (70). One grows when you act, the other sinks when you wait.
+- **Touches:** 5, 27, 28, 30, 32, 33, 36, 37, 38, 40, 69, 70.
 
 ## 1. The Danger: from 0 to 100
 
@@ -73,7 +73,7 @@ What the Akhu are looking for, what the purpose is, and what the Danger is.
 **Support.** Three things could go wrong:
 
 - **Fear of building.** If growing brings Danger, players may stop growing. Growth must give clearly more than it costs.
-- **A slow death that nobody notices.** Without a blow there is no alarm. The city itself must show the Danger, and each stage must look worse.
+- **A slow death that nobody notices.** Without a blow there is no alarm. The rising clouds are that alarm (70), so each stage must clearly look worse than the last.
 - **A downward spiral.** Less food empties districts, which means still less. The remedies must be strong enough to turn it around.
 
 ## Director
