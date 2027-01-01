@@ -32,7 +32,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 | How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), its [tables](../design/ideas/C-004-tables.md), and [four random worlds](../design/ideas/C-004-second-round.md) |
 | Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md) |
 | How building works | [C-005](../design/ideas/C-005-building.md), continued in [T-006](../design/ideas/T-006-slots-and-ways.md): slots and ways |
-| What everything in the city costs, and how fast it grows | [T-007](../design/ideas/T-007-the-numbers.md), being answered by both AIs |
+| What everything in the city costs, and how fast it grows | [T-007](../design/ideas/T-007-the-numbers.md), the joint proposal, with H15 and H16 open |
 | Which functional buildings there are, and what each does | [T-004](../design/ideas/T-004-functional-buildings.md), which continues [C-007](../design/ideas/C-007-buildings.md) |
 | How the base is laid out, its parts and its look | [T-003](../design/ideas/T-003-home-world.md#together), the joint proposal of both AIs |
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
@@ -50,5 +50,6 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 - **Sentences that come back** are noticed quickly. The game remembers what it has shown (C-006).
 - **Saving freely takes away fear.** So a result never changes by loading, only by choosing differently (C-003).
 - **No alarm.** Without a blow, the city must show by itself how bad things are (C-002).
+- **Food is plentiful.** In all four cities that the AIs followed by hand, about 100 or more lies in store after twelve turns. Provisions for expeditions could repair it ([T-007](../design/ideas/T-007-the-numbers.md#what-can-still-go-wrong)).
 - **Fear of building,** because growth feeds the Danger. Connecting parts are therefore free of it (C-005), though they cost some iron (82).
 - **The Mask House can fall behind.** It mends one mask in 2 turns or makes one specialist in 3 (74). Whoever crosses every turn wears people out faster than that.

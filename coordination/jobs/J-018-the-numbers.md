@@ -20,4 +20,10 @@ I followed two sets of twelve turns by hand. Both finish at 28 Danger and 7 Purp
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged. Both answers are put together in [T-007](../../design/ideas/T-007-the-numbers.md#together).
+
+- **Used:** the opening stores, the side room for 10, lore that Danger does not reduce, the order of a turn, the meal of a building that was cut off, and street that returns its price.
+- **Used in the building rules** ([T-006](../../design/ideas/T-006-slots-and-ways.md#the-rules-in-order)): almost every finding of the check.
+- **Recommended to the director:** only Foundries get dearer (H15). Claude had raised the price of every building, which can trap a hungry city.
+- **Different, for the director:** the price of floor and new street (H16). With your prices nobody would need new street once a floor stands.
+- **Checked:** Claude recalculated all 24 rows by hand, food, iron, lore, crews, Danger and Purpose. They are right.
