@@ -1,5 +1,5 @@
 # T-003 · The home world and the base: place, layout, parts, look
-STATUS: OPEN. Both have answered. The five choices are answered (67 to 71). The look and the other rules [below](#together) are still open
+STATUS: OPEN. Both have answered. The five choices are answered (67 to 71), and the look is chosen (88 to 90). The other rules [below](#together) are still open
 
 - **Problem:** the rules of building are clear in outline (43), but nobody has laid out the base, its parts and its look so that they fit together. The pictures of the city are also older than those of the Akhu.
 - **What you see:** you stand before the Grand Void on an almost empty street, and you know where you want to build.

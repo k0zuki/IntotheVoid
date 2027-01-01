@@ -16,7 +16,8 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-010](jobs/J-010-break-the-rules.md) | GPT 1 | merged | The holes in the rules of C-004, found with three random worlds | |
 | [J-011](jobs/J-011-people-and-tables.md) | GPT 1 | ready | Two random worlds with somebody in them, by the new rules, and better tables | |
 | [J-012](jobs/J-012-home-world.md) | GPT 1 | merged | ChatGPT's own design for the home world and the base, with three concept pictures | |
-| [J-013](jobs/J-013-glasshouse-sample.md) | GPT 1 | waiting | One sample in the new look: a Glasshouse on a deck with a pier and a lift | A look the director likes (67). The director and ChatGPT now work on the art directly (83), which may replace this job |
+| [J-013](jobs/J-013-glasshouse-sample.md) | GPT 1 | dropped | One sample in the new look: a Glasshouse on a deck with a pier and a lift | The director and ChatGPT drew the whole set directly (88 to 90) |
 | [J-014](jobs/J-014-functional-buildings.md) | GPT 1 | merged | ChatGPT's own list of functional buildings | |
 | [J-015](jobs/J-015-later-building.md) | GPT 1 | merged | Options for a later building, and eight turns with the new Mask House | |
 | [J-016](jobs/J-016-slots-and-ways.md) | GPT 1 | merged | How the buildings click together in slots, and how everything connects | |
+| [J-017](jobs/J-017-missing-pieces.md) | GPT 1 | waiting | New street, clouds and light as layers, and the added parts inside their buildings | A yes from the director |

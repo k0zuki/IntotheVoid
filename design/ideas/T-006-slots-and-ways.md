@@ -1,5 +1,5 @@
 # T-006 · How do the buildings click together, and how does everything connect?
-STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 are answered (85 to 87), the other rules are open
+STATUS: OPEN. The direction is decided (84). Both have answered, and there is [one joint proposal](#together). H11 to H13 are answered (85 to 87), lifts run outside (89), the other rules are open
 
 - **Problem:** building should feel like Lego. But everything must stand, and everything needs a way to the ground floor (43). Nobody should have to fiddle with single steps.
 - **What you see:** you hold a Foundry over the city. It clicks into place, and everything it still lacks appears around it by itself.
@@ -43,7 +43,7 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 - **The front edge of every floor is the road.** People walk past the buildings, so a building never blocks a way.
 - **Floors, piers and bridges take no slots.** Only buildings, side rooms, stairs and lifts do.
 - **Nothing collapses, and nothing is pushed aside** without asking. Parts give their iron back.
-- **A stair is cheap but takes three slots of street, a lift is dear but takes one.**
+- **A stair is cheap but takes three slots of street, a lift is dear but takes one.** *Changed by 89: a lift takes none.*
 
 ### Where they differed, and what is proposed
 
@@ -63,7 +63,7 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 1. **The slots.** 48 × 48 pixels, 12 to each side of the old street, 12 high. The seven slots in the middle stay free at every height, for the gap, the pylons and the stair. They are seen only while you build.
 2. **Fitting.** A building clicks to the nearest place where it fits, less than one slot away. If two are equal: a floor that is already there, then the cheaper connection, then closer to the gate. It never jumps to a distant gap.
 3. **Standing.** Under every slot of a building there is street or deck. A deck rests on at least two piers, at most 4 slots apart, and reaches at most 1 beyond the last. A pier is at most 3 high from floor to floor. Roofs, bridges and stairs carry nothing.
-4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). A bridge needs street or deck at both ends. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count. ✔ A building without a way may stand, but it is dark and does not work (85).
+4. **Ways.** Two floors are connected if they touch on the same level, or through a bridge (up to 3 wide), a stair (up to 3 high) or a lift (up to 6 high). ✔ A lift runs in front of the buildings on a line of the grid and takes no slot (89). It must not cover a door or a moving part. A bridge needs street or deck at both ends. A lift stops at every floor that touches it. A stair joins only its two ends. From every door one must reach the main stair. Distance does not count. ✔ A building without a way may stand, but it is dark and does not work (85).
 5. **Choosing.** Among all complete plans the game takes the one with the least iron, then the one that uses less street, then the shorter way. It keeps what you have pinned and never changes anything that already stands.
 6. **Saying no.** It marks the one slot that is in the way and says what is missing, such as 2 iron. A missing way is never a no: you may place the building and connect it later (85).
 7. **Changing.** You judge the whole new city before you confirm it. Until then the old one goes on. If you take out a pier, you see everything that rests on it. If you take out a way, you see which buildings go dark. ✔ Moving a building is free (87).
@@ -78,7 +78,7 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 ### For the art
 
 - **The pier stays one slot wide** and stands behind the buildings, as in [BUILDINGS.md](../../docs/BUILDINGS.md). Every floor gets a small mark above it.
-- **A deck hangs about 8 pixels down.** So the top 8 pixels of a building 3 high must be plain.
+- **A deck hangs about 8 pixels down.** The tips of the lower buildings may cross in front of it, up to 24 pixels, as in the delivered art.
 - Every floor, stair and lift is made of pieces of one slot, with ends that vanish where they join. [ChatGPT's list](T-006-chatgpt.md#9--what-i-would-draw-separately) has them all.
 
 ### What can still annoy
@@ -107,3 +107,13 @@ On 1 January 2027: *"h11 B h12 B h13 A"* (85, 86, 87). The rest was not mentione
 - **Work in progress moves along.** A mask that is half mended stays half mended.
 - **An added part moves for free too.** Until now that was to cost one turn of work. It would be odd if the small part cost more than the whole building.
 - **The Hinge House keeps its neighbour, not its side.** Otherwise one could swap the two neighbours for free instead of turning the floor, and the crew for turning would be pointless. If that neighbour leaves, the floor has to be turned again.
+
+### What the chosen art changes
+
+The director and ChatGPT settled the look on the same day (88 to 90).
+
+- **A lift takes no slot.** A stair is still the cheapest way for one step up or down. For three levels the lift now also saves room, and only its price speaks against it.
+- **The drawn city follows these rules.** Claude checked the [layout from 3 to 21 buildings](../../art/source/weighhouse-parts/layout/growth.json): nothing overlaps, every floor has its piers, every pier stands on another or on the street, and every floor reaches the street. No lift covers a door, but one runs across the moving jaws of a Workshop A in the east.
+- **Tall roofs can cover the door above.** Claude measured all pairs of buildings 4 wide, one straight above the other. The fan of Archive C hides the door of nearly every building above it. Foundry A, Foundry C, Mask House A, Workshop C and Archive A do it in one case each. Another variant or a step to the side always helps.
+
+**H14 · Who picks the variant of a building, A, B or C?** **A** the game picks one that leaves the door and the work above it visible, and you can switch it at any time for free · **B** you always pick yourself · **C** chance. *Claude recommends A.*
