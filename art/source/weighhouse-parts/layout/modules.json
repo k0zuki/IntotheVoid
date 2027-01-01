@@ -1,0 +1,1183 @@
+{
+  "additions/small-bed-a": {
+    "file": "additions/small-bed-a.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "small-bed-a.png",
+    "cells": [
+      2,
+      1
+    ],
+    "anchor": "bottom-left",
+    "attach": "glasshouse"
+  },
+  "additions/small-bed-b": {
+    "file": "additions/small-bed-b.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "small-bed-b.png",
+    "cells": [
+      2,
+      1
+    ],
+    "anchor": "bottom-left",
+    "attach": "glasshouse"
+  },
+  "additions/akhu-academy-a": {
+    "file": "additions/akhu-academy-a.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "akhu-academy-a.png",
+    "cells": [
+      2,
+      1
+    ],
+    "anchor": "bottom-left",
+    "attach": "archive"
+  },
+  "additions/akhu-academy-b": {
+    "file": "additions/akhu-academy-b.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "akhu-academy-b.png",
+    "cells": [
+      2,
+      1
+    ],
+    "anchor": "bottom-left",
+    "attach": "archive"
+  },
+  "additions/side-room-a": {
+    "file": "additions/side-room-a.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "source": "side-room-a.png",
+    "cells": [
+      2,
+      2
+    ],
+    "anchor": "bottom-left",
+    "attach": "beside host, socket on top row"
+  },
+  "additions/side-room-b": {
+    "file": "additions/side-room-b.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "source": "side-room-b.png",
+    "cells": [
+      2,
+      2
+    ],
+    "anchor": "bottom-left",
+    "attach": "beside host, socket on top row"
+  },
+  "connectors/pier-a": {
+    "file": "connectors/pier-a.png",
+    "pixels": [
+      192,
+      576
+    ],
+    "source": "pier-a.png",
+    "role": "pier",
+    "preferred": false
+  },
+  "connectors/pier-b": {
+    "file": "connectors/pier-b.png",
+    "pixels": [
+      192,
+      576
+    ],
+    "source": "pier-b.png",
+    "role": "pier",
+    "preferred": true
+  },
+  "connectors/deck-a": {
+    "file": "connectors/deck-a.png",
+    "pixels": [
+      192,
+      32
+    ],
+    "source": "deck-a.png",
+    "role": "deck",
+    "preferred": true
+  },
+  "connectors/deck-b": {
+    "file": "connectors/deck-b.png",
+    "pixels": [
+      192,
+      32
+    ],
+    "source": "deck-b.png",
+    "role": "deck",
+    "preferred": false
+  },
+  "connectors/bridge-a": {
+    "file": "connectors/bridge-a.png",
+    "pixels": [
+      576,
+      64
+    ],
+    "source": "bridge-a.png",
+    "role": "bridge",
+    "preferred": false
+  },
+  "connectors/bridge-b": {
+    "file": "connectors/bridge-b.png",
+    "pixels": [
+      576,
+      64
+    ],
+    "source": "bridge-b.png",
+    "role": "bridge",
+    "preferred": true
+  },
+  "connectors/stair-a": {
+    "file": "connectors/stair-a.png",
+    "pixels": [
+      192,
+      256
+    ],
+    "source": "stair-a.png",
+    "role": "stair",
+    "preferred": false
+  },
+  "connectors/stair-b": {
+    "file": "connectors/stair-b.png",
+    "pixels": [
+      192,
+      256
+    ],
+    "source": "stair-b.png",
+    "role": "stair",
+    "preferred": true
+  },
+  "connectors/lift-a": {
+    "file": "connectors/lift-a.png",
+    "pixels": [
+      192,
+      1152
+    ],
+    "source": "lift-a.png",
+    "role": "lift",
+    "preferred": true
+  },
+  "connectors/lift-b": {
+    "file": "connectors/lift-b.png",
+    "pixels": [
+      192,
+      1152
+    ],
+    "source": "lift-b.png",
+    "role": "lift",
+    "preferred": false
+  },
+  "masonry/gallery": {
+    "file": "masonry/gallery.png",
+    "pixels": [
+      768,
+      576
+    ],
+    "source": "gallery.png",
+    "role": "background infill"
+  },
+  "masonry/side-arch": {
+    "file": "masonry/side-arch.png",
+    "pixels": [
+      384,
+      620
+    ],
+    "source": "side-arch.png",
+    "role": "background infill"
+  },
+  "masonry/lift": {
+    "file": "masonry/lift.png",
+    "pixels": [
+      192,
+      768
+    ],
+    "source": "lift.png",
+    "role": "earlier rear lift sample"
+  },
+  "edges/landing": {
+    "file": "edges/landing.png",
+    "pixels": [
+      160,
+      160
+    ],
+    "source": "landing.png",
+    "role": "fascia"
+  },
+  "edges/terrace": {
+    "file": "edges/terrace.png",
+    "pixels": [
+      544,
+      252
+    ],
+    "source": "terrace.png",
+    "role": "fascia"
+  },
+  "edges/stairfront": {
+    "file": "edges/stairfront.png",
+    "pixels": [
+      432,
+      176
+    ],
+    "source": "stairfront.png",
+    "role": "fascia"
+  },
+  "edges/cascade": {
+    "file": "edges/cascade.png",
+    "pixels": [
+      416,
+      184
+    ],
+    "source": "cascade.png",
+    "role": "fascia"
+  },
+  "shoulders/balance": {
+    "file": "shoulders/balance.png",
+    "pixels": [
+      336,
+      1872
+    ],
+    "source": "balance.png"
+  },
+  "shoulders/bearing": {
+    "file": "shoulders/bearing.png",
+    "pixels": [
+      512,
+      452
+    ],
+    "source": "bearing.png"
+  },
+  "shoulders/furnace-vents": {
+    "file": "shoulders/furnace-vents.png",
+    "pixels": [
+      852,
+      396
+    ],
+    "source": "furnace-vents.png"
+  },
+  "shoulders/landing-arch": {
+    "file": "shoulders/landing-arch.png",
+    "pixels": [
+      752,
+      312
+    ],
+    "source": "landing-arch.png"
+  },
+  "shoulders/pylon-gallery": {
+    "file": "shoulders/pylon-gallery.png",
+    "pixels": [
+      280,
+      1240
+    ],
+    "source": "pylon-gallery.png"
+  },
+  "shoulders/spillway": {
+    "file": "shoulders/spillway.png",
+    "pixels": [
+      344,
+      1056
+    ],
+    "source": "spillway.png"
+  },
+  "threshold/base": {
+    "file": "threshold/base.png",
+    "pixels": [
+      1672,
+      941
+    ],
+    "source": "base.png",
+    "scale": 1
+  },
+  "threshold/inlays": {
+    "file": "threshold/inlays.png",
+    "pixels": [
+      1672,
+      941
+    ],
+    "source": "inlays.png",
+    "scale": 1
+  },
+  "threshold/weight-west": {
+    "file": "threshold/weight-west.png",
+    "pixels": [
+      34,
+      103
+    ],
+    "source": "weight-west.png",
+    "scale": 1
+  },
+  "threshold/weight-east": {
+    "file": "threshold/weight-east.png",
+    "pixels": [
+      34,
+      103
+    ],
+    "source": "weight-east.png",
+    "scale": 1
+  },
+  "tools/vent-fin": {
+    "file": "tools/vent-fin.png",
+    "pixels": [
+      196,
+      148
+    ],
+    "source": "vent-fin.png"
+  },
+  "tools/press": {
+    "file": "tools/press.png",
+    "pixels": [
+      152,
+      172
+    ],
+    "source": "press.png"
+  },
+  "tools/reader": {
+    "file": "tools/reader.png",
+    "pixels": [
+      60,
+      208
+    ],
+    "source": "reader.png"
+  },
+  "tools/jaw": {
+    "file": "tools/jaw.png",
+    "pixels": [
+      172,
+      68
+    ],
+    "source": "jaw.png"
+  },
+  "tools/mould": {
+    "file": "tools/mould.png",
+    "pixels": [
+      56,
+      164
+    ],
+    "source": "mould.png"
+  },
+  "connectors/pier-a/head": {
+    "file": "connectors/pier-a/head.png",
+    "pixels": [
+      192,
+      128
+    ],
+    "source": "pier-a.png",
+    "crop": [
+      0,
+      0,
+      192,
+      128
+    ],
+    "stretchY": false
+  },
+  "connectors/pier-a/shaft": {
+    "file": "connectors/pier-a/shaft.png",
+    "pixels": [
+      192,
+      406
+    ],
+    "source": "pier-a.png",
+    "crop": [
+      0,
+      128,
+      192,
+      406
+    ],
+    "stretchY": true
+  },
+  "connectors/pier-a/foot": {
+    "file": "connectors/pier-a/foot.png",
+    "pixels": [
+      192,
+      42
+    ],
+    "source": "pier-a.png",
+    "crop": [
+      0,
+      534,
+      192,
+      42
+    ],
+    "stretchY": false
+  },
+  "connectors/lift-a/head": {
+    "file": "connectors/lift-a/head.png",
+    "pixels": [
+      192,
+      50
+    ],
+    "source": "lift-a.png",
+    "crop": [
+      0,
+      0,
+      192,
+      50
+    ]
+  },
+  "connectors/lift-a/foot": {
+    "file": "connectors/lift-a/foot.png",
+    "pixels": [
+      192,
+      52
+    ],
+    "source": "lift-a.png",
+    "crop": [
+      0,
+      1100,
+      192,
+      52
+    ]
+  },
+  "connectors/lift-a/guide": {
+    "file": "connectors/lift-a/guide.png",
+    "pixels": [
+      192,
+      429
+    ],
+    "source": "lift-a.png",
+    "crop": [
+      0,
+      632,
+      192,
+      429
+    ],
+    "stretchY": true
+  },
+  "connectors/lift-a/cable": {
+    "file": "connectors/lift-a/cable.png",
+    "pixels": [
+      10,
+      96
+    ],
+    "source": "lift-a.png",
+    "crop": [
+      91,
+      100,
+      10,
+      96
+    ],
+    "stretchY": true
+  },
+  "connectors/lift-a/stop": {
+    "file": "connectors/lift-a/stop.png",
+    "pixels": [
+      192,
+      32
+    ],
+    "source": "deck-a.png",
+    "crop": [
+      0,
+      0,
+      192,
+      32
+    ]
+  },
+  "connectors/lift-a/car": {
+    "file": "connectors/lift-a/car.png",
+    "pixels": [
+      138,
+      79
+    ],
+    "source": "lift-a.png",
+    "crop": [
+      27,
+      499,
+      138,
+      79
+    ],
+    "anchor": [
+      69,
+      77
+    ]
+  },
+  "connectors/lift-a/car-light": {
+    "file": "connectors/lift-a/car-light.png",
+    "pixels": [
+      138,
+      79
+    ],
+    "source": "lift-a.png",
+    "crop": [
+      27,
+      499,
+      138,
+      79
+    ],
+    "anchor": [
+      69,
+      77
+    ]
+  },
+  "connectors/pier-b/head": {
+    "file": "connectors/pier-b/head.png",
+    "pixels": [
+      192,
+      206
+    ],
+    "source": "pier-b.png",
+    "crop": [
+      0,
+      0,
+      192,
+      206
+    ],
+    "stretchY": false
+  },
+  "connectors/pier-b/shaft": {
+    "file": "connectors/pier-b/shaft.png",
+    "pixels": [
+      192,
+      282
+    ],
+    "source": "pier-b.png",
+    "crop": [
+      0,
+      206,
+      192,
+      282
+    ],
+    "stretchY": true
+  },
+  "connectors/pier-b/foot": {
+    "file": "connectors/pier-b/foot.png",
+    "pixels": [
+      192,
+      88
+    ],
+    "source": "pier-b.png",
+    "crop": [
+      0,
+      488,
+      192,
+      88
+    ],
+    "stretchY": false
+  },
+  "connectors/lift-b/head": {
+    "file": "connectors/lift-b/head.png",
+    "pixels": [
+      192,
+      50
+    ],
+    "source": "lift-b.png",
+    "crop": [
+      0,
+      0,
+      192,
+      50
+    ]
+  },
+  "connectors/lift-b/foot": {
+    "file": "connectors/lift-b/foot.png",
+    "pixels": [
+      192,
+      52
+    ],
+    "source": "lift-b.png",
+    "crop": [
+      0,
+      1100,
+      192,
+      52
+    ]
+  },
+  "connectors/lift-b/guide": {
+    "file": "connectors/lift-b/guide.png",
+    "pixels": [
+      192,
+      429
+    ],
+    "source": "lift-b.png",
+    "crop": [
+      0,
+      632,
+      192,
+      429
+    ],
+    "stretchY": true
+  },
+  "connectors/lift-b/cable": {
+    "file": "connectors/lift-b/cable.png",
+    "pixels": [
+      8,
+      96
+    ],
+    "source": "lift-b.png",
+    "crop": [
+      92,
+      100,
+      8,
+      96
+    ],
+    "stretchY": true
+  },
+  "connectors/lift-b/stop": {
+    "file": "connectors/lift-b/stop.png",
+    "pixels": [
+      192,
+      32
+    ],
+    "source": "deck-a.png",
+    "crop": [
+      0,
+      0,
+      192,
+      32
+    ]
+  },
+  "connectors/lift-b/car": {
+    "file": "connectors/lift-b/car.png",
+    "pixels": [
+      152,
+      112
+    ],
+    "source": "lift-b.png",
+    "crop": [
+      20,
+      464,
+      152,
+      112
+    ],
+    "anchor": [
+      76,
+      112
+    ]
+  },
+  "connectors/lift-b/car-light": {
+    "file": "connectors/lift-b/car-light.png",
+    "pixels": [
+      152,
+      112
+    ],
+    "source": "lift-b.png",
+    "crop": [
+      20,
+      464,
+      152,
+      112
+    ],
+    "anchor": [
+      76,
+      112
+    ]
+  },
+  "shoulders/balance/beam": {
+    "file": "shoulders/balance/beam.png",
+    "pixels": [
+      336,
+      220
+    ],
+    "source": "balance.png",
+    "crop": [
+      0,
+      0,
+      336,
+      220
+    ],
+    "origin": [
+      0,
+      0
+    ]
+  },
+  "shoulders/balance/rope": {
+    "file": "shoulders/balance/rope.png",
+    "pixels": [
+      12,
+      350
+    ],
+    "source": "balance.png",
+    "crop": [
+      78,
+      265,
+      12,
+      350
+    ],
+    "origin": [
+      78,
+      265
+    ]
+  },
+  "shoulders/balance/weight-long": {
+    "file": "shoulders/balance/weight-long.png",
+    "pixels": [
+      87,
+      477
+    ],
+    "source": "balance.png",
+    "crop": [
+      38,
+      1395,
+      87,
+      477
+    ],
+    "origin": [
+      38,
+      1395
+    ]
+  },
+  "shoulders/balance/weight-short": {
+    "file": "shoulders/balance/weight-short.png",
+    "pixels": [
+      80,
+      417
+    ],
+    "source": "balance.png",
+    "crop": [
+      108,
+      1290,
+      80,
+      417
+    ],
+    "origin": [
+      108,
+      1290
+    ]
+  },
+  "shoulders/bearing/wheel": {
+    "file": "shoulders/bearing/wheel.png",
+    "pixels": [
+      512,
+      452
+    ],
+    "source": "bearing.png",
+    "crop": [
+      0,
+      0,
+      512,
+      452
+    ],
+    "pivot": [
+      225,
+      224
+    ]
+  },
+  "shoulders/bearing/bracket": {
+    "file": "shoulders/bearing/bracket.png",
+    "pixels": [
+      512,
+      452
+    ],
+    "source": "bearing.png",
+    "crop": [
+      0,
+      0,
+      512,
+      452
+    ],
+    "pivot": [
+      225,
+      224
+    ]
+  },
+  "threshold/rail-west": {
+    "file": "threshold/rail-west.png",
+    "pixels": [
+      711,
+      66
+    ],
+    "source": "inlays.png",
+    "crop": [
+      88,
+      603,
+      711,
+      66
+    ],
+    "origin": [
+      88,
+      603
+    ],
+    "scale": 1
+  },
+  "threshold/rail-east": {
+    "file": "threshold/rail-east.png",
+    "pixels": [
+      712,
+      66
+    ],
+    "source": "inlays.png",
+    "crop": [
+      879,
+      603,
+      712,
+      66
+    ],
+    "origin": [
+      879,
+      603
+    ],
+    "scale": 1
+  },
+  "threshold/lock-seat": {
+    "file": "threshold/lock-seat.png",
+    "pixels": [
+      11,
+      37
+    ],
+    "source": "inlays.png",
+    "crop": [
+      747,
+      399,
+      11,
+      37
+    ],
+    "origin": [
+      747,
+      399
+    ],
+    "scale": 1
+  },
+  "threshold/treads": {
+    "file": "threshold/treads.png",
+    "pixels": [
+      122,
+      64
+    ],
+    "source": "base.png",
+    "crop": [
+      777,
+      574,
+      122,
+      64
+    ],
+    "origin": [
+      777,
+      574
+    ],
+    "scale": 1
+  },
+  "threshold/shutter-east": {
+    "file": "threshold/shutter-east.png",
+    "pixels": [
+      77,
+      2088
+    ],
+    "source": "base.png",
+    "targetSize": [
+      19.2,
+      522
+    ],
+    "closedTopLeft": [
+      837.5,
+      53
+    ],
+    "travel": [
+      19.2,
+      0
+    ]
+  },
+  "threshold/shutter-west": {
+    "file": "threshold/shutter-west.png",
+    "pixels": [
+      77,
+      2088
+    ],
+    "source": "base.png",
+    "targetSize": [
+      19.2,
+      522
+    ],
+    "closedTopLeft": [
+      818.3,
+      53
+    ],
+    "travel": [
+      -19.2,
+      0
+    ]
+  },
+  "threshold/lock-slide": {
+    "file": "threshold/lock-slide.png",
+    "pixels": [
+      32,
+      84
+    ],
+    "source": "A1 opening study",
+    "targetSize": [
+      8,
+      21
+    ],
+    "anchor": [
+      16,
+      68
+    ]
+  },
+  "threshold/lock-light": {
+    "file": "threshold/lock-light.png",
+    "pixels": [
+      32,
+      84
+    ],
+    "source": "A1 opening study",
+    "targetSize": [
+      8,
+      21
+    ],
+    "anchor": [
+      16,
+      68
+    ]
+  },
+  "threshold/weight-cable": {
+    "file": "threshold/weight-cable.png",
+    "pixels": [
+      12,
+      232
+    ],
+    "source": "A1 opening study",
+    "targetSize": [
+      3,
+      58
+    ],
+    "anchor": [
+      6,
+      0
+    ]
+  },
+  "threshold/fixed/background": {
+    "file": "threshold/fixed/background.png",
+    "pixels": [
+      1672,
+      941
+    ],
+    "source": "base.png",
+    "origin": [
+      0,
+      0
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/west-pylon": {
+    "file": "threshold/fixed/west-pylon.png",
+    "pixels": [
+      133,
+      585
+    ],
+    "source": "base.png",
+    "origin": [
+      685,
+      53
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/east-pylon": {
+    "file": "threshold/fixed/east-pylon.png",
+    "pixels": [
+      129,
+      579
+    ],
+    "source": "base.png",
+    "origin": [
+      857,
+      59
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/aperture": {
+    "file": "threshold/fixed/aperture.png",
+    "pixels": [
+      39,
+      521
+    ],
+    "source": "base.png",
+    "origin": [
+      818,
+      53
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/landing": {
+    "file": "threshold/fixed/landing.png",
+    "pixels": [
+      118,
+      64
+    ],
+    "source": "base.png",
+    "origin": [
+      779,
+      574
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/west-vault": {
+    "file": "threshold/fixed/west-vault.png",
+    "pixels": [
+      758,
+      280
+    ],
+    "source": "base.png",
+    "origin": [
+      80,
+      636
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/east-vault": {
+    "file": "threshold/fixed/east-vault.png",
+    "pixels": [
+      753,
+      283
+    ],
+    "source": "base.png",
+    "origin": [
+      838,
+      637
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "threshold/fixed/approach": {
+    "file": "threshold/fixed/approach.png",
+    "pixels": [
+      642,
+      290
+    ],
+    "source": "base.png",
+    "origin": [
+      516,
+      651
+    ],
+    "scale": 1,
+    "role": "fixed A1 cutout"
+  },
+  "additions/layers/small-bed-a-shell": {
+    "file": "additions/layers/small-bed-a-shell.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/small-bed-a.png",
+    "role": "shell",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/small-bed-a-light": {
+    "file": "additions/layers/small-bed-a-light.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/small-bed-a.png",
+    "role": "light",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/small-bed-b-shell": {
+    "file": "additions/layers/small-bed-b-shell.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/small-bed-b.png",
+    "role": "shell",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/small-bed-b-light": {
+    "file": "additions/layers/small-bed-b-light.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/small-bed-b.png",
+    "role": "light",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/akhu-academy-a-shell": {
+    "file": "additions/layers/akhu-academy-a-shell.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/akhu-academy-a.png",
+    "role": "shell",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/akhu-academy-a-light": {
+    "file": "additions/layers/akhu-academy-a-light.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/akhu-academy-a.png",
+    "role": "light",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/akhu-academy-b-shell": {
+    "file": "additions/layers/akhu-academy-b-shell.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/akhu-academy-b.png",
+    "role": "shell",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/akhu-academy-b-light": {
+    "file": "additions/layers/akhu-academy-b-light.png",
+    "pixels": [
+      384,
+      192
+    ],
+    "source": "additions/akhu-academy-b.png",
+    "role": "light",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/side-room-a-shell": {
+    "file": "additions/layers/side-room-a-shell.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "source": "additions/side-room-a.png",
+    "role": "shell",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/side-room-a-light": {
+    "file": "additions/layers/side-room-a-light.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "source": "additions/side-room-a.png",
+    "role": "light",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/side-room-b-shell": {
+    "file": "additions/layers/side-room-b-shell.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "source": "additions/side-room-b.png",
+    "role": "shell",
+    "anchor": "bottom-left"
+  },
+  "additions/layers/side-room-b-light": {
+    "file": "additions/layers/side-room-b-light.png",
+    "pixels": [
+      384,
+      384
+    ],
+    "source": "additions/side-room-b.png",
+    "role": "light",
+    "anchor": "bottom-left"
+  }
+}

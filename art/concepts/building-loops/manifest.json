@@ -1,0 +1,24 @@
+{
+  "job": "Direct request · The Weighhouse · modular city artwork and working buildings",
+  "method": "Derived from the existing project artwork. Separate alpha layers, hand-positioned mechanical sequences, matched lit and unlit frames, registered crops and cutouts. No new image generation. Original generation prompts remain in the source manifests on this branch.",
+  "items": [
+    {
+      "file": "Weighhouse-18.gif",
+      "subject": "Six working buildings in A, B and C. Paired light-off views.",
+      "size": [
+        810,
+        520
+      ],
+      "frames": 51,
+      "prompt": null,
+      "notes": "Synchronized for visual comparison. Use the individual timing in the catalog."
+    },
+    {
+      "file": "index.html",
+      "subject": "Local comparison of the 18 variants",
+      "size": null,
+      "prompt": null,
+      "notes": "Requires the corresponding source folder beside the concepts folder under art."
+    }
+  ]
+}
