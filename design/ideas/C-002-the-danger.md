@@ -31,7 +31,7 @@ Since you cannot come back to a world (40), the choice between two kinds of reme
 
 ## 3. The Purpose: from 10 to 0
 
-- **Every turn takes 1.** A journey that finds a **trace** gives 4. A journey without one gives 1.
+- **Every turn takes 1.** A journey that finds a **trace** gives 4, one that learned something else there gives 1, and one that only came home safely gives nothing. *(Corrected on ChatGPT's advice: only discoveries fill it, 36.)*
 - A trace never lies at the entrance. You must go deeper, where the risk is greater. So every journey asks: turn back with what we have, or go on?
 - **Below 5,** people lose heart: one shift fewer works. **At 0,** one district empties each turn.
 
@@ -72,6 +72,7 @@ What the Akhu are looking for, what the purpose is, and what the Danger is.
 
 **Support.** Three things could go wrong:
 
+- **Nothing is felt while it is small.** With amounts such as 2 iron, rounding hides the Danger until it is above 25, and then 37 is not true. I would make all amounts ten times larger, so that whole numbers stay and the loss shows from the start ([T-004](T-004-functional-buildings.md)).
 - **Fear of building.** If growing brings Danger, players may stop growing. Growth must give clearly more than it costs.
 - **A slow death that nobody notices.** Without a blow there is no alarm. The rising clouds are that alarm (70), so each stage must clearly look worse than the last.
 - **A downward spiral.** Less food empties districts, which means still less. The remedies must be strong enough to turn it around.
