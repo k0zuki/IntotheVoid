@@ -3,7 +3,7 @@
 **A colony management game about a city that can open a passage to other worlds.**
 Made by a director, Claude (code) and ChatGPT (art).
 
-On Lif Khuf, thousands of Akhu live and work in each district of the Weighhouse, a city built on both sides of the Grand Void. The player builds the city, feeds it, and sends two delegates through. What they do on the other side comes home with them: food, iron, knowledge, an ally, a wound, or nothing. The next visit remembers it.
+On Lif Khuf, many hundreds of Akhu, later a few thousand, live and work in the Weighhouse, a city built on both sides of the Grand Void. The player builds the city, feeds it, and sends two delegates through. What they do on the other side comes home with them: food, iron, knowledge, an ally, a wound, or nothing. The next visit remembers it.
 
 | | |
 |---|---|

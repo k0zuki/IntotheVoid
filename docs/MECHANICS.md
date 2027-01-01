@@ -32,7 +32,7 @@ None of them is decided. Each needs the director's yes, and one "yes to the rest
 | How an expedition grows out of the generated environment and species | [C-004](../design/ideas/C-004-new-worlds.md), its [tables](../design/ideas/C-004-tables.md), and [four random worlds](../design/ideas/C-004-second-round.md) |
 | Which variables make a world | [G-001](../design/ideas/G-001-alien-worlds.md) by ChatGPT, with [Claude's check](../design/ideas/G-001-variables-checked.md) |
 | How building works | [C-005](../design/ideas/C-005-building.md) |
-| What each building does | [C-007](../design/ideas/C-007-buildings.md) |
+| Which functional buildings there are, and what each does | [T-004](../design/ideas/T-004-functional-buildings.md), which continues [C-007](../design/ideas/C-007-buildings.md) |
 | How the base is laid out, its parts and its look | [T-003](../design/ideas/T-003-home-world.md#together), the joint proposal of both AIs |
 | How specialists learn, suffer and die | [C-001](../design/ideas/C-001-specialists.md) |
 | How chances are counted | [C-003](../design/ideas/C-003-chances-you-can-see.md) |

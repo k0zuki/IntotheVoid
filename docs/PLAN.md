@@ -12,7 +12,9 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-011."* It follows two random worlds with somebody in them through [the corrected rules](../design/ideas/C-004-new-worlds.md) | Whenever you like. Nothing is built by it |
-| 3 | [The home world and the base](../design/ideas/T-003-home-world.md#together): is the joint proposal of both AIs right, and what about its five choices, H1 to H5? | H1 A, H2 A, H3 B, H4 A, H5 A, and yes to the rest |
+| 3 | Start ChatGPT with *"Do job J-014."* It makes its own list of [functional buildings](../design/ideas/T-004-functional-buildings.md). Then both lists become one | Now. It can run beside J-011 |
+| 4 | Find a look for the city with ChatGPT (67). [What every picture can keep](../design/ideas/T-003-home-world.md#while-the-look-is-being-tried-out) | Whenever you like |
+| 5 | Are the other rules and sizes in [T-003](../design/ideas/T-003-home-world.md#together) right? | Yes. It can wait |
 
 Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
 

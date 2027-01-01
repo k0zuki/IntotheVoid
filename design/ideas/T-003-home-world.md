@@ -1,5 +1,5 @@
 # T-003 · The home world and the base: place, layout, parts, look
-STATUS: OPEN. Both have answered. The joint proposal is [below](#together), and five choices wait for the director
+STATUS: OPEN. Both have answered. The five choices are answered (67 to 71). The look and the other rules [below](#together) are still open
 
 - **Problem:** the rules of building are clear in outline (43), but nobody has laid out the base, its parts and its look so that they fit together. The pictures of the city are also older than those of the Akhu.
 - **What you see:** you stand before the Grand Void on an almost empty street, and you know where you want to build.
@@ -103,3 +103,20 @@ Three things, independent of each other (ChatGPT): **small lights** when somebod
 "Yes to the rest" accepts everything else above.
 
 ## Director
+
+Given on 1 January 2027: *"h1 I will go through more generations with chatgpt until I like the look h2 we need to decide on what building options we have for functional buildings h3 b, maybe many hundreds to a few thousand later h4 C h5 B"*
+
+- **H1:** open. The director tries more looks with ChatGPT (67).
+- **H2:** waits for the list of buildings, [T-004](T-004-functional-buildings.md) (68).
+- **H3:** B (69). **H4:** C (70). **H5:** B (71).
+- **The rest** was not mentioned, so it stays a proposal.
+
+## While the look is being tried out
+
+What every picture can already keep, whatever the style:
+
+- **Decided:** the gap is empty and no wider (14, 16), the stair joins both sides (13), nothing recalls Earth (19), no separate houses (53), people are specks (69), the clouds and the light are the signs (70).
+- **Proposed:** the old street is the ground floor, and nothing stands taller than the Grand Void.
+- **Doors and windows must shrink with the people,** otherwise the buildings look like toys.
+
+Pictures that the director likes go to `art/concepts/` on a branch `chatgpt/YYYY-MM-DD-topic`, with one line on what is good about them.

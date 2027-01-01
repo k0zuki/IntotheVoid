@@ -4,12 +4,13 @@
 
 ## In three sentences
 
-◇ You run a city of thousands, built around an opening to other worlds. You decide what it builds, what it can spare and whom it sends through. What they do to strangers comes home as food, iron, knowledge, friends, wounds or a missing person, and the city lives with it.
+◇ You run a city of many hundreds, later a few thousand (69), built around an opening to other worlds. You decide what it builds, what it can spare and whom it sends through. What they do to strangers comes home as food, iron, knowledge, friends, wounds or a missing person, and the city lives with it.
 
 ## At home
 
 - ✔ A monolithic city on both sides of the Grand Void. It grows outwards into new space (8), joined by the main stair (13).
-- ✔ A district is not a room with ten people. Thousands live there and spend their lives on one task.
+- ✔ A building is not a room with ten people. Whole communities live there and spend their lives on one task. The city has many hundreds of people, later a few thousand (69).
+- ✔ The clouds below the city rise with the Danger, and the light in the Grand Void fades with the Purpose (70).
 - ◇ You have few hands and many wishes: what to staff, what to build, what to save.
 - ✔ New specialists are made in a building (24). Each looks different, and only the tool shows the role (25).
 
