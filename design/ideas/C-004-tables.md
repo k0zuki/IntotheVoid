@@ -109,3 +109,43 @@ A custom forbids or demands **one verb on one of the three things**. It exists b
 | **leave** | Always possible | |
 
 The special rule of the place changes one of them. Where nothing is lost, a deed is free, and that is fine.
+
+## 9. Lessons: what the whole people can learn from a journey
+
+For the Academy ([G-003](G-003-akhu-academy.md), 81). A lesson is not on a list either. It is made from **what a survivor did** and **what stood in the way**:
+
+> **We did this, although that.** From now on, that no longer stands in the way of this, for every Akhu.
+
+**What was done** is a group of verbs from table 8:
+
+| Group | Verbs |
+|---|---|
+| **Moving** | carry · hold · push |
+| **Making** | join · cut · open · shut · wake · stop |
+| **Tending** | warm · cool · give · take |
+| **Telling** | call · show · lead |
+| **Waiting** | keep silent · stand still · wait |
+
+**What stood in the way,** and what the lesson then does:
+
+| In the way | It counts if | After the lesson, this group of verbs |
+|---|---|---|
+| **No sound arrives** | Wind, or a strange rule about sound | works by sight |
+| **No light** | The dark, a tunnel | works by touch |
+| **Cold** | The cold was there | loses nothing to stiff hands |
+| **Harsh air** | The air was harsh | does not wear a mask down in the first scene |
+| **Heavy, or light** | The pull was not like home | is done as at home |
+| **Loose ground** | Something carried little, or gave way | does not make it give way |
+| **Shaking** | The shaking was there | can be finished while it shakes |
+| **Alone** | One Akhu did it without a companion | needs one Akhu fewer |
+
+**Four rules**
+
+1. **Somebody did it and came home.** A failure counts too: whoever was wounded by it knows how not to do it.
+2. **Never the strange rule itself, and never a foreign body.** One can learn to talk without sound, but not to lay sound down.
+3. **The Archive offers at most three,** from the last journeys it has read. What is not taught may be offered again, as long as somebody who was there is alive.
+4. **Each lesson also does one thing at home,** if the same hindrance can be there. If not, it only works out there.
+
+ChatGPT's three examples come out of this: **Hand signs** is *telling, although no sound arrives*. **Breath control** is *waiting, although the air is harsh*. **Refitting under load** is *moving, although the ground is loose*, seen from home.
+
+Five groups and eight hindrances make 40 lessons at most, and some will make no sense. Because each costs more than the last, a city will learn only a few. *All of this is a proposal, and ChatGPT has not seen it yet.*
