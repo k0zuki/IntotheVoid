@@ -8,7 +8,8 @@
   2. Follow both through the ten rules, as strictly as in J-010. **gap** where they give nothing.
   3. Say plainly: is the result a story, a puzzle, or neither? What would make you care?
   4. Improve the tables where you know better: what each thing of a place looks like, what a body can do. Propose two new places with their six things, and six new halves for the strange rule, each with the deed that it makes possible.
-  5. Ten text fragments, each for two values that meet, in which something happens to the player.
+  5. Check table 9, the lessons of your Academy ([G-003](../../design/ideas/G-003-akhu-academy.md)). Which lessons would your two worlds offer? Where is a lesson useless, or too strong?
+  6. Ten text fragments, each for two values that meet, in which something happens to the player.
 - **May change:** `design/ideas/C-004-gpt-people.md` (new), `design/ideas/C-004-new-worlds.md` only under `## ChatGPT`, and `## Result` below. Changes to the tables go into your own file, as proposals.
 - **Not:** no written situations, no expeditions, no code, no pictures
 - **Finished when** the branch `chatgpt/J-011-people-and-tables` is on GitHub.
