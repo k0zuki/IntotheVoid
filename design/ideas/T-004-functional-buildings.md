@@ -1,5 +1,5 @@
 # T-004 · Which functional buildings are there?
-STATUS: OPEN. Both have answered. [One joint list](#together), and four choices wait for the director
+STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is still open
 
 - **Problem:** the list comes from the old game. Some buildings lost their work, others do the same (see [C-007](C-007-buildings.md)). The director wants this settled before the first turn (68).
 - **What you see:** you can afford one building. Three would help you, each in a different way.
@@ -26,41 +26,57 @@ STATUS: OPEN. Both have answered. [One joint list](#together), and four choices 
 
 ## Together
 
-*Put together by Claude. ChatGPT has not yet seen it. **All of it is a proposal, and all numbers are guesses.** Nothing was built or played.*
+*Put together by Claude, and changed after the director's answers of 1 January 2027. ✔ is decided, everything else is a proposal, and **all numbers except the two times of the Mask House and its 4 places are guesses.** Nothing was built or played.*
+
+**A new word:** the group of workers that a building needs is now a **crew**. *Shift* meant that here before, while the director uses it for a turn.
 
 ### The list
 
 | Building | Space | Its one job | What you ask yourself | Runs on | Gives each turn |
 |---|---|---|---|---|---|
-| **Glasshouse** | 4 × 2 | Much food, little room | Can I spare two shifts? | 2 shifts | 6 food |
-| **Orchard** | 6 × 2 | Food with few hands | Do I have the room? | 1 shift | 4 food |
-| **Foundry** | 4 × 3 | Iron | Build sooner, or get somebody ready? | 1 shift | 2 iron |
-| **Mask House** | 4 × 3 | Gets one person ready | Somebody new, or mend the veteran? | 1 shift and 2 food, or 1 shift and 1 lore | One newcomer, or one mended mask |
-| **Archive** | 4 × 3 | Reads what came home | Read now, or make iron? | 1 shift and one unread discovery | 2 lore, once for each discovery |
-| **Workshop** | 4 × 2 | Makes one thing | Equip somebody, or build a better part? | 1 shift, 1 iron, and lore or a special material | One thing to carry, or one better part |
-| **Guest Court**, see H6 | 4 × 2 | Receives friends from other worlds (44) | Whom do we owe something? | 1 shift, when a guest is there | A trade, or what others say about us |
+| ✔ **Glasshouse** | 4 × 2 | The only food | Can I spare two crews? Is it time to extend it? | 2 crews | 60 food |
+| ✔ **Foundry** | 4 × 3 | Iron | Build sooner, or get somebody ready? | 1 crew | 20 iron |
+| ✔ **Mask House** | 4 × 3 | Gets one person ready | Somebody new, or mend the veteran? | 1 crew and 20 food or 10 lore | ✔ A mended mask after 2 turns, or somebody new after 3 |
+| ✔ **Archive** | 4 × 3 | Reads what came home | Read now, or make iron? | 1 crew and one unread discovery | 20 lore, once for each discovery |
+| ✔ **Workshop**, later (54) | 4 × 2 | Makes one thing | Equip somebody, or build a better part? | 1 crew, 10 iron, and lore or a special material | One thing to carry, or one better part |
+| ✔ **One more**, later (75) | | | | | [T-005](T-005-later-building.md) |
 
-- **Cost:** 3 iron each. The Workshop 4 iron and 2 lore, the Guest Court 4 iron.
-- **Each building brings about 200 people, one shift, and eats 1 food.** ChatGPT took 100 and Claude 250. With 200 a new city has 600 people, and fifteen buildings have 3,000, which fits decision 69.
-- **Gone,** both agree: Watch, Ballast House, and the two nurseries as fixed buildings. They have no work under the new rules.
-- **Gone,** on ChatGPT's advice: the Granary. Claude wanted a limit for stores, but called it his own weakest building.
+- **Cost:** 30 iron each, the Workshop 40 iron and 20 lore.
+- **Each building brings about 200 people, one crew, and eats 10 food.** So a new city has about 600 people, and fifteen buildings have 3,000, which fits 69.
+- **All amounts are ten times larger than before.** With numbers as small as 2 iron, rounding would hide every Danger below 25, and 37 would not be true. Danger and Purpose keep their scale.
+- **Gone:** Orchard, Infirmary, Guest Court, Granary, Watch, Ballast House, Listening House, and the nurseries as fixed buildings.
+
+### How the Glasshouse grows
+
+From [G-002](G-002-modular-upgrades.md), ✔ in principle (76):
+
+| | Room | Crews | Food |
+|---|---|---|---|
+| As it is | 4 × 2 | 2 | 60 |
+| With a small bed **inside** | 4 × 2 | 2, or only 1 | 60, or 30 |
+| With the bed in a room **beside it** | 6 × 2 | 3 | 90 |
+| A second Glasshouse | 8 × 2 | 4, but it brings 1 | 120, but it eats 10 |
+
+One part for each building. Moving it costs that building its work for one turn. An added room raises the Danger by 1, a new building by 2.
+
+**Without the Orchard the trouble with it is gone too:** it had been the better choice as long as there was room.
+
+### How the Mask House works
+
+✔ One job at a time, ✔ 2 turns to mend, ✔ 3 turns for somebody new, ✔ 4 places.
+
+- Somebody new is drawn at random (25). If all 4 places are taken, you see the new one and decide who goes. Whoever leaves does not come back.
+- While a mask is being mended, its owner stays at home.
+- **What follows from it:** if you mend one mask in 2 turns, you can take about one wound every second turn. Whoever sends three people every turn will soon have nobody whole. A second Mask House doubles the work, not the places.
+- **If nobody is left,** the city must not wait 3 turns for nothing. ChatGPT's rescue stays: the first new one is ready at the next turn, and the city gives up its other work for it.
 
 ### When they appear
 
-Glasshouse, Orchard, Foundry and Mask House from the start. The Archive after the first discovery, the Workshop after the third (54), the Guest Court after the first friend. A building appears when you have work for it. There is no research tree.
+Glasshouse, Foundry and Mask House from the start. The Archive after the first discovery, the Workshop after the third. A building appears when you have work for it. There is no research tree.
 
 ### From other worlds
 
 ChatGPT's rule, which Claude supports: first look at what really changed out there, then at what could travel home, and then take the **smallest** change that fits. That is usually a better part or a new ability, and only rarely a building of its own. Its cost comes along with its use. Claude adds: a special building always asks something unusual of its place. So nothing is on a list (63).
-
-### What Claude found while checking the numbers
-
-ChatGPT's two turns and both late cities add up. Two things do not work yet:
-
-- **The Orchard is too good.** Each building brings a shift. Two Orchards use the two that they bring. A Glasshouse uses one more than it brings. So as long as the street is empty, Orchards win in food and in hands. They need a price that hurts early, not only room.
-- **The Danger is not felt.** With numbers as small as 2 iron, rounding hides the loss until the Danger is above 25. Either all amounts become ten times larger, or the game carries fractions over. Otherwise 37 is not true.
-
-Both are about numbers, and they can wait.
 
 ## Four choices for the director
 
@@ -75,3 +91,8 @@ Both are about numbers, and they can wait.
 "Yes to the rest" accepts the list, the order and the rule for other worlds. The numbers stay open in any case.
 
 ## Director
+
+On 1 January 2027: *"glasshouse and orchard - keep only 1 food making option, but it can be upgraded/expanded. foundry - ok. mask house - ok, but 2 shifts to heal, 3 shifts for new specialist. and only keep 4 specialists in choice tab, you can reroll one when 3 shifts pass if there is no empty slot. archive - ok. workshop - ok. h6 - new building later ok, but not the guest court, something else. let's work on some options. h7A h8A"*
+
+- **H6:** a later building, but another one (75), see [T-005](T-005-later-building.md). **H7:** A (74). **H8:** A (76).
+- **H9 and the rest** were not mentioned and stay open.
