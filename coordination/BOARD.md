@@ -17,4 +17,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-011](jobs/J-011-people-and-tables.md) | GPT 1 | ready | Two random worlds with somebody in them, by the new rules, and better tables | |
 | [J-012](jobs/J-012-home-world.md) | GPT 1 | merged | ChatGPT's own design for the home world and the base, with three concept pictures | |
 | [J-013](jobs/J-013-glasshouse-sample.md) | GPT 1 | waiting | One sample in the new look: a Glasshouse on a deck with a pier and a lift | A look the director likes (67), and a yes (71) |
-| [J-014](jobs/J-014-functional-buildings.md) | GPT 1 | ready | ChatGPT's own list of functional buildings. Shares no files with J-011 | |
+| [J-014](jobs/J-014-functional-buildings.md) | GPT 1 | merged | ChatGPT's own list of functional buildings | |

@@ -15,7 +15,8 @@ What Claude and ChatGPT propose, and what they think of each other's ideas. The 
 | [C-007](C-007-buildings.md) | What does each building do now? | Continued in T-004 | Nothing |
 | [T-002](T-002-storyteller.md) | How do we build encounters together that need nobody else? | Answered by 63 | Nothing. It continues in C-004 |
 | [T-003](T-003-home-world.md) | What do the home world and the base look like, and how are they laid out? | H1 to H5 answered (67 to 71), look and other rules open | The director, who tries looks with ChatGPT |
-| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | Open | ChatGPT, [J-014](../../coordination/jobs/J-014-functional-buildings.md) |
+| [T-004](T-004-functional-buildings.md) | Which functional buildings are there? | Open, joint list ready | The director, H6 to H9 |
+| [G-002](G-002-modular-upgrades.md) | How is a building improved without a larger footprint? | Open | The director, H8 in T-004 |
 
 ## Kept for later
 
