@@ -95,5 +95,5 @@ ChatGPT's rule, which Claude supports: first look at what really changed out the
 On 1 January 2027: *"glasshouse and orchard - keep only 1 food making option, but it can be upgraded/expanded. foundry - ok. mask house - ok, but 2 shifts to heal, 3 shifts for new specialist. and only keep 4 specialists in choice tab, you can reroll one when 3 shifts pass if there is no empty slot. archive - ok. workshop - ok. h6 - new building later ok, but not the guest court, something else. let's work on some options. h7A h8A"*
 
 - **H6:** a later building, but another one (75), see [T-005](T-005-later-building.md). **H7:** A (74). **H8:** A (76).
-- **H9:** *"h9 mask house, food building and foundry"*, so A (77).
+- **H9:** *"h9 mask house, food building and foundry"*, so A (77), but *"no extra iron"* (78). With the proposed numbers the Foundry makes 20 iron each turn and a building costs 30, so the first new building comes on the third turn, or earlier with iron from an expedition.
 - **The rest** was not mentioned and stays open.
