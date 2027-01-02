@@ -33,7 +33,7 @@ Since you cannot come back to a world (40), the choice between two kinds of reme
 
 - **Every turn takes 1.** A journey that finds a **trace** gives 4, one that learned something else there gives 1, and one that only came home safely gives nothing. *(Corrected on ChatGPT's advice: only discoveries fill it, 36.)*
 - A trace never lies at the entrance. You must go deeper, where the risk is greater. So every journey asks: turn back with what we have, or go on?
-- **Below 5,** people lose heart: one crew fewer works. **At 0,** one district empties each turn.
+- **Below 5,** people lose heart: one building stands still, the one built last, but a Glasshouse only when nothing else is left (105: there are no crews). **At 0,** one district empties each turn.
 
 ## 4. The search without an end
 
@@ -44,7 +44,7 @@ Since you cannot come back to a world (40), the choice between two kinds of reme
 
 There is one way to lose: **no open district is left (28).** Two roads lead there.
 
-- **Hunger, from too much Danger.** If food is short, one district empties that turn. A city without food cannot send anybody either (97), so it must send its crews to the fields before its Purpose runs out.
+- **Hunger, from too much Danger.** If food is short, one district empties that turn. A city without food cannot send anybody either (97), so it has to build a Glasshouse before its Purpose runs out. When food is short, a Glasshouse empties last ([the rules of the base](../../docs/BASE-RULES.md#8-when-things-go-wrong)).
 - **Giving up, from too little Purpose.**
 
 An empty district can be settled again for food, once its cause is gone.
@@ -55,7 +55,7 @@ Calculated on paper with the numbers above, without remedies and before the harv
 
 | | What happens |
 |---|---|
-| **Stays at home** | Loses a crew from turn 7, the first district in turn 11, and the new city with its four districts in turn 14 |
+| **Stays at home** | Loses the work of a building from turn 7, the first district in turn 11, and the new city with its four districts in turn 14 |
 | **Crosses every turn** | Danger 50 after 25 turns, and tired and hurt specialists at home |
 | **Crosses every fourth turn, builds once in between** | The Purpose holds if every journey finds a trace. Danger 50 after about 50 turns |
 

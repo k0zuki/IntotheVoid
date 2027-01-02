@@ -139,7 +139,7 @@ What comes home depends on the place and on what happened there (45):
 | **Often** | A trace, a remedy, something learned, a friend, a wound |
 | **Rarely** | A special building, something unlocked, or a new ability for a building you already have |
 
-**How much?** One to three loads are there. If they took them, each one who returns carries **10 food or 5 iron**. So food from outside pays for the journey and a little more, but never replaces the fields. Whoever dies carries nothing. **What somebody lives on is never lying about for free:** whoever takes it takes it from them. *(A guess. The tables in [T-007](T-007-the-numbers.md) count nothing from outside.)*
+**How much?** One to three loads are there. If they took them, each one who returns carries **10 food or 3 iron**. That is a fifth of a Glasshouse's shift or a quarter of a Foundry's. It was 5 iron while a Foundry made 20. So food from outside pays for the journey and a little more, but never replaces the fields. Whoever dies carries nothing. **What somebody lives on is never lying about for free:** whoever takes it takes it from them. *(A guess. The tables in [T-007](T-007-the-numbers.md) count nothing from outside.)*
 
 ## 7. So that nothing comes back
 
