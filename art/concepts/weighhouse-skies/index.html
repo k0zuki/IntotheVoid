@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last light · The Weighhouse</title>
+<style>
+*{box-sizing:border-box}html{background:#0d0e18;color:#eee8db;font-family:system-ui,sans-serif;color-scheme:dark;--gold:#ffce84}body{margin:0;display:grid;min-height:100dvh;place-items:center;background:radial-gradient(ellipse at 50% 20%,#252640 0%,#11121f 62%,#0d0e18 88%)}
+main{width:min(96vw,max(810px,calc((100dvh - 163px)*1.777)),1672px);padding:10px 0 15px}
+header,footer,.controls,nav,.group,.stat{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:12px}header{padding:0 0 12px}
+h1{font:normal clamp(21px,1.8vw,31px) Georgia,serif;letter-spacing:.01em;margin:0}h1:before{content:'✧';font-size:.92em;color:var(--gold);margin-right:.45em}
+button{color:#c6c6d9;font:500 13px system-ui;background:transparent;border:1px solid transparent;border-radius:5px;padding:8px 11px;cursor:pointer;white-space:nowrap;transition:background .15s}
+nav,.group{gap:2px}button:hover{background:#343552;color:white}button[aria-pressed=true]{color:#ffdc9c;border-color:#96704b;background:#ffbc5f13}
+:focus-visible{outline:2px solid #ffdc9c;outline-offset:3px}
+nav b{font-size:.85em;color:#e3ba84;letter-spacing:.04em;margin-right:.45em}
+figure{margin:0;display:grid;place-items:center;position:relative;box-shadow:0 17px 58px #09091280;background:#10111b;outline:1px solid #6b5b51;overflow:hidden;aspect-ratio:1672/941}canvas{width:100%;height:auto;display:block}
+figure:fullscreen{width:100vw;height:100dvh}figure:fullscreen canvas{height:100%;object-fit:contain}
+#expand{position:absolute;right:11px;bottom:11px;color:#ffdfaa;background:#0e1020b8;padding:8px;display:grid;opacity:.68}#expand:hover{opacity:1}#message{position:absolute;letter-spacing:.05em}
+footer{padding-top:13px;flex-wrap:wrap;position:relative}.group{background:#141521;border-radius:7px;border:1px solid #35364b;padding:2px}
+.group button{padding:6px 9px;font-size:13px}.controls{gap:10px}#play{min-width:94px;border:1px solid #51536a;color:#eee4d0}#play span{color:var(--gold);margin-right:7px}
+.stat{gap:12px;flex:1;justify-content:flex-end}label{min-width:95px;flex:0 1 152px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px;color:#e0e1ee;font-size:12px}output{color:#e4bd8c;font-variant-numeric:tabular-nums}input{min-width:0;grid-column:span 2;width:100%;margin:0;accent-color:#ffc781;height:15px;cursor:pointer}label:has(input:disabled){opacity:.42}
+@media(max-width:980px){header,footer{flex-direction:column;gap:9px}.stat{width:min(95%,535px);justify-content:space-between}main{width:96vw;padding:15px 0}nav,.group{justify-content:center;flex-wrap:wrap}.controls{justify-content:center;flex-wrap:wrap}h1{font-size:23px}nav button{padding:7px 8px}.group button{padding:7px 9px}}
+@media(max-width:610px){nav{display:grid;grid-template-columns:1fr 1fr;width:100%}nav button,.group button{font-size:12px;padding:7px 5px}label{min-width:0}#expand{bottom:4px;right:4px;padding:5px}.controls{gap:6px}.group{gap:0}#play{font-size:12px;padding:7px 8px}.stat{gap:14px}figure{outline-color:#a88b63}}
+</style></head>
+<body><main><header><h1>The Weighhouse</h1>
+<nav aria-label="Sky studies">
+<button data-key="d" aria-pressed="true"><b>B + C</b>Last light</button>
+<button data-key="a"><b>A</b>High dawn</button>
+<button data-key="b"><b>B</b>Windward</button>
+<button data-key="c"><b>C</b>Afterglow</button>
+</nav></header>
+<figure id="art"><canvas width="1672" height="941" aria-label="The Weighhouse in moving clouds"></canvas><div id="message">Loading the sky…</div>
+<button id="expand" aria-label="Toggle fullscreen" title="Fullscreen"><svg width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7V2H7M11 2H16V7M16 11V16H11M7 16H2V11"/></svg></button></figure>
+<footer><div class="controls"><div role="group" class="group" aria-label="City size">
+<button data-stage="3" aria-pressed="true">3 buildings</button><button data-stage="11">11</button><button data-stage="21">21</button>
+<button data-stage="0">Base</button><button data-stage="-1">Sky only</button><button data-stage="-2">Panorama</button>
+</div><button id="play" title="Space">Pause</button></div>
+<div class="stat">
+<label>Wind<output id="windV"></output><input id="wind" type="range" min="25" max="200" value="100" step="5"></label>
+<label>Danger<output id="dangerV"></output><input id="danger" type="range" min="0" max="100" value="0"></label>
+<label>Purpose<output id="purposeV"></output><input id="purpose" type="range" min="0" max="100" value="100"></label>
+</div></footer></main>
+<script>
+'use strict';
+const files={"arches":"arches.webp","cloud-sea":"cloud-sea.webp","current":"current.webp","gate-dim":"gate-dim.png","gate-lit":"gate-lit.png","inlays":"inlays.png","mist":"mist.webp","sky-a":"sky-a.png","sky-b":"sky-b.png","sky-c":"sky-c.png","sky-d":"sky-d.png","stage-11":"stage-11.webp","stage-21":"stage-21.webp","stage-3":"stage-3.webp","stair-glow":"stair-glow.png","stair":"stair.png","wind-0":"wind-0.webp","wind-1":"wind-1.webp","wind-2":"wind-2.webp","wind-3":"wind-3.webp"};
+const all=s=>document.querySelectorAll(s),el=id=>document.getElementById(id);
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:false}),img={},air={};
+const state={t:0,key:'d',stage:3,speed:1,danger:0,purpose:1,playing:!matchMedia('(prefers-reduced-motion: reduce)').matches};
+const W=1672,H=941,P=2824;
+function tint(im,colors){
+ const c=document.createElement('canvas');c.width=im.width;c.height=im.height;
+ const g=c.getContext('2d');g.drawImage(im,0,0);g.globalCompositeOperation='source-atop';
+ const ramp=g.createLinearGradient(0,0,0,im.height);
+ colors.forEach((v,i)=>ramp.addColorStop(i/(colors.length-1),v));
+ g.fillStyle=ramp;g.fillRect(0,0,im.width,im.height);return c
+}
+function atmosphere(id){
+ const sun=id==='a',mint=id==='b',out={};
+ const high=sun?['#ffefdba1','#f5b09f8a','#8995de70']:mint?['#fff6d8a1','#c4f9f09a','#3e879e7a']:['#ffc49cb8','#ea94a8b0','#7851abe3','#423f99ed'];
+ const haze=sun?['#ffeae3a8','#cebaf3a1']:mint?['#eeffedad','#6acbc5a8']:['#ffab9fd0','#b780cadb','#5b59ade3'];
+ const low=sun?['#ffc9ac14','#5548bc16']:mint?['#fff6dc55','#abe4e590','#3972988a']:['#ff99916b','#9059b679','#41419788'];
+ for(let i=0;i<4;i++)out[i]=tint(img['wind-'+i],high);
+ for(let k of ['mist','current'])out[k]=tint(img[k],haze);
+ out.sea=tint(img['cloud-sea'],low);
+ out.far=tint(img['cloud-sea'],sun?['#ecbbcf80','#7674b999']:mint?['#cde9eab1','#6b9eb6b0']:['#a577bba8','#4b448cbe','#2e337abc']);return out
+}
+function draw(im,x=0,y=0,opacity=1,w=im.width,h=im.height){
+ if(opacity<=0)return;ctx.globalAlpha=Math.min(opacity,1);ctx.drawImage(im,x,y,w,h)
+}
+function repeat(im,off,y,alpha){
+ let w=im.width,x=off-Math.ceil(off/w)*w;
+ if(!im.wrap){
+   const pad=im.wrap=document.createElement('canvas');pad.width=w+2;pad.height=im.height;
+   const c=pad.getContext('2d');for(let dx of [1-w,1,1+w])c.drawImage(im,dx,0);
+ }
+ ctx.globalAlpha=alpha;
+ for(;x<canvas.width;x+=w){
+  ctx.save();ctx.beginPath();ctx.rect(Math.round(x),y,w,im.height);ctx.clip();
+  ctx.drawImage(im.wrap,x-1,y);ctx.restore()
+ }
+}
+function aura(x,y,w,h,alpha){
+ ctx.save();ctx.translate(x,y);ctx.scale(w,h);
+ let a=ctx.createRadialGradient(0,0,0,0,0,1);
+ a.addColorStop(0,'#fffae8');a.addColorStop(.21,'#ffd392bd');a.addColorStop(.6,'#ff995d4a');a.addColorStop(1,'#fa7f3500');
+ ctx.globalCompositeOperation='screen';ctx.globalAlpha=alpha;ctx.fillStyle=a;ctx.fillRect(-1,-1,2,2);ctx.restore()
+}
+// x and y belong to the full landscape. Wind speeds are game pixels per second.
+const trails=[
+ [3,65,58,446,6.1,.22],[1,480,108,339,7.2,.25],[3,1140,4,653,6.6,.17],[0,2120,59,612,7.4,.32],
+ [0,250,176,488,10.8,.43],[3,821,170,445,9.5,.28],[1,1660,139,513,10.2,.34],[1,2550,210,405,9.9,.45],
+ [2,6,290,378,13.2,.57],[1,872,232,472,13.7,.5],[2,1520,198,613,13.1,.6],[1,2160,324,475,14,.62]
+];
+function render(t,id='d',stage=3,danger=0,purpose=1){
+ const wide=stage===-2,width=wide?P:W;
+ if(canvas.width!==width)canvas.width=width;
+ const folded=(id==='d'||id==='b')&&!wide;
+ const [left,up,w]=wide?[0,0,P]:(folded?[197,34,2424]:[576,0,P]);
+ const m=air[id]||(air[id]=atmosphere(id));
+ ctx.fillStyle='#484a7e';ctx.fillRect(0,0,width,H);draw(img['sky-'+id],-left,-up,1,w,w/3);
+ for(let [i,x,y,w,s,a] of trails){
+   let p=(x+s*t)%P-left,h=w*m[i].height/m[i].width,b=a*(.92+.08*Math.sin(t*.21+x));
+   for(let q of [p-P,p,p+P])if(q<width&&q+w>0)draw(m[i],q,y,b,w,h)
+ }
+ repeat(m.mist,-left+8.25*t+318,folded?275:348,.19);
+ repeat(m.current,-left+15.2*t+120,folded?322:436,.33);
+ repeat(m.mist,-left+18.75*t-620,folded?467:551,.29);
+ if(folded)repeat(m.far,-395+10.5*t,610,1);
+ if(stage>=0){
+   aura(838,330,286,515,.62*purpose);aura(838,306,81,368,.87*purpose);
+   draw(img['gate-dim'],678,0);draw(img['gate-lit'],678,0,purpose);
+   draw(img.arches)
+ }
+ ctx.save();ctx.beginPath();ctx.rect(0,647,width,H-647);ctx.clip();
+ repeat(m.sea,-left+19.7*t,Math.round(757-114*danger),1);ctx.restore();
+ if(stage>=0){
+  draw(img.stair,516,574);draw(img['stair-glow'],516,574,purpose);
+  draw(img.inlays);if(stage>0)draw(img['stage-'+stage])
+ }
+ ctx.globalAlpha=1
+}
+let ready=false,prev=0;
+function refresh(){
+ all('[data-key]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===state.key)));
+ all('[data-stage]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.stage===state.stage)));
+ el('purpose').disabled=state.stage<0;
+ el('windV').value=+state.speed.toFixed(2)+'×';el('dangerV').value=Math.round(state.danger*100)+'%';el('purposeV').value=Math.round(state.purpose*100)+'%';
+ el('play').innerHTML=state.playing?'<span>Ⅱ</span>Pause':'<span>▶</span>Play';
+ if(ready)paint()
+}
+function paint(){let {t,key,stage,danger,purpose}=state;render(t,key,stage,danger,purpose)}
+function tick(now){
+ if(prev&&state.playing&&ready&&!document.hidden){state.t+=Math.max(0,Math.min(100,now-prev))*.001*state.speed;paint()}
+ prev=now;requestAnimationFrame(tick)
+}
+function pause(){state.playing=false;refresh()}
+all('[data-key]').forEach(b=>b.onclick=()=>{state.key=b.dataset.key;refresh()});
+all('[data-stage]').forEach(b=>b.onclick=()=>{state.stage=+b.dataset.stage;refresh()});
+for(let id of ['wind','danger','purpose'])el(id).oninput=e=>{state[id==='wind'?'speed':id]=+e.target.value/100;refresh()};
+el('play').onclick=()=>{state.playing=!state.playing;refresh()};
+if(!document.fullscreenEnabled)el('expand').style.display='none';
+el('expand').onclick=()=>document.fullscreenElement?document.exitFullscreen():el('art').requestFullscreen();
+window.addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!['INPUT','BUTTON'].includes(e.target.tagName)){e.preventDefault();el('play').click()}});
+refresh();
+Promise.all(Object.entries(files).map(([k,url])=>new Promise((resolve,reject)=>{
+ const im=img[k]=new Image();im.onload=resolve;im.onerror=()=>reject(k);im.src=url
+}))).then(()=>{ready=true;el('message').hidden=true;refresh();window.scene={canvas,render,pause,state};requestAnimationFrame(tick)}).catch(e=>{el('message').textContent='Unable to load '+e});
+</script></body></html>

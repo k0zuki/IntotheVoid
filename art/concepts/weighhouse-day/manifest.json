@@ -1,0 +1,206 @@
+{
+  "job": "Direct request / day and night over the Weighhouse",
+  "method": "Interactive art study. Existing painted sky and city layers from the Last light study rendered in place with interpolated light, moving clouds and a fixed star field. No additional image generation.",
+  "source": "609b23ef7b071b3624f16045067e29bf06f0c7fd",
+  "items": [
+    {
+      "file": "six-hours.jpg",
+      "subject": "Same 11 buildings and gate, six lighting states",
+      "size": [
+        2152,
+        1958
+      ],
+      "prompt": null,
+      "notes": "Time labels and lighting for review."
+    },
+    {
+      "file": "index.html",
+      "subject": "Offline day and night art viewer",
+      "size": [
+        1672,
+        941
+      ],
+      "prompt": null,
+      "notes": "Open alongside layers.js. Preview timing only. Building emission is approximated."
+    },
+    {
+      "file": "layers.js",
+      "subject": "Embedded source art",
+      "size": null,
+      "prompt": null,
+      "notes": "Seventeen unchanged data URLs. Dimensions and prompts are listed per layer below.",
+      "layers": [
+        {
+          "file": "arches.webp",
+          "subject": "Street with vaults and weights",
+          "size": [
+            1672,
+            941
+          ],
+          "prompt": null,
+          "notes": "J-017 street assembled for the review."
+        },
+        {
+          "file": "cloud-sea.webp",
+          "subject": "Low bank",
+          "size": [
+            2580,
+            350
+          ],
+          "prompt": null,
+          "notes": "J-017 lower clouds joined at the repeat. Its height responds to Danger."
+        },
+        {
+          "file": "current.webp",
+          "subject": "Valley mist",
+          "size": [
+            1792,
+            180
+          ],
+          "prompt": null,
+          "notes": "Periodic noise, faster than the high mist."
+        },
+        {
+          "file": "gate-dim.png",
+          "subject": "A1 gate without the Purpose glow",
+          "size": [
+            320,
+            638
+          ],
+          "prompt": null,
+          "notes": "Study using the dark exposure of the J-017 sky."
+        },
+        {
+          "file": "gate-lit.png",
+          "subject": "A1 gate with light",
+          "size": [
+            320,
+            638
+          ],
+          "prompt": null,
+          "notes": "Registered foreground study, with a feathered opening at the top."
+        },
+        {
+          "file": "inlays.png",
+          "subject": "Street accents",
+          "size": [
+            1672,
+            941
+          ],
+          "prompt": null,
+          "notes": "Static city reference."
+        },
+        {
+          "file": "mist.webp",
+          "subject": "High mist",
+          "size": [
+            1792,
+            180
+          ],
+          "prompt": null,
+          "notes": "Periodic noise. Independent of Danger."
+        },
+        {
+          "file": "sky-d.png",
+          "subject": "B + C · Last light",
+          "size": [
+            2172,
+            724
+          ],
+          "prompt": "This is an art direction edit combining the two supplied views. Produce ONE seamless, unbroken 3:1 ultra-wide panoramic fine pixel art background painting. Frame for the same original game art series. NO UI, text, letters, labels, borders or split screen. Work from image 1 as the geometry source and image 2 as the color and light source. \nMost important: KEEP the distinctive small pair of ruined stepped artificial towers in image 1. Both on one far ridge, a taller and a shorter tower each with its own offset, telescoping stepped tiers of dark vertical fluted stone and jagged broken-off top. They are the only buildings in the whole image. No lights or signs of life. Place them about 30% from the left of the whole panorama, well inside the image. Top of tallest at 36% image height and its bottom around 52%, distant enough that they still feel mysterious, clear against the pale sky. Soft mist crosses their base and a sliver of rose catches their broken right faces. Preserve the thin, sweeping inclined wave-shaped rock ridges from image 1, perforated stone fins leading away in parallel ranks, particularly the far right. Keep them suitably distant with a strong sense of atmospheric perspective and lowered contrast. Leave the entire middle third open for a view into infinity. Do NOT include the large mirror-image vertical cliff masses of image 2.\nUse the EXACT twilight colors, illumination, elegance and stillness of image 2 for EVERYTHING. Full recolor, no trace of teal, turquoise or green daylight. Sky overhead is very rich dark indigo with a few pinprick stars in upper corners and one faint gossamer periwinkle veil of high light drifting diagonally. A broad quiet expanse of violet through lavender, becoming a gorgeous narrow glowing line of salmon and coral at the distant horizon. Lilac haze filling the abyss. The lower third soft deep rolling steel-blue and violet cloud tops seen from above with soft pink rim light as in image 2. Soft fine stepped pixel detail across weathered pieces of ancient stone as in image 1. No foreground, no figures, no extra architecture, no floating objects, no sun or moons, no lamp lights, no bright beams, no stairs. A world of immensity behind a foreground game city that will be added separately. Super-wide landscape.",
+          "notes": "Proposed combined direction. The two broken towers and terrain are painted into the far plate. Review visibility during city growth."
+        },
+        {
+          "file": "stage-11.webp",
+          "subject": "11 buildings",
+          "size": [
+            1672,
+            941
+          ],
+          "prompt": null,
+          "notes": "Static overlay of existing buildings at their grid locations, for judging the background."
+        },
+        {
+          "file": "stage-21.webp",
+          "subject": "21 buildings",
+          "size": [
+            1672,
+            941
+          ],
+          "prompt": null,
+          "notes": "Static overlay of existing buildings at their grid locations, for judging the background."
+        },
+        {
+          "file": "stage-3.webp",
+          "subject": "3 buildings",
+          "size": [
+            1672,
+            941
+          ],
+          "prompt": null,
+          "notes": "Static overlay of existing buildings at their grid locations, for judging the background."
+        },
+        {
+          "file": "stair-glow.png",
+          "subject": "Light on stair",
+          "size": [
+            642,
+            367
+          ],
+          "prompt": null,
+          "notes": "Existing J-017 Purpose layer."
+        },
+        {
+          "file": "stair.png",
+          "subject": "Stair",
+          "size": [
+            642,
+            367
+          ],
+          "prompt": null,
+          "notes": "Existing J-017 registration."
+        },
+        {
+          "file": "wind-0.webp",
+          "subject": "High cloud 1",
+          "size": [
+            998,
+            206
+          ],
+          "prompt": "A hand-painted, production-ready transparent sprite plate for animating wind over a distant misty sky in a fine 2D pixel-art game. Very wide landscape 3:1 aspect ratio. Only four SEPARATE small groups of long, thin, windswept horizontally elongated clouds, two per row in two rows, surrounded by fully transparent pixels. Generous clear gap between every group and a clear margin all around. All clouds are far away in a vast sky. Silky, light, beautiful, subtle and delicately scalloped along the tops, streaked torn tails and semi-transparent feathered strands below, small satellite wisps diffusing into air. One very fine high cirrus feather, one bank of broken sparse flecks, one soft flat cumulus stream and one angled wisp. Each cloud occupies around 40% of canvas width and 12 to 21% of canvas height. Strongly horizontal, much longer than tall, each a different silhouette. Minor broken flecks with plenty of air. Cel-shaded crystalline edges in softly sunlit pale warm pale ivory, cool blue-lilac half-tones and subtle periwinkle shadows, beautiful painterly anime scenery with very fine pixels. No hard outlines, no text, no glow, no decoration, no stars, no landscape, no ground, no sky colour behind it. Nothing connecting any of the four sprites. True alpha, clean transparent background.",
+          "notes": "Individual cloud from the four-part transparent study. Tint and speed are provisional."
+        },
+        {
+          "file": "wind-1.webp",
+          "subject": "High cloud 2",
+          "size": [
+            1028,
+            212
+          ],
+          "prompt": "A hand-painted, production-ready transparent sprite plate for animating wind over a distant misty sky in a fine 2D pixel-art game. Very wide landscape 3:1 aspect ratio. Only four SEPARATE small groups of long, thin, windswept horizontally elongated clouds, two per row in two rows, surrounded by fully transparent pixels. Generous clear gap between every group and a clear margin all around. All clouds are far away in a vast sky. Silky, light, beautiful, subtle and delicately scalloped along the tops, streaked torn tails and semi-transparent feathered strands below, small satellite wisps diffusing into air. One very fine high cirrus feather, one bank of broken sparse flecks, one soft flat cumulus stream and one angled wisp. Each cloud occupies around 40% of canvas width and 12 to 21% of canvas height. Strongly horizontal, much longer than tall, each a different silhouette. Minor broken flecks with plenty of air. Cel-shaded crystalline edges in softly sunlit pale warm pale ivory, cool blue-lilac half-tones and subtle periwinkle shadows, beautiful painterly anime scenery with very fine pixels. No hard outlines, no text, no glow, no decoration, no stars, no landscape, no ground, no sky colour behind it. Nothing connecting any of the four sprites. True alpha, clean transparent background.",
+          "notes": "Individual cloud from the four-part transparent study. Tint and speed are provisional."
+        },
+        {
+          "file": "wind-2.webp",
+          "subject": "High cloud 3",
+          "size": [
+            1054,
+            255
+          ],
+          "prompt": "A hand-painted, production-ready transparent sprite plate for animating wind over a distant misty sky in a fine 2D pixel-art game. Very wide landscape 3:1 aspect ratio. Only four SEPARATE small groups of long, thin, windswept horizontally elongated clouds, two per row in two rows, surrounded by fully transparent pixels. Generous clear gap between every group and a clear margin all around. All clouds are far away in a vast sky. Silky, light, beautiful, subtle and delicately scalloped along the tops, streaked torn tails and semi-transparent feathered strands below, small satellite wisps diffusing into air. One very fine high cirrus feather, one bank of broken sparse flecks, one soft flat cumulus stream and one angled wisp. Each cloud occupies around 40% of canvas width and 12 to 21% of canvas height. Strongly horizontal, much longer than tall, each a different silhouette. Minor broken flecks with plenty of air. Cel-shaded crystalline edges in softly sunlit pale warm pale ivory, cool blue-lilac half-tones and subtle periwinkle shadows, beautiful painterly anime scenery with very fine pixels. No hard outlines, no text, no glow, no decoration, no stars, no landscape, no ground, no sky colour behind it. Nothing connecting any of the four sprites. True alpha, clean transparent background.",
+          "notes": "Individual cloud from the four-part transparent study. Tint and speed are provisional."
+        },
+        {
+          "file": "wind-3.webp",
+          "subject": "High cloud 4",
+          "size": [
+            1043,
+            296
+          ],
+          "prompt": "A hand-painted, production-ready transparent sprite plate for animating wind over a distant misty sky in a fine 2D pixel-art game. Very wide landscape 3:1 aspect ratio. Only four SEPARATE small groups of long, thin, windswept horizontally elongated clouds, two per row in two rows, surrounded by fully transparent pixels. Generous clear gap between every group and a clear margin all around. All clouds are far away in a vast sky. Silky, light, beautiful, subtle and delicately scalloped along the tops, streaked torn tails and semi-transparent feathered strands below, small satellite wisps diffusing into air. One very fine high cirrus feather, one bank of broken sparse flecks, one soft flat cumulus stream and one angled wisp. Each cloud occupies around 40% of canvas width and 12 to 21% of canvas height. Strongly horizontal, much longer than tall, each a different silhouette. Minor broken flecks with plenty of air. Cel-shaded crystalline edges in softly sunlit pale warm pale ivory, cool blue-lilac half-tones and subtle periwinkle shadows, beautiful painterly anime scenery with very fine pixels. No hard outlines, no text, no glow, no decoration, no stars, no landscape, no ground, no sky colour behind it. Nothing connecting any of the four sprites. True alpha, clean transparent background.",
+          "notes": "Individual cloud from the four-part transparent study. Tint and speed are provisional."
+        }
+      ]
+    }
+  ]
+}

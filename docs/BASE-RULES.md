@@ -95,7 +95,7 @@ A shift is one turn.
 | **Glasshouse** | ✔ 50 food (97) | Nothing |
 | **Small bed** in a side room | 25 food more | Nothing |
 | **Foundry** | **12 iron** | Nothing |
-| **Mask House** | Goes on with what was chosen, then rests | ✔ Somebody new, after 3 shifts (74), for 20 food. Or mend a mask, ✔ after 2 shifts (74), for 10 lore |
+| **Mask House** | Goes on with what was chosen. *Guess: with nothing chosen it begins by itself, mending first, then somebody new, if a place is free and the food still suffices.* Otherwise it rests | ✔ Somebody new, after 3 shifts (74), for 20 food. Or mend a mask, ✔ after 2 shifts (74), for 10 lore |
 | **Archive** | Reads a discovery if there is one: 20 lore | With an Academy: read or teach |
 | **Workshop** | Goes on with what was chosen, then rests | One thing to carry, for 10 iron and 10 lore |
 | **Hinge House** | The neighbour it faces does two jobs at once | Which side it faces. In the shift in which it turns, nobody gets the room |
