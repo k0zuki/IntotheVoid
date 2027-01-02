@@ -25,3 +25,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-019](jobs/J-019-needs-and-refusals.md) | GPT 1 | merged | Two new worlds with a people, and a check of Claude's four new tables. The rules were turned round after it | |
 | [J-020](jobs/J-020-lessons-at-home.md) | GPT 1 | merged | What each lesson of the Academy changes in the city, and a look at the new food numbers | |
 | [J-021](jobs/J-021-what-cannot-be-drawn.md) | GPT 1 | ready | Where the newest rules for worlds have nothing left to draw | |
+| [J-022](jobs/J-022-review-of-the-base.md) | GPT 1 | ready | Code review of the first playable base in Godot | |

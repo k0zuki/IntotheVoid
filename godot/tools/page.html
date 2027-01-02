@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Into the Void: the home base</title>
+<meta name="claude:search" content="A playable city building game. You lay piers, floors, bridges, stairs and lifts by hand on a grid of slots around a great gate above the clouds, place buildings, give crews their work and end the shift. Dark stone, golden light and painted mountains. A colony management game in the browser, made with Godot.">
+<style>
+html,body{margin:0;height:100%;background:#17151e;color:#f4dfc0;overflow:hidden;font:18px/1.5 Georgia,serif}
+canvas{display:block;outline:none;width:100%;height:100%}
+#wait{position:fixed;inset:0;display:grid;place-content:center;text-align:center;gap:14px;background:#17151e;padding:24px}
+#wait h1{margin:0;font-weight:500;font-size:48px;color:#f4b96c}
+#wait p{margin:0;color:#b3a296;max-width:34em}
+progress{width:280px;height:10px;justify-self:center;accent-color:#f4b96c}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0"></canvas>
+<div id="wait" role="status">
+<h1>Into the Void</h1>
+<progress id="bar" max="1" value="0"></progress>
+<p id="say">Loading the city, about 60 MB</p>
+</div>
+<script src="index.js"></script>
+<script>
+{
+  const wait = document.getElementById('wait'), bar = document.getElementById('bar'), say = document.getElementById('say');
+  const fail = e => { say.textContent = 'The game could not start here: ' + (e && e.message || e) + '. The Windows version does not need a browser.'; bar.hidden = true; };
+  const missing = Engine.getMissingFeatures({threads: false});
+  if (missing.length) fail(missing.join(', '));
+  else {
+    // The game's data is stored as text, because the page's host does not serve Godot's own file type.
+    const parts = PARTS, sizes = SIZES, program = PROGRAM;
+    const all = program + sizes.reduce((a, b) => a + b, 0), got = [0, ...sizes.map(() => 0)];
+    const show = () => bar.value = Math.min(1, got.reduce((a, b) => a + b, 0) / all);
+    const read = async (name, i) => {
+      const answer = await fetch(name);
+      if (!answer.ok) throw new Error(name + ' did not load (' + answer.status + ')');
+      const reader = answer.body.getReader(), chunks = [];
+      for (;;) {
+        const {done, value} = await reader.read();
+        if (done) break;
+        chunks.push(value); got[i + 1] += value.length; show();
+      }
+      const text = await new Blob(chunks).text();
+      const raw = atob(text), bytes = new Uint8Array(raw.length);
+      for (let n = 0; n < raw.length; n++) bytes[n] = raw.charCodeAt(n);
+      return bytes;
+    };
+    const engine = new Engine({
+      canvas: document.getElementById('canvas'), canvasResizePolicy: 2, focusCanvas: true, executable: 'index',
+      fileSizes: {'index.wasm': program}, gdextensionLibs: [], onProgress: now => { got[0] = now; show(); }
+    });
+    Promise.all([engine.init('index'), ...parts.map(read)]).then(async ([, ...data]) => {
+      await engine.preloadFile(await new Blob(data).arrayBuffer(), 'index.pck');
+      await engine.start({args: ['--main-pack', 'index.pck']});
+      wait.remove();
+    }).catch(fail);
+  }
+}
+</script>
+</body>
+</html>

@@ -4,7 +4,9 @@
 
 ## Where we are
 
-There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,000 people, five fixed delegates and six written destinations. Its stories speak of a specialty, never of a person by name, so generated Akhu fit into them without rewriting. The Envoy has no choices in them yet. Beside it stand separate experiments that have never been joined: the new Akhu with their masks, free building, generated worlds, and art tests in Godot. **The work now is to join them, one at a time.**
+**The home base can be played in Godot**, without expeditions: building on the grid, food, iron, crews, shifts and generated specialists. It lies in [`godot/`](../godot/README.md). The director has not judged it yet.
+
+There is also one older playable game, *Crossings*, in a browser: a city from 8,000 to 120,000 people, five fixed delegates and six written destinations. Its stories speak of a specialty, never of a person by name, so generated Akhu fit into them without rewriting. The Envoy has no choices in them yet. Beside it stand separate experiments that have never been joined: the new Akhu with their masks, free building, generated worlds, and art tests in Godot. **The work now is to join them, one at a time.**
 
 ## Waiting for the director
 
@@ -12,8 +14,10 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-021."* It looks for dead ends in the newest rules for worlds | Whenever you like. Nothing is built by it |
+| 3 | Play the base. Is building pleasant, and is the pace right? In Claude's own trial, a player who only builds had 18 buildings and Danger 30 by shift 18. After that iron piled up with nothing to spend it on | Say what feels wrong first. The numbers are quick to change |
+| 4 | Start ChatGPT with *"Do job J-022."* in a new conversation. It reviews the code of the base | Before the next bigger feature |
 
-**Now being built: the base, without expeditions (104).** Its rules and numbers are in [BASE-RULES.md](BASE-RULES.md). Expeditions are not built before their mechanics are complete (35, 58).
+**Built and waiting for the director: the base, without expeditions (104).** Its rules and numbers are in [BASE-RULES.md](BASE-RULES.md). Expeditions are not built before their mechanics are complete (35, 58).
 
 ## Stages
 
