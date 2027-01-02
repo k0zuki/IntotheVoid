@@ -13,7 +13,9 @@
 
 ## Result
 
-*(The seat writes here.)*
+[J-024 review](../../reviews/2027-01-02-saves.md) · **Part 1 can merge.** Piers and fresh bare floors stay clear. Wall marks leave rules, prices and refunds unchanged. One narrow gap can remain below staggered buildings.
+
+All 143 supplied checks passed in Godot 4.8 on `c324484`. Code reading found three remaining save risks on both branches. Protect the only `.new` copy after a read error first, then check active work and version 1 newcomers before accepting a save.
 
 ## Answer
 
