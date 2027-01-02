@@ -28,6 +28,7 @@ There are four seats. **Two are filled now, two are only prepared.**
 | What is the whole game? | [`docs/GAME.md`](docs/GAME.md). Only ✔ is decided |
 | What are we building now, and what waits for the director? | [`docs/PLAN.md`](docs/PLAN.md), one page |
 | Who does what next? | [`coordination/BOARD.md`](coordination/BOARD.md), with one file per job in `coordination/jobs/` |
+| By which rules is the base built? | [`docs/BASE-RULES.md`](docs/BASE-RULES.md) |
 | Which rules are still open? | [`docs/MECHANICS.md`](docs/MECHANICS.md) |
 | Which buildings are there, and what does their art need? | [`docs/BUILDINGS.md`](docs/BUILDINGS.md) |
 | Which ideas are open? | [`design/ideas/`](design/ideas/README.md) |
@@ -96,7 +97,7 @@ The director answers in one line, such as `T-001 A · G-002 no`. Claude records 
 
 ## 7. Checks and reviews
 
-- **No tests before the game mechanics are worked out** (decision 35). That covers automated players, trial builds and the game's rule checks. Do not propose small tests either. Afterwards, every test needs the director's yes first, as in the ARPG.
+- **No tests before the game mechanics are worked out** (decision 35). That covers automated players, trial builds and the game's rule checks. Do not propose small tests either. **Decision 104 lifts this for the base,** which is being built. Expeditions still wait. Afterwards, every test needs the director's yes first, as in the ARPG.
 - Say what was checked, how, and what was not. Never call untested work tested. Passing checks do not mean that the game is fun or looks right.
 - **After each bigger feature** Claude 1 writes a review job for ChatGPT, which follows [`docs/CODE_REVIEW.md`](docs/CODE_REVIEW.md). **The next bigger feature starts only when that review is answered.** Nobody reviews their own work.
 - A change to saved games is reviewed before it is merged.

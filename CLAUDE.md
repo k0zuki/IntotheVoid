@@ -30,7 +30,7 @@ You program the expeditions. You push `claude/*` branches and fill in `## Result
 - **Rules, story and pictures stay separate.** The rules run without graphics and always give the same result from the same start. Story and numbers are data.
 - **A choice must be remembered truthfully.** The city, the journal, the picture and the next visit must agree about what happened.
 - Do not break saved games without saying so first.
-- **Mechanics first (35).** Until `docs/MECHANICS.md` has no open question left: no tests, no trial builds, no port, and do not propose small tests.
+- **Mechanics first (35).** Until `docs/MECHANICS.md` has no open question left: no tests, no trial builds, no port, and do not propose small tests. **Lifted for the base (104):** it is built from `docs/BASE-RULES.md`. Expeditions still wait.
 - The engine is Godot 4 (34). `game/` stays the browser version, as a reference.
 
 ## The live game
