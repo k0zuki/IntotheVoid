@@ -35,7 +35,7 @@ godot --headless --path godot --import                      # once after a fresh
 godot --headless --path godot --script res://tools/check.gd # the rules, a few seconds
 python3 godot/tools/make_art.py                             # art/ again from art/source/ (needs Pillow)
 node godot/tools/make_masks.cjs                             # the masks again from the devkit
-node godot/tools/compare_sprites.cjs                        # 200 Akhu against the devkit's builder
+node godot/tools/compare_sprites.cjs <godot>                # 200 Akhu against the devkit's builder
 python3 godot/tools/export.py <godot> <output folder>       # Windows program and browser page
 ```
 
