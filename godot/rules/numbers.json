@@ -1,0 +1,48 @@
+{
+ "start": {"food": 30, "iron": 0, "lore": 20, "danger": 0, "purpose": 10, "people": 3,
+  "buildings": [
+   {"type": "glasshouse", "c": 0, "l": 0, "jobs": ["grow"]},
+   {"type": "mask-house", "c": 8, "l": 0, "jobs": []},
+   {"type": "foundry", "c": 19, "l": 0, "jobs": ["smelt"]}
+  ]},
+ "only_this_build": {
+  "purpose_stands_still": true,
+  "all_buildings_from_the_start": true,
+  "waits_for_expeditions": ["read", "teach", "make"]
+ },
+ "buildings": {
+  "glasshouse": {"name": "Glasshouse", "w": 4, "h": 2, "iron": 30, "does": "Grows all the food"},
+  "foundry": {"name": "Foundry", "w": 4, "h": 3, "iron": 30, "dearer": 10, "does": "Makes iron"},
+  "mask-house": {"name": "Mask House", "w": 4, "h": 3, "iron": 30, "does": "Makes new specialists"},
+  "archive": {"name": "Archive", "w": 4, "h": 3, "iron": 30, "does": "Reads what comes home", "waits": true},
+  "workshop": {"name": "Workshop", "w": 4, "h": 2, "iron": 40, "does": "Makes things to carry", "waits": true},
+  "hinge-house": {"name": "Hinge House", "w": 2, "h": 3, "iron": 30, "does": "Lends its room to a neighbour"}
+ },
+ "jobs": {
+  "grow": {"name": "Grow food", "crews": 2, "food": 50},
+  "bed": {"name": "Tend the small bed", "crews": 1, "food": 25},
+  "smelt": {"name": "Make iron", "crews": 1, "iron": 20},
+  "new": {"name": "Make somebody new", "crews": 1, "shifts": 3, "cost": {"food": 20}},
+  "mend": {"name": "Mend a mask", "crews": 1, "shifts": 2, "cost": {"lore": 10}},
+  "read": {"name": "Read a discovery", "crews": 1},
+  "teach": {"name": "Teach at the Academy", "crews": 1},
+  "make": {"name": "Make one thing", "crews": 1},
+  "turn": {"name": "Turn the floor", "crews": 1}
+ },
+ "parts": {
+  "small-bed": {"name": "Small bed", "host": "glasshouse", "iron": 10, "job": "bed"},
+  "akhu-academy": {"name": "Akhu Academy", "host": "archive", "iron": 10, "job": "teach"}
+ },
+ "room": {"w": 2, "h": 2, "iron": 10, "danger": 1},
+ "pier": {"iron": 2, "high": 3, "apart": 4, "beyond": 1},
+ "floor": {"iron": 2},
+ "bridge": {"iron": 3, "wide": 3},
+ "stair": {"iron": 3, "high": 3},
+ "lift": {"iron": 12, "high": 6},
+ "street": {"slots": 4, "iron": 8, "dearer": 4, "most": 6},
+ "building_danger": 2,
+ "meal": 10,
+ "settle_food": 20,
+ "places": 4,
+ "purpose_low": 5
+}

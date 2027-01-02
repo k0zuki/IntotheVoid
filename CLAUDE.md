@@ -33,6 +33,10 @@ You program the expeditions. You push `claude/*` branches and fill in `## Result
 - **Mechanics first (35).** Until `docs/MECHANICS.md` has no open question left: no tests, no trial builds, no port, and do not propose small tests. **Lifted for the base (104):** it is built from `docs/BASE-RULES.md`. Expeditions still wait.
 - The engine is Godot 4 (34). `game/` stays the browser version, as a reference.
 
+## The base in Godot
+
+`godot/` holds the game that is being built (104). [`godot/README.md`](godot/README.md) says where things are, how to check the rules and how to export.
+
 ## The live game
 
 `game/` began as a copy of the devkit's `Source/Crossings`. It needs Node.js 18 or newer and no packages.

@@ -1,0 +1,278 @@
+{
+ "glaze": {
+  "w": "#fff9e8",
+  "h": "#ffedc5",
+  "p": "#f9d29f",
+  "c": "#deaa7a",
+  "t": "#bb7956",
+  "d": "#84433b",
+  "v": "#492537",
+  "a": "#ffda66",
+  "g": "#f69827",
+  "r": "#a44a25",
+  "x": "#0d0a15",
+  "o": "#54201b"
+ },
+ "masks": [
+  {
+   "x": -1,
+   "y": -1,
+   "rows": [
+    "      whhw",
+    "    whhhagh",
+    "   whhpgrph",
+    "  whhpgpppht",
+    " whhpgppppct",
+    " whphaargpcc",
+    " hhpppppcrpc",
+    " hppxxppccxt",
+    " cpccxopcxxc",
+    "  cpcpxccxh",
+    "  tcccpctct",
+    "   tccpccc",
+    "    ccpct",
+    "    ccpct",
+    "     cht",
+    "     ct",
+    "     d"
+   ]
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "rows": [
+    "     whhhh",
+    "   whhpppph",
+    "  whpppppppc",
+    " whppppppppt",
+    " hpppccppccc",
+    " hppxxxpcxxt",
+    " cpchwpcchcd",
+    " tppccccccct",
+    " tcpoxxccxxc",
+    "  grphpccct",
+    "  rgtcccct",
+    "    rdttd"
+   ]
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "rows": [
+    " w                 h",
+    " wh               ph",
+    " whh             hpt",
+    "  hpww         whpc",
+    "  whpphwwhhhwhhppct",
+    "   hpccppphpppcctd",
+    "    cppttpphccctc",
+    "     hhppcphttpc",
+    "      hxxphphxxc",
+    "      tcxoxpcxot",
+    "       dtxchcxt",
+    "         cpccc",
+    "         ctpt",
+    "          cct",
+    "          ct",
+    "           t"
+   ]
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "rows": [
+    "     whhha",
+    "   whhpppgg",
+    "  whhpppgrpp",
+    " whhppppppppt",
+    " hppxxxppxxpc",
+    " hpphhppcppct",
+    " hpppccppccct",
+    " cppxxxppxxct",
+    " ccphpppcppct",
+    "  cppccppcct",
+    "  cpxxxccxxt",
+    "   tchpccpt",
+    "    tccccc",
+    "     tttd"
+   ]
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "rows": [
+    "       whwhwhhh",
+    "     whhhppppppwh",
+    "   whhppcccrhppppp",
+    "  whppccchhhaahhpcct",
+    " whppchhphtppggphppcc",
+    " hppchpctthhpppppttcc",
+    "whpctcpcttxxpcxxptdpct",
+    "hpcctcdvdtxophxoptvdtc",
+    "hctdcv   thppppcpt  dt",
+    "cttd     thxxpcxxt   d",
+    "ct        cxocpxoc",
+    "d         cchppccd",
+    "          dtttttd"
+   ]
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "rows": [
+    "   whhwwhhhh",
+    " whhpphpppppph",
+    "whpppppagppppph",
+    " dddtcprhcppppph",
+    "     dtpprhpppppc",
+    "       dccrppxxppc",
+    "         dcppoxxpc",
+    "          tcpcpxppc",
+    "           tpcxxppc",
+    "            tcpxxpc",
+    "             tcpxtc",
+    "               tccc",
+    "                tct",
+    "                 td",
+    "                  d"
+   ]
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "rows": [
+    "    whhhh",
+    "  whhpppph",
+    " whhpppppcc",
+    " hhpppppxxc",
+    "whpppppcoxc",
+    "hpppccccpct",
+    "cpppcxxccct",
+    "tpppcoxccct",
+    " cccccccct",
+    "  gacccct",
+    "   grdtt"
+   ]
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "rows": [
+    "     whh wh",
+    "   whhpp phh",
+    "  whhppp ppc",
+    " whhpppc ppc",
+    " hhpchpc ppct",
+    " hpppxpc pcct",
+    " hppxxpc cxc",
+    " cppxxpc cxc",
+    " tcpoxpc coc",
+    "  cpccpc cct",
+    "  tcpccc ct",
+    "   cccpc t",
+    "    agct",
+    "    grct",
+    "    rtct",
+    "     tct",
+    "     td"
+   ]
+  },
+  {
+   "x": -10,
+   "y": 2,
+   "rows": [
+    "        whwhwhhhhh",
+    "     whhhppppppppphh",
+    "   whhhppppppppppppph",
+    "  whppppppccccpccpppphc",
+    " whppxxxcxxxcxxxcxxxcpct",
+    "whpppccccccpcccccccpcpct",
+    "hcpcccttctcccccccttccctt",
+    "tctdd   dttcccttd    dtd",
+    "dd         dttd        d",
+    "             d"
+   ]
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "rows": [
+    "     whhh",
+    "   whhphhh",
+    "  whppppagph",
+    " whhppppprpc",
+    " hpttcpcpcxxc",
+    " td  tcpcpoxt",
+    "      cppccct",
+    "      tpcpcxx",
+    "      cpxppxo",
+    "     dtpxxcct",
+    "    dpcpxcct",
+    "    ragccct",
+    "     gdctt",
+    "       dd"
+   ]
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "rows": [
+    "       whhwhhh",
+    "     whhppppppg",
+    "   whhpppppcctgg",
+    "  whppppccxxxxrpt",
+    " hpppccxxxxpphppc",
+    " cpctxxxphhhppctd",
+    " dtxxphhppccxxxx",
+    "  hhhppccxxxpppt",
+    " whpccxxxphhpctd",
+    " hcxxxxphpcttd",
+    " txxphpcctd",
+    "   tpcctd",
+    "    ttd"
+   ]
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "rows": [
+    "   w      hp",
+    "  wh      ph",
+    "  wp      ppc",
+    " whp     hppt",
+    " hpch    cpct",
+    " ahppcccpppct",
+    " gghppcpccpcc",
+    " rppxxppccxpt",
+    "  tpcxcpccxct",
+    "  tcccppcpct",
+    "   cpxxpcxct",
+    "   tccxccxt",
+    "    cpcccct",
+    "     cpcct",
+    "      cct",
+    "       t"
+   ]
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "rows": [
+    "           hh",
+    "   whh   whpph",
+    "  whhp  whppxp",
+    " whpxp  hppxxc",
+    " hpoxp whppxpc",
+    " hppxp hppppct",
+    " cpccp cpppcc",
+    "  tccp tpcct",
+    "  tccp cccc",
+    "   tcc ccct",
+    "    cp cct",
+    "    tc ct",
+    "     c t",
+    "     t"
+   ]
+  }
+ ]
+}

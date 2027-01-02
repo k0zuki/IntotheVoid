@@ -33,6 +33,7 @@ There are four seats. **Two are filled now, two are only prepared.**
 | Which buildings are there, and what does their art need? | [`docs/BUILDINGS.md`](docs/BUILDINGS.md) |
 | Which ideas are open? | [`design/ideas/`](design/ideas/README.md) |
 | What happened? | The merged pull requests. There is no separate log |
+| What does the base in Godot do? | [`godot/`](godot/README.md) |
 | What does the live game do? | `game/`. The code and its data win over any description |
 | Where does the design come from? | `devkit/`, the handover of 31 December 2026, never changed |
 

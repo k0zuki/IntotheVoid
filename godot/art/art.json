@@ -1,0 +1,1540 @@
+{
+ "sequence": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  14,
+  13,
+  12,
+  11,
+  10,
+  9,
+  8,
+  7,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1
+ ],
+ "forms": {
+  "glasshouse": {
+   "columns": 4,
+   "frame": [
+    224,
+    128
+   ],
+   "rest": 0
+  },
+  "foundry": {
+   "columns": 4,
+   "frame": [
+    144,
+    144
+   ],
+   "rest": 0
+  },
+  "mask-house": {
+   "columns": 4,
+   "frame": [
+    176,
+    96
+   ],
+   "rest": 0
+  },
+  "archive": {
+   "columns": 4,
+   "frame": [
+    176,
+    128
+   ],
+   "rest": 0
+  },
+  "workshop": {
+   "columns": 4,
+   "frame": [
+    280,
+    80
+   ],
+   "rest": 0
+  },
+  "hinge-house": {
+   "columns": 4,
+   "frame": [
+    288,
+    88
+   ],
+   "rest": 7
+  }
+ },
+ "buildings": {
+  "glasshouse-a": {
+   "name": "Vaults",
+   "cells": [
+    4,
+    2
+   ],
+   "size": [
+    768,
+    384
+   ],
+   "door_x": 408,
+   "socket": [
+    192,
+    0,
+    384,
+    192
+   ],
+   "motion": [
+    320,
+    184,
+    224,
+    128
+   ],
+   "step": 110,
+   "layers": {
+    "shell": [
+     "buildings/glasshouse-a-shell",
+     0,
+     40,
+     768,
+     344
+    ],
+    "windows": [
+     "buildings/glasshouse-a-windows",
+     2,
+     40,
+     764,
+     344
+    ],
+    "door": [
+     "buildings/glasshouse-a-door",
+     378,
+     336,
+     60,
+     47
+    ],
+    "work-light": [
+     "buildings/glasshouse-a-work-light",
+     15,
+     46,
+     743,
+     332
+    ],
+    "mechanism": [
+     "buildings/glasshouse-a-mechanism",
+     324,
+     196,
+     216,
+     116
+    ]
+   }
+  },
+  "glasshouse-b": {
+   "name": "Water gardens",
+   "cells": [
+    4,
+    2
+   ],
+   "size": [
+    768,
+    424
+   ],
+   "door_x": 364,
+   "socket": [
+    192,
+    40,
+    384,
+    192
+   ],
+   "motion": [
+    268,
+    172,
+    224,
+    128
+   ],
+   "step": 120,
+   "layers": {
+    "shell": [
+     "buildings/glasshouse-b-shell",
+     0,
+     0,
+     768,
+     424
+    ],
+    "windows": [
+     "buildings/glasshouse-b-windows",
+     3,
+     137,
+     763,
+     287
+    ],
+    "door": [
+     "buildings/glasshouse-b-door",
+     336,
+     372,
+     56,
+     52
+    ],
+    "work-light": [
+     "buildings/glasshouse-b-work-light",
+     8,
+     0,
+     750,
+     422
+    ],
+    "mechanism": [
+     "buildings/glasshouse-b-mechanism",
+     272,
+     184,
+     216,
+     116
+    ]
+   }
+  },
+  "glasshouse-c": {
+   "name": "Lanterns",
+   "cells": [
+    4,
+    2
+   ],
+   "size": [
+    768,
+    408
+   ],
+   "door_x": 392,
+   "socket": [
+    192,
+    24,
+    384,
+    192
+   ],
+   "motion": [
+    396,
+    124,
+    224,
+    128
+   ],
+   "step": 104,
+   "layers": {
+    "shell": [
+     "buildings/glasshouse-c-shell",
+     0,
+     0,
+     768,
+     408
+    ],
+    "windows": [
+     "buildings/glasshouse-c-windows",
+     0,
+     0,
+     766,
+     406
+    ],
+    "door": [
+     "buildings/glasshouse-c-door",
+     368,
+     344,
+     48,
+     64
+    ],
+    "work-light": [
+     "buildings/glasshouse-c-work-light",
+     9,
+     3,
+     708,
+     401
+    ],
+    "mechanism": [
+     "buildings/glasshouse-c-mechanism",
+     400,
+     136,
+     216,
+     116
+    ]
+   }
+  },
+  "foundry-a": {
+   "name": "Twin flues",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    672
+   ],
+   "door_x": 536,
+   "socket": [
+    192,
+    288,
+    384,
+    192
+   ],
+   "motion": [
+    444,
+    472,
+    144,
+    144
+   ],
+   "step": 74,
+   "layers": {
+    "shell": [
+     "buildings/foundry-a-shell",
+     0,
+     0,
+     768,
+     672
+    ],
+    "windows": [
+     "buildings/foundry-a-windows",
+     0,
+     0,
+     766,
+     672
+    ],
+    "door": [
+     "buildings/foundry-a-door",
+     516,
+     636,
+     40,
+     36
+    ],
+    "work-light": [
+     "buildings/foundry-a-work-light",
+     356,
+     12,
+     320,
+     620
+    ],
+    "mechanism": [
+     "buildings/foundry-a-mechanism",
+     448,
+     480,
+     136,
+     136
+    ]
+   }
+  },
+  "foundry-b": {
+   "name": "Spillway",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    664
+   ],
+   "door_x": 392,
+   "socket": [
+    192,
+    280,
+    384,
+    192
+   ],
+   "motion": [
+    180,
+    420,
+    144,
+    144
+   ],
+   "step": 84,
+   "layers": {
+    "shell": [
+     "buildings/foundry-b-shell",
+     0,
+     0,
+     768,
+     664
+    ],
+    "windows": [
+     "buildings/foundry-b-windows",
+     0,
+     0,
+     767,
+     662
+    ],
+    "door": [
+     "buildings/foundry-b-door",
+     370,
+     600,
+     40,
+     62
+    ],
+    "work-light": [
+     "buildings/foundry-b-work-light",
+     124,
+     24,
+     520,
+     584
+    ],
+    "mechanism": [
+     "buildings/foundry-b-mechanism",
+     184,
+     428,
+     136,
+     136
+    ]
+   }
+  },
+  "foundry-c": {
+   "name": "Crucible",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    640
+   ],
+   "door_x": 380,
+   "socket": [
+    192,
+    256,
+    384,
+    192
+   ],
+   "motion": [
+    304,
+    404,
+    144,
+    144
+   ],
+   "step": 68,
+   "layers": {
+    "shell": [
+     "buildings/foundry-c-shell",
+     0,
+     0,
+     768,
+     640
+    ],
+    "windows": [
+     "buildings/foundry-c-windows",
+     2,
+     51,
+     764,
+     589
+    ],
+    "door": [
+     "buildings/foundry-c-door",
+     356,
+     580,
+     48,
+     60
+    ],
+    "work-light": [
+     "buildings/foundry-c-work-light",
+     72,
+     1,
+     636,
+     567
+    ],
+    "mechanism": [
+     "buildings/foundry-c-mechanism",
+     308,
+     412,
+     136,
+     136
+    ]
+   }
+  },
+  "mask-house-a": {
+   "name": "Crescent",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    648
+   ],
+   "door_x": 264,
+   "socket": [
+    192,
+    264,
+    384,
+    192
+   ],
+   "motion": [
+    308,
+    520,
+    176,
+    96
+   ],
+   "step": 96,
+   "layers": {
+    "shell": [
+     "buildings/mask-house-a-shell",
+     0,
+     0,
+     768,
+     648
+    ],
+    "windows": [
+     "buildings/mask-house-a-windows",
+     1,
+     0,
+     766,
+     648
+    ],
+    "door": [
+     "buildings/mask-house-a-door",
+     238,
+     560,
+     52,
+     88
+    ],
+    "work-light": [
+     "buildings/mask-house-a-work-light",
+     300,
+     536,
+     341,
+     100
+    ],
+    "mechanism": [
+     "buildings/mask-house-a-mechanism",
+     308,
+     528,
+     176,
+     88
+    ]
+   }
+  },
+  "mask-house-b": {
+   "name": "Jade folds",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    660
+   ],
+   "door_x": 468,
+   "socket": [
+    192,
+    276,
+    384,
+    192
+   ],
+   "motion": [
+    244,
+    524,
+    176,
+    96
+   ],
+   "step": 106,
+   "layers": {
+    "shell": [
+     "buildings/mask-house-b-shell",
+     0,
+     0,
+     768,
+     660
+    ],
+    "windows": [
+     "buildings/mask-house-b-windows",
+     1,
+     1,
+     764,
+     659
+    ],
+    "door": [
+     "buildings/mask-house-b-door",
+     444,
+     576,
+     48,
+     84
+    ],
+    "work-light": [
+     "buildings/mask-house-b-work-light",
+     240,
+     528,
+     400,
+     124
+    ],
+    "mechanism": [
+     "buildings/mask-house-b-mechanism",
+     244,
+     532,
+     176,
+     88
+    ]
+   }
+  },
+  "mask-house-c": {
+   "name": "Ribbon court",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    608
+   ],
+   "door_x": 368,
+   "socket": [
+    192,
+    224,
+    384,
+    192
+   ],
+   "motion": [
+    408,
+    488,
+    176,
+    96
+   ],
+   "step": 90,
+   "layers": {
+    "shell": [
+     "buildings/mask-house-c-shell",
+     0,
+     0,
+     768,
+     608
+    ],
+    "windows": [
+     "buildings/mask-house-c-windows",
+     6,
+     2,
+     762,
+     606
+    ],
+    "door": [
+     "buildings/mask-house-c-door",
+     342,
+     532,
+     52,
+     72
+    ],
+    "work-light": [
+     "buildings/mask-house-c-work-light",
+     416,
+     512,
+     268,
+     84
+    ],
+    "mechanism": [
+     "buildings/mask-house-c-mechanism",
+     408,
+     496,
+     176,
+     88
+    ]
+   }
+  },
+  "archive-a": {
+   "name": "Standing stones",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    648
+   ],
+   "door_x": 380,
+   "socket": [
+    192,
+    264,
+    384,
+    192
+   ],
+   "motion": [
+    240,
+    356,
+    176,
+    128
+   ],
+   "step": 106,
+   "layers": {
+    "shell": [
+     "buildings/archive-a-shell",
+     0,
+     0,
+     768,
+     648
+    ],
+    "windows": [
+     "buildings/archive-a-windows",
+     3,
+     149,
+     764,
+     495
+    ],
+    "door": [
+     "buildings/archive-a-door",
+     358,
+     600,
+     44,
+     48
+    ],
+    "work-light": [
+     "buildings/archive-a-work-light",
+     196,
+     1,
+     524,
+     607
+    ],
+    "mechanism": [
+     "buildings/archive-a-mechanism",
+     240,
+     404,
+     176,
+     80
+    ]
+   }
+  },
+  "archive-b": {
+   "name": "Split vault",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    632
+   ],
+   "door_x": 364,
+   "socket": [
+    192,
+    248,
+    384,
+    192
+   ],
+   "motion": [
+    468,
+    292,
+    176,
+    128
+   ],
+   "step": 116,
+   "layers": {
+    "shell": [
+     "buildings/archive-b-shell",
+     0,
+     0,
+     767,
+     632
+    ],
+    "windows": [
+     "buildings/archive-b-windows",
+     2,
+     279,
+     765,
+     353
+    ],
+    "door": [
+     "buildings/archive-b-door",
+     340,
+     560,
+     48,
+     72
+    ],
+    "work-light": [
+     "buildings/archive-b-work-light",
+     92,
+     0,
+     636,
+     540
+    ],
+    "mechanism": [
+     "buildings/archive-b-mechanism",
+     468,
+     340,
+     176,
+     80
+    ]
+   }
+  },
+  "archive-c": {
+   "name": "Tablet fan",
+   "cells": [
+    4,
+    3
+   ],
+   "size": [
+    768,
+    624
+   ],
+   "door_x": 376,
+   "socket": [
+    192,
+    240,
+    384,
+    192
+   ],
+   "motion": [
+    296,
+    288,
+    176,
+    128
+   ],
+   "step": 100,
+   "layers": {
+    "shell": [
+     "buildings/archive-c-shell",
+     1,
+     0,
+     766,
+     624
+    ],
+    "windows": [
+     "buildings/archive-c-windows",
+     2,
+     544,
+     765,
+     80
+    ],
+    "door": [
+     "buildings/archive-c-door",
+     352,
+     568,
+     48,
+     56
+    ],
+    "work-light": [
+     "buildings/archive-c-work-light",
+     20,
+     0,
+     725,
+     624
+    ],
+    "mechanism": [
+     "buildings/archive-c-mechanism",
+     296,
+     336,
+     176,
+     80
+    ]
+   }
+  },
+  "workshop-a": {
+   "name": "Wedge press",
+   "cells": [
+    4,
+    2
+   ],
+   "size": [
+    768,
+    416
+   ],
+   "door_x": 320,
+   "socket": [
+    192,
+    32,
+    384,
+    192
+   ],
+   "motion": [
+    168,
+    240,
+    280,
+    80
+   ],
+   "step": 82,
+   "layers": {
+    "shell": [
+     "buildings/workshop-a-shell",
+     0,
+     0,
+     767,
+     416
+    ],
+    "windows": [
+     "buildings/workshop-a-windows",
+     1,
+     1,
+     766,
+     415
+    ],
+    "door": [
+     "buildings/workshop-a-door",
+     300,
+     368,
+     40,
+     48
+    ],
+    "work-light": [
+     "buildings/workshop-a-work-light",
+     152,
+     216,
+     320,
+     144
+    ],
+    "mechanism": [
+     "buildings/workshop-a-mechanism",
+     172,
+     244,
+     272,
+     76
+    ]
+   }
+  },
+  "workshop-b": {
+   "name": "Double hood",
+   "cells": [
+    4,
+    2
+   ],
+   "size": [
+    768,
+    384
+   ],
+   "door_x": 404,
+   "socket": [
+    192,
+    0,
+    384,
+    192
+   ],
+   "motion": [
+    264,
+    196,
+    280,
+    80
+   ],
+   "step": 92,
+   "layers": {
+    "shell": [
+     "buildings/workshop-b-shell",
+     0,
+     0,
+     768,
+     384
+    ],
+    "windows": [
+     "buildings/workshop-b-windows",
+     2,
+     0,
+     764,
+     384
+    ],
+    "door": [
+     "buildings/workshop-b-door",
+     384,
+     324,
+     40,
+     60
+    ],
+    "work-light": [
+     "buildings/workshop-b-work-light",
+     208,
+     216,
+     392,
+     100
+    ],
+    "mechanism": [
+     "buildings/workshop-b-mechanism",
+     268,
+     200,
+     272,
+     76
+    ]
+   }
+  },
+  "workshop-c": {
+   "name": "Suspended jaws",
+   "cells": [
+    4,
+    2
+   ],
+   "size": [
+    768,
+    408
+   ],
+   "door_x": 384,
+   "socket": [
+    192,
+    24,
+    384,
+    192
+   ],
+   "motion": [
+    244,
+    220,
+    280,
+    80
+   ],
+   "step": 76,
+   "layers": {
+    "shell": [
+     "buildings/workshop-c-shell",
+     0,
+     0,
+     768,
+     408
+    ],
+    "windows": [
+     "buildings/workshop-c-windows",
+     2,
+     1,
+     765,
+     407
+    ],
+    "door": [
+     "buildings/workshop-c-door",
+     364,
+     352,
+     40,
+     56
+    ],
+    "work-light": [
+     "buildings/workshop-c-work-light",
+     232,
+     176,
+     320,
+     176
+    ],
+    "mechanism": [
+     "buildings/workshop-c-mechanism",
+     248,
+     224,
+     272,
+     76
+    ]
+   }
+  },
+  "hinge-house-a": {
+   "name": "Pivot court",
+   "cells": [
+    2,
+    3
+   ],
+   "size": [
+    384,
+    624
+   ],
+   "door_x": 192,
+   "socket": null,
+   "motion": [
+    48,
+    372,
+    288,
+    88
+   ],
+   "step": 125,
+   "layers": {
+    "shell": [
+     "buildings/hinge-house-a-shell",
+     1,
+     0,
+     383,
+     624
+    ],
+    "windows": [
+     "buildings/hinge-house-a-windows",
+     1,
+     0,
+     382,
+     623
+    ],
+    "door": [
+     "buildings/hinge-house-a-door",
+     172,
+     568,
+     40,
+     56
+    ],
+    "work-light": [
+     "buildings/hinge-house-a-work-light",
+     88,
+     328,
+     232,
+     224
+    ],
+    "mechanism": [
+     "buildings/hinge-house-a-mechanism",
+     68,
+     376,
+     264,
+     84
+    ]
+   }
+  },
+  "hinge-house-b": {
+   "name": "Split tower",
+   "cells": [
+    2,
+    3
+   ],
+   "size": [
+    384,
+    624
+   ],
+   "door_x": 192,
+   "socket": null,
+   "motion": [
+    48,
+    396,
+    288,
+    88
+   ],
+   "step": 135,
+   "layers": {
+    "shell": [
+     "buildings/hinge-house-b-shell",
+     0,
+     0,
+     384,
+     624
+    ],
+    "windows": [
+     "buildings/hinge-house-b-windows",
+     3,
+     0,
+     379,
+     620
+    ],
+    "door": [
+     "buildings/hinge-house-b-door",
+     170,
+     568,
+     44,
+     56
+    ],
+    "work-light": [
+     "buildings/hinge-house-b-work-light",
+     20,
+     372,
+     284,
+     192
+    ],
+    "mechanism": [
+     "buildings/hinge-house-b-mechanism",
+     68,
+     400,
+     264,
+     84
+    ]
+   }
+  },
+  "hinge-house-c": {
+   "name": "Spiral landing",
+   "cells": [
+    2,
+    3
+   ],
+   "size": [
+    384,
+    624
+   ],
+   "door_x": 192,
+   "socket": null,
+   "motion": [
+    48,
+    408,
+    288,
+    88
+   ],
+   "step": 119,
+   "layers": {
+    "shell": [
+     "buildings/hinge-house-c-shell",
+     0,
+     0,
+     384,
+     624
+    ],
+    "windows": [
+     "buildings/hinge-house-c-windows",
+     3,
+     1,
+     380,
+     621
+    ],
+    "door": [
+     "buildings/hinge-house-c-door",
+     172,
+     576,
+     40,
+     48
+    ],
+    "work-light": [
+     "buildings/hinge-house-c-work-light",
+     72,
+     352,
+     264,
+     224
+    ],
+    "mechanism": [
+     "buildings/hinge-house-c-mechanism",
+     68,
+     412,
+     264,
+     84
+    ]
+   }
+  }
+ },
+ "fittings": {
+  "glasshouse-a--small-bed-a": {
+   "shell": [
+    "fittings/glasshouse-a--small-bed-a-shell",
+    216,
+    56,
+    151,
+    80
+   ],
+   "light": [
+    "fittings/glasshouse-a--small-bed-a-light",
+    213,
+    59,
+    156,
+    79
+   ]
+  },
+  "glasshouse-a--small-bed-b": {
+   "shell": [
+    "fittings/glasshouse-a--small-bed-b-shell",
+    216,
+    56,
+    151,
+    80
+   ],
+   "light": [
+    "fittings/glasshouse-a--small-bed-b-light",
+    213,
+    59,
+    156,
+    79
+   ]
+  },
+  "glasshouse-b--small-bed-a": {
+   "shell": [
+    "fittings/glasshouse-b--small-bed-a-shell",
+    2,
+    52,
+    64,
+    116
+   ],
+   "light": [
+    "fittings/glasshouse-b--small-bed-a-light",
+    1,
+    55,
+    66,
+    115
+   ]
+  },
+  "glasshouse-b--small-bed-b": {
+   "shell": [
+    "fittings/glasshouse-b--small-bed-b-shell",
+    2,
+    52,
+    64,
+    116
+   ],
+   "light": [
+    "fittings/glasshouse-b--small-bed-b-light",
+    1,
+    55,
+    66,
+    115
+   ]
+  },
+  "glasshouse-c--small-bed-a": {
+   "shell": [
+    "fittings/glasshouse-c--small-bed-a-shell",
+    252,
+    26,
+    123,
+    72
+   ],
+   "light": [
+    "fittings/glasshouse-c--small-bed-a-light",
+    250,
+    29,
+    127,
+    70
+   ]
+  },
+  "glasshouse-c--small-bed-b": {
+   "shell": [
+    "fittings/glasshouse-c--small-bed-b-shell",
+    252,
+    26,
+    123,
+    72
+   ],
+   "light": [
+    "fittings/glasshouse-c--small-bed-b-light",
+    250,
+    29,
+    127,
+    70
+   ]
+  },
+  "archive-a--akhu-academy-a": {
+   "shell": [
+    "fittings/archive-a--akhu-academy-a-shell",
+    232,
+    95,
+    96,
+    95
+   ],
+   "light": [
+    "fittings/archive-a--akhu-academy-a-light",
+    233,
+    98,
+    94,
+    94
+   ]
+  },
+  "archive-a--akhu-academy-b": {
+   "shell": [
+    "fittings/archive-a--akhu-academy-b-shell",
+    232,
+    95,
+    96,
+    95
+   ],
+   "light": [
+    "fittings/archive-a--akhu-academy-b-light",
+    233,
+    98,
+    94,
+    94
+   ]
+  },
+  "archive-b--akhu-academy-a": {
+   "shell": [
+    "fittings/archive-b--akhu-academy-a-shell",
+    1,
+    84,
+    103,
+    105
+   ],
+   "light": [
+    "fittings/archive-b--akhu-academy-a-light",
+    2,
+    87,
+    101,
+    105
+   ]
+  },
+  "archive-b--akhu-academy-b": {
+   "shell": [
+    "fittings/archive-b--akhu-academy-b-shell",
+    1,
+    84,
+    103,
+    105
+   ],
+   "light": [
+    "fittings/archive-b--akhu-academy-b-light",
+    2,
+    87,
+    101,
+    105
+   ]
+  },
+  "archive-c--akhu-academy-a": {
+   "shell": [
+    "fittings/archive-c--akhu-academy-a-shell",
+    3,
+    102,
+    378,
+    88
+   ],
+   "light": [
+    "fittings/archive-c--akhu-academy-a-light",
+    4,
+    105,
+    376,
+    87
+   ]
+  },
+  "archive-c--akhu-academy-b": {
+   "shell": [
+    "fittings/archive-c--akhu-academy-b-shell",
+    3,
+    102,
+    378,
+    88
+   ],
+   "light": [
+    "fittings/archive-c--akhu-academy-b-light",
+    4,
+    105,
+    376,
+    87
+   ]
+  }
+ },
+ "rooms": {
+  "side-room-a": {
+   "shell": [
+    "rooms/side-room-a-shell",
+    0,
+    0,
+    384,
+    384
+   ],
+   "light": [
+    "rooms/side-room-a-light",
+    6,
+    249,
+    372,
+    130
+   ]
+  },
+  "side-room-b": {
+   "shell": [
+    "rooms/side-room-b-shell",
+    0,
+    0,
+    384,
+    384
+   ],
+   "light": [
+    "rooms/side-room-b-light",
+    2,
+    249,
+    380,
+    132
+   ]
+  },
+  "small-bed-a": {
+   "shell": [
+    "rooms/small-bed-a-shell",
+    37,
+    81,
+    310,
+    111
+   ],
+   "light": [
+    "rooms/small-bed-a-light",
+    38,
+    81,
+    308,
+    102
+   ]
+  },
+  "small-bed-b": {
+   "shell": [
+    "rooms/small-bed-b-shell",
+    37,
+    83,
+    310,
+    109
+   ],
+   "light": [
+    "rooms/small-bed-b-light",
+    39,
+    84,
+    305,
+    104
+   ]
+  },
+  "akhu-academy-a": {
+   "shell": [
+    "rooms/akhu-academy-a-shell",
+    37,
+    79,
+    310,
+    113
+   ],
+   "light": [
+    "rooms/akhu-academy-a-light",
+    39,
+    80,
+    307,
+    109
+   ]
+  },
+  "akhu-academy-b": {
+   "shell": [
+    "rooms/akhu-academy-b-shell",
+    37,
+    101,
+    310,
+    91
+   ],
+   "light": [
+    "rooms/akhu-academy-b-light",
+    38,
+    101,
+    308,
+    87
+   ]
+  }
+ },
+ "parts": {
+  "deck": [
+   192,
+   32
+  ],
+  "bridge": [
+   576,
+   64
+  ],
+  "stair": [
+   192,
+   256
+  ],
+  "pier-head": [
+   192,
+   206
+  ],
+  "pier-shaft": [
+   192,
+   282
+  ],
+  "pier-foot": [
+   192,
+   88
+  ],
+  "lift-guide": [
+   192,
+   429
+  ],
+  "lift-head": [
+   192,
+   50
+  ],
+  "lift-foot": [
+   192,
+   52
+  ],
+  "lift-stop": [
+   192,
+   32
+  ],
+  "lift-car": [
+   138,
+   79
+  ],
+  "lift-car-light": [
+   138,
+   79
+  ],
+  "lift-cable": [
+   10,
+   96
+  ]
+ },
+ "inlays": [
+  "street/inlays",
+  94,
+  133,
+  1485,
+  530
+ ]
+}
