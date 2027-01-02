@@ -168,7 +168,7 @@ So one can tell who belongs to which side, and who is starving, without a word.
 
 ## 11. Two sides: why they cannot share
 
-Both live on the same middle. What one needs troubles the other. So whoever helps one side changes something for the other, and both can be right.
+Drawn in half of the worlds with somebody in them (103). Both live on the same middle. What one needs troubles the other. So whoever helps one side changes something for the other, and both can be right.
 
 | | |
 |---|---|
