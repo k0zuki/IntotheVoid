@@ -20,6 +20,11 @@ static func specialty(p: Dictionary) -> String:
 	return SPECIALTY[p.tool]
 
 
+## Is there a mask that none of these wears?
+static func mask_left(others: Array) -> bool:
+	return range(MASK.size()).any(func(i: int) -> bool: return not others.any(func(p: Dictionary) -> bool: return p.mask == i))
+
+
 static func draw(others: Array, chance: City) -> Dictionary:
 	var names := Array(NAMES.split(" "))
 	for p: Dictionary in others:

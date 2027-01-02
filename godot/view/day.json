@@ -1,0 +1,129 @@
+{
+ "from": "art/concepts/weighhouse-day/index.html, the lighting study the director chose",
+ "day_seconds": 240,
+ "pace": [
+  [4.75, 0.8333],
+  [7.75, 1.5],
+  [17.75, 0.8333],
+  [20.75, 1.5],
+  [24, 0.8333]
+ ],
+ "lights": [
+  {
+   "hour": 0.0,
+   "name": "Midnight",
+   "sky": ["04081c", "07112b", "101e40", "142f57", "1d4971", "34698b", "548ba4", "79a9ba", "b0d0dd"],
+   "land": ["070b1f", "0a1027", "111a37", "1a2c50", "283e60", "3c5375", "597697", "7b93b5", "aad0f5"],
+   "wind": ["6f94d8e6", "425f9bf4", "1d3368f9", "081734fb"],
+   "haze": ["6479acd9", "414d8ef3", "172c4ff7"],
+   "near": ["25467cda", "142556ed", "050d2cf9"],
+   "far": ["1a386eda", "0f2851f4", "070d26f4"],
+   "stone": [0.37, 0.52, 0.86, -4.0, -1.0, 9.0, 0.0],
+   "veils": [],
+   "stars": 1
+  },
+  {
+   "hour": 4.6,
+   "name": "First blue",
+   "sky": ["141741", "192354", "2b4079", "486698", "6e8ebd", "b698bd", "ecb3ac", "ffdab5", "fff6dc"],
+   "land": ["131a32", "182349", "253867", "405384", "6b78a5", "999ec0", "c9b9cf", "f6d8d1", "fff6df"],
+   "wind": ["e1b5b7c3", "777da4d4", "484f8ce5", "26366aef"],
+   "haze": ["beabcfc5", "757eb7d5", "404878e7"],
+   "near": ["997da7ae", "55518bc2", "282c66ec"],
+   "far": ["4d568fd0", "43477fe2", "1f2c5adf"],
+   "stone": [0.66, 0.77, 0.99, 0.0, 1.0, 6.0, 0.0],
+   "veils": [
+    [265, 342, 570, 106, 255, 97, 51, 0.46]
+   ],
+   "stars": 0.28
+  },
+  {
+   "hour": 6.25,
+   "name": "Dawn",
+   "sky": ["47527f", "6475a4", "969fca", "c4b9d1", "f5c7be", "ffdeb7", "ffebc2", "fff3d4", "fffff2"],
+   "land": ["273253", "364578", "636c99", "9389aa", "bf9ea9", "e9b49c", "ffd5a9", "ffe9bb", "fff9e1"],
+   "wind": ["ffebc495", "ffd4afb0", "cf96a1c9", "8380b5de"],
+   "haze": ["ffe0bbcc", "fbcbb9cd", "998ab5c9"],
+   "near": ["ffe4aa4c", "f5a88c76", "7764a09c"],
+   "far": ["f8c2ad92", "c396afbb", "78639ca8"],
+   "stone": [1.14, 1.05, 1.0, 7.0, 5.0, 6.0, -1.0],
+   "veils": [
+    [210, 315, 774, 344, 255, 139, 52, 0.76],
+    [200, 327, 256, 115, 255, 211, 125, 0.86]
+   ],
+   "stars": 0
+  },
+  {
+   "hour": 9.0,
+   "name": "Morning",
+   "sky": ["164178", "2c679d", "609bcc", "8fc7e8", "bde6f8", "e2f5fb", "fafffc", "ffffe9", "ffffea"],
+   "land": ["1b345a", "385d82", "5a8ca7", "8eb6bf", "b4d5d6", "d9e8dd", "f8f6df", "ffffe9", "fffff4"],
+   "wind": ["fffada9b", "fff7d9a8", "9ecfe6c0", "6495bbcc"],
+   "haze": ["fff9e6d4", "c7edf1d5", "7fb4cec4"],
+   "near": ["ffffe3af", "d2e6efaa", "5c88c6bc"],
+   "far": ["f0f7e5c4", "b4d3e2be", "6f98bcaf"],
+   "stone": [1.24, 1.24, 1.17, 8.0, 11.0, 14.0, -0.68],
+   "veils": [
+    [456, 65, 737, 572, 255, 225, 171, 0.6]
+   ],
+   "stars": 0
+  },
+  {
+   "hour": 12.5,
+   "name": "High day",
+   "sky": ["0d3768", "165392", "2489bc", "59b7dc", "91d9f0", "c0edf7", "ecfcf9", "fffef2", "ffffff"],
+   "land": ["0b2947", "164263", "326589", "6595af", "97c3d1", "c3e3e5", "e7f5ed", "fffded", "fffffa"],
+   "wind": ["fffffd9e", "effdffa6", "b4dbf8c0", "618fb5d0"],
+   "haze": ["dcf5ffd4", "adddf2d9", "75accac2"],
+   "near": ["fffdf3bf", "bddcf9b9", "547cc9c1"],
+   "far": ["e7f6f7ce", "a5d2edc9", "467cacb8"],
+   "stone": [1.17, 1.26, 1.35, 7.0, 14.0, 18.0, 0.2],
+   "veils": [
+    [1015, -160, 1180, 538, 134, 225, 255, 0.52]
+   ],
+   "stars": 0
+  },
+  {
+   "hour": 17.25,
+   "name": "Low sun",
+   "sky": ["2c2e67", "3b467e", "6e739c", "b3959e", "e5aa87", "ffc368", "ffe193", "fff3d0", "fffff1"],
+   "land": ["1b2445", "303052", "584967", "935c64", "c67855", "f7a958", "ffcb68", "ffe4a0", "fff6db"],
+   "wind": ["ffdb79a8", "f7935db5", "ba6865ba", "684a73db"],
+   "haze": ["ffc98ab7", "e98261d0", "994c6edc"],
+   "near": ["ffb94b87", "f774349f", "5a337cd0"],
+   "far": ["f2934f9b", "dc6054bf", "553974cc"],
+   "stone": [1.21, 0.85, 0.67, 6.0, 1.0, 6.0, 1.0],
+   "veils": [
+    [1267, 313, 720, 408, 255, 115, 10, 0.73],
+    [1225, 335, 242, 99, 255, 201, 60, 0.85]
+   ],
+   "stars": 0
+  },
+  {
+   "hour": 19.25,
+   "name": "Last light",
+   "sky": [],
+   "land": [],
+   "wind": ["ffc49cb8", "ea94a8b0", "7851abe3", "423f99ed"],
+   "haze": ["ffab9fd0", "b780cadb", "5b59ade3"],
+   "near": ["ff99916b", "9059b679", "41419788"],
+   "far": ["a577bba8", "4b448cbe", "2e337abc"],
+   "stone": [1, 1, 1, 0, 0, 0, 0],
+   "veils": [],
+   "stars": 0
+  },
+  {
+   "hour": 21.5,
+   "name": "Nightfall",
+   "sky": ["0a0a24", "101238", "1a1f53", "293572", "444e92", "6760a3", "9f76a1", "c190a4", "fdd0c2"],
+   "land": ["090c21", "0e152e", "1b2147", "303668", "454982", "655c96", "91699f", "c08ca3", "ecbbb8"],
+   "wind": ["a690cee0", "7163a7de", "414289f5", "1f2861f4"],
+   "haze": ["bd88b6d6", "795d9ee7", "404078ee"],
+   "near": ["705990c4", "322b6be0", "10143af9"],
+   "far": ["443779c6", "26245bea", "171a44f6"],
+   "stone": [0.37, 0.52, 0.86, -4.0, -1.0, 9.0, 0.0],
+   "veils": [],
+   "stars": 0.65
+  }
+ ]
+}

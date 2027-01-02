@@ -36,6 +36,12 @@ func aim(at: Vector2, plan: Plan) -> Dictionary:
 	var all := _offers(at, plan)
 	if all.is_empty():
 		return {"stroke": {}, "problem": {}, "iron": 0}
+	if tool in ["take", "building", "move"]:
+		# What the mouse points at stays the target, also when it is refused. So one
+		# sees what is in the way. R goes on to what lies behind it.
+		var s: Dictionary = all[turn % all.size() if tool == "take" else 0]
+		var a := plan.attempt(s)
+		return {"stroke": s, "problem": a.problem, "iron": plan.cost_of(a.layout) - plan.iron()}
 	var right: Array = []
 	var first := {}
 	for s: Dictionary in all:
@@ -43,25 +49,22 @@ func aim(at: Vector2, plan: Plan) -> Dictionary:
 		var o := {"stroke": s, "problem": a.problem, "iron": plan.cost_of(a.layout) - plan.iron()}
 		if a.problem.is_empty():
 			right.append(o)
-			if right.size() > turn and tool in ["building", "move"]:
-				break
 		elif first.is_empty():
 			first = o
 	if right.is_empty():
 		return first
-	# Snapping takes the nearest place. Stairs and things to take out can be cycled.
-	return right[turn % right.size()] if tool in ["stair", "take", "lift", "room"] else right[0]
+	return right[turn % right.size()] if tool in ["stair", "lift", "room"] else right[0]
 
 
 func hint() -> String:
 	match tool:
 		"building": return "Click to place. Under it there must be street or floor."
 		"move": return "Click a building, then its new place. Two of the same width can change places." if held == 0 else "Click the new place. Moving is free."
-		"pier": return "Press at the bottom and drag up, 1 to 3 high. A floor needs at least two."
-		"floor": return "Drag from one end to the other, on the tops of your piers."
+		"pier": return "Press at the bottom and drag up, 1 to 3 high. A floor needs two piers of the same height, at most 4 slots apart."
+		"floor": return "Drag over the tops of your piers. They may be 4 slots apart, and the floor reaches 1 slot beyond the last one."
 		"bridge": return "Click into a gap of up to 3 slots between two floors."
-		"stair": return "Click between two floors, up to 3 levels apart. R shows other directions."
-		"lift": return "Click on a line that touches two floors, or drag from one to the other."
+		"stair": return "It runs in front of the buildings. Click between two floors, up to 3 levels apart. R shows the other possibilities."
+		"lift": return "Click on a line that touches two floors, or drag from one to the other, up to 6 levels."
 		"street": return "Click at the end of the street to add 4 slots."
 		"part": return "Click a Glasshouse for a small bed, or an Archive for the Academy. Click again to take it out."
 		"room": return "Click beside a Glasshouse or an Archive. Its added part moves in, and both work at once."
@@ -75,7 +78,7 @@ func _offers(at: Vector2, plan: Plan) -> Array:
 		"building":
 			var size := Numbers.building(type)
 			var v := plan.next_variant(type)
-			return _places(at, size.w, size.h).map(func(p: Vector2i) -> Dictionary:
+			return _places(at, size.w, size.h, n).map(func(p: Vector2i) -> Dictionary:
 				return {"do": "building", "type": type, "variant": v, "c": p.x, "l": p.y})
 		"move": return _moves(at, n)
 		"pier": return _piers(at, n)
@@ -93,9 +96,10 @@ func _offers(at: Vector2, plan: Plan) -> Array:
 	return []
 
 
-## Corners less than one slot away, the nearest first. If two are equally near,
-## the one closer to the gate, then the lower one.
-func _places(at: Vector2, w: int, h: int) -> Array:
+## Corners less than one slot away: first those with street or floor under the whole
+## width, then the nearest. If two are equally near, the one closer to the gate,
+## then the lower one.
+func _places(at: Vector2, w: int, h: int, n: Layout) -> Array:
 	var want := at - Vector2(w, h) / 2
 	want.y = maxf(want.y, 0)
 	var out: Array = []
@@ -103,7 +107,11 @@ func _places(at: Vector2, w: int, h: int) -> Array:
 		for l in [floori(want.y), ceili(want.y)]:
 			if not Vector2i(c, l) in out:
 				out.append(Vector2i(c, l))
+	var stands := func(p: Vector2i) -> bool:
+		return range(w).all(func(i: int) -> bool: return n.ground(p.x + i, p.y))
 	out.sort_custom(func(a: Vector2i, b: Vector2i) -> bool:
+		if stands.call(a) != stands.call(b):
+			return stands.call(a)
 		var da := want.distance_to(a)
 		var db := want.distance_to(b)
 		if not is_equal_approx(da, db):
@@ -121,7 +129,7 @@ func _moves(at: Vector2, n: Layout) -> Array:
 	if b.is_empty():
 		return []
 	var s := Layout.size_of(b)
-	var out := _places(at, s.x, s.y).map(func(p: Vector2i) -> Dictionary:
+	var out := _places(at, s.x, s.y, n).map(func(p: Vector2i) -> Dictionary:
 		return {"do": "move", "id": held, "c": p.x, "l": p.y})
 	var under := n.building_at(Vector2i(at.floor()))
 	if under and under.id != held:
@@ -183,7 +191,7 @@ func _stairs(at: Vector2, n: Layout) -> Array:
 	var cell := Vector2i(at.floor())
 	cell.y = maxi(cell.y, 0)
 	for h in range(1, Numbers.all().stair.high + 1):
-		for d: int in [1, -1]:
+		for d: int in ([0] if type == "straight" else [1, -1]):
 			for i in h:
 				var c := cell.x - i * d
 				var l := cell.y - i
@@ -192,7 +200,7 @@ func _stairs(at: Vector2, n: Layout) -> Array:
 				if n.ground(c, l) or n.ground(c - d, l):
 					out.append({"do": "stair", "c": c, "l": l, "h": h, "d": d})
 	if out.is_empty():
-		out.append({"do": "stair", "c": cell.x, "l": cell.y, "h": 1, "d": 1 if turn % 2 == 0 else -1})
+		out.append({"do": "stair", "c": cell.x, "l": cell.y, "h": 1, "d": 0 if type == "straight" else 1 if turn % 2 == 0 else -1})
 	return out
 
 

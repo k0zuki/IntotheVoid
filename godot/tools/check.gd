@@ -9,7 +9,10 @@ func _init() -> void:
 	drawn_city()
 	rules_of_the_grid()
 	twelve_shifts()
-	crews_and_people()
+	work_and_people()
+	review_of_the_base()
+	stairs_and_piers()
+	second_review()
 	print("FAILED: %d" % bad if bad else "All checks passed.")
 	quit(1 if bad else 0)
 
@@ -90,11 +93,11 @@ func rules_of_the_grid() -> void:
 	ok("undo", p.iron() == 16 + 30 + 12 + 8, p.iron())
 	ok("foundry 40, then 50", p.draw({"do": "building", "type": "foundry", "c": 31, "l": 0}).is_empty() and p.iron() == 106, p.iron())
 	ok("confirm", city.confirm(p) and city.iron == 10000 - 1060 and city.danger == 4)
-	ok("five crews", city.crews() == 5, city.crews())
+	ok("all five work, and nobody had to say so", city.works(city.layout.building(1)) == ["grow"] and city.works(city.layout.building(5)) == ["smelt"] and city.mouths() == 5)
 	p = Plan.open(city)
 	ok("take the lift out", p.draw({"do": "take", "what": "lift", "index": 0}).is_empty() and p.iron() == -12, p.iron())
 	city.confirm(p)
-	ok("cut off: four crews, five mouths", city.crews() == 4 and city.mouths() == 5)
+	ok("cut off: no work, but five mouths", city.works(city.layout.building(4)).is_empty() and city.mouths() == 5)
 	p = Plan.open(city)
 	ok("move is free", p.draw({"do": "move", "id": 3, "c": 24, "l": 0}).is_empty() and p.iron() == 0, p.attempt({"do": "move", "id": 3, "c": 24, "l": 0}).problem)
 	ok("no swap of different widths is asked here", p.draw({"do": "swap", "id": 1, "other": 2}).is_empty())
@@ -104,17 +107,21 @@ func rules_of_the_grid() -> void:
 
 func twelve_shifts() -> void:
 	var c := City.found(3)
+	c.set_job(c.layout.building(2), "new", false)
 	var line: Array = []
 	for i in 4:
 		c.end_shift()
 		line.append([c.stock("food"), c.stock("iron")])
-	ok("food and iron as on paper", line == [[50, 20], [70, 40], [90, 60], [110, 80]], line)
+	ok("food and iron as on paper", line == [[50, 12], [70, 24], [90, 36], [110, 48]], line)
 	c.danger = 30
-	ok("30 Danger: 14 iron", c.forecast().iron == 140)
-	c.set_job(c.layout.building(1), "grow", false)
+	ok("30 Danger: 8.4 iron", c.forecast().iron == 84)
+	var away := Plan.open(c)   # without the Glasshouse
+	away.draw({"do": "take", "what": "building", "id": 1})
+	c.confirm(away)
+	c.food = 800
 	for i in 4:
 		c.end_shift()
-	ok("still fed from the store", c.mouths() == 3 and c.stock("food") == 0 or c.mouths() < 3, [c.mouths(), c.food])
+	ok("still fed from the store", c.mouths() == 2 and c.stock("food") == 0, [c.mouths(), c.food])
 	for i in 6:
 		c.end_shift()
 	ok("hunger ends the city", c.fallen and c.mouths() == 0)
@@ -122,19 +129,18 @@ func twelve_shifts() -> void:
 	ok("saved and loaded", d.data().hash() == c.data().hash())
 
 
-func crews_and_people() -> void:
+func work_and_people() -> void:
 	var c := City.found(11)
 	var mask := c.layout.building(2)
 	ok("three people, three masks", c.people.size() == 3 and c.people[0].mask != c.people[1].mask)
-	ok("no crew is free", c.set_job(mask, "new", true) != "")
-	c.set_job(c.layout.building(3), "smelt", false)
-	ok("somebody new begins", c.set_job(mask, "new", true) == "" and c.stock("food") == 10, c.stock("food"))
+	ok("somebody new begins by itself", c.stock("food") == 10 and c.coming() == [3], c.stock("food"))
 	c.set_job(mask, "new", false)
 	ok("taken back, food is back", c.stock("food") == 30)
+	ok("told to rest, it rests", City.from_data(c.data()).end_shift().food == 500 and c.coming().is_empty())
 	c.set_job(mask, "new", true)
 	for i in 3:
 		c.end_shift()
-	ok("fourth after three shifts", c.people.size() == 4 and not "new" in mask.jobs)
+	ok("fourth after three shifts, and then it rests", c.people.size() == 4 and mask.jobs.is_empty())
 	c.set_job(mask, "new", true)
 	for i in 3:
 		c.end_shift()
@@ -157,11 +163,8 @@ func crews_and_people() -> void:
 	c.end_shift()
 	var glass := c.layout.building(1)
 	ok("the Glasshouse does two jobs", c.does_two(glass) and not c.does_two(c.layout.building(5)))
-	for b: Dictionary in c.layout.buildings:
-		for j: String in b.jobs.duplicate():
-			c.set_job(b, j, false)
-	ok("large and small bed", c.set_job(glass, "grow", true) == "" and c.set_job(glass, "bed", true) == "" and glass.jobs.size() == 2)
-	ok("turning stops the second", c.set_job(c.layout.building(4), "turn", true) == "" and glass.jobs.size() == 1)
+	ok("large and small bed", c.works(glass) == ["grow", "bed"] and c.works(c.layout.building(5)) == ["read"])
+	ok("turning stops the second", c.set_job(c.layout.building(4), "turn", true) == "" and c.works(glass) == ["grow"])
 	c.end_shift()
 	ok("now it faces the Archive", c.does_two(c.layout.building(5)) and not c.does_two(glass))
 	# Chance: many people, all different enough, every value possible.
@@ -173,3 +176,289 @@ func crews_and_people() -> void:
 			seen[k + str(w[k])] = true
 		q.people[i % 3] = w
 	ok("every look and specialty comes up", seen.size() == 6 + 6 + 5 + 13 + 6 + 8, seen.size())
+
+
+## One check for each finding of the review J-022.
+func review_of_the_base() -> void:
+	# 1. Two Mask Houses finish in the same shift.
+	var c := City.found(21)
+	c.iron = 10000
+	c.food = 10000
+	var p := Plan.open(c)
+	p.draw({"do": "building", "type": "mask-house", "c": 4, "l": 0})
+	p.draw({"do": "building", "type": "workshop", "c": 23, "l": 0})
+	c.confirm(p)
+	c.people.append(Akhu.draw(c.people, c))
+	c.set_job(c.layout.building(2), "new", false)
+	c.set_job(c.layout.building(2), "new", true)
+	c.set_job(c.layout.building(4), "new", true)
+	for i in 3:
+		c.end_shift()
+	var first: Dictionary = c.newcomer
+	ok("1 two are ready", not first.is_empty())
+	c = City.from_data(c.data())
+	c.decide(0)
+	c = City.from_data(c.data())
+	var second: Dictionary = c.newcomer
+	ok("1 the second is offered too, with a mask of its own", not second.is_empty() and second.mask != first.mask)
+	var s := c.shift
+	c.end_shift()
+	ok("1 no shift in between", c.shift == s and not second.is_empty())
+	c.decide(-1)
+	ok("1 then it goes on", c.newcomer.is_empty() and c.end_shift().shift == s)
+	var old := City.found(3).data()
+	old.erase("waiting")
+	old.version = 1
+	old.newcomer = first
+	ok("1 a game saved by the first version still opens", City.from_data(old).newcomer.get("name", "") == first.name)
+	# 2. Nobody lives here any more after a plan.
+	c = City.found(5)
+	c.iron = 10000
+	p = Plan.open(c)
+	for id in [1, 2, 3]:
+		p.draw({"do": "take", "what": "building", "id": id})
+	ok("2 the plan alone decides nothing", not c.fallen)
+	c.confirm(p)
+	ok("2 the city falls", c.fallen)
+	# 3. The faced neighbour changes places with another one.
+	c = City.found(11)
+	c.iron = 20000
+	p = Plan.open(c)
+	p.draw({"do": "part", "id": 1})
+	p.draw({"do": "move", "id": 2, "c": 24, "l": 0})
+	p.draw({"do": "building", "type": "hinge-house", "c": 4, "l": 0})
+	p.draw({"do": "building", "type": "archive", "c": 6, "l": 0})
+	p.draw({"do": "part", "id": 5})
+	p.draw({"do": "street", "side": "west"})
+	p.draw({"do": "building", "type": "glasshouse", "c": -4, "l": 0})
+	p.draw({"do": "part", "id": 6})
+	c.confirm(p)
+	ok("3 the left one may do two", c.does_two(c.layout.building(1)) and c.layout.building(6).part, p.now.problem())
+	p = Plan.open(c)
+	p.draw({"do": "swap", "id": 1, "other": 6})
+	c.confirm(p)
+	ok("3 after the swap nobody borrows the floor", not c.does_two(c.layout.building(1)) and not c.does_two(c.layout.building(6)) and c.layout.building(4).faces == -1)
+	# 4. The Mask House goes in the same shift in which somebody new was begun.
+	c = City.found(8)
+	c.set_job(c.layout.building(2), "new", true)
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 2})
+	ok("4 only a confirmed plan pays back", c.stock("food") == 10)
+	c.confirm(p)
+	ok("4 the food comes back once", c.stock("food") == 30, c.stock("food"))
+	# 5. Saved games on the disk.
+	var place := 9
+	ok("5 saved", Saves.write(place, c.data()) and Saves.read(place).state == "good")
+	ok("5 the same city comes back", City.from_data(Saves.read(place).data).data().hash() == c.data().hash())
+	var f := FileAccess.open(Saves.path(place) + ".new", FileAccess.WRITE)
+	f.store_string("half")
+	f.close()
+	ok("5 a broken second file does no harm", Saves.read(place).state == "good")
+	f = FileAccess.open(Saves.path(place), FileAccess.WRITE)
+	f.store_var({"version": 1})
+	f.close()
+	ok("5 a game with pieces missing is called unreadable", Saves.read(place).state == "bad")
+	DirAccess.remove_absolute(Saves.path(place))
+	ok("5 an interrupted exchange finds the old game", Saves.write(place, c.data())
+		and DirAccess.rename_absolute(Saves.path(place), Saves.path(place) + ".old") == OK and Saves.read(place).state == "good")
+	for end: String in ["", ".new", ".old"]:
+		DirAccess.remove_absolute(Saves.path(place) + end)
+	ok("5 an empty place", Saves.read(place).state == "none")
+	ok("5 a place that cannot be written says so", not Saves.write(place, c.data(), "user://no such folder/x"))
+	# 6. Pointing at a floor with something on it.
+	c = City.found(7)
+	c.iron = 10000
+	p = Plan.open(c)
+	for x in [23, 25, 27]:
+		p.draw({"do": "pier", "c": x, "a": 0, "b": 3})
+	p.draw({"do": "floor", "from": 23, "to": 27, "l": 3})
+	p.draw({"do": "building", "type": "archive", "c": 23, "l": 3})
+	var h := Hand.new()
+	h.take_up("take")
+	var a := h.aim(Vector2(24.5, 3.1), p)
+	ok("6 the floor stays the target and is refused", a.stroke.what == "floor" and not a.problem.is_empty(), a)
+	h.turn = 1
+	ok("6 R goes on to the building", h.aim(Vector2(24.5, 3.1), p).stroke.what == "building")
+	h.take_up("building", "workshop")
+	a = h.aim(Vector2(25.2, 4.4), p)
+	ok("6 a blocked place shows what is in the way", a.stroke.c == 23 and not a.problem.is_empty(), a)
+	# 7. The middle pier of three carries too.
+	p.undo()
+	a = p.attempt({"do": "take", "what": "pier", "index": 1})
+	ok("7 a pier under a floor stays", not a.problem.is_empty())
+	p.draw({"do": "take", "what": "floor", "from": 23, "to": 27, "l": 3})
+	ok("7 without the floor it can go", p.draw({"do": "take", "what": "pier", "index": 1}).is_empty())
+	# 8. What is promised is what can be spent.
+	c = City.found(3)
+	c.iron = 96
+	c.danger = 2
+	var r := c.forecast()
+	ok("8 the promise is the whole iron that can be spent", r.iron == 117 and r.iron_change == 12 and r.food_change == c.forecast().food_change, r)
+	var had := [c.stock("food"), c.stock("iron")]
+	r = c.end_shift()
+	ok("8 and it arrives", c.stock("iron") - had[1] == r.iron_change and c.stock("food") - had[0] == r.food_change)
+
+
+## Stairs in front of the buildings, and piers that stand too far apart (106).
+func stairs_and_piers() -> void:
+	var c := City.found(7)
+	c.iron = 10000
+	var p := Plan.open(c)
+	for x in [23, 27]:
+		p.draw({"do": "pier", "c": x, "a": 0, "b": 3})
+	p.draw({"do": "floor", "from": 22, "to": 28, "l": 3})
+	p.draw({"do": "building", "type": "foundry", "c": 23, "l": 0})
+	p.draw({"do": "building", "type": "workshop", "c": 24, "l": 3})
+	ok("no way yet", p.now.with_way().size() == 4)
+	var f := p.now.building(4)
+	ok("a stair does not hide the door", not p.attempt({"do": "stair", "c": 25, "l": 0, "h": 3, "d": 0}).problem.is_empty())
+	ok("a straight stair down the front of the %s" % f.variant, p.draw({"do": "stair", "c": 26 if f.variant == "b" else 23, "l": 0, "h": 3, "d": 0}).is_empty())
+	ok("now it has a way", p.now.with_way().size() == 5)
+	ok("two stairs do not cross", not p.attempt({"do": "stair", "c": 26 if f.variant == "b" else 23, "l": 0, "h": 3, "d": 1}).problem.is_empty())
+	p.undo()
+	p.draw({"do": "take", "what": "building", "id": 4})   # its door would be in the way
+	ok("a slanting one reaches the upper house", p.draw({"do": "stair", "c": 26, "l": 0, "h": 3, "d": -1}).is_empty() and p.now.with_way().has(5))
+	var h := Hand.new()
+	h.take_up("stair", "straight")
+	ok("the hand offers straight ones", h.aim(Vector2(28.5, 1.2), p).stroke.d == 0)
+	c = City.found(7)
+	c.iron = 10000
+	p = Plan.open(c)
+	for x in [23, 29]:
+		p.draw({"do": "pier", "c": x, "a": 0, "b": 2})
+	var a := p.attempt({"do": "floor", "from": 23, "to": 29, "l": 2})
+	ok("too wide: it says how wide", "6 slots apart" in a.problem.why, a.problem)
+	p.draw({"do": "pier", "c": 26, "a": 0, "b": 2})
+	ok("one more between them helps", p.draw({"do": "floor", "from": 23, "to": 29, "l": 2}).is_empty())
+	c.purpose = 4
+	ok("little purpose: the last one stands still", c.works(c.layout.building(3)).is_empty() and c.works(c.layout.building(1)) == ["grow"])
+	p = Plan.open(City.found(7))
+	p.now.stairs.append({"c": 1, "l": 0, "h": 3, "d": 0})
+	ok("a stair costs 3 for each level", p.iron() == 9)
+	c = City.found(7)
+	c.iron = 400
+	p = Plan.open(c)
+	p.draw({"do": "building", "type": "foundry", "c": 23, "l": 0})
+	var r := c.forecast(p)
+	c.confirm(p)
+	ok("the plan shows the next shift as it comes", r.hash() == c.forecast().hash() and r.food_change == 9, r)
+	c = City.found(7)
+	c.iron = 400
+	p = Plan.open(c)
+	p.draw({"do": "building", "type": "glasshouse", "c": 23, "l": 0})
+	c.confirm(p)
+	ok("hunger takes the fields last", c._last_lived().type == "foundry")
+
+
+## One check for each finding of the review J-023 that the rules can answer.
+func second_review() -> void:
+	# 1. Saving again after an interruption. Wherever the good copy lies, it survives a failed save.
+	var file := "user://review"
+	var c := City.found(8)
+	var d := c.data()
+	for where: String in [".new", ".old", ""]:
+		for broken: bool in [false, true]:
+			_clear(file)
+			Saves.write(0, d, file)
+			if where:
+				DirAccess.rename_absolute(file, file + where)
+				if broken:
+					_scribble(file)
+			DirAccess.make_dir_absolute(file + ".new/") if where != ".new" else 0   # nothing can be written here
+			var wrote := Saves.write(0, c.data(), file)
+			var r := Saves._read(file)
+			ok("1 good copy in '%s', first one %s" % [where, "broken" if broken else "gone"], r.state == "good" and r.data.hash() == d.hash() and wrote == (where == ".new"), [wrote, r.state])
+			DirAccess.remove_absolute(file + ".new")
+	# 2. A file with pieces missing does not hide the whole one.
+	for lost: String in ["waiting", "floors", "work"]:
+		_clear(file)
+		Saves.write(0, d, file)
+		DirAccess.rename_absolute(file, file + ".old")
+		var bad := d.duplicate(true)
+		match lost:
+			"waiting": bad.erase("waiting")
+			"floors": bad.layout.erase("floors")
+			"work": bad.layout.buildings[1].work = {"new": {}}
+		var f := FileAccess.open(file, FileAccess.WRITE)
+		f.store_var(bad)
+		f.close()
+		ok("2 without %s the older copy counts" % lost, Saves._read(file).get("data", {}).hash() == d.hash())
+	_clear(file)
+	# 3. The promise holds to the end, with everything that begins by itself.
+	c = City.found(8)
+	c.set_job(c.layout.building(2), "new", false)
+	c.layout.building(2).rest = false
+	c = City.from_data(c.data())
+	var f := c.forecast()
+	c.end_shift()
+	ok("3 somebody new begins after the meal, and it was said", f.food_change == 0 and c.stock("food") == 30, [f, c.stock("food")])
+	c = City.found(8)
+	var p := Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 2})
+	f = c.forecast(p)
+	var then := c.after(p).stock("food")
+	c.confirm(p)
+	ok("3 a plan says at once what comes back", then == 30 and c.stock("food") == 30)
+	c = City.from_data(c.data())
+	c.end_shift()
+	ok("3 and what follows", c.stock("food") == then + f.food_change)
+	# 4. What began by itself yields to the meal.
+	c = City.found(8)
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 1})
+	ok("4 enough for the meal", not c.forecast(p).short)
+	c.confirm(p)
+	c.end_shift()
+	ok("4 both households stay", c.mouths() == 2 and c.stock("food") == 10, [c.mouths(), c.stock("food")])
+	ok("4 the next meal is seen coming", c.forecast().short)
+	# 5. and the old save: a city from the first version, really saved by it.
+	var old := Saves._read("res://tools/first-version.save")
+	ok("5 the first version's save is whole", old.state == "good" and old.data.version == 1)
+	c = City.from_data(old.data)
+	ok("5 a newcomer waits, a mask is one shift old", c.newcomer.name == old.data.newcomer.name and c.layout.building(5).work["new"].done == 1)
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 4})
+	p.draw({"do": "take", "what": "stair", "index": 0})
+	ok("5 an old stair gives back what it cost", p.iron() == -3, p.iron())
+	c = City.from_data(c.data())
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 4})
+	p.draw({"do": "take", "what": "stair", "index": 0})
+	ok("5 also after saving again", p.iron() == -3)
+	p.draw({"do": "stair", "c": 23, "l": 0, "h": 3, "d": 1})
+	ok("5 a new one costs 9", p.iron() == 6)
+	c.decide(-1)
+	for i in 2:
+		f = c.forecast()
+		var had := [c.stock("food"), c.stock("iron")]
+		c.end_shift()
+		ok("5 shift %d as promised" % (c.shift - 1), c.stock("food") == had[0] + f.food_change and c.stock("iron") == had[1] + f.iron_change)
+	ok("5 then the next newcomer is ready", not c.newcomer.is_empty() and c.works(c.layout.building(3)) == ["smelt"])
+	# 6. More people than masks.
+	c = City.found(8)
+	c.people.append(Akhu.draw(c.people, c))
+	for i in 9:
+		c.waiting.append(Akhu.draw(c.people + c.waiting, c))
+	var house := c.layout.building(2)
+	house.work = {"new": {"done": 2, "paid": {}}}
+	house.jobs = ["new"]
+	c._progress(house, "new", [])
+	ok("6 without a mask the work waits", c.waiting.size() == 9 and "new" in house.jobs)
+	c = City.from_data(c.data())
+	c.decide(-1)
+	ok("6 and comes when one is free", c.waiting.size() == 9 and not "new" in c.layout.building(2).jobs)
+	var masks := {}
+	for who: Dictionary in c.people + c.waiting:
+		masks[who.mask] = true
+	ok("6 no mask twice", masks.size() == 13)
+
+
+func _clear(file: String) -> void:
+	for end: String in ["", ".new", ".old"]:
+		DirAccess.remove_absolute(file + end)
+
+
+func _scribble(file: String) -> void:
+	var f := FileAccess.open(file, FileAccess.WRITE)
+	f.store_string("not a city")
+	f.close()

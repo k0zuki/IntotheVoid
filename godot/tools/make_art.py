@@ -2,15 +2,16 @@
 
     python3 godot/tools/make_art.py
 
-It reads art/source/ and writes godot/art/. Nothing is repainted. Layers are only
+It reads art/source/ and the chosen sky in art/concepts/weighhouse-skies/, and writes godot/art/. Nothing is repainted. Layers are only
 cropped to what is visible, and art.json records where each crop belongs.
 """
 import json, os, shutil
-from PIL import Image
+from PIL import Image, ImageFilter
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 KIT = os.path.join(ROOT, "art/source/weighhouse-parts")
 NEW = os.path.join(ROOT, "art/source/J-017")
+SKY = os.path.join(ROOT, "art/concepts/weighhouse-skies")
 OUT = os.path.join(ROOT, "godot/art")
 
 
@@ -22,6 +23,20 @@ def crop(src, name):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     im.crop(box).save(dst, optimize=True)
     return [name, box[0], box[1], box[2] - box[0], box[3] - box[1]]
+
+
+def clean_edge(path):
+    """The arches and the gate carry a thin cold, light line where they were cut out of their first sky.
+    By night it shows. Takes away light points that lie within three points of the cut."""
+    im = Image.open(path).convert("RGBA")
+    near = im.getchannel("A").point(lambda a: 255 if a < 8 else 0).filter(ImageFilter.MaxFilter(7))
+    p, n = im.load(), near.load()
+    for y in range(im.height):
+        for x in range(im.width):
+            r, g, b, a = p[x, y]
+            if a and n[x, y] and min(r, g, b) > 100 and b > r - 12:
+                p[x, y] = (r, g, b, 0)
+    im.save(path, optimize=True)
 
 
 def main():
@@ -72,11 +87,25 @@ def main():
         os.makedirs(os.path.join(OUT, "parts"), exist_ok=True)
         shutil.copy(os.path.join(con, src + ".png"), os.path.join(OUT, "parts", name + ".png"))
         art["parts"][name] = list(Image.open(os.path.join(con, src + ".png")).size)
-    shutil.copy(os.path.join(KIT, "shoulders/landing-arch.png"), os.path.join(OUT, "parts/landing-arch.png"))
-    for folder in ("light", "street", "clouds"):
-        os.makedirs(os.path.join(OUT, folder), exist_ok=True)
-        for f in sorted(os.listdir(os.path.join(NEW, folder))):
-            shutil.copy(os.path.join(NEW, folder, f), os.path.join(OUT, folder, f))
+    # What fills and trims a grown city: masonry, edges of the floors, the growth at the gate.
+    for folder in ("masonry", "edges", "shoulders"):
+        for f in ("gallery", "side-arch", "terrace", "stairfront", "landing", "cascade", "landing-arch",
+                  "pylon-gallery", "spillway", "furnace-vents", "bearing/wheel", "bearing/bracket", "balance"):
+            src = os.path.join(KIT, folder, f + ".png")
+            if os.path.exists(src):
+                os.makedirs(os.path.join(OUT, "trim"), exist_ok=True)
+                shutil.copy(src, os.path.join(OUT, "trim", f.replace("/", "-") + ".png"))
+    for f in ("stair", "stair-glow"):
+        os.makedirs(os.path.join(OUT, "light"), exist_ok=True)
+        shutil.copy(os.path.join(NEW, "light", f + ".png"), os.path.join(OUT, "light", f + ".png"))
+    shutil.copytree(os.path.join(NEW, "street"), os.path.join(OUT, "street"), dirs_exist_ok=True)
+    # The sky called Last light, and its weather.
+    os.makedirs(os.path.join(OUT, "sky"), exist_ok=True)
+    for f in ("sky-d.png", "gate-dim.png", "gate-lit.png", "cloud-sea.webp", "mist.webp", "current.webp",
+              "wind-0.webp", "wind-1.webp", "wind-2.webp", "wind-3.webp"):
+        Image.open(os.path.join(SKY, f)).save(os.path.join(OUT, "sky", os.path.splitext(f)[0] + ".png"), optimize=True)
+    for f in ("street/old-vaults", "sky/gate-dim", "sky/gate-lit"):
+        clean_edge(os.path.join(OUT, f + ".png"))
     art["inlays"] = crop(os.path.join(KIT, "threshold/inlays.png"), "street/inlays")
     json.dump(art, open(os.path.join(OUT, "art.json"), "w"), indent=1)
 

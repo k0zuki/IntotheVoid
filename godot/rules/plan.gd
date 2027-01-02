@@ -70,6 +70,13 @@ func is_new(b: Dictionary) -> bool:
 	return base.building(b.id).is_empty()
 
 
+## Would nobody be left? A shell that gets its way in this plan counts.
+func ends_the_city() -> bool:
+	var way := now.with_way()
+	return not now.buildings.any(func(b: Dictionary) -> bool:
+		return b.home == City.LIVED or (b.home == City.SHELL and way.has(b.id)))
+
+
 ## Danger that the plan brings when it is confirmed.
 func danger() -> int:
 	var sum := 0
@@ -147,12 +154,12 @@ func _apply(n: Layout, s: Dictionary) -> Dictionary:
 				return Layout.no("There is already a side room here.")
 			b.room = s.side
 		"take":
-			_take(n, s)
+			return _take(n, s)
 	return {}
 
 
 ## Takes one thing out. Floors are taken out by the slot.
-func _take(n: Layout, s: Dictionary) -> void:
+func _take(n: Layout, s: Dictionary) -> Dictionary:
 	match s.what:
 		"floor":
 			for c in range(mini(s.from, s.to), maxi(s.from, s.to) + 1):
@@ -167,6 +174,9 @@ func _take(n: Layout, s: Dictionary) -> void:
 		"building":
 			n.buildings = n.buildings.filter(func(b: Dictionary) -> bool: return b.id != s.id)
 		"pier":
+			var p: Dictionary = n.piers[s.index]
+			if n.floors.has(Vector2i(p.c, p.b)):   # also when the others would be enough (94)
+				return Layout.no("Floor rests on this pier.", [Vector2i(p.c, p.b)])
 			n.piers.remove_at(s.index)
 		"bridge":
 			n.bridges.remove_at(s.index)
@@ -174,3 +184,4 @@ func _take(n: Layout, s: Dictionary) -> void:
 			n.stairs.remove_at(s.index)
 		"lift":
 			n.lifts.remove_at(s.index)
+	return {}

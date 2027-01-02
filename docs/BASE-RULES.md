@@ -80,7 +80,7 @@ Two floors are connected if they touch on the same level, or through one of thes
 
 ## 7. One shift
 
-A shift is one turn.
+A shift is one turn. ✔ One shift is a day, the next one a night (108). That is only to be seen: a night makes and costs the same. *Guess: the first shift is a day.*
 
 1. **Plan, build and choose.** What you confirm works in the same shift.
 2. **Danger** of new buildings is added: +2 for each, +1 for a side room.

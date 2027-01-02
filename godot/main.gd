@@ -9,14 +9,16 @@ var hand := Hand.new()
 var chosen := 0           ## the building whose panel is open
 var looked_at := -1       ## the specialist one looks at
 var report := {}
+var then: City            ## the city as it would be once the plan is built, or as it is
+var outlook := {}         ## what ending the shift would bring to it
 var menu_open := false
 var at_title := true
 var view_only := false
+var trouble := ""         ## what the player must know about saving
 
 var view: CityView
 var screen: Screen
 var _camera: Camera2D
-var _dusk: CanvasModulate
 var _pan := false
 var _last_cell := Vector3i.MAX
 var _aimed := {}
@@ -26,8 +28,6 @@ var _mouse := Vector2.ZERO   ## on the screen
 func _ready() -> void:
 	view = CityView.new()
 	add_child(view)
-	_dusk = CanvasModulate.new()
-	add_child(_dusk)
 	_camera = Camera2D.new()
 	add_child(_camera)
 	_camera.make_current()
@@ -46,7 +46,9 @@ func _new_seed() -> int:
 
 
 func refresh() -> void:
-	view.refresh(city, plan)
+	then = city.after(plan) if plan else city
+	outlook = then.forecast()
+	view.refresh(city, plan, then)
 	view.choose(chosen)
 	view.set_see_through(plan != null and hand.tool in ["pier", "take", "floor"])
 	screen.refresh()
@@ -68,6 +70,7 @@ func _enter(c: City) -> void:
 	report = {}
 	menu_open = false
 	at_title = false
+	view.sky.begin_shift(c.shift, false)
 	_aim(Vector2.ZERO, true)
 	refresh()
 
@@ -109,9 +112,7 @@ func end_shift() -> void:
 		return
 	report = city.end_shift()
 	save_game(0)
-	var t := create_tween()
-	t.tween_property(_dusk, "color", Color(0.5, 0.42, 0.62), 0.35)
-	t.tween_property(_dusk, "color", Color.WHITE, 0.6)
+	view.sky.begin_shift(city.shift, true)
 	refresh()
 
 
@@ -238,12 +239,16 @@ func _aim(at: Vector2, anew := false) -> void:
 		view.set_ghost(_aimed)
 	var words := ""
 	if _aimed.stroke:
+		if hand.tool == "part" and not _aimed.problem and _aimed.iron > 0:
+			var b := plan.now.building(_aimed.stroke.id)
+			if b.room == "":
+				words = " It works only with a side room, or with a Hinge House beside it."
 		if _aimed.problem:
 			words = _aimed.problem.why
 			if hand.tool == "floor" and not hand.drawing():
 				words = "Drag from one end to the other"
 		elif _aimed.iron > 0:
-			words = "%d iron" % _aimed.iron
+			words = "%d iron.%s" % [_aimed.iron, words] if words else "%d iron" % _aimed.iron
 		elif _aimed.iron < 0:
 			words = "%d iron back" % -_aimed.iron
 		elif hand.tool == "take":
@@ -288,6 +293,7 @@ func _key(e: InputEventKey) -> void:
 
 
 func _process(delta: float) -> void:
+	view.sky.runs = not at_title and not menu_open
 	if at_title or menu_open:
 		return
 	var go := Vector2(
@@ -316,36 +322,21 @@ func _clamp_camera() -> void:
 
 # --- Saved games. Place 0 is the one the game keeps by itself. ---
 
-func _path(place: int) -> String:
-	return "user://city-%d.save" % place
-
-
-func has_save(place: int) -> bool:
-	return not _read(place).is_empty()
-
-
-func _read(place: int) -> Dictionary:
-	if not FileAccess.file_exists(_path(place)):
-		return {}
-	var d: Variant = FileAccess.open(_path(place), FileAccess.READ).get_var()
-	return d if d is Dictionary and d.get("version") == City.SAVE_VERSION else {}
-
-
-func save_name(place: int) -> String:
-	var d := _read(place)
-	return "Shift %d, %d buildings" % [d.shift, d.layout.buildings.size()] if d else ""
+func save_name(save: Dictionary) -> String:
+	return "Shift %d, %d buildings" % [save.data.shift, save.data.layout.buildings.size()]
 
 
 func save_game(place: int) -> void:
-	var f := FileAccess.open(_path(place), FileAccess.WRITE)
-	if f:
-		f.store_var(city.data())
-		f.close()
-	if place > 0:
-		screen.refresh()
+	if Saves.write(place, city.data()):
+		trouble = ""
+	elif Saves.read(place).state == "good":
+		trouble = "The game could not be saved. The last good save is still there."
+	else:
+		trouble = "The game could not be saved, and there is no older save in this place."
+	screen.refresh()
 
 
 func load_game(place: int) -> void:
-	var d := _read(place)
-	if d:
-		_enter(City.from_data(d))
+	var save := Saves.read(place)
+	if save.state == "good":
+		_enter(City.from_data(save.data))

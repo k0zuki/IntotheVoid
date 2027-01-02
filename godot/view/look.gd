@@ -127,6 +127,10 @@ static func space() -> Control:
 	return c
 
 
-static func signed(tenths: int) -> String:
-	var v := roundi(tenths / 10.0)
+static func signed(v: int) -> String:
 	return ("+%d" if v >= 0 else "−%d") % absi(v)
+
+
+## An amount counted in tenths: 19.6, but 20 and not 20.0.
+static func tenths(v: int) -> String:
+	return str(floori(v / 10.0)) if v % 10 == 0 else "%.1f" % (v / 10.0)

@@ -26,4 +26,4 @@ Claude 1 keeps this table. The rules are in [AI_WORKFLOW.md](../AI_WORKFLOW.md),
 | [J-020](jobs/J-020-lessons-at-home.md) | GPT 1 | merged | What each lesson of the Academy changes in the city, and a look at the new food numbers | |
 | [J-021](jobs/J-021-what-cannot-be-drawn.md) | GPT 1 | ready | Where the newest rules for worlds have nothing left to draw | |
 | [J-022](jobs/J-022-review-of-the-base.md) | GPT 1 | merged | Code review of the first playable base in Godot. Eight findings, all fixed in the second version | |
-| [J-023](jobs/J-023-review-of-the-second-base.md) | GPT 1 | ready | Code review of the second version: no crews, new stairs, the sky, and saved games | |
+| [J-023](jobs/J-023-review-of-the-second-base.md) | GPT 1 | merged | Code review of the second version: no crews, new stairs, the sky, and saved games. Eight findings, seven fixed, one fixed in part | |
