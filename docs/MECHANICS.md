@@ -5,7 +5,7 @@
 ## One turn, from start to end
 
 1. **Look.** ◇ You see the Danger and the Purpose, and what each deed would do to them.
-2. **Run the city.** ✔ Build freely, as long as everything has its space and a way to the ground floor (43). ◇ Place crews, resettle, make a new specialist.
+2. **Run the city.** ✔ Build freely, as long as everything has its space and a way to the ground floor (43). ✔ Buildings work by themselves (105). ◇ Resettle, make a new specialist.
 3. **Go or stay.** ✔ You choose one to three, blind (42, 50). ✔ The crossing costs the turn (30).
 4. **Away.** ✔ A small role-playing adventure in an unknown world (40, 41). ✔ Risky choices show their chance (29). ✔ Specialists reveal options or improve chances (41). ◇ Turn back, or go deeper.
 5. **Home.** ✔ Materials and sometimes something special (45). ✔ The Purpose sinks (36), and the Danger makes everything a little worse (37). ◇ The city works, eats and pays.

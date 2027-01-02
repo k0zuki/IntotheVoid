@@ -60,6 +60,8 @@ The director on 1 January 2027: *"work on the layout of the base and the mechani
 
 ### The rules in order
 
+> **[BASE-RULES.md](../../docs/BASE-RULES.md) counts.** Since 2 January 2027 a stair also takes no slot, and it can go straight up (106).
+
 1. **The slots.** 48 × 48 pixels, 12 to each side of the old street, 12 high. The seven slots in the middle stay free at every height, for the gap, the pylons and the stair. They are seen only while you build.
 2. **Fitting.** A building clicks to the nearest place where it fits, less than one slot away. If two are equal, the one closer to the gate, then the lower one. If that place is blocked, it stays there and shows what is in the way. Floors, piers, bridges, stairs and lifts click in the same way. Nothing jumps to a distant gap.
 3. **Standing.** Under every slot of a building there is street or deck. A deck rests on at least two piers, at most 4 slots apart, and reaches at most 1 beyond the last. A pier is at most 3 high from floor to floor. Roofs, bridges and stairs carry nothing.

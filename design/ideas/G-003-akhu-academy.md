@@ -1,6 +1,8 @@
 # G-003 · An Academy for the Akhu
 STATUS: DECIDED. The Academy comes, and each lesson costs more than the last (81). The Hinge House and the rule about lore are decided too (79, 80). Numbers and lessons are still proposals
 
+> **Changed on 2 January 2027 (105):** there are no crews any more, and a Foundry makes 12 iron instead of 20. [BASE-RULES.md](../../docs/BASE-RULES.md#7-one-shift) counts. Where this page speaks of crews, it is a record.
+
 ### Choices from the director
 
 - **Keep the [Hinge House](https://github.com/k0zuki/IntotheVoid/blob/16600c320efcc77d037ae48f5c1bf096c0b846d7/design/ideas/T-005-later-building.md#chatgpt)** for [T-005](T-005-later-building.md). Its shared floor serves one neighbour at a time. Both neighbours keep their own parts.

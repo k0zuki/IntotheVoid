@@ -1,6 +1,8 @@
 # T-005 · Which building comes later?
 STATUS: DECIDED. The later building is the Hinge House (79)
 
+> **Changed on 2 January 2027 (105):** there are no crews any more, and a Foundry makes 12 iron instead of 20. [BASE-RULES.md](../../docs/BASE-RULES.md#7-one-shift) counts. Where this page speaks of crews, it is a record.
+
 - **Problem:** the director wants one more building later in the game, but not the Guest Court (75).
 - **What you see:** the city has been running for a while. Then something happens out there, and for the first time you can build something that changes what you dare to do.
 - **Touches:** 24, 32, 36 to 38, 40 to 46, 51, 54, 70, 72 to 76.

@@ -11,7 +11,7 @@
 - ✔ A monolithic city on both sides of the Grand Void. It grows outwards into new space (8), joined by the main stair (13).
 - ✔ A building is not a room with ten people. Whole communities live there and spend their lives on one task. The city has many hundreds of people, later a few thousand (69).
 - ✔ The clouds below the city rise with the Danger, and the light in the Grand Void fades with the Purpose (70).
-- ◇ You have few hands and many wishes: what to staff, what to build, what to save.
+- ◇ You have little iron and many wishes: what to build, where, and what to save.
 - ✔ The buildings: one for food that can be extended, the Foundry, the Mask House, the Archive, the Workshop, and later the Hinge House, whose work floor turns between two neighbours (72 to 76, 79). Food, Foundry and Mask House stand from the first turn (77), without iron for more (78).
 - ✔ New specialists are made in the Mask House, which also mends cracked masks (24, 74). Each looks different, and only the tool shows the role (25).
 
@@ -65,7 +65,7 @@ Claude looked at the rules and ran small calculations with them. Nobody played f
 - ✔ **What the Akhu want:** something or someone that they desperately need for their purpose (33).
 - ✔ **Pressure:** what the city does feeds the danger. The higher it is, the worse everything slowly gets (37). Staying at home without exploring is bad too, because the purpose sinks (32, 36).
 - ✔ **No last goal:** each find opens a larger search (38).
-- ✔ **Building:** freely. Functional buildings need a fixed space, and stairs, lifts, bridges and supports connect them to the ground floor (43). Decks, piers and stairs cost a little iron, a lift more (82). You place every part yourself, nothing is built automatically (92), and you build from below: piers, floor, building (94). You draw a whole plan and pay once (98). New street gets dearer the further out it goes (86), and still the city grows both outward and upward (96). Moving a building is free (87), and a building without a way stays dark (85).
+- ✔ **Building:** freely. Functional buildings need a fixed space, and stairs, lifts, bridges and supports connect them to the ground floor (43). Decks, piers and stairs cost a little iron, a lift more (82). You place every part yourself, nothing is built automatically (92), and you build from below: piers, floor, building (94). You draw a whole plan and pay once (98). What stands and has a way works by itself (105). New street gets dearer the further out it goes (86), and still the city grows both outward and upward (96). Moving a building is free (87), and a building without a way stays dark (85).
 - ✔ **The look:** dark terraces rising in steps, with gardens, copper and warm light, and lifts on the outside (88, 89). Galleries and open arches reach up to the Grand Void, but the gap stays empty (90). Nothing rises above it (99). Each building shows whether it is lived in, works and can be reached (101). Very far away stand broken towers that nobody explains (100).
 - ✔ **Learning:** the Archive can become an Academy. It teaches the whole people what its specialists lived through, and each lesson costs more than the last (81).
 
