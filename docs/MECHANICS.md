@@ -1,6 +1,6 @@
 # The mechanics
 
-> Every rule of the game in one place. It must be clear before anything is built (35). **✔** decided. **◇** Claude's proposal, which stands only when the director agrees. Numbers are first guesses. The story comes later (31).
+> Every rule of the game in one place. It must be clear before it is built (35). The base is clear, and is being built from [BASE-RULES.md](BASE-RULES.md) (104). **✔** decided. **◇** Claude's proposal, which stands only when the director agrees. Numbers are first guesses. The story comes later (31).
 
 ## One turn, from start to end
 

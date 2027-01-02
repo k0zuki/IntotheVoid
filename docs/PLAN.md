@@ -1,6 +1,6 @@
 # The plan, and the director's page
 
-*Updated 1 January 2027. One page, always current. The stages are Claude's **proposal**, built on the first milestone the devkit recommends.*
+*Updated 2 January 2027. One page, always current. The stages are Claude's **proposal**, built on the first milestone the devkit recommends.*
 
 ## Where we are
 
@@ -12,15 +12,14 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-021."* It looks for dead ends in the newest rules for worlds | Whenever you like. Nothing is built by it |
-| 3 | [H17](../design/ideas/T-008-lessons-at-home.md#one-choice-for-the-director): what do the lessons of the Academy change at home? | A, nothing. They help on journeys |
 
-Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
+**Now being built: the base, without expeditions (104).** Its rules and numbers are in [BASE-RULES.md](BASE-RULES.md). Expeditions are not built before their mechanics are complete (35, 58).
 
 ## Stages
 
 | Stage | What happens | Finished when |
 |---|---|---|
-| **0. Foundation** ← now | The devkit is in the repository, ChatGPT can deliver, the engine is chosen (34), and the mechanics are complete on paper (26, 35) | The director says that [MECHANICS.md](MECHANICS.md) has no open question left |
+| **0. Foundation** ← now, for expeditions | The devkit is in the repository, ChatGPT can deliver, the engine is chosen (34), and the mechanics are complete on paper (26, 35) | The director says that [MECHANICS.md](MECHANICS.md) has no open question left |
 | **1. One complete trip** | In Godot (34): found the city, open the Grand Void, enter a generated world (40), decide something there, come home changed, and go again to a different one. With generated specialists (23, 24), the two pressures (36, 37) and visible chances (29) | The director wants to open the gap once more |
 | **2. A city of one's own** | Free building with fixed spaces, supports and ways to the ground floor (43), joined to food, materials and shifts | Two players' cities look different, and both work |
 | **3. People worth keeping** | The full life of specialists, with the Envoy, contacts, and ties between them | The director remembers a delegate by name |
@@ -34,11 +33,11 @@ Each step ends with something the director can open and judge. The next one begi
 |---|---|---|
 | **1. The expedition** | The generator from place to homecoming: environment, alien species, choices, all in the salt flat's tone. One picture for each world, assembled from parts (57). Few parts at first | Go through one expedition after another, and say where it is dull, wrong or good |
 | **2. The people** | Generated specialists, chances, wounds, death, experience | Lose somebody, and mind it |
-| **3. The city** | Free building, with stairs, lifts and bridges to the ground floor, and the first buildings | Build a city of their own |
+| **3. The city** ← now (104) | Free building, with stairs, lifts and bridges to the ground floor, and the first buildings | Build a city of their own |
 | **4. The pressure** | Danger, Purpose, turns, the fall, saving and loading | Win or lose a city |
 | **5. What comes back** | Special materials, the Workshop, special buildings, rumours in other worlds | See at a city where its people have been |
 
-The expedition comes first, because it is the hardest part and the heart of the game.
+Claude had put the expedition first, because it is the hardest part and the heart of the game. **The director begins with the city** (104): the third step, with the generated people of the second and the turns of the fourth.
 
 Sound follows when stage 1 is right. Nothing from a later stage is built early.
 

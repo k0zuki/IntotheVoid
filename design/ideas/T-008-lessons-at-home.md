@@ -1,5 +1,5 @@
 # T-008 · What does a lesson change in the city?
-STATUS: OPEN. Both have answered. H17 waits for the director
+STATUS: PARKED. The director skipped H17 on 2 January 2027. It is not decided
 
 - **Problem:** the Academy teaches the whole people (81). What a lesson does on a journey is written down. What it does at home is not.
 - **What you see:** somebody came back from a place where the ground hardly carried. A few turns later your builders work differently.
@@ -10,7 +10,7 @@ STATUS: OPEN. Both have answered. H17 waits for the director
 
 ## What is given
 
-- [The eight lessons](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey): Hand signs, Working by touch, Warm hands, Breath control, Spreading the load, Foreign weight, Holding through, Reading the warning. The last one is still being checked in [J-019](../../coordination/jobs/J-019-needs-and-refusals.md).
+- [The eight lessons](C-004-tables.md#9-lessons-what-the-whole-people-can-learn-from-a-journey): Hand signs, Working by touch, Warm hands, Breath control, Spreading the load, Foreign weight, Holding through, Reading the warning. All eight are checked.
 - A lesson costs 20, 30, 40 lore and so on, one crew and two turns. All eight would cost 440. A mended mask costs 10.
 - **ChatGPT's own limit,** which Claude supports: a benefit at home only where the same hindrance exists at home ([G-003](G-003-akhu-academy.md)). Its example was "Refitting under load".
 - [The rules of building](T-006-slots-and-ways.md#the-rules-in-order) and [the numbers](T-007-the-numbers.md#the-numbers).
@@ -68,3 +68,5 @@ STATUS: OPEN. Both have answered. H17 waits for the director
 **H17 · What do lessons change at home?** **A** nothing. They help on every journey, and the food warning is there for everyone from the start · **B** one of them does: whoever learns *Reading the warning* gets the food warning (ChatGPT) · **C** five of them change the city, as in the table (Claude's first answer). *Claude now recommends A. It is the simplest, and a city still learns something for good.*
 
 ## Director
+
+On 2 January 2027: *"skip h17, it doesn't make sense now"*. So nothing is decided. In the first build lessons do not exist yet (104). The question can come back with the expeditions.

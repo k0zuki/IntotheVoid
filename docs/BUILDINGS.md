@@ -4,6 +4,8 @@
 
 **One unit is 48 × 48 pixels in the full view.** Finished art is drawn four times larger, so 192 pixels for each unit.
 
+**What they cost, make and need** is in [BASE-RULES.md](BASE-RULES.md).
+
 ## The six buildings
 
 | | Building | Units, wide × high | Full view | Finished art | What it does | When |
