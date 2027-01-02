@@ -1,0 +1,27 @@
+{
+  "job": "Direct request, 2027-01-02. Deliver the approved Akhu name pool and rules for formal and informal address to Claude.",
+  "items": [
+    {
+      "file": "Akhu-names.txt",
+      "subject": "300 two-part Akhu personal names",
+      "size": "300 full names with 300 distinct familiar forms",
+      "prompt": "Combine strong consonants and melodic vowels in paired personal names for the Akhu of Lif-Khuf.",
+      "notes": "Approved. Each pair is fixed. Keep the source spellings."
+    },
+    {
+      "file": "Akhu-of-Lif-Khuf.png",
+      "subject": "Names paired with ten existing Godot Akhu sprites",
+      "size": [
+        1160,
+        610
+      ],
+      "prompt": "Show ten full names with generated specialists.",
+      "notes": "Rendered from existing game sprites. Example pairings only."
+    },
+    {
+      "file": "README.md",
+      "subject": "Formal and informal usage and implementation notes",
+      "notes": "Source and handoff only. Game implementation belongs to Claude."
+    }
+  ]
+}
