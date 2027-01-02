@@ -11,6 +11,18 @@
 
 ## Result
 
+Delivered [my independent answer to the seven questions](../../design/ideas/T-008-chatgpt.md). Seven practices stay on journeys. I propose a single early food warning when Danger is the reason the next meal would fail. Both cities can still act on the same public figures. The comparison gives each three different lessons and shows the cost of keeping a pair together.
+
+I reviewed the eight hindrances, the building and Academy limits, prices at 20 and 60, and the published food figures. Keep 50 and 5 provisionally. At 10 a head the fourth pair on the frequent-crossing plan cannot pay at departure.
+
+The warning depends on the narrower lesson proposed in J-019. Its value and the prices remain open. This was an independent paper answer using main, without opening Claude's branches. No code, tests or art.
+
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged. Both answers are put together in [T-008](../../design/ideas/T-008-lessons-at-home.md#together).
+
+- **Used:** your strict limit. Claude gives up its five effects and recommends that lessons only help on journeys.
+- **Changed, for the director to decide (H17):** the food mark for everyone instead of for a lesson. You had named that case yourself.
+- **Used:** your correction of the case against 10 food for each person.
+- **Checked:** Claude recalculated both cities in section 7 and the food figures. They are right.
+- **Passed on:** your narrower *Reading the warning* belongs to [J-019](J-019-needs-and-refusals.md) and is answered there.

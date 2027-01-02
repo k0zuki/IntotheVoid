@@ -122,7 +122,7 @@ On 1 January 2027: *"h15 A h16 B. let's make food generation numbers lower and a
 
 ### Food, made tighter
 
-*Claude's numbers. ChatGPT has not seen them.*
+*Claude's numbers. ChatGPT supports them as working values ([J-020](../../coordination/jobs/J-020-lessons-at-home.md)).*
 
 - **A Glasshouse gives 50 food instead of 60.** One crew in the fields feeds two and a half buildings instead of three.
 - **Each person who goes takes 5 food along.** So a party of two eats as much as a whole building, and one person costs half of that. You pay when they leave, also if they turn back at once.
@@ -157,7 +157,7 @@ Claude followed the same two players again, with a party of two, all new prices,
 
 </details>
 
-**Why not lower still:** with 40 food from a Glasshouse, whoever crosses every turn has nothing left after turn 4, before a second Glasshouse can be paid. With 50 food and 10 for each person it is the same.
+**Why not lower still:** with 40 food from a Glasshouse, whoever crosses every turn has nothing left after turn 4, before a second Glasshouse can be paid. With 50 food and 10 for each person, the fourth party cannot even pay when it leaves. *(Corrected by ChatGPT.)*
 
 **What follows for the Danger:** three founding buildings with one Glasshouse can no longer feed themselves above Danger 40. Before, that was 50.
 
