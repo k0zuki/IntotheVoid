@@ -1,6 +1,8 @@
 # T-004 · Which functional buildings are there?
 STATUS: OPEN. Both have answered. The director has answered H6 to H8 (72 to 76). [The list](#together) is brought up to date. H9 is answered too (77), and the Archive can become an Academy (81). The list is final (83), and [BUILDINGS.md](../../docs/BUILDINGS.md) has it for the art. The numbers are open
 
+> **Changed on 2 January 2027 (105):** there are no crews any more, and a Foundry makes 12 iron instead of 20. [BASE-RULES.md](../../docs/BASE-RULES.md#7-one-shift) counts. Where this page speaks of crews, it is a record.
+
 - **Problem:** the list comes from the old game. Some buildings lost their work, others do the same (see [C-007](C-007-buildings.md)). The director wants this settled before the first turn (68).
 - **What you see:** you can afford one building. Three would help you, each in a different way.
 - **Touches:** 24, 32, 36, 37, 42 to 46, 48, 53, 54, 69, 70.

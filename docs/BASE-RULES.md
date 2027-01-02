@@ -27,7 +27,7 @@ A side room is 2 × 2 and stands directly left or right of its building, on the 
 
 ## 3. What may stand where
 
-1. **Only buildings, side rooms and stairs fill slots.** A stair fills one slot across for each level it climbs. Floors, piers, bridges and ✔ lifts (89) fill none.
+1. **Only buildings and side rooms fill slots.** Floors, piers, bridges, ✔ lifts (89) and ✔ stairs (106) fill none. Lifts and stairs run in front of the buildings.
 2. **Under every slot of a building there is street or floor.** Roofs, bridges, stairs and lifts carry nothing.
 3. **A floor rests on at least two piers.** From one pier to the next are at most 4 slots, so a pier in column 0 and one in column 4 is the limit. The floor reaches at most 1 slot beyond the outermost pier on each side. Floors that touch count as one.
 4. **A pier stands in a column, behind the buildings,** and is 1 to 3 high. It begins on the street, or on a floor exactly above another pier in the same column. Like this it goes down to the street without a gap. A pier never passes through a floor: it ends below it, and the next one begins on top.
@@ -40,7 +40,7 @@ Two floors are connected if they touch on the same level, or through one of thes
 | Part | Reach | Needs |
 |---|---|---|
 | **Bridge** | up to 3 wide | Street or floor at both ends, same level |
-| **Stair** | up to 3 high | Street or floor at both ends. Joins only these two |
+| **Stair** | up to 3 high | Street or floor at both ends. Joins only these two. ✔ Two kinds (106): diagonal, one slot across for each level, or straight, to and fro above the same slot. Must not cover a door or a moving part |
 | **Lift** | up to 6 high | Runs on a line between two columns. Stops at every floor that touches the line. Must not cover a door or a moving part. It may touch the edge of a moving part by up to 8 pixels |
 
 - **A building has a way** if its floor is connected to the street. The street leads to the main stair.
@@ -52,8 +52,9 @@ Two floors are connected if they touch on the same level, or through one of thes
 - ✔ **The player places every part.** The game never adds, chooses or pays for one (92). It only shows what fits, what is missing and what it costs.
 - ✔ **From below:** first piers, then floor, then the building (94). The way can come before or after.
 - ✔ **One plan:** each part is one stroke, each stroke can be undone, and the whole sum is paid once at the end (98). Until then the old city goes on.
+- ✔ **The limit for piers is shown while one builds** (106): how far each pier reaches, how far apart two are, and that one more between them helps. Nobody may find out only after paying.
 - **Each part clicks** to the nearest place less than one slot away. If that place is blocked, it stays there and marks what is in the way.
-- **Not allowed:** overlap, missing support, a lift over a door or a moving part, too little iron. **Allowed, with a hint:** no way, and a roof tip over a door.
+- **Not allowed:** overlap, missing support, a lift or a stair over a door or a moving part, too little iron. **Allowed, with a hint:** no way, and a roof tip over a door.
 - ✔ **Nothing that carries something can be taken out** (94). The game shows what rests on it.
 - ✔ **Moving a building is free** (87), onto street or floor that is already there (94). Two buildings of the same width can be swapped.
 - **Connecting parts, added parts, side rooms and the outermost street give back what they cost.** A building gives nothing back. The Danger of a building or a side room stays.
@@ -70,44 +71,46 @@ Two floors are connected if they touch on the same level, or through one of thes
 | Side room | 10, and +1 Danger |
 | Pier, up to 3 high | 2 |
 | Floor, each slot | 2 |
-| Bridge, stair | 3 each |
+| Bridge, up to 3 wide | 3 |
+| Stair, each level | **3** |
 | Lift, up to 6 high | 12 |
 | ✔ New street, 4 slots, dearer further out (86) | 8, then 12, then 16 on the same side |
+
+**Why a stair now costs 3 for each level** and not 3 in all: it no longer takes any room (106). At the old price, two stairs for 6 iron would do nearly everything that a lift does for 12, and nobody would need a lift.
 
 ## 7. One shift
 
 A shift is one turn.
 
-1. **Plan, build and assign crews.** What you confirm works in the same shift.
+1. **Plan, build and choose.** What you confirm works in the same shift.
 2. **Danger** of new buildings is added: +2 for each, +1 for a side room.
-3. **Work.** Food and iron shrink by the Danger in percent: at Danger 30 a Foundry makes 14 instead of 20. Count in tenths, show whole numbers. Lore does not shrink.
+3. **Work.** ✔ Every building that stands and has a way works by itself (105). Food and iron shrink by the Danger in percent: at Danger 30 a Glasshouse makes 35 instead of 50. Count in tenths, show whole numbers. Lore does not shrink.
 4. **The evening meal:** 10 food for each building with people in it.
 5. **Purpose** falls by 1, unless it stands still (see 10).
 
-**Crews.** Each inhabited building brings one crew, which can work in any building with a way.
+**There are no crews.** The people of a building live and work in it (53). Nobody is assigned anywhere.
 
-| Work | Crews | Gives |
+| Building | Every shift | What the player chooses |
 |---|---|---|
-| **Glasshouse** | 2 | ✔ 50 food (97) |
-| **Small bed,** inside instead of the large one, or beside it at the same time | 1 | 25 food |
-| **Foundry** | 1 | 20 iron |
-| **Mask House:** somebody new | 1 | ✔ After 3 shifts (74). Costs 20 food once |
-| **Mask House:** mends a mask | 1 | ✔ After 2 shifts (74). Costs 10 lore once |
-| **Archive:** reads a discovery | 1 | 20 lore |
-| **Workshop:** makes one thing | 1 | One thing to carry. Costs 10 iron and 10 lore |
-| **Hinge House:** turns its floor | 1 | From the next shift, the neighbour it faces does two jobs at once, each with its own crew |
+| **Glasshouse** | ✔ 50 food (97) | Nothing |
+| **Small bed** in a side room | 25 food more | Nothing |
+| **Foundry** | **12 iron** | Nothing |
+| **Mask House** | Goes on with what was chosen, then rests | ✔ Somebody new, after 3 shifts (74), for 20 food. Or mend a mask, ✔ after 2 shifts (74), for 10 lore |
+| **Archive** | Reads a discovery if there is one: 20 lore | With an Academy: read or teach |
+| **Workshop** | Goes on with what was chosen, then rests | One thing to carry, for 10 iron and 10 lore |
+| **Hinge House** | The neighbour it faces does two jobs at once | Which side it faces. In the shift in which it turns, nobody gets the room |
 
-- ✔ The Mask House does one job at a time (74). Work that is paused keeps its progress.
-- **Work that costs something is paid when its crew is assigned.** Whoever takes the crew off in the same shift gets it back.
-- **With too few crews,** the buildings built last stop first. The player can assign them differently.
-- ✔ An added part works inside its building **instead of** the usual work, or in a side room **together** with it (76).
+- ✔ The Mask House does one job at a time (74). Work that is interrupted, because the way is missing, keeps its progress.
+- **Work that costs something is paid when it is chosen.** Whoever changes their mind in the same shift gets it back.
+- ✔ An added part works inside its building **instead of** the usual work, or in a side room **together** with it (76). **So a small bed inside a Glasshouse helps only if the Hinge House faces it.** The game must say so before one pays.
 - **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside. A new one faces left. If the neighbour it faces leaves, it has to be turned again.
+- **Always visible:** how much food and iron the next shift brings and takes, also while one is still drawing a plan. That sum is now the main thing the player steers by.
 
 ## 8. When things go wrong
 
-- **Not enough food for the meal:** what is there is eaten, and one building empties. *Guess: the one built last.*
-- **Purpose below 5:** one crew fewer works. **At 0:** one building empties each shift.
-- **An empty building** brings no crew, eats nothing and makes nothing. *Guess: 20 food settle it again, once food is there and the Purpose is above 0.*
+- **Not enough food for the meal:** what is there is eaten, and one building empties. *Guess: the one built last, but a Glasshouse only when nothing else is left.* Otherwise hunger would take the food away as well, and nobody can send workers to the fields any more.
+- **Purpose below 5:** one building stands still, chosen in the same way. **At 0:** one building empties each shift.
+- **An empty building** eats nothing and makes nothing. *Guess: 20 food settle it again, once food is there and the Purpose is above 0.*
 - ✔ **The city falls** when no inhabited building is left (28).
 - ✔ **Save and load at any time** (56).
 
@@ -128,9 +131,9 @@ By the rules, only discoveries fill the Purpose. **Without expeditions every cit
 
 - The Purpose stands still at 10.
 - All six buildings can be built from the first shift.
-- The Archive, the Workshop and the Academy can be built and staffed, but say plainly that they wait for expeditions.
+- The Archive, the Workshop and the Academy can be built, but say plainly that they wait for expeditions.
 
-So the first version shows whether **building, food, iron, Danger and crews** hold together. It does not yet show why one goes through the Void.
+So the first version shows whether **building, food, iron and Danger** hold together. It does not yet show why one goes through the Void.
 
 ## 11. What the city shows
 
@@ -141,15 +144,22 @@ So the first version shows whether **building, food, iron, Danger and crews** ho
 
 ## 12. Two cities to compare with
 
-[T-007](../design/ideas/T-007-the-numbers.md#food-made-tighter) follows two cities for twelve turns on paper, with food and iron for each. They include expeditions and their Danger, so the first build will have a little more food.
+[T-007](../design/ideas/T-007-the-numbers.md#food-made-tighter) follows two cities for twelve turns on paper, with food and iron for each. They were calculated with workers and with 20 iron from a Foundry, so they no longer fit exactly (105).
 
-## 13. What the first build showed
+## 13. Why a Foundry makes 12 iron and not 20
 
-*From a simulation by the thread that built it (PR 53), not from playing.*
+Until 105, workers were scarce, and that slowed a city down. Without them only food, iron and Danger do. Claude calculated one simple builder again, who always builds as soon as there is iron:
 
-- **Somebody who only builds along the street has 18 buildings and Danger 30 by shift 18.** On paper it was 14 to 16 after 20. The paper cities also crossed, and that cost food and brought Danger.
-- **Then iron piles up,** to 590 by shift 30, and crews stand idle. At that size a further building hardly brings anything, and without expeditions nothing else needs iron.
-- **The numbers stay as they are** until the director has played.
+| Foundry makes | Buildings after shift 10 | 20 | 30 | |
+|---|---|---|---|---|
+| **20,** as before | 11 | 32 | starves | The city explodes, then falls |
+| **14** | 8 | 21 | 30 | Still too fast |
+| **12** | 7 | 17 | 24 | Proposed. The first further building comes in shift 3 |
+| **10** | 6 | 13 | 18 | Good later, but the first five shifts bring one building |
+
+Whoever also crosses every second shift, without any remedy from outside, has 11 buildings after shift 20 with 12 iron. **With 12, iron no longer piles up:** there are never more than about 70 in store.
+
+*This is a calculation with one simple player, not a game that was played. The first build, still with workers, had 18 buildings by shift 18 and 590 iron by shift 30.*
 
 ## Where it comes from
 

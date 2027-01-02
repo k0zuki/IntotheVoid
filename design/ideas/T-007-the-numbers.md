@@ -1,6 +1,8 @@
 # T-007 · What does everything cost, and how fast does a city grow?
 STATUS: OPEN. Both have answered, and there is [one joint proposal](#together). H15 and H16 are answered (95, 96), food is tighter (97). All numbers are first values
 
+> **Changed on 2 January 2027 (105):** there are no crews any more, and a Foundry makes 12 iron instead of 20. [BASE-RULES.md](../../docs/BASE-RULES.md#7-one-shift) counts. Where this page speaks of crews, it is a record.
+
 - **Problem:** the rules of the base are settled, but every price is a guess, and the guesses come from different pages. Nobody has checked them together.
 - **What you see:** you have 40 iron. A new Foundry on the street, or a floor above it for later?
 - **Touches:** 28, 32, 36, 37, 74, 76, 77, 78, 80, 81, 82, 85, 86, 87, 92, 94.
