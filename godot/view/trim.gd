@@ -11,6 +11,7 @@ const STREET := CityView.STREET_Y
 const BEHIND := Color(.68, .66, .7)
 
 var layout: Layout
+var layered := false
 var way := {}
 var busy := {}                 ## ids of the buildings that work
 var lived := {}                ## ids of those with people in them and a way
@@ -185,6 +186,9 @@ func behind(on: Painter, lit: bool) -> void:
 func front(on: Painter) -> void:
 	for r: Dictionary in runs:
 		var houses := layout.buildings.filter(func(b: Dictionary) -> bool: return b.l == r.l and b.c >= r.a and b.c <= r.b)
+		if layered:
+			_frontages(on, r, houses)
+			continue
 		var y: float = STREET - r.l * CELL
 		for east: bool in [false, true]:
 			var x := CityView.at(r.b + 1 if east else r.a, 0).x
@@ -204,6 +208,46 @@ func front(on: Painter) -> void:
 			elif (int(r.l) + int(east)) % 2 == 0:
 				_put(on, "stairfront", x - w if east else x - 6, y - 17, w + 8, 37, east)
 		_water(on, r, houses)
+
+
+## Follow occupied edges, even when the floor continues. Leave each door,
+## mechanism and side room clear. Lifts and stairs draw over this layer.
+func _frontages(on: Painter, r: Dictionary, houses: Array) -> void:
+	var y: float = STREET - r.l * CELL
+	for b: Dictionary in houses:
+		if not lived.has(b.id):
+			continue
+		var width := Layout.size_of(b).x
+		var green: bool = b.type == "glasshouse" and busy.has(b.id)
+		var boxes: Array = Numbers.fronts()[b.type + "-" + b.variant]
+		for east: bool in [false, true]:
+			if b.room == ("right" if east else "left"):
+				continue
+			var edge: int = b.c + width if east else b.c
+			var next := edge if east else edge - 1
+			var beside := layout.building_at(Vector2i(next, b.l))
+			if beside and (east or beside.l != b.l or beside.room == "right"):
+				continue
+			var space := width * CELL * .5
+			for box: Array in boxes:
+				if box[1] < .95:
+					space = minf(space, (width - box[0] - box[2] if east else box[0]) * CELL - 9)
+			if space < 24:
+				continue
+			var extra := 0.0 if beside else (39.0 if layout.ground(next, b.l) else 19.0)
+			var w := space + extra
+			var h := minf(45.0, w * (.35 if east else .48))
+			var x := CityView.at(edge, b.l).x - (space if east else extra)
+			_put(on, "terrace", x, y - h + 5, w, h, east)
+			if green:
+				_put(on, "cascade", x, y - h * .69, w, h, east)
+			elif not beside and (edge + b.l) % 2 == 0:
+				_put(on, "stairfront", x, y - h + 4, w, h + 12, east)
+	# A waterfall needs a working building at the actual outside edge.
+	var outer: int = r.a if r.a < Layout.GATE else r.b
+	var source := layout.building_at(Vector2i(outer, r.l))
+	if source and source.l == r.l and outer >= source.c and outer < source.c + Layout.size_of(source).x:
+		_water(on, r, [source])
 
 
 ## Smoke rises from a Foundry at work, if nothing stands in its way.

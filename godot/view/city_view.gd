@@ -19,6 +19,7 @@ var base: Layout              ## the standing city while a plan is open
 var city: City
 var see_through := false      ## show the piers behind the buildings
 var ghost := {}               ## {stroke, problem} under the mouse
+var drafting := false
 var chosen := 0               ## id of the building whose panel is open
 
 var _time := 0.0
@@ -211,6 +212,7 @@ func refresh(new_city: City, plan: Plan, then: City) -> void:
 	for b: Dictionary in layout.buildings:
 		if _lived(b) and _way.has(b.id):
 			lived[b.id] = true
+	_trim.layered = drafting
 	_trim.read(layout, _way, _busy, lived)
 	# While one builds, the parts that matter must be seen.
 	_back.modulate.a = 0.45 if plan else 1.0
@@ -231,6 +233,8 @@ func set_mood(danger: float, purpose: float) -> void:
 func set_ghost(g: Dictionary) -> void:
 	ghost = g
 	_ghost.queue_redraw()
+	if drafting:
+		_marks.queue_redraw()
 
 
 func set_see_through(on: bool) -> void:
@@ -433,8 +437,75 @@ func _lift(on: Painter, f: Dictionary, tint: Color, stops: Array) -> void:
 
 # --- What one sees only while building ---
 
+func _survey(on: Painter) -> void:
+	var ink := Color("f5ddaf") if not Landscape.is_day(city.shift) else Color("302440")
+	for wing: Array in [[layout.first_column(), Layout.WEST_LAST + 1], [Layout.EAST_FIRST, layout.last_column() + 1]]:
+		var west: bool = wing[0] < Layout.GATE
+		var outside: float = wing[0] - .36 if west else wing[1] + .36
+		for l in Layout.HEIGHT + 1:
+			var major := l % 3 == 0
+			on.draw_line(at(wing[0], l), at(wing[1], l), Color(ink, .36 if major else .17), 1.2)
+			if major:
+				_sign(on, at(outside, l) + Vector2(0, 5), str(l), Look.CREAM)
+		for c in range(wing[0], wing[1] + 1):
+			on.draw_line(at(c, 0), at(c, Layout.HEIGHT), Color(ink, .17), 1)
+			for l in range(0, Layout.HEIGHT + 1, 3):
+				on.draw_line(at(c, l) + Vector2.UP * 3, at(c, l) + Vector2.DOWN * 3, Color(ink, .72), 1.5)
+		for x in range(wing[0], wing[1]):
+			if not layout.building_at(Vector2i(x, 0)):
+				on.draw_line(at(x, 0) + Vector2(2, 0), at(x + 1, 0) - Vector2(2, 0), GOOD, 3)
+
+
+func _brackets(on: Painter, b: Dictionary, color: Color) -> void:
+	var size := Layout.size_of(b)
+	var rect := Rect2(at(b.c, b.l + size.y), Vector2(size) * CELL).grow(4)
+	for d in [Vector2(-1, -1), Vector2(1, -1), Vector2(1, 1), Vector2(-1, 1)]:
+		var corner: Vector2 = rect.get_center() + rect.size * d * .5
+		var points := PackedVector2Array([corner - Vector2(d.x * 17, 0), corner, corner - Vector2(0, d.y * 17)])
+		on.draw_polyline(points, Look.NIGHT, 6)
+		on.draw_polyline(points, color, 3)
+
+
+func _tracing(on: Painter) -> void:
+	var steps: Array = ghost.trace
+	var pinned: bool = ghost.get("pinned", false)
+	var labels: Array = []
+	for i in steps.size():
+		var s: Dictionary = steps[i]
+		var current := pinned and i == 0
+		var ink := GOOD if current or not pinned else GOLD
+		var tint := Color(.81, 1.12, 1.04, .86 if current else .52)
+		var badge := Vector2.ZERO
+		match s.do:
+			"building":
+				var n := Numbers.building(s.type)
+				_ghost_house(on, s.type, s.variant, s.c, s.l, tint, ink)
+				badge = at(s.c + n.w * .5, s.l + n.h * .5)
+			"pier":
+				_pier(on, s, tint)
+				_outline(on, s.c, s.a, 1, s.b - s.a, ink)
+				badge = at(s.c + .5, (s.a + s.b) * .5)
+			"floor":
+				var x := mini(s.from, s.to)
+				var end := maxi(s.from, s.to) + 1
+				for c in range(x, end):
+					_floor(on, Vector2i(c, s.l), tint)
+				on.draw_line(at(x, s.l), at(end, s.l), ink, 4)
+				badge = at((x + end) * .5, s.l)
+		if current or not pinned:
+			labels.append([badge, i + 1, ink])
+	for label: Array in labels:
+		var badge: Vector2 = label[0]
+		on.draw_circle(badge, 14, Look.NIGHT, true, -1, true)
+		on.draw_arc(badge, 13, 0, TAU, 32, label[2], 2, true)
+		on.draw_string(Look.font(true), badge + Vector2(-11, 6), str(label[1]), HORIZONTAL_ALIGNMENT_CENTER, 22, 17, label[2])
+
+
 func _paint_grid(on: Painter) -> void:
 	if base == null:
+		return
+	if drafting:
+		_survey(on)
 		return
 	# Dark before the day's sky, light before the night's.
 	var line := Color(0.16, 0.13, 0.3, 0.3) if Landscape.is_day(city.shift) else Color(0.75, 0.8, 1, 0.17)
@@ -463,6 +534,9 @@ func _paint_marks(on: Painter) -> void:
 	for b: Dictionary in layout.buildings:
 		if not _way.has(b.id):
 			var s := Layout.size_of(b)
+			if drafting and ghost.get("connected", []).any(func(h: Dictionary) -> bool: return h.id == b.id):
+				_sign(on, at(b.c + s.x / 2.0, b.l + s.y * 0.5), "Will connect", GOOD)
+				continue
 			_sign(on, at(b.c + s.x / 2.0, b.l + s.y * 0.5), "No way yet")
 
 
@@ -476,6 +550,14 @@ func _sign(on: Painter, where: Vector2, text: String, color := WRONG) -> void:
 func _paint_ghost(on: Painter) -> void:
 	if ghost.is_empty() or ghost.stroke.is_empty():
 		return
+	if drafting:
+		if ghost.has("trace"):
+			_tracing(on)
+			return
+		for b: Dictionary in ghost.get("connected", []):
+			_brackets(on, b, GOOD)
+		for b: Dictionary in ghost.get("lost", []):
+			_brackets(on, b, WRONG)
 	var s: Dictionary = ghost.stroke
 	var wrong: bool = not ghost.problem.is_empty()
 	var tint := Color(1, 0.5, 0.45, 0.75) if wrong else Color(0.75, 1.1, 1.0, 0.85)
@@ -508,7 +590,7 @@ func _paint_ghost(on: Painter) -> void:
 			for cell in Layout.stair_cells(s):
 				_outline(on, cell.x, cell.y, 1, 1, edge)
 		"lift":
-			_lift(on, s, tint, [])
+			_lift(on, s, tint, layout.levels_touched(s) if drafting else [])
 			on.draw_rect(Rect2(at(s.g, s.b) - Vector2(17, 0), Vector2(34, (s.b - s.a) * CELL)), edge, false, 1.5)
 		"street":
 			var x := -98.0 - 192 * layout.west if s.side == "west" else 1582.0 + 192 * layout.east
@@ -518,13 +600,30 @@ func _paint_ghost(on: Painter) -> void:
 			var b := layout.building(s.id)
 			if b:
 				var z := Layout.size_of(b)
+				if drafting and not b.part:
+					if b.room == "":
+						on.draw_set_transform(at(b.c, b.l))
+						var fitted := b.duplicate()
+						fitted.part = true
+						_paint_fitted(on, fitted)
+						on.draw_set_transform(Vector2.ZERO)
+					else:
+						var v := "a" if int(b.id) % 2 else "b"
+						var part: Dictionary = art().rooms[Numbers.part_of(b.type) + "-" + v]
+						_crop(on, part.shell, at(Layout.room_column(b), b.l) - Vector2(0, 96), tint)
 				_outline(on, b.c, b.l, z.x, z.y, edge)
-				if z.x == 4:
+				if drafting and b.room != "":
+					_outline(on, Layout.room_column(b), b.l, 2, 2, edge)
+				elif z.x == 4:
 					_outline(on, b.c + 1, b.l + 1, 2, 1, edge)
 		"room":
 			var b := layout.building(s.id).duplicate()
 			b.room = s.side
-			_crop(on, art().rooms["side-room-a"].shell, at(Layout.room_column(b), b.l) - Vector2(0, 96), tint)
+			var v := "a" if not drafting or int(b.id) % 2 else "b"
+			var origin := at(Layout.room_column(b), b.l) - Vector2(0, 96)
+			_crop(on, art().rooms["side-room-" + v].shell, origin, tint)
+			if drafting and b.part:
+				_crop(on, art().rooms[Numbers.part_of(b.type) + "-" + v].shell, origin, tint)
 			_outline(on, Layout.room_column(b), b.l, 2, 2, edge)
 		"take":
 			_ghost_take(on, s)

@@ -5,7 +5,11 @@ extends Node2D
 
 var city: City
 var plan: Plan            ## while building, otherwise null
-var hand := Hand.new()
+var architect := Architect.new()
+var classic := Hand.new()
+var hand: Hand = architect
+var trial := false
+var trial_size := 3
 var chosen := 0           ## the building whose panel is open
 var looked_at := -1       ## the specialist one looks at
 var report := {}
@@ -48,6 +52,7 @@ func _new_seed() -> int:
 func refresh() -> void:
 	then = city.after(plan) if plan else city
 	outlook = then.forecast()
+	view.drafting = hand == architect
 	view.refresh(city, plan, then)
 	view.choose(chosen)
 	view.set_see_through(plan != null and hand.tool in ["pier", "take", "floor"])
@@ -57,8 +62,54 @@ func refresh() -> void:
 # --- What the buttons do ---
 
 func new_city() -> void:
+	trial = false
 	_enter(City.found(_new_seed()))
 	save_game(0)
+
+
+## Both builders can edit the very same Plan. No changes to the seed, clock,
+## camera, city, stock or history when switching hands.
+func switch_builder() -> void:
+	var tool := hand.tool
+	var kind := hand.type
+	hand.take_up("")
+	hand = classic if hand == architect else architect
+	hand.take_up(tool if tool != "route" else "", kind)
+	_clear_aim()
+	refresh()
+
+
+func start_trial(count := 3) -> void:
+	trial = true
+	trial_size = count
+	var c := Trial.make(count)
+	_camera.position = Vector2(836, 470)
+	_camera.zoom = Vector2.ONE * _least_zoom()
+	_enter(c)
+	if count == 3:
+		open_plan()
+		take_tool("building", "archive")
+
+
+func return_to_title() -> void:
+	trial = false
+	_enter(City.found(_new_seed()))
+	at_title = true
+	_camera.position = Vector2(836, 470)
+	_camera.zoom = Vector2.ONE * _least_zoom()
+	refresh()
+
+
+func pick_tab(index: int) -> void:
+	architect.tab = index
+	take_tool(["building", "floor", "route", "move"][index], "archive" if index == 0 else "")
+
+
+func _clear_aim() -> void:
+	_aimed = {}
+	_last_cell = Vector3i.MAX
+	view.set_ghost({})
+	screen.point("", _mouse, false)
 
 
 func _enter(c: City) -> void:
@@ -69,6 +120,8 @@ func _enter(c: City) -> void:
 	looked_at = -1
 	report = {}
 	menu_open = false
+	view_only = false
+	trouble = ""
 	at_title = false
 	view.sky.begin_shift(c.shift, false)
 	_aim(Vector2.ZERO, true)
@@ -77,6 +130,8 @@ func _enter(c: City) -> void:
 
 func toggle_menu() -> void:
 	menu_open = not menu_open
+	hand.release()
+	_clear_aim()
 	screen.refresh()
 
 
@@ -127,14 +182,18 @@ func open_plan() -> void:
 
 func take_tool(tool: String, type: String) -> void:
 	hand.take_up(tool, type)
-	_aim(Vector2.ZERO, true)
+	_clear_aim()
 	refresh()
 
 
-func undo() -> void:
+func undo(forward := false) -> void:
 	if plan:
-		plan.undo()
-		_aim(Vector2.ZERO, true)
+		if forward:
+			plan.redo()
+		else:
+			plan.undo()
+		hand.take_up(hand.tool, hand.type)
+		_clear_aim()
 		refresh()
 
 
@@ -146,7 +205,7 @@ func close_plan() -> void:
 
 
 func confirm_plan() -> void:
-	if plan and plan.changed() and city.confirm(plan):
+	if plan and architect.tracing.is_empty() and plan.changed() and city.confirm(plan):
 		close_plan()
 		save_game(0)
 
@@ -154,7 +213,10 @@ func confirm_plan() -> void:
 # --- Mouse and keys ---
 
 func _unhandled_input(e: InputEvent) -> void:
-	if at_title:
+	if menu_open and e is InputEventKey and e.pressed and e.keycode == KEY_ESCAPE:
+		toggle_menu()
+		return
+	if at_title or menu_open:
 		return
 	if e is InputEventMouse:
 		_mouse = e.position
@@ -214,6 +276,10 @@ func _draw_with(pressed: bool) -> void:
 		var b := plan.now.building_at(Vector2i(_slot().floor()))
 		hand.held = b.id if b else 0
 		screen.refresh()
+		_aim(_slot(), true)
+		return
+	if hand == architect:
+		_place_preview(false)
 		return
 	if _aimed and _aimed.stroke and not _aimed.problem:
 		plan.draw(_aimed.stroke)
@@ -223,9 +289,23 @@ func _draw_with(pressed: bool) -> void:
 	_aim(_slot(), true)
 
 
+func _place_preview(by_key: bool) -> void:
+	if not plan or hand != architect:
+		return
+	if by_key and not architect.tracing:
+		return
+	if by_key:
+		_aimed = architect.aim(_slot(), plan)
+	if architect.place(plan, _aimed, by_key):
+		refresh()
+		_clear_aim()
+		if architect.tracing:
+			_aim(_slot(), true)
+
+
 ## Finds out what the hand would do here, and shows it.
 func _aim(at: Vector2, anew := false) -> void:
-	if plan == null or hand.tool == "":
+	if plan == null or hand.tool == "" or menu_open:
 		if _aimed or anew:
 			_aimed = {}
 			view.set_ghost({})
@@ -237,6 +317,9 @@ func _aim(at: Vector2, anew := false) -> void:
 		_last_cell = fine
 		_aimed = hand.aim(at, plan)
 		view.set_ghost(_aimed)
+	if hand == architect:
+		screen.describe(_aimed, _mouse)
+		return
 	var words := ""
 	if _aimed.stroke:
 		if hand.tool == "part" and not _aimed.problem and _aimed.iron > 0:
@@ -259,6 +342,25 @@ func _aim(at: Vector2, anew := false) -> void:
 
 
 func _key(e: InputEventKey) -> void:
+	if e.keycode == KEY_F6:
+		switch_builder()
+		return
+	if plan and hand == architect:
+		match e.keycode:
+			KEY_SPACE:
+				_place_preview(true)
+				return
+			KEY_1, KEY_2, KEY_3, KEY_4:
+				pick_tab(e.keycode - KEY_1)
+				return
+			KEY_Y:
+				if e.ctrl_pressed or e.meta_pressed:
+					undo(true)
+				return
+			KEY_ESCAPE:
+				if architect.tracing:
+					take_tool(hand.tool, hand.type)
+					return
 	match e.keycode:
 		KEY_SPACE: end_shift()
 		KEY_B: open_plan()
@@ -268,7 +370,7 @@ func _key(e: InputEventKey) -> void:
 			_aim(_slot(), true)
 		KEY_Z:
 			if e.ctrl_pressed or e.meta_pressed:
-				undo()
+				undo(e.shift_pressed and hand == architect)
 		KEY_H:
 			view_only = not view_only
 			screen.refresh()
@@ -296,6 +398,18 @@ func _process(delta: float) -> void:
 	view.sky.runs = not at_title and not menu_open
 	if at_title or menu_open:
 		return
+	# A release over the dock does not reach _unhandled_input. Cancel the drag
+	# and its preview, leaving a pinned tracing available for the next click.
+	if plan and get_viewport().gui_get_hovered_control() != null:
+		if not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+			hand.release()
+		if not Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) and not Input.is_mouse_button_pressed(MOUSE_BUTTON_MIDDLE):
+			_pan = false
+		if _aimed:
+			if architect.tracing:
+				screen.point("", _mouse, false)
+			else:
+				_clear_aim()
 	var go := Vector2(
 		float(Input.is_key_pressed(KEY_D) or Input.is_key_pressed(KEY_RIGHT)) - float(Input.is_key_pressed(KEY_A) or Input.is_key_pressed(KEY_LEFT)),
 		float(Input.is_key_pressed(KEY_S) or Input.is_key_pressed(KEY_DOWN)) - float(Input.is_key_pressed(KEY_W) or Input.is_key_pressed(KEY_UP)))
@@ -314,8 +428,9 @@ func _least_zoom() -> float:
 func _clamp_camera() -> void:
 	_camera.zoom = Vector2.ONE * maxf(_camera.zoom.x, _least_zoom())
 	var half := get_viewport_rect().size / 2 / _camera.zoom
-	var left := -576.0 - (576.0 if city.layout.west > 2 else 0.0) - (576.0 if city.layout.west > 4 else 0.0)
-	var right := 2248.0 + (576.0 if city.layout.east > 2 else 0.0) + (576.0 if city.layout.east > 4 else 0.0)
+	var layout := plan.now if plan else city.layout
+	var left := -576.0 - (576.0 if layout.west > 2 else 0.0) - (576.0 if layout.west > 4 else 0.0)
+	var right := 2248.0 + (576.0 if layout.east > 2 else 0.0) + (576.0 if layout.east > 4 else 0.0)
 	_camera.position.x = clampf(_camera.position.x, left + half.x, right - half.x)
 	_camera.position.y = clampf(_camera.position.y, half.y, 941 - half.y)
 
@@ -327,6 +442,8 @@ func save_name(save: Dictionary) -> String:
 
 
 func save_game(place: int) -> void:
+	if trial:
+		return
 	if Saves.write(place, city.data()):
 		trouble = ""
 	else:
@@ -343,4 +460,5 @@ func save_game(place: int) -> void:
 func load_game(place: int) -> void:
 	var save := Saves.read(place)
 	if save.state == "good":
+		trial = false
 		_enter(City.from_data(save.data))

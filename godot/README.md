@@ -1,5 +1,24 @@
 # The game in Godot: the home base
 
+## Architect comparison branch
+
+Open the project in Godot 4.8 and play the main scene. **Try both builders** opens a temporary city with the Archive selected. The **12 buildings** and **21 buildings** buttons open the project's growth examples. Press **B** there to edit them. Each trial starts with 600 iron and 600 food. Menu lets you restart the same trial or return to the title. Saving is off in trials. New city uses the regular starting economy and separate saves in `IntoTheVoid-Architect`.
+
+**F6** or the button at the top switches between Architect and Classic on the same live city. Classic uses the original building hand, palette and frontage rules from `d9620f5`. Switching keeps drawn pieces, the camera, costs and history. It releases a pending sketch or move. Both modes use the same structure, reachability, prices, simulation and save format. This is a comparison build. No migration of existing saves is required.
+
+### Try the same construction in both modes
+
+1. In Architect, point at the gap between the Glasshouse and Mask House on the left, halfway between levels 3 and 6. Look for an Archive above a four-slot floor with two piers. **R** changes the proposed spacing when there is another arrangement.
+2. Click to pin the sketch. This draws nothing yet. Click each highlighted piece or tap **Space** once per piece. The four strokes total 42 iron. **Esc** drops the remaining guide while keeping drawn pieces.
+3. Press **3** and point at the disconnected Archive. **R** cycles through legal single links. Click the first lift to bring the total to 54 iron. Previewing a removal also shows buildings that would lose access.
+4. Try **Ctrl+Z** and **Ctrl+Y** in Architect. Switch with **F6** to inspect the same plan in Classic. **Enter** pays once. To build it from scratch in Classic, restart the trial there and draw the two piers in columns 4 and 7, a floor at level 3 from 4 through 7, the Archive and a lift at line 4.
+
+Architect offers four groups. **1** selects buildings, **2** structure, **3** connections and **4** changes. Drag a floor across empty space to preview its supports. You can also draw every part by hand. The guide solves one floor at a time. If there are no usable pier heads within three levels, build a supporting level first. Find a link searches for one connecting piece on the selected terrace. Longer paths can be built manually.
+
+The support search is in `rules/terrace.gd`, the links in `rules/links.gd`, the control flow in `view/architect.gd` and the temporary examples in `rules/trial.gd`. The latter follows `art/source/weighhouse-parts/layout/growth.json` with the same ground-floor Workshop substitution as the existing checks. Architect draws stepped edges at occupied frontages. It shares the saved wall history of decision 109 with Classic.
+
+Run both `godot --headless --path godot --script res://tools/check.gd` and `godot --headless --path godot --script res://tools/check_architect.gd` after import.
+
 The first playable base (104), built from [`docs/BASE-RULES.md`](../docs/BASE-RULES.md): the city, the grid, food and iron, shifts, and generated specialists. **No expeditions yet.**
 
 ## Play it from here

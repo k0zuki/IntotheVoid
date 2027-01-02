@@ -8,6 +8,7 @@ var now: Layout           ## the city as it would be
 var game_seed := 0
 var built := {}           ## how many of each kind were ever built
 var _before: Array[Layout] = []
+var _after: Array[Layout] = []
 
 
 static func open(city: City) -> Plan:
@@ -25,7 +26,22 @@ func changed() -> bool:
 
 func undo() -> void:
 	if _before:
+		_after.append(now)
 		now = _before.pop_back()
+
+
+func can_redo() -> bool:
+	return not _after.is_empty()
+
+
+func redo() -> void:
+	if _after:
+		_before.append(now)
+		now = _after.pop_back()
+
+
+func steps() -> int:
+	return _before.size()
 
 
 ## Tries a stroke. Returns {layout, problem}. The plan itself stays as it is.
@@ -43,6 +59,7 @@ func attempt(stroke: Dictionary) -> Dictionary:
 func draw(stroke: Dictionary) -> Dictionary:
 	var a := attempt(stroke)
 	if not a.problem:
+		_after.clear()
 		_before.append(now)
 		now = a.layout
 	return a.problem

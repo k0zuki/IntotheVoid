@@ -48,6 +48,12 @@ class PartPicture extends Control:
 		var fit := minf(size.x / wide.x, size.y / wide.y)
 		draw_set_transform((size - wide * fit) / 2, 0, Vector2.ONE * fit)
 		match tool:
+			"route":
+				var path := PackedVector2Array([Vector2(7, 37), Vector2(38, 37), Vector2(61, 11), Vector2(90, 11)])
+				draw_polyline(path, Look.GOOD, 3.5, true)
+				for pt in path:
+					draw_circle(pt, 5, Look.GOLD)
+					draw_circle(pt, 2, Look.NIGHT)
 			"pier":
 				t.call("parts/pier-shaft", Rect2(24, 48, 48, 36))
 				t.call("parts/pier-foot", Rect2(24, 83, 48, 21))
@@ -107,6 +113,7 @@ func _ready() -> void:
 	_tip.add_theme_stylebox_override("panel", Look.box(Color(Look.NIGHT, 0.95), Look.EDGE, 7))
 	_tip.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_tip_label = Look.label("", 17, Look.CREAM, true)
+	_tip_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_tip.add_child(_tip_label)
 	_tip.hide()
 	add_child(_tip)
@@ -129,7 +136,10 @@ func refresh() -> void:
 		return
 	_top_bar()
 	if game.plan:
-		_build_dock()
+		if game.hand == game.architect:
+			_architect_dock()
+		else:
+			_build_dock()
 	else:
 		_dock()
 		if game.chosen:
@@ -158,6 +168,37 @@ func point(text: String, where: Vector2, wrong: bool) -> void:
 	_tip.reset_size()
 	var size := _root.size
 	_tip.position = Vector2(minf(where.x + 20, size.x - _tip.size.x - 8), maxf(where.y - _tip.size.y - 14, 70))
+
+
+func describe(o: Dictionary, where: Vector2) -> void:
+	if not o or not o.stroke:
+		point(o.get("note", ""), where, false)
+		return
+	var description := Architect.name_of(o.stroke)
+	if o.stroke.do == "building":
+		var size := Numbers.building(o.stroke.type)
+		var edge := game.get_viewport().get_canvas_transform() * CityView.at(o.stroke.c + size.w, o.stroke.l)
+		where.x = maxf(edge.x, where.x)
+	if o.problem:
+		point(description + "   /   " + o.problem.why, where, true)
+		return
+	var cost: String = "%d iron" % o.iron if o.iron > 0 else "%d iron back" % -o.iron if o.iron < 0 else "Free"
+	var note: String = o.get("note", "")
+	if o.get("sketch"):
+		description = "Sketch   /   " + description
+		note = "Click to pin %d pieces" % o.trace.size()
+		if not o.has_way:
+			note += "   ·   Needs access"
+	elif o.get("pinned"):
+		note = "Click to place" if o.active else "Space to place"
+	elif o.get("lost"):
+		note = "No street access   ·   %d" % o.lost.size()
+	elif o.get("connected"):
+		note += ("   ·   " if note else "") + "Connects %d" % o.connected.size()
+	var due: int = game.plan.iron() + o.iron - game.city.stock("iron")
+	if due > 0:
+		cost += "   ·   %d short" % due
+	point(description + "   /   " + cost + ("\n" + note if note else ""), where, due > 0)
 
 
 func _panel(content: Control, preset: int, offset: Vector2, pad := 14) -> PanelContainer:
@@ -190,6 +231,10 @@ func _top_bar() -> void:
 		"Everything makes %d percent less food and iron. Each new building adds 2. The clouds rise with it." % c.danger))
 	things.append(_meter("Purpose", c.purpose, 10, Look.GOLD,
 		"Without expeditions nothing could fill it again, so in this version it stands still."))
+	if game.trial:
+		things.append(Look.label("TRIAL", 15, Look.GOOD, true))
+	things.append(Look.button("Architect   F6" if game.hand == game.architect else "Classic   F6",
+		game.switch_builder, true, "Compare builders on this same plan. F6 changes the controls and view.", 17))
 	things.append(Look.button("Menu", game.toggle_menu))
 	bar.add_child(Look.row(things, 22))
 	_root.add_child(bar)
@@ -325,6 +370,109 @@ static func _looks(who: Dictionary) -> String:
 
 
 # --- Building ---
+
+func _architect_dock() -> void:
+	var a := game.architect
+	var p := game.plan
+	var bill := p.iron()
+	var left := game.city.stock("iron") - bill
+	var tabs := Look.column([], 4)
+	var names := ["Buildings", "Structure", "Connections", "Changes"]
+	for i in names.size():
+		var tab := Look.button("%d    %s" % [i + 1, names[i]], game.pick_tab.bind(i), true, "", 17)
+		tab.alignment = HORIZONTAL_ALIGNMENT_LEFT
+		tab.custom_minimum_size.x = 161
+		if i == a.tab:
+			Look.golden(tab)
+		tabs.add_child(tab)
+	var hint := a.hint()
+	var ink := Look.GOLD
+	if not a.tracing and a.tool == "building":
+		if p.now.with_way().size() < p.now.buildings.size():
+			hint = "A building needs access. Press 3 and point at it to compare possible connections."
+		elif game.trial and p.now.buildings.size() == 3 and a.type == "archive" and not p.changed():
+			hint = "Aim between levels 3 and 6 above the gap on the left. Click to pin the Archive. R adjusts pier spacing before pinning."
+	if p.ends_the_city():
+		hint = "The city will fall. Nobody would live here."
+		ink = Look.BAD
+	elif game.outlook.short:
+		hint = _hunger(game.outlook)
+		ink = Look.BAD
+	var cards := Look.row([], 9)
+	if a.tracing:
+		var step: Dictionary = a.tracing[0]
+		var list := Look.column([Look.label("TRACING     /     %d PIECES LEFT" % a.tracing.size(), 16, Look.GOOD, true),
+			Look.label(Architect.name_of(step), 30, Look.CREAM, false, true)], 3)
+		var queue := PackedStringArray()
+		for s: Dictionary in a.tracing.slice(1, 5):
+			queue.append(Architect.name_of(s))
+		if queue:
+			list.add_child(Look.label("Then    " + "   →   ".join(queue), 17, Look.DIM))
+		cards.add_child(list)
+		cards.add_child(Look.space())
+		var price: int = a.aim(Vector2.ZERO, p).iron
+		var put := Look.golden(Look.button("Place for %d iron    Space" % price, game._place_preview.bind(true)))
+		var stop := Look.button("Release tracing    Esc", game.take_tool.bind(a.tool, a.type))
+		var actions := Look.column([put, stop], 6)
+		actions.alignment = BoxContainer.ALIGNMENT_CENTER
+		cards.add_child(actions)
+	elif a.tab == 0:
+		for type: String in Numbers.all().buildings:
+			var n := Numbers.building(type)
+			var pic := HousePicture.new()
+			pic.key = "%s-%s" % [type, p.next_variant(type)]
+			var price := Layout.building_price(type, p.now.count(type))
+			cards.add_child(_card(pic, n.name, "%d × %d    ·    %d iron" % [n.w, n.h, price],
+				n.does, "building", type))
+	else:
+		var groups := [[], [0, 1, 6], [-1, 5, 3, 4, 2], [9, 7, 8, 10]]
+		for j: int in groups[a.tab]:
+			var t: Array = TOOLS[j] if j >= 0 else ["route", "", "Find a link", "R to cycle", "Preview a single piece that reconnects a terrace."]
+			var pic := PartPicture.new()
+			pic.tool = t[0]
+			pic.kind = t[1]
+			var cost: String = t[3]
+			if j == 6:
+				cost = "W %d   /   E %d iron" % [Layout.street_price(p.now.west), Layout.street_price(p.now.east)]
+			cards.add_child(_card(pic, t[2], cost, t[4], t[0], t[1]))
+	cards.custom_minimum_size.y = 121
+	var help := Look.label(hint, 17, ink, true)
+	help.clip_text = true
+	help.tooltip_text = hint
+	help.mouse_filter = Control.MOUSE_FILTER_PASS
+	var center := Look.column([cards, help], 8)
+	center.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	center.alignment = BoxContainer.ALIGNMENT_CENTER
+	var history := Look.row([Look.button("Undo", game.undo, p.changed(), "Ctrl+Z", 17),
+		Look.button("Redo", game.undo.bind(true), p.can_redo(), "Ctrl+Y", 17),
+		Look.button("Discard" if p.changed() else "Close", game.close_plan, true, "Leave the city untouched.", 17)], 6)
+	for control: Control in history.get_children():
+		control.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var pay := Look.golden(Look.button("Build plan      Enter", game.confirm_plan,
+		p.changed() and left >= 0 and not a.tracing, "Pay once for every drawn piece.", 20))
+	var total := "%d iron" % bill if bill >= 0 else "%d back" % -bill
+	var expense := "%d left" % left if left >= 0 else "%d short" % -left
+	var stats := "%d strokes    ·    +%d Danger" % [p.steps(), p.danger()]
+	var meal := game.then.stock("food") - game.city.stock("food")
+	if meal:
+		stats += "    ·    %s food" % Look.signed(meal)
+	var summary := Look.column([Look.row([Look.label(total, 23, Look.CREAM, true), Look.space(),
+		Look.label(expense, 19, Look.GOOD if left >= 0 else Look.BAD, true)]),
+		Look.label(stats, 16, Look.DIM), pay, history], 5)
+	summary.custom_minimum_size.x = 282
+	summary.alignment = BoxContainer.ALIGNMENT_CENTER
+	_dock_panel(Look.row([tabs, center, summary], 22))
+
+
+func _card(pic: Control, title: String, cost: String, tip: String, tool: String, kind: String) -> Button:
+	var active := game.hand.tool == tool and game.hand.type == kind
+	var b := _picture_button(pic, title, cost, tip, 74, game.take_tool.bind(tool, kind), active)
+	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	b.custom_minimum_size.x = 128
+	b.add_theme_stylebox_override("normal", Look.box(Color("231f2b"), Color("51404a"), 6))
+	b.add_theme_stylebox_override("pressed", Look.box(Color("483139"), Look.GOLD, 6, 2))
+	return b
+
 
 func _build_dock() -> void:
 	var plan := game.plan
@@ -568,7 +716,11 @@ func _newcomer() -> void:
 
 func _title() -> void:
 	var things: Array = [Look.label("Into the Void", 62, Look.GOLD, false, true),
-		Look.label("The home base", 24, Look.CREAM)]
+		Look.label("The Weighhouse   /   Construction", 21, Look.CREAM),
+		Look.golden(Look.button("Try both builders", game.start_trial, true, "Fixed city with 600 iron. No saves.", 23)),
+		Look.row([Look.button("12 buildings", game.start_trial.bind(12)), Look.button("21 buildings", game.start_trial.bind(21))], 12),
+		Look.label("F6 switches builders on the same plan.", 17, Look.DIM),
+		Look.label("600 iron    ·    Trial progress is temporary", 16, Look.DIM)]
 	var last := Saves.read(0)
 	if last.state == "good":
 		things.append(Look.golden(Look.button("Go on", game.load_game.bind(0), true, "", 22)))
@@ -585,6 +737,13 @@ func _title() -> void:
 
 func _menu() -> void:
 	var things: Array = [Look.label("Menu", 34, Look.GOLD, false, true)]
+	if game.trial:
+		things.append(Look.wrapped("Construction trial   ·   Saving is off. Restart to return to the same %d buildings with 600 iron." % game.trial_size, 420, 19))
+		things.append(Look.button("Restart trial", game.start_trial.bind(game.trial_size)))
+		things.append(Look.button("Return to title", game.return_to_title))
+		things.append(Look.button("Resume", game.toggle_menu))
+		_question(Look.column(things, 12))
+		return
 	for i in range(1, 4):
 		var save := Saves.read(i)
 		var words := "Place %d is empty" % i
@@ -600,6 +759,7 @@ func _menu() -> void:
 	things.append(Look.wrapped("The game also saves by itself after every shift and every plan.", 440, 16))
 	things.append(Look.wrapped("Wheel: closer and further. Right button or W A S D: move the view. H: hide everything and look at the city.", 440, 16))
 	things.append(Look.row([Look.button("New city", game.new_city), Look.space(), Look.button("Back", game.toggle_menu)]))
+	things.append(Look.button("Return to title", game.return_to_title, game.plan == null, "Save first to keep your changes."))
 	_question(Look.column(things, 12))
 
 
