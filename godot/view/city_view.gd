@@ -25,10 +25,18 @@ var _time := 0.0
 var _way := {}
 var _reached := {}
 var _glow: Array[CanvasItem] = []
-var _clouds: Node2D
-var _scenery: Node2D
+var sky := Landscape.new()
+var _trim := Trim.new()
+var _wheels: Painter
+var _stone := _material(1.0)   ## the light of the hour; lit openings keep their own
+var _dark := _material(0.0)    ## the same for what nobody lights
 var _street: Node2D
-var _arches: Painter
+var _back: Painter             ## what the picture adds behind, and in front
+var _front: Painter
+var _smoke: Painter
+var _gate_back: Painter
+var _gate_front: Painter
+var _stairs: Painter
 var _piers: Painter
 var _floors: Painter
 var _grid: Painter
@@ -37,15 +45,6 @@ var _lifts: Painter
 var _marks: Painter
 var _ghost: Painter
 var _movers: Array = []
-
-
-## A node that paints through a function.
-class Painter extends Node2D:
-	var paint: Callable
-	func _init(p: Callable) -> void:
-		paint = p
-	func _draw() -> void:
-		paint.call(self)
 
 
 static func art() -> Dictionary:
@@ -70,32 +69,72 @@ static func grid(p: Vector2) -> Vector2:
 	return Vector2((p.x - ORIGIN_X) / CELL, (STREET_Y - p.y) / CELL)
 
 
+static func _material(glows: float, slit := Vector2(-1, -1)) -> ShaderMaterial:
+	var m := ShaderMaterial.new()
+	m.shader = load("res://view/stone.gdshader")
+	m.set_shader_parameter("glows", glows)
+	m.set_shader_parameter("slit", slit)
+	return m
+
+
 func _ready() -> void:
-	_scenery = _add(Node2D.new())
-	_street = _add(Node2D.new())
+	_add(sky)
+	sky.stones = [_stone, _dark]
+	for a: Array in [[Vector2(838, 330), Vector2(286, 515), .62], [Vector2(838, 306), Vector2(81, 368), .87]]:
+		var light := _add(Node2D.new())
+		var aura := Painter.new(func(on: Painter) -> void:
+			on.draw_texture_rect(tex("parts/deck"), Rect2(a[0] - a[1], a[1] * 2), false, Color(1, 1, 1, a[2])))
+		aura.material = ShaderMaterial.new()
+		aura.material.shader = load("res://view/glow.gdshader")
+		light.add_child(aura)
+		_glow.append(light)
+	var gate := _material(1.0, Vector2(139, 179) / 320.0)
+	sky.stones.append(gate)
+	for f: String in ["sky/gate-dim", "sky/gate-lit"]:
+		var g := _sprite(self, f, Vector2(678, 0))
+		g.material = gate
+	_glow.append(get_child(-1))
+	_street = _built(Node2D.new())
 	var clip := Control.new()
 	clip.position = Vector2(-4000, STREET_Y)
 	clip.size = Vector2(10000, 700)
 	clip.clip_contents = true
 	clip.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_add(clip)
-	_clouds = Node2D.new()
-	clip.add_child(_clouds)
-	var stair := Node2D.new()
-	_add(stair)
+	sky.near.position.x = 4000
+	clip.add_child(sky.near)
+	var stair := _built(Node2D.new())
 	_sprite(stair, "light/stair", Vector2(516, 574))
 	_glow.append(_sprite(stair, "light/stair-glow", Vector2(516, 574)))
 	var inlay: Array = art().inlays
 	_sprite(stair, inlay[0], Vector2(inlay[1], inlay[2]))
-	_arches = _add(Painter.new(_paint_arches))
-	_piers = _add(Painter.new(_paint_piers))
-	_floors = _add(Painter.new(_paint_floors))
+	_gate_back = _built(Painter.new(func(on: Painter) -> void:
+		_trim.arms(on)
+		_trim.gate_back(on)))
+	_back = _built(Painter.new(_trim.behind))
+	_piers = _built(Painter.new(_paint_piers))
+	_floors = _built(Painter.new(_paint_floors))
 	_grid = _add(Painter.new(_paint_grid))
 	_houses = _add(Node2D.new())
-	_lifts = _add(Painter.new(_paint_lifts))
+	_front = _built(Painter.new(_trim.front))
+	_smoke = _add(Painter.new(_trim.smoke))
+	_smoke.material = _dark
+	_wheels = _built(Painter.new(func(on: Painter) -> void:
+		for w: Array in _trim.wheels():
+			Trim.wheel(on, w, _time)))
+	_gate_front = _built(Painter.new(_trim.gate_front))
+	_stairs = _built(Painter.new(func(on: Painter) -> void:
+		for s: Dictionary in layout.stairs:
+			_stair(on, s, _new_tint(base and not base.stairs.has(s)))))
+	_lifts = _built(Painter.new(_paint_lifts))
 	_marks = _add(Painter.new(_paint_marks))
 	_ghost = _add(Painter.new(_paint_ghost))
-	_make_scenery()
+
+
+## Adds something that takes the light of the hour, with all that it holds.
+func _built(n: CanvasItem) -> Node:
+	n.material = _stone
+	return _add(n)
 
 
 func _add(n: Node) -> Node:
@@ -109,19 +148,9 @@ func _sprite(parent: Node, file: String, where: Vector2, flip := false) -> Sprit
 	s.centered = false
 	s.position = where
 	s.flip_h = flip
+	s.use_parent_material = parent != self
 	parent.add_child(s)
 	return s
-
-
-func _make_scenery() -> void:
-	_sprite(_scenery, "light/sky", Vector2.ZERO)
-	for i in 3:
-		_sprite(_scenery, "light/west-horizon", Vector2(-576 * (i + 1), 0), i % 2 == 1)
-		_sprite(_scenery, "light/east-horizon", Vector2(1672 + 576 * i, 0), i % 2 == 1)
-		_sprite(_clouds, "clouds/west-bank", Vector2(-576 * (i + 1) + 4000, 0), i % 2 == 1)
-		_sprite(_clouds, "clouds/east-bank", Vector2(1672 + 576 * i + 4000, 0), i % 2 == 1)
-	_sprite(_clouds, "clouds/bank", Vector2(4000, 0))
-	_glow.append(_sprite(_scenery, "light/sky-glow", Vector2.ZERO))
 
 
 func _make_street() -> void:
@@ -160,14 +189,23 @@ func refresh(new_city: City, plan: Plan) -> void:
 	_way = layout.with_way()
 	_make_street()
 	_make_houses()
-	for p: CanvasItem in [_arches, _piers, _floors, _grid, _lifts, _marks, _ghost]:
+	var busy := {}
+	for b: Dictionary in layout.buildings:
+		if _works(b):
+			busy[b.id] = true
+	_trim.read(layout, _way, busy)
+	# While one builds, the parts that matter must be seen.
+	_back.modulate.a = 0.45 if plan else 1.0
+	for p: CanvasItem in [_front, _smoke, _gate_front, _gate_back, _wheels]:
+		p.modulate.a = 0.3 if plan else 1.0
+	for p: CanvasItem in [_gate_back, _back, _piers, _floors, _grid, _front, _smoke, _wheels, _gate_front, _stairs, _lifts, _marks, _ghost]:
 		p.queue_redraw()
 	set_mood(city.danger, city.purpose)
 
 
 ## The clouds rise with the Danger and the light fades with the Purpose (70).
 func set_mood(danger: float, purpose: float) -> void:
-	_clouds.position.y = roundf(lerpf(757, 643, clampf(danger / 100.0, 0, 1))) - STREET_Y
+	sky.near.position.y = roundf(lerpf(757, 643, clampf(danger / 100.0, 0, 1))) - STREET_Y
 	for g in _glow:
 		g.modulate.a = clampf(purpose / 10.0, 0, 1)
 
@@ -196,6 +234,8 @@ func _process(delta: float) -> void:
 			m[0].queue_redraw()
 	if layout and layout.lifts:
 		_lifts.queue_redraw()
+	if _trim.joins.west or _trim.joins.east:
+		_wheels.queue_redraw()
 
 
 # --- Buildings ---
@@ -210,12 +250,15 @@ func _make_houses() -> void:
 	for b: Dictionary in order:
 		var house := Node2D.new()
 		house.position = at(b.c, b.l)
+		house.material = _stone if _way.has(b.id) and _lived(b) else _dark
 		_houses.add_child(house)
 		var still := Painter.new(_paint_house.bind(b))
 		house.add_child(still)
 		var mover := Painter.new(_paint_mover.bind(b))
 		house.add_child(mover)
 		house.add_child(Painter.new(_paint_fitted.bind(b)))
+		for part: Node2D in house.get_children():
+			part.use_parent_material = true
 		_movers.append([mover, art().buildings[b.type + "-" + b.variant].step, 0])
 		_tint_new(house, base and (base.building(b.id).is_empty() or base.building(b.id).c != b.c or base.building(b.id).l != b.l))
 
@@ -225,7 +268,7 @@ func _lived(b: Dictionary) -> bool:
 
 
 func _works(b: Dictionary) -> bool:
-	return b.jobs.size() > 0 and _way.has(b.id)
+	return city.works(b).size() > 0 and _way.has(b.id)
 
 
 func _paint_house(on: Painter, b: Dictionary) -> void:
@@ -293,30 +336,6 @@ func _paint_fitted(on: Painter, b: Dictionary) -> void:
 
 # --- Connecting parts ---
 
-func _paint_arches(on: Painter) -> void:
-	# Where a floor reaches the edge of the wing, an arch leads to the pylon (90).
-	# It is only to be seen and carries nothing.
-	for cell: Vector2i in layout.floors:
-		var y := STREET_Y - cell.y * CELL
-		var t := (STREET_Y - y) / 480.0
-		if cell.x == Layout.WEST_LAST:
-			_arch(on, 670, lerpf(686, 758, t), y, false)
-		elif cell.x == Layout.EAST_FIRST:
-			_arch(on, lerpf(988, 915, t), 1006, y, true)
-
-
-func _arch(on: Painter, x0: float, x1: float, y: float, flip: bool) -> void:
-	if x1 - x0 < 30:
-		return
-	var t := tex("parts/landing-arch")
-	var w := x1 - x0 + 24
-	var h := w * 0.66
-	var r := Rect2(x0 - 20, y - h * 0.36, w, h)
-	if flip:
-		r = Rect2(x1 + 20 - w, r.position.y, -w, h)   # a negative width mirrors it
-	on.draw_texture_rect(t, r, false)
-
-
 func _paint_piers(on: Painter) -> void:
 	for p: Dictionary in layout.piers:
 		_pier(on, p, _new_tint(base and not base.piers.has(p)))
@@ -341,8 +360,6 @@ func _paint_floors(on: Painter) -> void:
 		_floor(on, cell, _new_tint(base and not base.floors.has(cell)))
 	for b: Dictionary in layout.bridges:
 		_bridge(on, b, _new_tint(base and not base.bridges.has(b)))
-	for s: Dictionary in layout.stairs:
-		_stair(on, s, _new_tint(base and not base.stairs.has(s)))
 
 
 func _floor(on: Painter, cell: Vector2i, tint: Color) -> void:
@@ -354,11 +371,16 @@ func _bridge(on: Painter, b: Dictionary, tint: Color) -> void:
 
 
 func _stair(on: Painter, s: Dictionary, tint: Color) -> void:
+	var i := 0
 	for cell in Layout.stair_cells(s):
 		var r := Rect2(at(cell.x, cell.y) - Vector2(0, 53), Vector2(CELL, 64))
-		if s.d < 0:
+		var east := Layout.flight_rises(s, i)
+		if not east:
 			r.size.x = -CELL   # mirrored
+		if s.d == 0 and i < s.h - 1:   # a landing where it turns
+			on.draw_texture_rect(tex("parts/deck"), Rect2(at(cell.x, cell.y + 1) + Vector2(34 if east else -2, 0), Vector2(16, 6)), false, tint)
 		on.draw_texture_rect(tex("parts/stair"), r, false, tint)
+		i += 1
 
 
 func _paint_lifts(on: Painter) -> void:
@@ -426,11 +448,11 @@ func _paint_marks(on: Painter) -> void:
 			_sign(on, at(b.c + s.x / 2.0, b.l + s.y * 0.5), "No way yet")
 
 
-func _sign(on: Painter, where: Vector2, text: String) -> void:
+func _sign(on: Painter, where: Vector2, text: String, color := WRONG) -> void:
 	var font := Look.font(true)
 	var w := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, 14).x
 	on.draw_rect(Rect2(where - Vector2(w / 2 + 6, 15), Vector2(w + 12, 21)), Color(0.09, 0.08, 0.12, 0.9))
-	on.draw_string(font, where - Vector2(w / 2, 0), text, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, WRONG)
+	on.draw_string(font, where - Vector2(w / 2, 0), text, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, color)
 
 
 func _paint_ghost(on: Painter) -> void:
@@ -452,6 +474,7 @@ func _paint_ghost(on: Painter) -> void:
 				moved.l = s.l
 				_outline(on, Layout.room_column(moved), s.l, 2, 2, edge)
 		"pier":
+			_reach(on, s)
 			_pier(on, s, tint)
 			_outline(on, s.c, s.a, 1, s.b - s.a, edge)
 		"floor":
@@ -489,6 +512,28 @@ func _paint_ghost(on: Painter) -> void:
 			_ghost_take(on, s)
 	for cell: Vector2i in ghost.problem.get("cells", []):
 		on.draw_rect(Rect2(at(cell.x, cell.y + 1), Vector2(CELL, CELL)).grow(-2), Color(WRONG, 0.35))
+
+
+## How far a floor on this pier could go, and how far the next piers of its height are (106).
+func _reach(on: Painter, p: Dictionary) -> void:
+	var far: int = Numbers.all().pier.apart
+	var me := at(p.c + .5, p.b)
+	on.draw_dashed_line(at(maxi(p.c - far, layout.first_column()) + .5, p.b), at(mini(p.c + far, layout.last_column()) + .5, p.b), Color(GOOD, .8), 2, 8)
+	for side: int in [-1, 1]:
+		var best := 99
+		for q: Dictionary in layout.piers:
+			if q.b == p.b and signi(q.c - p.c) == side and layout.in_wing(q.c) and (q.c < Layout.GATE) == (p.c < Layout.GATE):
+				best = mini(best, absi(q.c - p.c))
+		if best == 99:
+			for c: int in [p.c + side * far]:
+				if layout.in_wing(c) and (c < Layout.GATE) == (p.c < Layout.GATE):
+					on.draw_rect(Rect2(at(c, p.b), Vector2(CELL, CELL)), Color(GOOD, .5), false, 1.5)
+			continue
+		var color := GOOD if best <= far else WRONG
+		var other := me + Vector2(side * best * CELL, 0)
+		on.draw_line(me, other, color, 3)
+		on.draw_circle(other, 5, color)
+		_sign(on, (me + other) / 2 + Vector2(0, 24), "%d slots: a floor fits" % best if best <= far else "%d slots: too wide, one more pier between" % best, color)
 
 
 func _ghost_house(on: Painter, type: String, v: String, c: int, l: int, tint: Color, edge: Color) -> void:

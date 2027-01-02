@@ -1,9 +1,9 @@
 {
  "start": {"food": 30, "iron": 0, "lore": 20, "danger": 0, "purpose": 10, "people": 3,
   "buildings": [
-   {"type": "glasshouse", "c": 0, "l": 0, "jobs": ["grow"]},
+   {"type": "glasshouse", "c": 0, "l": 0, "jobs": []},
    {"type": "mask-house", "c": 8, "l": 0, "jobs": []},
-   {"type": "foundry", "c": 19, "l": 0, "jobs": ["smelt"]}
+   {"type": "foundry", "c": 19, "l": 0, "jobs": []}
   ]},
  "only_this_build": {
   "purpose_stands_still": true,
@@ -19,15 +19,15 @@
   "hinge-house": {"name": "Hinge House", "w": 2, "h": 3, "iron": 30, "does": "Lends its room to a neighbour"}
  },
  "jobs": {
-  "grow": {"name": "Grow food", "crews": 2, "food": 50},
-  "bed": {"name": "Tend the small bed", "crews": 1, "food": 25},
-  "smelt": {"name": "Make iron", "crews": 1, "iron": 20},
-  "new": {"name": "Make somebody new", "crews": 1, "shifts": 3, "cost": {"food": 20}},
-  "mend": {"name": "Mend a mask", "crews": 1, "shifts": 2, "cost": {"lore": 10}},
-  "read": {"name": "Read a discovery", "crews": 1},
-  "teach": {"name": "Teach at the Academy", "crews": 1},
-  "make": {"name": "Make one thing", "crews": 1},
-  "turn": {"name": "Turn the floor", "crews": 1}
+  "grow": {"name": "Grow food", "food": 50},
+  "bed": {"name": "Tend the small bed", "food": 25},
+  "smelt": {"name": "Make iron", "iron": 12},
+  "new": {"name": "Make somebody new", "asks": true, "shifts": 3, "cost": {"food": 20}},
+  "mend": {"name": "Mend a mask", "asks": true, "shifts": 2, "cost": {"lore": 10}},
+  "read": {"name": "Read a discovery"},
+  "teach": {"name": "Teach at the Academy"},
+  "make": {"name": "Make one thing"},
+  "turn": {"name": "Turn the floor", "asks": true}
  },
  "parts": {
   "small-bed": {"name": "Small bed", "host": "glasshouse", "iron": 10, "job": "bed"},

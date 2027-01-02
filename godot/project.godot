@@ -3,7 +3,7 @@ config_version=5
 [application]
 
 config/name="Into the Void"
-config/description="The home base: build, feed and staff the city of the Akhu"
+config/description="The home base: build and feed the city of the Akhu"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 boot_splash/bg_color=Color(0.07, 0.066, 0.1, 1)

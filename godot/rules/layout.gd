@@ -16,13 +16,15 @@ const HEIGHT := 12
 ## Half of the part of a lift that hides what is behind it, in slots. The drawn guide
 ## is twice as wide, but one can see through its edges.
 const LIFT_HALF := 0.17
+const STAIR_HALF := 0.15
 
 var west := 0          ## stretches of new street
 var east := 0
 var piers: Array = []      ## {c, a, b} in column c from level a up to level b
 var floors := {}           ## cell -> true
 var bridges: Array = []    ## {c, w, l} covers columns c to c + w - 1
-var stairs: Array = []     ## {c, l, h, d} begins in column c and climbs h towards d
+var stairs: Array = []     ## {c, l, h, d} begins in column c and climbs h towards d.
+                           ## With d = 0 it climbs to and fro above the same slot
 var lifts: Array = []      ## {g, a, b} on line g from level a to level b
 var buildings: Array = []  ## {id, type, variant, c, l, part, room, ...}
 var next_id := 1
@@ -155,10 +157,6 @@ func problem() -> Dictionary:
 		var p := _claim(used, cells_of(b) + room_cells(b))
 		if p:
 			return p
-	for s: Dictionary in stairs:
-		var p := _claim(used, stair_cells(s))
-		if p:
-			return p
 	for b: Dictionary in buildings:
 		var bare: Array = []
 		for cell in cells_of(b) + room_cells(b):
@@ -171,7 +169,7 @@ func problem() -> Dictionary:
 		if not in_wing(cell.x) or cell.y < 1 or cell.y >= HEIGHT:
 			return no("There can be no floor here.", [cell])
 		if inside.has(cell):
-			return no("A floor cannot run through a building or a stair.", [cell])
+			return no("A floor cannot run through a building.", [cell])
 	var heads := {}
 	for p: Dictionary in piers:
 		heads[Vector2i(p.c, p.b)] = true
@@ -192,15 +190,28 @@ func problem() -> Dictionary:
 			if floors.has(cell) or bridged.has(cell):
 				return no("There is already a way here.", [cell])
 			if inside.has(cell):
-				return no("A bridge cannot run through a building or a stair.", [cell])
+				return no("A bridge cannot run through a building.", [cell])
 			bridged[cell] = true
+	var steps := {}
 	for s: Dictionary in stairs:
 		if s.h < 1 or s.h > n.stair.high:
 			return no("A stair climbs at most %d levels." % n.stair.high, stair_cells(s))
+		for cell in stair_cells(s):
+			if not in_wing(cell.x):
+				return no("The Grand Void and its stair stay free." if cell.x > WEST_LAST and cell.x < EAST_FIRST
+					else "The street ends here. New street makes room.", [cell])
+			if steps.has(cell):
+				return no("There is already a stair here.", [cell])
+			steps[cell] = true
 		if not ground(s.c, s.l) and not ground(s.c - s.d, s.l):
 			return no("The foot of the stair needs street or floor.", [Vector2i(s.c, s.l)])
 		if not ground(s.c + s.h * s.d, s.l + s.h):
 			return no("The top of the stair needs floor to step onto.", [Vector2i(s.c + s.h * s.d, s.l + s.h)])
+		for b: Dictionary in buildings:
+			for cell in stair_cells(s):
+				var covered := _stair_covers(s, cell, b)
+				if covered != "":
+					return no("A stair must not cover %s of the %s." % [covered, Numbers.building(b.type).name], [cell])
 	return _lifts_problem()
 
 
@@ -218,16 +229,13 @@ func _claim(used: Dictionary, cells: Array) -> Dictionary:
 	return {}
 
 
-## Levels that lie inside a building or right above the steps of a stair.
+## Levels that lie inside a building.
 func _inside() -> Dictionary:
 	var out := {}
 	for b: Dictionary in buildings:
 		for cell in cells_of(b) + room_cells(b):
 			if cell.y > b.l:
 				out[cell] = true
-	for s: Dictionary in stairs:
-		for cell in stair_cells(s):
-			out[cell + Vector2i.DOWN] = true   # DOWN is +1, which is one level up here
 	return out
 
 
@@ -278,7 +286,7 @@ func _floors_problem(heads: Dictionary) -> Dictionary:
 			return no("A floor reaches only %d slot beyond its last pier." % n.beyond, loose)
 		for i in range(1, carried.size()):
 			if carried[i] - carried[i - 1] > n.apart:
-				return no("Two piers may be at most %d slots apart." % n.apart,
+				return no("These two piers are %d slots apart, a floor spans %d. Put one more pier between them." % [carried[i] - carried[i - 1], n.apart],
 					block(carried[i - 1] + 1, start.y, carried[i] - carried[i - 1] - 1, 1))
 	return {}
 
@@ -315,7 +323,28 @@ func _lift_covers(f: Dictionary, b: Dictionary) -> String:
 	return ""
 
 
-## Buildings whose door lies behind the roof tip of the one below (allowed, 93).
+## Stairs run in front like the lifts, so the same holds for them. Measured along
+## the middle of the flight.
+func _stair_covers(s: Dictionary, cell: Vector2i, b: Dictionary) -> String:
+	if cell.y < b.l:   # it ends below this building
+		return ""
+	var boxes: Array = Numbers.fronts()[b.type + "-" + b.variant]
+	var rises := flight_rises(s, cell.y - s.l)
+	for i in 2:
+		var r: Array = boxes[i]
+		var box := Rect2(b.c + r[0], b.l + r[1], r[2], r[3]).grow(STAIR_HALF)
+		for k in 11:
+			if box.has_point(Vector2(cell.x + (k if rises else 10 - k) / 10.0, cell.y + k / 10.0)):
+				return ["the door", "the moving part"][i]
+	return ""
+
+
+## Does this flight climb towards the right? A straight stair turns on every level.
+static func flight_rises(s: Dictionary, i: int) -> bool:
+	return s.d > 0 or (s.d == 0 and i % 2 == 0)
+
+
+## All levels at which a lift stops.
 func levels_touched(f: Dictionary) -> Array[int]:
 	var out: Array[int] = []
 	for l in range(f.a, f.b + 1):
@@ -381,7 +410,9 @@ func with_way() -> Dictionary:
 func parts_iron() -> int:
 	var n := Numbers.all()
 	var sum: int = piers.size() * n.pier.iron + floors.size() * n.floor.iron \
-		+ bridges.size() * n.bridge.iron + stairs.size() * n.stair.iron + lifts.size() * n.lift.iron
+		+ bridges.size() * n.bridge.iron + lifts.size() * n.lift.iron
+	for s: Dictionary in stairs:
+		sum += n.stair.iron * s.h   # for each level
 	for side: int in [west, east]:
 		for i in side:
 			sum += street_price(i)

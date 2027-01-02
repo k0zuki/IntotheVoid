@@ -3,11 +3,19 @@ extends CanvasLayer
 ## Bars, panels and questions. Shows the state of the game and passes on what the
 ## player presses. It is built anew after every change, so it can never lag behind.
 
+## tool, kind, name, price, what it can do
 const TOOLS := [
-	["pier", "Pier", "2 iron"], ["floor", "Floor", "2 iron a slot"], ["bridge", "Bridge", "3 iron"],
-	["stair", "Stair", "3 iron"], ["lift", "Lift", "12 iron"], ["street", "New street", ""],
-	["part", "Added part", "10 iron"], ["room", "Side room", "10 iron"],
-	["move", "Move", "free"], ["take", "Take out", ""]]
+	["pier", "", "Pier", "2 iron", "1 to 3 levels high. Carries a floor together with a second pier, at most 4 slots away."],
+	["floor", "", "Floor", "2 a slot", "Rests on at least two piers, at most 4 slots apart. Reaches 1 slot beyond the last one."],
+	["bridge", "", "Bridge", "3 iron", "Joins two floors on the same level, across a gap of up to 3 slots."],
+	["stair", "", "Slanting stair", "3 a level", "Climbs up to 3 levels, one slot sideways on each. Runs in front of the buildings."],
+	["stair", "straight", "Straight stair", "3 a level", "Climbs up to 3 levels, to and fro above the same slot. Runs in front of the buildings."],
+	["lift", "", "Lift", "12 iron", "Climbs up to 6 levels and stops at every floor it touches. Runs in front of the buildings."],
+	["street", "", "New street", "", "4 more slots at the end of the street. Dearer further out."],
+	["part", "", "Added part", "10 iron", "A small bed for a Glasshouse, or the Academy for an Archive. It works only with a side room, or with a Hinge House beside it."],
+	["room", "", "Side room", "10 iron", "Takes up the added part of a Glasshouse or an Archive, so that both work at once. +1 Danger."],
+	["move", "", "Move", "free", "Puts a building somewhere else. Two of the same width can change places."],
+	["take", "", "Take out", "", "Parts give their iron back, buildings do not."]]
 
 ## A lit building, small, for the buttons.
 class HousePicture extends Control:
@@ -18,6 +26,66 @@ class HousePicture extends Control:
 		draw_set_transform(Vector2((size.x - a.size[0] * CityView.FINE * fit) / 2, size.y), 0, Vector2.ONE * fit)
 		for k: String in ["shell", "windows", "door", "work-light", "mechanism"]:
 			CityView._crop(self, a.layers[k], Vector2(0, -a.size[1] * CityView.FINE), Color(1.25, 1.22, 1.15))
+
+
+## A part of the city as it looks, for the buttons.
+class PartPicture extends Control:
+	var tool := ""
+	var kind := ""
+	func _init() -> void:
+		clip_contents = true
+	func _draw() -> void:
+		var bright := Color(2.3, 2.1, 1.8)   # so that dark masonry can be told from the dark button
+		var t := func(f: String, r: Rect2, c := Color(1.35, 1.3, 1.22)) -> void:
+			draw_texture_rect(CityView.tex(f), r, false, c)
+		var wide := Vector2(96, 48)     # drawn on two slots by one, then fitted
+		match tool:
+			"pier", "stair": wide = Vector2(96, 104)
+			"lift": wide = Vector2(60, 70)
+			"street": wide = Vector2(200, 120)
+			"room": wide = Vector2(96, 100)
+			"bridge": wide = Vector2(150, 50)
+		var fit := minf(size.x / wide.x, size.y / wide.y)
+		draw_set_transform((size - wide * fit) / 2, 0, Vector2.ONE * fit)
+		match tool:
+			"pier":
+				t.call("parts/pier-shaft", Rect2(24, 48, 48, 36))
+				t.call("parts/pier-foot", Rect2(24, 83, 48, 21))
+				t.call("parts/pier-head", Rect2(24, 0, 48, 49))
+			"floor":
+				for x: float in [0.0, 48.0]:
+					t.call("parts/pier-head", Rect2(x, 16, 48, 32), Color(0.8, 0.78, 0.8))
+					t.call("parts/deck", Rect2(x, 9, 48, 8))
+			"bridge":
+				draw_texture_rect_region(CityView.tex("trim/landing-arch"), Rect2(0, 16, 150, 34), Rect2(45, 111, 668, 201), Color(1.35, 1.3, 1.22))
+				t.call("parts/bridge", Rect2(3, 9, 144, 16))
+			"stair":
+				for i in 2:
+					var left := (24.0 if kind == "straight" else i * 48.0)
+					t.call("parts/stair", Rect2(left, 44 - i * 48, -48 if kind == "straight" and i == 1 else 48, 64), bright)
+			"lift":
+				draw_texture_rect_region(CityView.tex("parts/lift-guide"), Rect2(13, 8, 34, 90), Rect2(0, 0, 192, 508), Color(1.35, 1.3, 1.22))
+				t.call("parts/lift-head", Rect2(12, 0, 36, 10))
+				for c: String in ["parts/lift-car", "parts/lift-car-light"]:
+					t.call(c, Rect2(15, 38, 30, 19))
+			"street":
+				t.call("street/span", Rect2(4, 0, 192, 192.0 * CityView.tex("street/span").get_height() / CityView.tex("street/span").get_width()))
+			"part", "room":
+				for k: String in ["shell", "light"]:
+					if tool == "room":
+						CityView._crop(self, CityView.art().rooms["side-room-b"][k], Vector2.ZERO)
+					CityView._crop(self, CityView.art().rooms["small-bed-b"][k], Vector2.ZERO)
+			_:
+				var line := Look.GOLD if tool == "move" else Look.BAD
+				if tool == "move":
+					draw_rect(Rect2(6, 12, 30, 28), Look.DIM, false, 2)
+					draw_rect(Rect2(62, 12, 30, 28), line, false, 2)
+					draw_line(Vector2(28, 26), Vector2(68, 26), line, 3)
+					draw_colored_polygon([Vector2(66, 19), Vector2(78, 26), Vector2(66, 33)], line)
+				else:
+					t.call("parts/deck", Rect2(24, 22, 48, 8))
+					draw_line(Vector2(32, 10), Vector2(64, 42), line, 4)
+					draw_line(Vector2(64, 10), Vector2(32, 42), line, 4)
 
 
 var game: Main
@@ -68,6 +136,8 @@ func refresh() -> void:
 			_building_panel(game.city.layout.building(game.chosen))
 		if game.report:
 			_report()
+	if game.trouble:
+		_panel(Look.label(game.trouble, 18, Look.BAD, true), Control.PRESET_CENTER_TOP, Vector2(0, 72))
 	if game.menu_open:
 		_menu()
 	elif game.city.fallen:
@@ -105,19 +175,15 @@ func _panel(content: Control, preset: int, offset: Vector2, pad := 14) -> PanelC
 
 func _top_bar() -> void:
 	var c := game.city
-	var f := c.forecast() if not game.plan else {}
+	var f := c.forecast(game.plan)
 	var bar := PanelContainer.new()
 	bar.add_theme_stylebox_override("panel", Look.box(Color(Look.NIGHT, 0.92), Color.TRANSPARENT, 9))
 	bar.set_anchors_preset(Control.PRESET_TOP_WIDE)
 	var things: Array = [Look.label("Shift %d" % c.shift, 27, Look.GOLD, false, true), _gap(8)]
-	var food_change: int = f.food - c.mouths() * Numbers.all().meal * 10 if f else 0
-	things.append(_amount("Food", c.stock("food"), Look.signed(food_change) if f else "", food_change < 0,
+	things.append(_amount("Food", c.stock("food"), "%s next shift" % Look.signed(f.food_change), f.food_change < 0,
 		"Every building with people in it eats %d food in the evening." % Numbers.all().meal))
-	things.append(_amount("Iron", c.stock("iron"), Look.signed(f.iron) if f else "", false, "Pays for everything you build."))
+	things.append(_amount("Iron", c.stock("iron"), "%s next shift" % Look.signed(f.iron_change), false, "Pays for everything you build. Foundries make it."))
 	things.append(_amount("Lore", c.lore, "", false, "Mends masks, and later pays for lessons and for the Workshop."))
-	var free := c.crews_free()
-	things.append(_amount("Crews free", free, "of %d" % c.crews(), false,
-		"Every building brings one crew once it has a way to the street. Click a building to give it work."))
 	things.append(Look.space())
 	things.append(_meter("Danger", c.danger, 100, Color("b9a7d8"),
 		"Everything makes %d percent less food and iron. Each new building adds 2. The clouds rise with it." % c.danger))
@@ -178,12 +244,13 @@ func _dock() -> void:
 	var people := Look.row([], 6)
 	for i: int in Numbers.all().places:
 		people.add_child(_place(i))
-	var end := Look.golden(Look.button("End the shift", game.end_shift, not c.fallen and c.newcomer.is_empty(), "Everybody works, then everybody eats. (Space)", 24))
+	var end := Look.golden(Look.button("End the shift", game.end_shift, not c.fallen and c.newcomer.is_empty(), "Every building does its work, then everybody eats. (Space)", 24))
 	end.custom_minimum_size = Vector2(190, 64)
 	var idle := ""
-	if c.crews_free() > 0:
-		idle = "%d crew%s without work" % [c.crews_free(), "" if c.crews_free() == 1 else "s"]
-	var idle_label := Look.label(idle, 16, Look.BAD)
+	for b: Dictionary in c.layout.buildings:
+		if b.type == "mask-house" and b.home == City.LIVED and not b.jobs and c.job_blocked(b, "new") == "":
+			idle = "A Mask House is free"
+	var idle_label := Look.label(idle, 16, Look.GOLD)
 	idle_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	var right := Look.column([end, idle_label], 4)
 	right.alignment = BoxContainer.ALIGNMENT_CENTER
@@ -195,12 +262,26 @@ func _dock() -> void:
 func _place(i: int) -> Control:
 	var c := game.city
 	if i >= c.people.size():
-		var making := ""
-		if i == c.people.size():
-			for b: Dictionary in c.layout.buildings:
-				if b.work.has("new"):
-					making = "%d of %d shifts" % [b.work["new"].done, Numbers.all().jobs["new"].shifts]
-		var empty := Look.column([Look.label("Free place", 17, Look.DIM), Look.label(making, 16, Look.GOLD)], 2)
+		var coming := c.coming()
+		var k := i - c.people.size()
+		var things: Array = []
+		if k < coming.size():
+			var all: int = Numbers.all().jobs["new"].shifts
+			var steps := ProgressBar.new()
+			steps.custom_minimum_size = Vector2(130, 8)
+			steps.show_percentage = false
+			steps.max_value = all
+			steps.value = all - coming[k]
+			steps.add_theme_stylebox_override("background", Look.box(Look.STONE, Look.EDGE, 0))
+			steps.add_theme_stylebox_override("fill", Look.box(Look.GOLD, Color.TRANSPARENT, 0))
+			things = [Look.label("Somebody new", 17, Look.GOLD, true), steps,
+				Look.label("here in %d shift%s" % [coming[k], "" if coming[k] == 1 else "s"], 16, Look.CREAM)]
+		else:
+			things = [Look.label("Free place", 17, Look.DIM), Look.wrapped(_why_nobody_comes() if k == 0 else "", 160, 14)]
+		for l: Control in things:
+			if l is Label:
+				l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		var empty := Look.column(things, 4)
 		empty.alignment = BoxContainer.ALIGNMENT_CENTER
 		empty.custom_minimum_size = Vector2(170, 124)
 		return empty
@@ -216,6 +297,20 @@ func _place(i: int) -> Control:
 	return b
 
 
+func _why_nobody_comes() -> String:
+	var c := game.city
+	var houses := c.layout.buildings.filter(func(b: Dictionary) -> bool: return b.type == "mask-house" and b.home == City.LIVED)
+	if not houses:
+		return "No Mask House"
+	for b: Dictionary in houses:
+		if not c.layout.with_way().has(b.id):
+			continue
+		if b.get("rest") or b.jobs:
+			return "The Mask House was told to rest" if not b.jobs else "The Mask House is mending a mask"
+		return "The Mask House waits for food"
+	return "The Mask House has no way to the street"
+
+
 static func _looks(who: Dictionary) -> String:
 	return "%s and %s · %s mask · %s in %s · carries %s" % [Akhu.BODY[who.body], Akhu.TALL[who.height],
 		Akhu.MASK[who.mask], Akhu.OUTFIT[who.outfit], Akhu.DYE[who.dye].to_lower(), Akhu.TOOL[who.tool].to_lower()]
@@ -229,20 +324,20 @@ func _build_dock() -> void:
 	for type: String in Numbers.all().buildings:
 		houses.add_child(_house_button(type))
 	var tools := GridContainer.new()
-	tools.columns = 5
+	tools.columns = 6
 	tools.add_theme_constant_override("h_separation", 6)
 	tools.add_theme_constant_override("v_separation", 6)
 	for t: Array in TOOLS:
-		var price: String = t[2]
+		var price: String = t[3]
 		if t[0] == "street":
 			price = "%d or %d iron" % [Layout.street_price(plan.now.west), Layout.street_price(plan.now.east)]
 			if plan.now.west == plan.now.east:
 				price = "%d iron" % Layout.street_price(plan.now.west)
-		var b := Look.button(t[1] + ("\n" + price if price else ""), game.take_tool.bind(t[0], ""), true, "", 16)
-		b.toggle_mode = true
-		b.button_pressed = game.hand.tool == t[0]
-		b.custom_minimum_size = Vector2(104, 56)
-		tools.add_child(b)
+		var pic := PartPicture.new()
+		pic.tool = t[0]
+		pic.kind = t[1]
+		tools.add_child(_picture_button(pic, t[2], price, t[4], 50, game.take_tool.bind(t[0], t[1]),
+			game.hand.tool == t[0] and (t[0] != "stair" or game.hand.type == t[1])))
 	var iron := plan.iron()
 	var have := game.city.stock("iron")
 	var short := iron > have
@@ -264,27 +359,36 @@ func _build_dock() -> void:
 	ends.alignment = BoxContainer.ALIGNMENT_CENTER
 	sum.alignment = BoxContainer.ALIGNMENT_CENTER
 	var hint := Look.label(game.hand.hint() if game.hand.tool else "Choose what to draw. Build from below: first piers, then floor, then the building.", 17, Look.GOLD)
+	if plan.ends_the_city():
+		hint = Look.label("Nobody would live here any more. If you confirm this, the city falls.", 17, Look.BAD, true)
 	_dock_panel(Look.column([hint, Look.row([houses, Look.space(), tools, Look.space(), sum, ends], 12)], 6))
 
 
 func _house_button(type: String) -> Button:
 	var n := Numbers.building(type)
 	var already := game.plan.now.count(type)
-	var b := Look.button("", game.take_tool.bind("building", type), true,
-		"%s. %d slots wide, %d high.%s" % [n.does, n.w, n.h, " It waits for expeditions." if n.get("waits") else ""])
-	b.toggle_mode = true
-	b.button_pressed = game.hand.tool == "building" and game.hand.type == type
-	b.custom_minimum_size = Vector2(104, 118)
 	var pic := HousePicture.new()
 	pic.key = "%s-%s" % [type, game.plan.next_variant(type)]
-	pic.custom_minimum_size = Vector2(100, 66)
+	return _picture_button(pic, n.name, "%d iron" % Layout.building_price(type, already),
+		"%s. %d slots wide, %d high.%s" % [n.does, n.w, n.h, " It waits for expeditions." if n.get("waits") else ""],
+		100, game.take_tool.bind("building", type), game.hand.tool == "building" and game.hand.type == type)
+
+
+func _picture_button(pic: Control, called: String, price: String, tip: String, high: int, what: Callable, on: bool) -> Button:
+	var wide := 100 if high > 60 else 88
+	var b := Look.button("", what, true, tip)
+	b.toggle_mode = true
+	b.button_pressed = on
+	pic.custom_minimum_size = Vector2(wide - 8, high)
 	pic.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	var name_label := Look.label(n.name, 16, Look.CREAM, true)
-	var price := Look.label("%d iron" % Layout.building_price(type, already), 15, Look.DIM)
-	for l: Label in [name_label, price]:
+	var words: Array = [pic, Look.label(called, 15, Look.CREAM, true)]
+	if price:
+		words.append(Look.label(price, 14, Look.DIM))
+	for l: Control in words.slice(1):
 		l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	var inside := Look.column([pic, name_label, price], 0)
+	var inside := Look.column(words, -2)
 	inside.alignment = BoxContainer.ALIGNMENT_CENTER
+	b.custom_minimum_size = Vector2(wide, high + 42)
 	b.add_child(inside)
 	inside.set_anchors_preset(Control.PRESET_FULL_RECT)
 	return b
@@ -308,7 +412,7 @@ func _building_panel(b: Dictionary) -> void:
 			way and c.purpose > 0 and c.stock("food") >= price))
 	elif not way:
 		things.append(Look.wrapped("No way to the main stair. It is dark and nobody works here." if b.home == City.SHELL else
-			"Cut off. Its people cannot leave for work, but they still eat.", 340, 18, Look.BAD))
+			"Cut off from the street. Nobody works, but its people still eat.", 340, 18, Look.BAD))
 	for j in c.jobs_of(b):
 		if j == "mend" and not c.hurt():
 			continue
@@ -320,28 +424,36 @@ func _building_panel(b: Dictionary) -> void:
 		elif c.does_two(b):
 			things.append(Look.wrapped("Both can work at the same time.", 340, 16, Look.GOOD))
 		else:
-			things.append(Look.wrapped("One or the other, unless a side room or a Hinge House gives it more room.", 340, 16))
+			things.append(Look.wrapped("The added part has no room to work. Build a side room, or let a Hinge House face this building.", 340, 16))
 	if b.type == "hinge-house":
 		var pair := c.hinge_pair(b)
 		var faced := c.layout.building(b.faces)
-		if pair and faced:
+		if pair and faced in pair:
 			things.append(Look.wrapped("Its floor faces the %s on the %s, which can now do two jobs at once." % [Numbers.building(faced.type).name, "left" if faced.id == pair[0].id else "right"], 340, 16))
+		elif pair:
+			things.append(Look.wrapped("The neighbour it faced is gone. Turn its floor to lend it again.", 340, 16, Look.BAD))
 		else:
 			things.append(Look.wrapped("It needs a building 4 wide directly on each side, each with its added part inside.", 340, 16))
 	if n.get("waits"):
-		things.append(Look.wrapped("This building waits for expeditions. It can stand here and be staffed, but it makes nothing yet.", 340, 16, Color("b9a7d8")))
+		things.append(Look.wrapped("This building waits for expeditions. It can stand here, but it makes nothing yet.", 340, 16, Color("b9a7d8")))
 	_panel(Look.column(things, 9), Control.PRESET_TOP_LEFT, Vector2(16, 72))
 
 
 func _job(b: Dictionary, job: String) -> Control:
 	var c := game.city
 	var n: Dictionary = Numbers.all().jobs[job]
-	var on: bool = job in b.jobs
-	var why := c.job_blocked(b, job)
-	var gives: Array[String] = ["%d crew%s" % [n.crews, "" if n.crews == 1 else "s"]]
+	var gives: Array[String] = []
 	for k: String in ["food", "iron"]:
 		if n.has(k):
-			gives.append("+%d %s" % [roundi(c.less_danger(n[k]) / 10.0), k])
+			gives.append("+%s %s each shift" % [Look.tenths(c.less_danger(n[k])), k])
+	if not n.get("asks"):   # works by itself
+		var at_work := job in c.works(b)
+		var words := " · ".join([n.name] + gives)
+		if at_work:
+			return Look.label(words, 18, Look.GOOD, true)
+		return Look.label(words + " · stands still", 18, Look.DIM)
+	var on: bool = job in b.jobs
+	var why := c.job_blocked(b, job)
 	if n.has("shifts"):
 		gives.append("%d shifts" % n.shifts)
 		if b.work.has(job):
@@ -349,6 +461,8 @@ func _job(b: Dictionary, job: String) -> Control:
 		else:
 			for k: String in c.cost_of(b, job):
 				gives.append("costs %d %s" % [c.cost_of(b, job)[k], k])
+	else:
+		gives.append("Takes one shift")
 	var button := Look.button("%s\n%s" % [n.name, " · ".join(gives)], game.set_job.bind(b, job, not on), on or why == "", why, 18)
 	button.toggle_mode = true
 	button.set_pressed_no_signal(on)
@@ -356,7 +470,7 @@ func _job(b: Dictionary, job: String) -> Control:
 	button.custom_minimum_size = Vector2(340, 60)
 	var out := Look.column([button], 2)
 	if on:
-		out.add_child(Look.label("At work. Click to stop.", 15, Look.GOOD))
+		out.add_child(Look.label("Begun. Click to stop.", 15, Look.GOOD))
 	elif why:
 		out.add_child(Look.wrapped(why, 340, 15, Look.BAD))
 	return out
@@ -368,8 +482,8 @@ func _report() -> void:
 	var r := game.report
 	var things: Array = [Look.label("Evening of shift %d" % r.shift, 22, Look.GOLD, false, true)]
 	things.append(Look.row([
-		Look.label("Food %s, eaten %s" % [Look.signed(r.food), roundi(r.eaten / 10.0)], 18),
-		Look.label("Iron %s" % Look.signed(r.iron), 18)], 20))
+		Look.label("Food %s" % Look.signed(r.food_change), 18), Look.label("Iron %s" % Look.signed(r.iron_change), 18)], 20))
+	things.append(Look.label("The fields gave %s food, the city ate %s." % [Look.tenths(r.food), Look.tenths(r.eaten)], 16, Look.DIM))
 	for e: Dictionary in r.events:
 		things.append(Look.wrapped(e.text, 300, 17, Look.BAD if e.kind == "bad" else Look.GOOD))
 	var p := _panel(Look.column(things, 5), Control.PRESET_TOP_RIGHT, Vector2(-16, 72))
@@ -441,12 +555,16 @@ func _newcomer() -> void:
 func _title() -> void:
 	var things: Array = [Look.label("Into the Void", 62, Look.GOLD, false, true),
 		Look.label("The home base", 24, Look.CREAM)]
-	if game.has_save(0):
+	var last := Saves.read(0)
+	if last.state == "good":
 		things.append(Look.golden(Look.button("Go on", game.load_game.bind(0), true, "", 22)))
+	elif last.state == "bad":
+		things.append(Look.wrapped("The last game cannot be read.", 330, 16, Look.BAD))
 	things.append(Look.button("New city", game.new_city, true, "", 22))
 	for i in range(1, 4):
-		if game.has_save(i):
-			things.append(Look.button("Load: " + game.save_name(i), game.load_game.bind(i)))
+		var save := Saves.read(i)
+		if save.state == "good":
+			things.append(Look.button("Load: " + game.save_name(save), game.load_game.bind(i)))
 	var p := _panel(Look.column(things, 12), Control.PRESET_CENTER_LEFT, Vector2(90, 0), 34)
 	p.custom_minimum_size.x = 400
 
@@ -454,11 +572,17 @@ func _title() -> void:
 func _menu() -> void:
 	var things: Array = [Look.label("Menu", 34, Look.GOLD, false, true)]
 	for i in range(1, 4):
+		var save := Saves.read(i)
+		var words := "Place %d is empty" % i
+		if save.state == "good":
+			words = game.save_name(save)
+		elif save.state == "bad":
+			words = "Place %d cannot be read" % i
 		things.append(Look.row([
-			Look.label(game.save_name(i) if game.has_save(i) else "Place %d is empty" % i, 18, Look.CREAM if game.has_save(i) else Look.DIM),
+			Look.label(words, 18, Look.CREAM if save.state == "good" else Look.BAD if save.state == "bad" else Look.DIM),
 			Look.space(),
 			Look.button("Save", game.save_game.bind(i), game.plan == null),
-			Look.button("Load", game.load_game.bind(i), game.has_save(i))]))
+			Look.button("Load", game.load_game.bind(i), save.state == "good")]))
 	things.append(Look.wrapped("The game also saves by itself after every shift and every plan.", 440, 16))
 	things.append(Look.wrapped("Wheel: closer and further. Right button or W A S D: move the view. H: hide everything and look at the city.", 440, 16))
 	things.append(Look.row([Look.button("New city", game.new_city), Look.space(), Look.button("Back", game.toggle_menu)]))

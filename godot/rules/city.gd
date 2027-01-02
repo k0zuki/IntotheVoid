@@ -6,7 +6,7 @@ extends RefCounted
 
 enum {SHELL, LIVED, EMPTY}   ## never connected, people live here, its people left
 
-const SAVE_VERSION := 1
+const SAVE_VERSION := 2      ## 2: more than one newcomer can wait. 1 still opens
 
 var game_seed := 1
 var dice := 1                ## state of the chance, moves on with every draw
@@ -19,7 +19,9 @@ var purpose := 10
 var layout := Layout.new()
 var built := {}              ## type -> how many were ever built
 var people: Array = []       ## at most 4 specialists
-var newcomer := {}           ## ready, but all places are taken
+var waiting: Array = []      ## ready, but all places are taken. Decided one by one
+var newcomer: Dictionary:    ## the one to decide about now
+	get: return waiting[0] if waiting else {}
 var fallen := false
 
 
@@ -42,6 +44,7 @@ static func found(new_seed: int) -> City:
 		c.built[s.type] = c.built.get(s.type, 0) + 1
 	for i: int in n.people:
 		c.people.append(Akhu.draw(c.people, c))
+	c._mask_houses_begin()
 	return c
 
 
@@ -69,37 +72,34 @@ func throw() -> float:
 	return dice / 4294967296.0
 
 
-# --- Crews and work ---
+# --- Work ---
 
-## Crews that can work: one from each building where people live and can leave.
-func crews() -> int:
-	var way := layout.with_way()
-	var sum := 0
-	for b: Dictionary in layout.buildings:
-		if b.home == LIVED and way.has(b.id):
-			sum += 1
-	if purpose < Numbers.all().purpose_low:
-		sum -= 1
-	return maxi(sum, 0)
-
-
-func crews_used() -> int:
-	var sum := 0
-	for b: Dictionary in layout.buildings:
-		for j: String in b.jobs:
-			sum += Numbers.all().jobs[j].crews
-	return sum
+## What is done in this building in a shift. Whoever lives in a building with a way
+## to the street works by themselves (105). Only the Mask House and the Hinge House ask the
+## player what to do, and that is kept in b.jobs.
+func works(b: Dictionary) -> Array[String]:
+	var out: Array[String] = []
+	if b.home != LIVED or not layout.with_way().has(b.id) or b.id == resting():
+		return out
+	for j in jobs_of(b):
+		if Numbers.all().jobs[j].get("asks"):
+			if j in b.jobs:
+				out.append(j)
+		elif out.is_empty() or does_two(b):
+			out.append(j)
+	return out
 
 
-func crews_free() -> int:
-	return crews() - crews_used()
+## With little purpose left, the building that was built last stands still. 0 if none.
+func resting() -> int:
+	return _last_lived().get("id", 0) if purpose < Numbers.all().purpose_low else 0
 
 
 func mouths() -> int:
 	return layout.buildings.filter(func(b: Dictionary) -> bool: return b.home == LIVED).size()
 
 
-## Which jobs this building offers.
+## Which jobs this building knows, its usual work first.
 func jobs_of(b: Dictionary) -> Array[String]:
 	var out: Array[String] = []
 	match b.type:
@@ -114,6 +114,42 @@ func jobs_of(b: Dictionary) -> Array[String]:
 	return out
 
 
+## A Mask House with nothing to do begins by itself: it mends, or it makes somebody for
+## a free place. It waits if the food for that would be missing at the next meal.
+func _mask_houses_begin() -> void:
+	if waiting or fallen:
+		return
+	for b: Dictionary in layout.buildings:
+		if b.type != "mask-house" or b.home != LIVED or b.jobs or b.get("rest") or not layout.with_way().has(b.id):
+			continue
+		if hurt() and job_blocked(b, "mend") == "":
+			set_job(b, "mend", true)
+		elif people.size() + coming().size() < Numbers.all().places and job_blocked(b, "new") == "":
+			var price: int = cost_of(b, "new").get("food", 0) * 10
+			if food - price + _harvest().food >= mouths() * Numbers.all().meal * 10:
+				set_job(b, "new", true)
+
+
+## The shifts that are left until somebody new is ready, the next one first.
+func coming() -> Array[int]:
+	var out: Array[int] = []
+	for b: Dictionary in layout.buildings:
+		if "new" in works(b):
+			out.append(Numbers.all().jobs["new"].shifts - b.work["new"].done)
+	out.sort()
+	return out
+
+
+## What all buildings make in one shift, in tenths.
+func _harvest() -> Dictionary:
+	var sum := {"food": 0, "iron": 0}
+	for b: Dictionary in layout.buildings:
+		for j in works(b):
+			for k: String in sum:
+				sum[k] += less_danger(Numbers.all().jobs[j].get(k, 0))
+	return sum
+
+
 ## May the usual work and the added part run in the same shift? (76, 79)
 func does_two(b: Dictionary) -> bool:
 	return b.part and (b.room != "" or not lending(b).is_empty())
@@ -124,7 +160,7 @@ func lending(b: Dictionary) -> Dictionary:
 	var way := layout.with_way()
 	for h: Dictionary in layout.buildings:
 		if h.type == "hinge-house" and h.faces == b.id and h.home == LIVED \
-				and way.has(h.id) and not "turn" in h.jobs and hinge_pair(h):
+				and way.has(h.id) and not "turn" in h.jobs and b in hinge_pair(h):
 			return h
 	return {}
 
@@ -142,7 +178,6 @@ func hinge_pair(h: Dictionary) -> Array:
 
 ## Why this job cannot be given right now. Empty if it can.
 func job_blocked(b: Dictionary, job: String) -> String:
-	var n: Dictionary = Numbers.all().jobs[job]
 	if job in b.jobs:
 		return ""
 	if b.home == EMPTY:
@@ -155,12 +190,6 @@ func job_blocked(b: Dictionary, job: String) -> String:
 		return "Nobody has a cracked mask."
 	if job == "new" and not newcomer.is_empty():
 		return "First decide about %s." % newcomer.name
-	var freed := 0
-	if not does_two(b):
-		for j: String in b.jobs:
-			freed += Numbers.all().jobs[j].crews
-	if crews_free() + freed < n.crews:
-		return "Needs %d free crew%s." % [n.crews, "" if n.crews == 1 else "s"]
 	for k: String in cost_of(b, job):
 		if stock(k) < cost_of(b, job)[k]:
 			return "Needs %d %s." % [cost_of(b, job)[k], k]
@@ -192,11 +221,12 @@ func cost_of(b: Dictionary, job: String) -> Dictionary:
 	return Numbers.all().jobs[job].get("cost", {})
 
 
-## Gives a job or takes it back. What a job costs is paid when it is given, and
+## Tells the Mask House or the Hinge House what to do, or to stop. What a job costs is paid when it is given, and
 ## comes back if it is taken away before the shift has passed.
 func set_job(b: Dictionary, job: String, on: bool) -> String:
 	if on == (job in b.jobs):
 		return ""
+	b["rest"] = not on   # whoever stops a Mask House by hand wants it to rest
 	if not on:
 		b.jobs.erase(job)
 		if b.work.has(job) and b.work[job].done == 0:
@@ -207,19 +237,14 @@ func set_job(b: Dictionary, job: String, on: bool) -> String:
 	var why := job_blocked(b, job)
 	if why:
 		return why
-	if not does_two(b):
-		for j: String in b.jobs.duplicate():
-			set_job(b, j, false)
+	for j: String in b.jobs.duplicate():   # one thing at a time (74)
+		set_job(b, j, false)
 	if Numbers.all().jobs[job].has("shifts") and not b.work.has(job):
 		var cost := cost_of(b, job)
 		for k: String in cost:
 			pay(k, cost[k])
 		b.work[job] = {"done": 0, "paid": cost.duplicate()}
 	b.jobs.append(job)
-	if job == "turn":   # while the floor turns, it lends its room to nobody
-		for o in hinge_pair(b):
-			if o.jobs.size() > 1:
-				set_job(o, o.jobs[-1], false)
 	return ""
 
 
@@ -250,16 +275,32 @@ func confirm(plan: Plan) -> bool:
 	if not can_pay(plan) or plan.now.problem():
 		return false
 	iron -= plan.iron() * 10
-	danger = mini(danger + plan.danger(), 100)
 	for b: Dictionary in plan.now.buildings:
 		if plan.is_new(b):
 			built[b.type] = built.get(b.type, 0) + 1
-	layout = plan.now
-	_after_change()
+	_take_over(plan)
 	return true
 
 
-## People move in where there is a way now, and nobody works where there is none.
+func _take_over(plan: Plan) -> void:
+	for b: Dictionary in layout.buildings:
+		if plan.now.building(b.id).is_empty():   # what its people had only begun is paid back
+			for j: String in b.jobs.duplicate():
+				set_job(b, j, false)
+	danger = mini(danger + plan.danger(), 100)
+	layout = plan.now
+	_after_change()
+	_look_for_the_end()
+	_mask_houses_begin()
+
+
+## The city falls when nobody lives here any more (28).
+func _look_for_the_end() -> void:
+	if mouths() == 0:
+		fallen = true
+
+
+## People move in where there is a way now.
 func _after_change() -> void:
 	var way := layout.with_way()
 	for b: Dictionary in layout.buildings:
@@ -269,25 +310,14 @@ func _after_change() -> void:
 			var pair := hinge_pair(b)
 			if pair and b.faces == 0:
 				b.faces = pair[0].id
-			elif b.faces > 0 and layout.building(b.faces).is_empty():
+			elif b.faces > 0 and layout.neighbour(b, "left").get("id") != b.faces \
+					and layout.neighbour(b, "right").get("id") != b.faces:
 				b.faces = -1   # that neighbour is gone, so the floor must be turned anew
 	for b: Dictionary in layout.buildings:
 		for j: String in b.jobs.duplicate():
-			if not way.has(b.id) or b.home != LIVED or not j in jobs_of(b) \
+			if b.home == EMPTY or not j in jobs_of(b) or not Numbers.all().jobs[j].get("asks") \
 					or (j == "turn" and not hinge_pair(b)):
 				set_job(b, j, false)
-		if b.jobs.size() > 1 and not does_two(b):
-			set_job(b, b.jobs[-1], false)
-	_trim_crews()
-
-
-## If there are fewer crews than work, the youngest buildings stop first.
-func _trim_crews() -> void:
-	var order := layout.buildings.duplicate()
-	order.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return a.id > b.id)
-	for b: Dictionary in order:
-		while crews_free() < 0 and b.jobs:
-			set_job(b, b.jobs[-1], false)
 
 
 # --- One shift ---
@@ -295,12 +325,16 @@ func _trim_crews() -> void:
 ## Lets one shift pass. Returns what happened, for the evening report.
 func end_shift() -> Dictionary:
 	var n := Numbers.all()
-	var r := {"shift": shift, "food": 0, "iron": 0, "eaten": 0, "events": []}
-	if fallen or not newcomer.is_empty():
+	var r := {"shift": shift, "food": 0, "iron": 0, "eaten": 0, "food_change": 0, "iron_change": 0, "events": []}
+	if fallen or waiting:
 		return r
+	var had := [stock("food"), stock("iron")]
 	var turned: Array = []
+	var work := {}
 	for b: Dictionary in layout.buildings:
-		for j: String in b.jobs.duplicate():
+		work[b.id] = works(b)
+	for b: Dictionary in layout.buildings:
+		for j: String in work[b.id]:
 			var job: Dictionary = n.jobs[j]
 			r.food += less_danger(job.get("food", 0))
 			r.iron += less_danger(job.get("iron", 0))
@@ -313,13 +347,16 @@ func end_shift() -> Dictionary:
 	for h: Dictionary in turned:
 		_turn(h, r.events)
 	_meal(r)
+	# In whole numbers, as the stores show them.
+	r.food_change = stock("food") - had[0]
+	r.iron_change = stock("iron") - had[1]
 	if not n.only_this_build.purpose_stands_still:
 		purpose = maxi(purpose - 1, 0)
 	if purpose == 0:
 		_one_leaves(r.events, "Without a purpose, the people of the %s gave up.")
 	_after_change()
-	if mouths() == 0:
-		fallen = true
+	_look_for_the_end()
+	_mask_houses_begin()
 	shift += 1
 	return r
 
@@ -336,12 +373,12 @@ func _progress(b: Dictionary, job: String, events: Array) -> void:
 	b.work.erase(job)
 	b.jobs.erase(job)
 	if job == "new":
-		var who := Akhu.draw(people, self)
+		var who := Akhu.draw(people + waiting, self)
 		if people.size() < Numbers.all().places:
 			people.append(who)
 			events.append({"kind": "new", "text": "%s the %s received a mask." % [who.name, Akhu.specialty(who)], "who": who})
 		else:
-			newcomer = who
+			waiting.append(who)
 	elif job == "mend":
 		for p: Dictionary in people:
 			if p.cracked:
@@ -354,7 +391,8 @@ func _progress(b: Dictionary, job: String, events: Array) -> void:
 func decide(index: int) -> void:
 	if index >= 0:
 		people[index] = newcomer
-	newcomer = {}
+	waiting.pop_front()
+	_mask_houses_begin()
 
 
 func _turn(h: Dictionary, events: Array) -> void:
@@ -374,20 +412,35 @@ func _meal(r: Dictionary) -> void:
 		_one_leaves(r.events, "There was not enough food. The people of the %s left.")
 
 
-## Guess: the building that was built last empties first.
+## Guess: the building that was built last empties first, but the fields go last of all.
 func _one_leaves(events: Array, text: String) -> void:
-	var last := {}
-	for b: Dictionary in layout.buildings:
-		if b.home == LIVED and (last.is_empty() or b.id > last.id):
-			last = b
+	var last := _last_lived()
 	if last:
 		last.home = EMPTY
 		events.append({"kind": "bad", "text": text % Numbers.building(last.type).name, "id": last.id})
 
 
-## What the shift would bring if it ended now.
-func forecast() -> Dictionary:
-	return City.from_data(data()).end_shift()
+func _last_lived() -> Dictionary:
+	var last := {}
+	for b: Dictionary in layout.buildings:
+		if b.home != LIVED:
+			continue
+		var field: bool = b.type == "glasshouse"
+		if last.is_empty() or (field == (last.type == "glasshouse") and b.id > last.id) \
+				or (not field and last.type == "glasshouse"):
+			last = b
+	return last
+
+
+## What the shift would bring if it ended now, or after this plan were built.
+func forecast(plan: Plan = null) -> Dictionary:
+	var c := City.from_data(data())
+	if plan:
+		var copied := Plan.new()
+		copied.base = plan.base
+		copied.now = plan.now.copy()
+		c._take_over(copied)
+	return c.end_shift()
 
 
 # --- Saving ---
@@ -397,7 +450,7 @@ func data() -> Dictionary:
 		"version": SAVE_VERSION, "seed": game_seed, "dice": dice, "shift": shift,
 		"food": food, "iron": iron, "lore": lore, "danger": danger, "purpose": purpose,
 		"layout": layout.data(), "built": built.duplicate(), "people": people.duplicate(true),
-		"newcomer": newcomer.duplicate(true), "fallen": fallen,
+		"waiting": waiting.duplicate(true), "fallen": fallen,
 	}
 
 
@@ -414,6 +467,11 @@ static func from_data(d: Dictionary) -> City:
 	c.layout = Layout.from_data(d.layout)
 	c.built = d.built.duplicate()
 	c.people = d.people.duplicate(true)
-	c.newcomer = d.newcomer.duplicate(true)
+	if d.has("waiting"):
+		c.waiting = d.waiting.duplicate(true)
+	elif d.get("newcomer"):   # saved by the first version
+		c.waiting = [d.newcomer.duplicate(true)]
 	c.fallen = d.fallen
+	c._after_change()   # takes away the crews' jobs of older saves
+	c._look_for_the_end()
 	return c
