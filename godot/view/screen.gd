@@ -166,7 +166,7 @@ func _panel(content: Control, preset: int, offset: Vector2, pad := 14) -> PanelC
 	p.add_child(content)
 	_root.add_child(p)
 	p.set_anchors_and_offsets_preset(preset, Control.PRESET_MODE_MINSIZE)
-	p.grow_horizontal = Control.GROW_DIRECTION_BEGIN if preset == Control.PRESET_TOP_RIGHT else Control.GROW_DIRECTION_END
+	p.grow_horizontal = Control.GROW_DIRECTION_BEGIN if preset in [Control.PRESET_TOP_RIGHT, Control.PRESET_CENTER_RIGHT] else Control.GROW_DIRECTION_END
 	p.position += offset
 	return p
 
@@ -175,11 +175,12 @@ func _panel(content: Control, preset: int, offset: Vector2, pad := 14) -> PanelC
 
 func _top_bar() -> void:
 	var c := game.city
-	var f := c.forecast(game.plan)
+	var f := game.outlook
 	var bar := PanelContainer.new()
 	bar.add_theme_stylebox_override("panel", Look.box(Color(Look.NIGHT, 0.92), Color.TRANSPARENT, 9))
 	bar.set_anchors_preset(Control.PRESET_TOP_WIDE)
-	var things: Array = [Look.label("Shift %d" % c.shift, 27, Look.GOLD, false, true), _gap(8)]
+	var things: Array = [Look.label("Shift %d" % c.shift, 27, Look.GOLD, false, true),
+		Look.label("Day" if Landscape.is_day(c.shift) else "Night", 18, Look.DIM), _gap(8)]
 	things.append(_amount("Food", c.stock("food"), "%s next shift" % Look.signed(f.food_change), f.food_change < 0,
 		"Every building with people in it eats %d food in the evening." % Numbers.all().meal))
 	things.append(_amount("Iron", c.stock("iron"), "%s next shift" % Look.signed(f.iron_change), false, "Pays for everything you build. Foundries make it."))
@@ -250,12 +251,19 @@ func _dock() -> void:
 	for b: Dictionary in c.layout.buildings:
 		if b.type == "mask-house" and b.home == City.LIVED and not b.jobs and c.job_blocked(b, "new") == "":
 			idle = "A Mask House is free"
-	var idle_label := Look.label(idle, 16, Look.GOLD)
+	var f := game.outlook
+	if f.short:
+		idle = _hunger(f)
+	var idle_label := Look.wrapped(idle, 200, 16, Look.BAD if f.short else Look.GOLD)
 	idle_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	var right := Look.column([end, idle_label], 4)
 	right.alignment = BoxContainer.ALIGNMENT_CENTER
 	right.custom_minimum_size.x = 200
 	_dock_panel(Look.row([build, Look.space(), people, Look.space(), right], 16))
+
+
+static func _hunger(f: Dictionary) -> String:
+	return "Too little food for the next meal. The people of the %s would leave." % f.leaves
 
 
 ## One of the four places for specialists.
@@ -348,6 +356,10 @@ func _build_dock() -> void:
 		Look.label(words, 24, Look.BAD if short else Look.CREAM, true),
 		Look.label("You have %d" % have if not short else "You have only %d" % have, 16, Look.BAD if short else Look.DIM),
 		Look.label("+%d Danger" % plan.danger() if plan.danger() else "", 16, Color("b9a7d8"))], 0)
+	# What is paid or paid back at once, because somebody new begins or work is given up.
+	var food := game.then.stock("food") - game.city.stock("food")
+	if food:
+		sum.add_child(Look.label("%d food back" % food if food > 0 else "%d food for somebody new" % -food, 16, Look.GOLD))
 	sum.custom_minimum_size.x = 112
 	var confirm := Look.golden(Look.button("Build it", game.confirm_plan, plan.changed() and not short, "Pays the whole sum once. (Enter)", 21))
 	var undo := Look.button("Undo", game.undo, plan.changed(), "Takes back the last stroke. (Ctrl+Z)", 17)
@@ -361,6 +373,8 @@ func _build_dock() -> void:
 	var hint := Look.label(game.hand.hint() if game.hand.tool else "Choose what to draw. Build from below: first piers, then floor, then the building.", 17, Look.GOLD)
 	if plan.ends_the_city():
 		hint = Look.label("Nobody would live here any more. If you confirm this, the city falls.", 17, Look.BAD, true)
+	elif game.outlook.short:
+		hint = Look.label(_hunger(game.outlook), 17, Look.BAD, true)
 	_dock_panel(Look.column([hint, Look.row([houses, Look.space(), tools, Look.space(), sum, ends], 12)], 6))
 
 
@@ -480,7 +494,7 @@ func _job(b: Dictionary, job: String) -> Control:
 
 func _report() -> void:
 	var r := game.report
-	var things: Array = [Look.label("Evening of shift %d" % r.shift, 22, Look.GOLD, false, true)]
+	var things: Array = [Look.label("%s after shift %d" % ["Evening" if Landscape.is_day(r.shift) else "Morning", r.shift], 22, Look.GOLD, false, true)]
 	things.append(Look.row([
 		Look.label("Food %s" % Look.signed(r.food_change), 18), Look.label("Iron %s" % Look.signed(r.iron_change), 18)], 20))
 	things.append(Look.label("The fields gave %s food, the city ate %s." % [Look.tenths(r.food), Look.tenths(r.eaten)], 16, Look.DIM))
@@ -565,7 +579,7 @@ func _title() -> void:
 		var save := Saves.read(i)
 		if save.state == "good":
 			things.append(Look.button("Load: " + game.save_name(save), game.load_game.bind(i)))
-	var p := _panel(Look.column(things, 12), Control.PRESET_CENTER_LEFT, Vector2(90, 0), 34)
+	var p := _panel(Look.column(things, 12), Control.PRESET_CENTER_RIGHT, Vector2(-90, 0), 34)   # the far towers stay in sight
 	p.custom_minimum_size.x = 400
 
 

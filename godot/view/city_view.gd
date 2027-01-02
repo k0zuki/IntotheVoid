@@ -30,8 +30,11 @@ var _trim := Trim.new()
 var _wheels: Painter
 var _stone := _material(1.0)   ## the light of the hour; lit openings keep their own
 var _dark := _material(0.0)    ## the same for what nobody lights
+var _unlit := _material(0.0)   ## and for walls whose lamps are out
+var _busy := {}                ## ids of the buildings that work
+var _pairs := {}               ## id of a Hinge House: the two it can join
 var _street: Node2D
-var _back: Painter             ## what the picture adds behind, and in front
+var _back: Node2D              ## what the picture adds behind, and in front
 var _front: Painter
 var _smoke: Painter
 var _gate_back: Painter
@@ -79,7 +82,7 @@ static func _material(glows: float, slit := Vector2(-1, -1)) -> ShaderMaterial:
 
 func _ready() -> void:
 	_add(sky)
-	sky.stones = [_stone, _dark]
+	sky.stones = [_stone, _dark, _unlit]
 	for a: Array in [[Vector2(838, 330), Vector2(286, 515), .62], [Vector2(838, 306), Vector2(81, 368), .87]]:
 		var light := _add(Node2D.new())
 		var aura := Painter.new(func(on: Painter) -> void:
@@ -111,7 +114,12 @@ func _ready() -> void:
 	_gate_back = _built(Painter.new(func(on: Painter) -> void:
 		_trim.arms(on)
 		_trim.gate_back(on)))
-	_back = _built(Painter.new(_trim.behind))
+	_back = _add(Node2D.new())
+	_unlit.set_shader_parameter("lamps", 0.0)
+	for lit: bool in [false, true]:
+		var walls := Painter.new(_trim.behind.bind(lit))
+		walls.material = _stone if lit else _unlit
+		_back.add_child(walls)
 	_piers = _built(Painter.new(_paint_piers))
 	_floors = _built(Painter.new(_paint_floors))
 	_grid = _add(Painter.new(_paint_grid))
@@ -181,7 +189,8 @@ func _tint_new(n: CanvasItem, is_new: bool) -> void:
 
 
 ## Takes over the city, or a plan over it.
-func refresh(new_city: City, plan: Plan) -> void:
+## then is the city as it would be once the plan is built.
+func refresh(new_city: City, plan: Plan, then: City) -> void:
 	city = new_city
 	layout = plan.now if plan else city.layout
 	base = plan.base if plan else null
@@ -189,16 +198,25 @@ func refresh(new_city: City, plan: Plan) -> void:
 	_way = layout.with_way()
 	_make_street()
 	_make_houses()
-	var busy := {}
+	# What works is asked of that later city, so that the
+	# lights and the smoke say the same as the numbers.
+	_busy.clear()
+	_pairs.clear()
+	for b: Dictionary in then.layout.buildings:
+		if then.works(b, _way):
+			_busy[b.id] = true
+		if b.type == "hinge-house":
+			_pairs[b.id] = then.hinge_pair(b)
+	var lived := {}
 	for b: Dictionary in layout.buildings:
-		if _works(b):
-			busy[b.id] = true
-	_trim.read(layout, _way, busy)
+		if _lived(b) and _way.has(b.id):
+			lived[b.id] = true
+	_trim.read(layout, _way, _busy, lived)
 	# While one builds, the parts that matter must be seen.
 	_back.modulate.a = 0.45 if plan else 1.0
 	for p: CanvasItem in [_front, _smoke, _gate_front, _gate_back, _wheels]:
 		p.modulate.a = 0.3 if plan else 1.0
-	for p: CanvasItem in [_gate_back, _back, _piers, _floors, _grid, _front, _smoke, _wheels, _gate_front, _stairs, _lifts, _marks, _ghost]:
+	for p: CanvasItem in [_gate_back, _back.get_child(0), _back.get_child(1), _piers, _floors, _grid, _front, _smoke, _wheels, _gate_front, _stairs, _lifts, _marks, _ghost]:
 		p.queue_redraw()
 	set_mood(city.danger, city.purpose)
 
@@ -268,7 +286,7 @@ func _lived(b: Dictionary) -> bool:
 
 
 func _works(b: Dictionary) -> bool:
-	return city.works(b).size() > 0 and _way.has(b.id)
+	return _busy.has(b.id)
 
 
 func _paint_house(on: Painter, b: Dictionary) -> void:
@@ -307,8 +325,7 @@ func _paint_mover(on: Painter, b: Dictionary) -> void:
 	var pose := int(form.rest)
 	var moving := _works(b) and not city.fallen
 	if b.type == "hinge-house":
-		moving = "turn" in b.jobs
-		var pair := city.hinge_pair(b) if layout == city.layout else []
+		var pair: Array = _pairs.get(b.id, [])
 		pose = 15 if pair and pair[1].id == b.faces else 0
 	elif lit and not moving:
 		_layer(on, key, "mechanism")
@@ -419,7 +436,8 @@ func _lift(on: Painter, f: Dictionary, tint: Color, stops: Array) -> void:
 func _paint_grid(on: Painter) -> void:
 	if base == null:
 		return
-	var line := Color(0.16, 0.13, 0.3, 0.3)
+	# Dark before the day's sky, light before the night's.
+	var line := Color(0.16, 0.13, 0.3, 0.3) if Landscape.is_day(city.shift) else Color(0.75, 0.8, 1, 0.17)
 	for wing: Array in [[layout.first_column(), Layout.WEST_LAST + 1], [Layout.EAST_FIRST, layout.last_column() + 1]]:
 		for l in Layout.HEIGHT + 1:
 			on.draw_line(at(wing[0], l), at(wing[1], l), line, 1)

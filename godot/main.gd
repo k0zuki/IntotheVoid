@@ -9,6 +9,8 @@ var hand := Hand.new()
 var chosen := 0           ## the building whose panel is open
 var looked_at := -1       ## the specialist one looks at
 var report := {}
+var then: City            ## the city as it would be once the plan is built, or as it is
+var outlook := {}         ## what ending the shift would bring to it
 var menu_open := false
 var at_title := true
 var view_only := false
@@ -44,7 +46,9 @@ func _new_seed() -> int:
 
 
 func refresh() -> void:
-	view.refresh(city, plan)
+	then = city.after(plan) if plan else city
+	outlook = then.forecast()
+	view.refresh(city, plan, then)
 	view.choose(chosen)
 	view.set_see_through(plan != null and hand.tool in ["pier", "take", "floor"])
 	screen.refresh()
@@ -66,7 +70,7 @@ func _enter(c: City) -> void:
 	report = {}
 	menu_open = false
 	at_title = false
-	view.sky.set_hour(Landscape.DAWN)
+	view.sky.begin_shift(c.shift, false)
 	_aim(Vector2.ZERO, true)
 	refresh()
 
@@ -108,7 +112,7 @@ func end_shift() -> void:
 		return
 	report = city.end_shift()
 	save_game(0)
-	view.sky.to_dawn()
+	view.sky.begin_shift(city.shift, true)
 	refresh()
 
 
@@ -325,8 +329,10 @@ func save_name(save: Dictionary) -> String:
 func save_game(place: int) -> void:
 	if Saves.write(place, city.data()):
 		trouble = ""
-	else:
+	elif Saves.read(place).state == "good":
 		trouble = "The game could not be saved. The last good save is still there."
+	else:
+		trouble = "The game could not be saved, and there is no older save in this place."
 	screen.refresh()
 
 

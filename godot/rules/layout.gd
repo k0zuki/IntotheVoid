@@ -412,7 +412,7 @@ func parts_iron() -> int:
 	var sum: int = piers.size() * n.pier.iron + floors.size() * n.floor.iron \
 		+ bridges.size() * n.bridge.iron + lifts.size() * n.lift.iron
 	for s: Dictionary in stairs:
-		sum += n.stair.iron * s.h   # for each level
+		sum += s.get("iron", n.stair.iron * s.h)   # for each level. In the first version 3 in all
 	for side: int in [west, east]:
 		for i in side:
 			sum += street_price(i)

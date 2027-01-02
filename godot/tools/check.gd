@@ -12,6 +12,7 @@ func _init() -> void:
 	work_and_people()
 	review_of_the_base()
 	stairs_and_piers()
+	second_review()
 	print("FAILED: %d" % bad if bad else "All checks passed.")
 	quit(1 if bad else 0)
 
@@ -315,7 +316,8 @@ func stairs_and_piers() -> void:
 	ok("now it has a way", p.now.with_way().size() == 5)
 	ok("two stairs do not cross", not p.attempt({"do": "stair", "c": 26 if f.variant == "b" else 23, "l": 0, "h": 3, "d": 1}).problem.is_empty())
 	p.undo()
-	ok("a slanting one beside it", p.draw({"do": "stair", "c": 30, "l": 0, "h": 3, "d": -1}).is_empty() or true)
+	p.draw({"do": "take", "what": "building", "id": 4})   # its door would be in the way
+	ok("a slanting one reaches the upper house", p.draw({"do": "stair", "c": 26, "l": 0, "h": 3, "d": -1}).is_empty() and p.now.with_way().has(5))
 	var h := Hand.new()
 	h.take_up("stair", "straight")
 	ok("the hand offers straight ones", h.aim(Vector2(28.5, 1.2), p).stroke.d == 0)
@@ -346,3 +348,117 @@ func stairs_and_piers() -> void:
 	p.draw({"do": "building", "type": "glasshouse", "c": 23, "l": 0})
 	c.confirm(p)
 	ok("hunger takes the fields last", c._last_lived().type == "foundry")
+
+
+## One check for each finding of the review J-023 that the rules can answer.
+func second_review() -> void:
+	# 1. Saving again after an interruption. Wherever the good copy lies, it survives a failed save.
+	var file := "user://review"
+	var c := City.found(8)
+	var d := c.data()
+	for where: String in [".new", ".old", ""]:
+		for broken: bool in [false, true]:
+			_clear(file)
+			Saves.write(0, d, file)
+			if where:
+				DirAccess.rename_absolute(file, file + where)
+				if broken:
+					_scribble(file)
+			DirAccess.make_dir_absolute(file + ".new/") if where != ".new" else 0   # nothing can be written here
+			var wrote := Saves.write(0, c.data(), file)
+			var r := Saves._read(file)
+			ok("1 good copy in '%s', first one %s" % [where, "broken" if broken else "gone"], r.state == "good" and r.data.hash() == d.hash() and wrote == (where == ".new"), [wrote, r.state])
+			DirAccess.remove_absolute(file + ".new")
+	# 2. A file with pieces missing does not hide the whole one.
+	for lost: String in ["waiting", "floors", "work"]:
+		_clear(file)
+		Saves.write(0, d, file)
+		DirAccess.rename_absolute(file, file + ".old")
+		var bad := d.duplicate(true)
+		match lost:
+			"waiting": bad.erase("waiting")
+			"floors": bad.layout.erase("floors")
+			"work": bad.layout.buildings[1].work = {"new": {}}
+		var f := FileAccess.open(file, FileAccess.WRITE)
+		f.store_var(bad)
+		f.close()
+		ok("2 without %s the older copy counts" % lost, Saves._read(file).get("data", {}).hash() == d.hash())
+	_clear(file)
+	# 3. The promise holds to the end, with everything that begins by itself.
+	c = City.found(8)
+	c.set_job(c.layout.building(2), "new", false)
+	c.layout.building(2).rest = false
+	c = City.from_data(c.data())
+	var f := c.forecast()
+	c.end_shift()
+	ok("3 somebody new begins after the meal, and it was said", f.food_change == 0 and c.stock("food") == 30, [f, c.stock("food")])
+	c = City.found(8)
+	var p := Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 2})
+	f = c.forecast(p)
+	var then := c.after(p).stock("food")
+	c.confirm(p)
+	ok("3 a plan says at once what comes back", then == 30 and c.stock("food") == 30)
+	c = City.from_data(c.data())
+	c.end_shift()
+	ok("3 and what follows", c.stock("food") == then + f.food_change)
+	# 4. What began by itself yields to the meal.
+	c = City.found(8)
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 1})
+	ok("4 enough for the meal", not c.forecast(p).short)
+	c.confirm(p)
+	c.end_shift()
+	ok("4 both households stay", c.mouths() == 2 and c.stock("food") == 10, [c.mouths(), c.stock("food")])
+	ok("4 the next meal is seen coming", c.forecast().short)
+	# 5. and the old save: a city from the first version, really saved by it.
+	var old := Saves._read("res://tools/first-version.save")
+	ok("5 the first version's save is whole", old.state == "good" and old.data.version == 1)
+	c = City.from_data(old.data)
+	ok("5 a newcomer waits, a mask is one shift old", c.newcomer.name == old.data.newcomer.name and c.layout.building(5).work["new"].done == 1)
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 4})
+	p.draw({"do": "take", "what": "stair", "index": 0})
+	ok("5 an old stair gives back what it cost", p.iron() == -3, p.iron())
+	c = City.from_data(c.data())
+	p = Plan.open(c)
+	p.draw({"do": "take", "what": "building", "id": 4})
+	p.draw({"do": "take", "what": "stair", "index": 0})
+	ok("5 also after saving again", p.iron() == -3)
+	p.draw({"do": "stair", "c": 23, "l": 0, "h": 3, "d": 1})
+	ok("5 a new one costs 9", p.iron() == 6)
+	c.decide(-1)
+	for i in 2:
+		f = c.forecast()
+		var had := [c.stock("food"), c.stock("iron")]
+		c.end_shift()
+		ok("5 shift %d as promised" % (c.shift - 1), c.stock("food") == had[0] + f.food_change and c.stock("iron") == had[1] + f.iron_change)
+	ok("5 then the next newcomer is ready", not c.newcomer.is_empty() and c.works(c.layout.building(3)) == ["smelt"])
+	# 6. More people than masks.
+	c = City.found(8)
+	c.people.append(Akhu.draw(c.people, c))
+	for i in 9:
+		c.waiting.append(Akhu.draw(c.people + c.waiting, c))
+	var house := c.layout.building(2)
+	house.work = {"new": {"done": 2, "paid": {}}}
+	house.jobs = ["new"]
+	c._progress(house, "new", [])
+	ok("6 without a mask the work waits", c.waiting.size() == 9 and "new" in house.jobs)
+	c = City.from_data(c.data())
+	c.decide(-1)
+	ok("6 and comes when one is free", c.waiting.size() == 9 and not "new" in c.layout.building(2).jobs)
+	var masks := {}
+	for who: Dictionary in c.people + c.waiting:
+		masks[who.mask] = true
+	ok("6 no mask twice", masks.size() == 13)
+
+
+func _clear(file: String) -> void:
+	for end: String in ["", ".new", ".old"]:
+		DirAccess.remove_absolute(file + end)
+
+
+func _scribble(file: String) -> void:
+	var f := FileAccess.open(file, FileAccess.WRITE)
+	f.store_string("not a city")
+	f.close()

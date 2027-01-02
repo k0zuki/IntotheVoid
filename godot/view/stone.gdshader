@@ -6,6 +6,7 @@ uniform vec3 times = vec3(1.0);
 uniform vec3 plus = vec3(0.0);
 uniform float side = 0.0;      // where low sun comes from: -1 west, 1 east
 uniform float glows = 1.0;     // 0 for what nobody lights
+uniform float lamps = 1.0;     // 0 where nobody lives: lit windows go dark
 uniform vec2 slit = vec2(-1.0);  // the part of the gate that is light, in texture widths
 varying float east;
 
@@ -22,6 +23,7 @@ void fragment() {
 		emit = 1.0;
 	}
 	float rim = abs(side) * (clamp((peak - 53.0) / 88.0, 0.0, 1.0) * 13.0 + 2.0) * (side < 0.0 ? 1.0 - east : east);
+	c = mix(c, vec3(dot(c, vec3(0.3, 0.5, 0.2))) * vec3(0.3, 0.27, 0.32), warm * (1.0 - lamps));
 	vec3 lit = c * times + plus + rim * vec3(1.0, 0.62, 0.23);
 	COLOR.rgb = mix(lit, c, emit) / 255.0;
 }

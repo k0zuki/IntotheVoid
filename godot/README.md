@@ -48,9 +48,12 @@ python3 godot/tools/export.py <godot> <output folder>       # Windows program an
 - Who is made next more often has a specialty that is missing.
 - With little Purpose the youngest building stands still, and hunger empties the youngest first. Glasshouses come last.
 - A Foundry makes 12 iron, and a stair costs 3 for each level ([why](../docs/BASE-RULES.md)).
-- A whole day takes four minutes. It is only to be seen. Ending a shift lets the sky run on to the next dawn.
-- Which masonry, terraces, greenery and wheels appear where. They follow ChatGPT's drawn city of 21 buildings, but the game chooses the places, because every player's city is different. Walls follow the floors alone, without openings, so they stay when a building goes. They fade while one builds.
-- Waterfalls run from a Glasshouse at work on level 4 or higher, smoke rises from a Foundry at work with nothing above it, arms with weights stand out from a floor on level 9 or higher.
+- One shift is a day, the next one a night (108). Ending a shift lets the sky run on quickly to the next half. Within its half the light goes on by itself, for about two minutes, then it waits. It is only to be seen.
+- If the next meal is too small, the game says in red who would leave, before the shift ends and while a plan is drawn.
+- Somebody new whom the Mask House began by itself gives way if a plan makes the next meal too small. What the player ordered stays.
+- No two people wear the same mask. If all thirteen are taken, the finished work waits until one is free.
+- Which masonry, terraces, greenery and wheels appear where. They follow ChatGPT's drawn city of 21 buildings, but the game chooses the places, because every player's city is different. Walls follow the floors alone, without openings, so they stay when a building goes. Their lamps go out where nobody lives. They fade while one builds.
+- A waterfall runs from a floor on level 4 or higher if a Glasshouse at work stands at its outer end, smoke rises from a Foundry at work with nothing above it, arms with weights stand out from a floor on level 9 or higher.
 - At most six new stretches of street on each side.
 - Added parts and side rooms give their iron back. A side room exists only for the Glasshouse and the Archive, because only those were drawn.
 - A new Hinge House faces left. If its neighbour goes, it has to be turned again.

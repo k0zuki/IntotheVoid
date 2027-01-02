@@ -4,7 +4,10 @@ extends Node2D
 ## Everything here follows ChatGPT's study in art/concepts/weighhouse-day/index.html.
 ## The day is only to be seen: the rules know shifts and no hours.
 
-const DAWN := 6.25
+## One shift is the day, the next the night (108). In each the light goes on by itself
+## as far as the second hour and waits there for the end of the shift.
+const DAY := [6.25, 19.25]
+const NIGHT := [20.75, 4.6]
 const LAST_LIGHT := 19.25
 const LEFT := 197.0            ## the landscape begins this far left of the city's picture
 const WIDE := 2824.0           ## after this distance a trail of cloud comes round again
@@ -23,6 +26,7 @@ var stones: Array[ShaderMaterial] = []   ## everything that takes the light of t
 
 var _time := 0.0
 var _sweep := 0.0              ## hours that are still to pass quickly
+var _left := 0.0               ## hours until the light waits
 var _shown := -1.0
 var _day: Dictionary
 var _horizon := ShaderMaterial.new()
@@ -86,24 +90,33 @@ func _process(delta: float) -> void:
 		var step := minf(_sweep, delta * maxf(2.0, _sweep * 2.6))
 		_sweep -= step
 		hour = fmod(hour + step, 24)
-	elif runs:
-		hour = _later(hour, delta * 24 / _day.day_seconds)
+	elif runs and _left > 0:
+		var next := _later(hour, delta * 24 / _day.day_seconds)
+		_left -= fposmod(next - hour, 24)
+		hour = next
 	if absf(hour - _shown) > 0.01:
 		_light()
 	for m: Painter in _moving:
 		m.queue_redraw()
 
 
-## A new shift begins at dawn.
-func to_dawn() -> void:
-	_sweep = fposmod(DAWN - hour, 24)
-	if _sweep < 3:
-		_sweep += 24
+static func is_day(shift: int) -> bool:
+	return shift % 2 == 1
+
+
+## Goes on to the light of this shift, quickly if one shift has just ended.
+func begin_shift(shift: int, quickly: bool) -> void:
+	var half: Array = DAY if is_day(shift) else NIGHT
+	_left = fposmod(half[1] - half[0], 24)
+	if quickly:
+		_sweep = fposmod(half[0] - hour, 24)
+	else:
+		_sweep = 0
+		set_hour(half[0])
 
 
 func set_hour(h: float) -> void:
 	hour = h
-	_sweep = 0
 	_light()
 
 

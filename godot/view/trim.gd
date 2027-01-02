@@ -13,14 +13,16 @@ const BEHIND := Color(.68, .66, .7)
 var layout: Layout
 var way := {}
 var busy := {}                 ## ids of the buildings that work
+var lived := {}                ## ids of those with people in them and a way
 var runs: Array = []           ## {l, a, b} floors that hang together, columns a to b
 var joins := {"west": [], "east": []}   ## {l, deck, pylon}, the lowest first
 
 
-func read(of: Layout, with_way: Dictionary, working: Dictionary) -> void:
+func read(of: Layout, with_way: Dictionary, working: Dictionary, with_people: Dictionary) -> void:
 	layout = of
 	way = with_way
 	busy = working
+	lived = with_people
 	runs = []
 	var cells := layout.floors.keys()
 	cells.sort_custom(func(a: Vector2i, b: Vector2i) -> bool: return a.y < b.y or (a.y == b.y and a.x < b.x))
@@ -31,6 +33,8 @@ func read(of: Layout, with_way: Dictionary, working: Dictionary) -> void:
 			runs.append({"l": c.y, "a": c.x, "b": c.x})
 	joins = {"west": [], "east": []}
 	for r: Dictionary in runs:
+		r.lit = layout.buildings.any(func(b: Dictionary) -> bool:
+			return lived.has(b.id) and b.l == r.l and b.c >= r.a and b.c <= r.b)
 		if r.b >= Layout.WEST_LAST - 1 and r.b <= Layout.WEST_LAST:
 			joins.west.append({"l": r.l, "deck": CityView.at(r.b + 1, 0).x, "pylon": _pylon(r.l, true)})
 		if r.a <= Layout.EAST_FIRST + 1 and r.a >= Layout.EAST_FIRST:
@@ -121,8 +125,11 @@ func _leaning(on: Painter, origin: Vector2, degrees: float, box: Rect2, from_y: 
 
 ## Walls with galleries under each floor, arches between its piers, terraces before them.
 ## They follow the floors alone. Whoever moves or takes out a building finds them unchanged.
-func behind(on: Painter) -> void:
+## Only their lamps go out when nobody lives on the floor (101).
+func behind(on: Painter, lit: bool) -> void:
 	for r: Dictionary in runs:
+		if r.lit != lit:
+			continue
 		for c in range(r.a, r.b + 1):
 			var h: float = (r.l - _floor_under(c, r.l)) * CELL
 			_cut(on, "gallery", Rect2(posmod(c + r.l, 4) * 192, 0, 192, minf(576, h * 4)), Rect2(CityView.at(c, r.l), Vector2(CELL, h)), BEHIND)
@@ -139,7 +146,7 @@ func behind(on: Painter) -> void:
 		for i in range(1, heads.size()):
 			_cut(on, "side-arch", Rect2(0, 64, 384, 294),
 				Rect2(CityView.at(heads[i - 1], r.l) + Vector2(10, 1), Vector2((heads[i] - heads[i - 1]) * CELL + 28, 40)))
-	for b: Dictionary in layout.bridges:
+	for b: Dictionary in layout.bridges if lit else []:
 		_cut(on, "landing-arch", Rect2(45, 111, 668, 201), Rect2(CityView.at(b.c, b.l) - Vector2(3, 0), Vector2(b.w * CELL + 6, b.w * CELL * .33)))
 
 
@@ -162,15 +169,11 @@ func front(on: Painter) -> void:
 			if w > room - 20 or room > 3 * CELL:   # only before a building that stands at this end
 				continue
 			_put(on, "terrace", x - w + 3 if east else x - 3, y - 26, w, 32, east)
-			if last.type == "glasshouse":
+			if last.type == "glasshouse" and busy.has(last.id):
 				_put(on, "cascade", x - w - 15 if east else x - 21, y - 18, w + 36, 56, east)
 			elif (int(r.l) + int(east)) % 2 == 0:
 				_put(on, "stairfront", x - w if east else x - 6, y - 17, w + 8, 37, east)
-	for b: Dictionary in layout.buildings:
-		if not busy.has(b.id):
-			continue
-		if b.type == "glasshouse" and b.l >= 4:
-			_water(on, b)
+		_water(on, r, houses)
 
 
 ## Smoke rises from a Foundry at work, if nothing stands in its way.
@@ -183,19 +186,21 @@ func smoke(on: Painter) -> void:
 				_put(on, "furnace-vents", at.x + 93, at.y - 198, 263, 138)
 
 
-## Water from a high Glasshouse falls over the outer end of its floor.
-func _water(on: Painter, b: Dictionary) -> void:
-	var west: bool = b.c < Layout.GATE
-	for r: Dictionary in runs:
-		if r.l != b.l or b.c < r.a or b.c > r.b:
-			continue
-		var c: int = r.a if west else r.b
-		var h: float = (b.l - _floor_under(c, b.l)) * CELL + 14
-		if h < 110:
-			return
-		var w := clampf(h * .33, 44, 100)
-		var x := CityView.at(c if west else c + 1, 0).x
-		_put(on, "spillway", x - w * .55 if west else x - w * .45, STREET - b.l * CELL - 14, w, h, not west)
+## Water falls from a high floor, if a Glasshouse at work stands at its outer end.
+## It stops at the next floor below.
+func _water(on: Painter, r: Dictionary, houses: Array) -> void:
+	var west: bool = r.a < Layout.GATE
+	var c: int = r.a if west else r.b
+	var h: float = (r.l - _floor_under(c, r.l)) * CELL + 14
+	if r.l < 4 or h < 110 or not houses:
+		return
+	var outer: Dictionary = houses.reduce(func(x: Dictionary, y: Dictionary) -> Dictionary:
+		return x if (x.c < y.c) == west else y)
+	if outer.type != "glasshouse" or not busy.has(outer.id):
+		return
+	var w := clampf(h * .33, 44, 100)
+	var x := CityView.at(c if west else c + 1, 0).x
+	_put(on, "spillway", x - w * .55 if west else x - w * .45, STREET - r.l * CELL - 14, w, h, not west)
 
 
 func _free_above(b: Dictionary, s: Vector2i) -> bool:
@@ -217,15 +222,14 @@ func gate_front(on: Painter) -> void:
 				_put(on, "stairfront" if i % 2 == 0 else "cascade", j.pylon - (104 if west else 2), y - 16, 106, 38 if i % 2 == 0 else 52, west)
 
 
-## {centre, radius} of the wheel under the highest floor that reaches the gate.
+## {centre, radius} of the wheel where a floor reaches the gate. As ChatGPT drew it, the
+## eastern one hangs low, the western one higher, and it stays when the city grows above it.
 func wheels() -> Array:
 	var out: Array = []
 	for side: String in joins:
-		for i in range(joins[side].size() - 1, -1, -1):
-			var j: Dictionary = joins[side][i]
-			if j.l >= 5:
-				var gap := absf(j.pylon - j.deck)
-				var r := clampf(gap * .42, 24, 42)
+		for j: Dictionary in joins[side]:
+			if j.l >= (6 if side == "west" else 5):
+				var r := clampf(absf(j.pylon - j.deck) * .42, 24, 42)
 				out.append([Vector2((j.pylon + j.deck) / 2, STREET - j.l * CELL + r + 16), r, 1 if side == "west" else -1])
 				break
 	return out
