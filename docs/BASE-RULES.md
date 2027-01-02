@@ -14,7 +14,7 @@
 
 - **A slot is 48 × 48 pixels** in the full view. ✔ Slots are seen only while you build (84).
 - **Two wings of 12 slots,** west and east, 12 high. In both, x counts from left to right. ✔ The seven slots between them stay free at every height (14, 16).
-- **New street** is added in stretches of 4 slots at the outer end of a wing.
+- **New street** is added in stretches of 4 slots at the outer end of a wing, at most six on each side.
 - ✔ Any building may stand anywhere (43, 84). Nothing rises above the Grand Void (99).
 
 | Building | Wide × high | | Building | Wide × high |
@@ -23,14 +23,14 @@
 | Foundry | 4 × 3 | | Workshop | 4 × 2 |
 | Mask House | 4 × 3 | | Hinge House | 2 × 3 |
 
-A side room is 2 × 2 and stands directly left or right of its building, on the same level.
+A side room is 2 × 2 and stands directly left or right of its building, on the same level. So far only the Glasshouse and the Archive can have one, because only their added parts are drawn.
 
 ## 3. What may stand where
 
 1. **Only buildings, side rooms and stairs fill slots.** A stair fills one slot across for each level it climbs. Floors, piers, bridges and ✔ lifts (89) fill none.
 2. **Under every slot of a building there is street or floor.** Roofs, bridges, stairs and lifts carry nothing.
 3. **A floor rests on at least two piers.** From one pier to the next are at most 4 slots, so a pier in column 0 and one in column 4 is the limit. The floor reaches at most 1 slot beyond the outermost pier on each side. Floors that touch count as one.
-4. **A pier stands in a column, behind the buildings,** and is 1 to 3 high. It begins on the street, or on a floor exactly above another pier in the same column. Like this it goes down to the street without a gap.
+4. **A pier stands in a column, behind the buildings,** and is 1 to 3 high. It begins on the street, or on a floor exactly above another pier in the same column. Like this it goes down to the street without a gap. A pier never passes through a floor: it ends below it, and the next one begins on top.
 5. ✔ **The tips of a roof** may rise above the slots of a building. They claim nothing and are always drawn in front of the floor above (93).
 
 ## 4. When a building has a way
@@ -41,7 +41,7 @@ Two floors are connected if they touch on the same level, or through one of thes
 |---|---|---|
 | **Bridge** | up to 3 wide | Street or floor at both ends, same level |
 | **Stair** | up to 3 high | Street or floor at both ends. Joins only these two |
-| **Lift** | up to 6 high | Runs on a line between two columns. Stops at every floor that touches the line. Must not cover a door or a moving part |
+| **Lift** | up to 6 high | Runs on a line between two columns. Stops at every floor that touches the line. Must not cover a door or a moving part. It may touch the edge of a moving part by up to 8 pixels |
 
 - **A building has a way** if its floor is connected to the street. The street leads to the main stair.
 - ✔ **Without a way it may stand, but it is dark and does not work** (85).
@@ -56,7 +56,7 @@ Two floors are connected if they touch on the same level, or through one of thes
 - **Not allowed:** overlap, missing support, a lift over a door or a moving part, too little iron. **Allowed, with a hint:** no way, and a roof tip over a door.
 - ✔ **Nothing that carries something can be taken out** (94). The game shows what rests on it.
 - ✔ **Moving a building is free** (87), onto street or floor that is already there (94). Two buildings of the same width can be swapped.
-- **Parts and the outermost street give back what they cost.** A building gives nothing back, and its Danger stays.
+- **Connecting parts, added parts, side rooms and the outermost street give back what they cost.** A building gives nothing back. The Danger of a building or a side room stays.
 - ✔ **Chance picks variant A, B or C** (91). It is drawn before you place the building and stays, also when you cancel or move it.
 
 ## 6. What it costs
@@ -98,8 +98,10 @@ A shift is one turn.
 | **Hinge House:** turns its floor | 1 | From the next shift, the neighbour it faces does two jobs at once, each with its own crew |
 
 - ✔ The Mask House does one job at a time (74). Work that is paused keeps its progress.
+- **Work that costs something is paid when its crew is assigned.** Whoever takes the crew off in the same shift gets it back.
+- **With too few crews,** the buildings built last stop first. The player can assign them differently.
 - ✔ An added part works inside its building **instead of** the usual work, or in a side room **together** with it (76).
-- **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside.
+- **The Hinge House** needs a building 4 wide directly on each side, on the same level, each with its part inside. A new one faces left. If the neighbour it faces leaves, it has to be turned again.
 
 ## 8. When things go wrong
 
@@ -112,7 +114,7 @@ A shift is one turn.
 ## 9. Specialists
 
 - ✔ **Everybody is generated** from body, height, mask, outfit, colour and specialty (23). Chance decides the look, and only the tool shows the specialty (25). The builder from the devkit is `devkit/Source/Akhu-F/source/party.js`.
-- **Six specialties:** Reader, Scout, Mason, Medic, Envoy, Warden.
+- **Six specialties:** Reader, Scout, Mason, Medic, Envoy, Warden. Chance decides, but one that is missing among the four comes more often. *(A guess.)*
 - **One person stays the same person:** name and look are drawn once. No mask appears twice among the living.
 - ✔ **4 places.** If all are taken when somebody new is ready, you may exchange one of the four or keep them all (74).
 - **If nobody is left,** the next one costs no food but still takes 3 shifts.
@@ -140,6 +142,14 @@ So the first version shows whether **building, food, iron, Danger and crews** ho
 ## 12. Two cities to compare with
 
 [T-007](../design/ideas/T-007-the-numbers.md#food-made-tighter) follows two cities for twelve turns on paper, with food and iron for each. They include expeditions and their Danger, so the first build will have a little more food.
+
+## 13. What the first build showed
+
+*From a simulation by the thread that built it (PR 53), not from playing.*
+
+- **Somebody who only builds along the street has 18 buildings and Danger 30 by shift 18.** On paper it was 14 to 16 after 20. The paper cities also crossed, and that cost food and brought Danger.
+- **Then iron piles up,** to 590 by shift 30, and crews stand idle. At that size a further building hardly brings anything, and without expeditions nothing else needs iron.
+- **The numbers stay as they are** until the director has played.
 
 ## Where it comes from
 
