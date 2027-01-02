@@ -12,7 +12,11 @@
 
 ## Result
 
-*(The seat that does the job writes here: what was delivered, what was checked, what was not, what is uncertain.)*
+Delivered [the review of the playable base](../../reviews/2027-01-02-base.md) at `83671e102349856b7fdf8e4e475d42937646e05e`. Eight findings, worst first. Two simultaneous completions can lose a specialist, and a confirmed plan can leave a saved city with no inhabitants before defeat is checked.
+
+I traced prices, support, removal, undo, movement, crew assignments, shifts and persistence through the rules and screens. The final iron bill matches the deduction. A rounded forecast can overstate spendable iron. I found no floating building. A redundant loaded pier is removable despite 94.
+
+All 63 supplied checks passed in Godot 4.8. The save check is an in-memory round trip of a fallen city. I launched a separate review copy but did not complete interactive play or a live save and continuation comparison. The eight findings come from reading code. No changes to the game, art, rules or numbers.
 
 ## Answer
 
