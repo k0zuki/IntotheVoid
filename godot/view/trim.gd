@@ -55,11 +55,6 @@ static func _cut(on: Painter, file: String, from: Rect2, to: Rect2, tint := Colo
 	on.draw_texture_rect_region(CityView.tex("trim/" + file), to, from, tint)
 
 
-## The same choice every time for the same place.
-static func _dice(a: int, b: int, of: int) -> int:
-	return absi((a * 73856093) ^ (b * 19349663)) % of
-
-
 func _floor_under(c: int, l: int) -> int:
 	for y in range(l - 1, 0, -1):
 		if layout.floors.has(Vector2i(c, y)):
@@ -124,16 +119,18 @@ func _leaning(on: Painter, origin: Vector2, degrees: float, box: Rect2, from_y: 
 	on.draw_set_transform_matrix(Transform2D.IDENTITY)
 
 
-## Walls with galleries under each floor, arches between its piers, terraces behind.
+## Walls with galleries under each floor, arches between its piers, terraces before them.
+## They follow the floors alone. Whoever moves or takes out a building finds them unchanged.
 func behind(on: Painter) -> void:
 	for r: Dictionary in runs:
 		for c in range(r.a, r.b + 1):
-			var deep: int = r.l - _floor_under(c, r.l)
-			if deep > 1 and _dice(c, r.l, 9) == 0 and c > r.a and c < r.b:
-				continue   # an opening
-			var h: float = deep * CELL - (7 if c == r.a or c == r.b else 0) - posmod(c + r.l, 3) * 3
-			var where := CityView.at(c, r.l - deep)
-			_cut(on, "gallery", Rect2(posmod(c + r.l, 4) * 192, 0, 192, minf(576, h * 4)), Rect2(where.x, where.y - h, CELL, h), BEHIND)
+			var h: float = (r.l - _floor_under(c, r.l)) * CELL
+			_cut(on, "gallery", Rect2(posmod(c + r.l, 4) * 192, 0, 192, minf(576, h * 4)), Rect2(CityView.at(c, r.l), Vector2(CELL, h)), BEHIND)
+		for c in range(r.a, r.b - 1):
+			if posmod(c + r.l, 5) == 0:   # by the column, so that they stay when the floor grows
+				var deep: int = range(3).map(func(k: int) -> int: return r.l - _floor_under(c + k, r.l)).min()
+				if deep > 1:
+					_put(on, "terrace", CityView.at(c, 0).x, STREET - r.l * CELL + 2, 3 * CELL, minf(deep * CELL - 2, 108), posmod(c, 2) == 1)
 		var heads: Array = []
 		for p: Dictionary in layout.piers:
 			if p.b == r.l and p.c >= r.a and p.c <= r.b:
@@ -144,16 +141,6 @@ func behind(on: Painter) -> void:
 				Rect2(CityView.at(heads[i - 1], r.l) + Vector2(10, 1), Vector2((heads[i] - heads[i - 1]) * CELL + 28, 40)))
 	for b: Dictionary in layout.bridges:
 		_cut(on, "landing-arch", Rect2(45, 111, 668, 201), Rect2(CityView.at(b.c, b.l) - Vector2(3, 0), Vector2(b.w * CELL + 6, b.w * CELL * .33)))
-	for b: Dictionary in layout.buildings:
-		if b.l < 2:
-			continue
-		var s := Layout.size_of(b)
-		var east := _dice(b.c, b.l, 2) == 1
-		var x := CityView.at(b.c + (s.x if east else 0), 0).x
-		for r: Dictionary in runs:
-			if r.l == b.l and b.c >= r.a and b.c <= r.b:
-				x = clampf(x - 80, CityView.at(r.a, 0).x - 6, CityView.at(r.b + 1, 0).x - 154)
-				_put(on, "terrace", x, STREET - b.l * CELL - 38, 160, 118, east)
 
 
 # --- In front of the buildings ---
@@ -161,8 +148,6 @@ func behind(on: Painter) -> void:
 func front(on: Painter) -> void:
 	for r: Dictionary in runs:
 		var houses := layout.buildings.filter(func(b: Dictionary) -> bool: return b.l == r.l and b.c >= r.a and b.c <= r.b)
-		if houses.is_empty():
-			continue
 		var y: float = STREET - r.l * CELL
 		for east: bool in [false, true]:
 			var x := CityView.at(r.b + 1 if east else r.a, 0).x
@@ -173,8 +158,8 @@ func front(on: Painter) -> void:
 				if away < room:
 					room = away
 					last = b
-			var w := minf(room - 20, 108)
-			if w < 33:
+			var w := minf(76, (r.b + 1 - r.a) * CELL / 2)   # the same width whatever stands there
+			if w > room - 20 or room > 3 * CELL:   # only before a building that stands at this end
 				continue
 			_put(on, "terrace", x - w + 3 if east else x - 3, y - 26, w, 32, east)
 			if last.type == "glasshouse":

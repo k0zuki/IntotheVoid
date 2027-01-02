@@ -49,7 +49,7 @@ python3 godot/tools/export.py <godot> <output folder>       # Windows program an
 - With little Purpose the youngest building stands still, and hunger empties the youngest first. Glasshouses come last.
 - A Foundry makes 12 iron, and a stair costs 3 for each level ([why](../docs/BASE-RULES.md)).
 - A whole day takes four minutes. It is only to be seen. Ending a shift lets the sky run on to the next dawn.
-- Which masonry, terraces, greenery and wheels appear where. They follow ChatGPT's drawn city of 21 buildings, but the game chooses the places, because every player's city is different. They fade while one builds.
+- Which masonry, terraces, greenery and wheels appear where. They follow ChatGPT's drawn city of 21 buildings, but the game chooses the places, because every player's city is different. Walls follow the floors alone, without openings, so they stay when a building goes. They fade while one builds.
 - Waterfalls run from a Glasshouse at work on level 4 or higher, smoke rises from a Foundry at work with nothing above it, arms with weights stand out from a floor on level 9 or higher.
 - At most six new stretches of street on each side.
 - Added parts and side rooms give their iron back. A side room exists only for the Glasshouse and the Archive, because only those were drawn.
