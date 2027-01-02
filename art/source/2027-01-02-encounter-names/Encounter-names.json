@@ -1,0 +1,2412 @@
+{
+  "title": "Names beyond the Grand Void",
+  "status": "Approved encounter names for Into the Void",
+  "version": 1,
+  "usage": [
+    "Generate the world and its inhabitants first. Use names only for people, places and things that exist in the draw. The names never choose the outcome.",
+    "Pick a local naming style for a language community. Draw personal names without repeats among contacts. A name for a people, a name for their world and a settlement name are independent choices. Two sides can share a language.",
+    "Treat each entry as a whole. Ask how a speaker wants to be addressed when the story allows it. The Akhu rule for shortening a name applies only to Akhu.",
+    "Keep a field name when an introduction supplies a local name. Store both against one stable identity. Use the same names in reports, rumours and any later meeting. Preserve accents and punctuation.",
+    "A repeated signal can identify a speaker once the party has evidence. A scent or light seen once can still be a landmark, an animal or a trace. Use translated meanings only when the delegation has learned them.",
+    "A bare world can have an Akhu byname, landmarks and observed phenomena. Add former settlements and records only with evidence of a past people. An animal encounter needs no office or political group.",
+    "Keep names independent of allegiance, morality, appearance, danger and skill. No name should give away a cause the player has yet to discover."
+  ],
+  "sets": [
+    {
+      "id": "clipped",
+      "section": "Local names",
+      "title": "Clipped words",
+      "note": "One beat, often ending in a stop. A single word can carry across a crowded landing.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Brek",
+            "Tov",
+            "Dask",
+            "Plekk",
+            "Rop",
+            "Zint",
+            "Mott",
+            "Grud",
+            "Vaxt",
+            "Kip",
+            "Dral",
+            "Usk",
+            "Jett",
+            "Brol",
+            "Nib",
+            "Treg",
+            "Ock",
+            "Pesh",
+            "Zod",
+            "Vilt",
+            "Gad",
+            "Skem",
+            "Brin",
+            "Duv"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Drebb",
+            "Vasken",
+            "Plotti",
+            "Bregg"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Dovek",
+            "Utt",
+            "Brokt",
+            "Zedru"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Ketpol",
+            "Gundat",
+            "Veskop",
+            "Tibben"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drifting",
+      "section": "Local names",
+      "title": "Vowels that run together",
+      "note": "Three or four open syllables. Say the vowels separately where the voice can linger.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Auaia",
+            "Loevi",
+            "Iolune",
+            "Vaioa",
+            "Sealie",
+            "Uamea",
+            "Oela",
+            "Nuaio",
+            "Aveloa",
+            "Eonae",
+            "Alue",
+            "Oiohi",
+            "Emeia",
+            "Luaio",
+            "Aeoli",
+            "Inevo",
+            "Yulae",
+            "Oleni",
+            "Aumio",
+            "Ulaya",
+            "Luea",
+            "Eolia",
+            "Ovae",
+            "Ialoa"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Aoleni",
+            "Vaeloi",
+            "Huanea",
+            "Ileumi"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Ulaeo",
+            "Ovelia",
+            "Eulane",
+            "Aioha"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Luavene",
+            "Noaeli",
+            "Alueya",
+            "Umaio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clicks",
+      "section": "Local names",
+      "title": "Clicks and held breath",
+      "note": "A single apostrophe marks a click between sounds. Its position changes the name.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "T'ko",
+            "Ka'ta",
+            "P'iik",
+            "Ek'ee",
+            "Tk'ara",
+            "A'pom",
+            "Qi'tu",
+            "K'lim",
+            "O'kka",
+            "At'che",
+            "P'ora",
+            "K'ten",
+            "Ti'oq",
+            "Do'ik",
+            "Q'uma",
+            "T'pek",
+            "Ip'ro",
+            "Ki'cho",
+            "Qe't",
+            "Li'ka",
+            "C'ek",
+            "Pa'ki",
+            "Ko'tom",
+            "E'tli"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Qat'iri",
+            "Kik'oa",
+            "Taa'pet",
+            "O'tekki"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "A'koto",
+            "Qel'ipo",
+            "Ki'kaat",
+            "Pu'ek"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Tep'oko",
+            "Ak'til",
+            "Iq'eta",
+            "P'ikaa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deep",
+      "section": "Local names",
+      "title": "Low, rolling calls",
+      "note": "Long vowels between voiced consonants. Personal names open low, settlement names often end in a hum.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Druum",
+            "Gorvan",
+            "Odrogg",
+            "Bruul",
+            "Vondar",
+            "Rogh",
+            "Ghurdo",
+            "Ulgom",
+            "Dhom",
+            "Vrodda",
+            "Murgan",
+            "Oggur",
+            "Denvar",
+            "Boruun",
+            "Gravo",
+            "Dulm",
+            "Rombu",
+            "Ulvor",
+            "Grenda",
+            "Vulg",
+            "Brogam",
+            "Odrum",
+            "Dolg",
+            "Mordra"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Urdogai",
+            "Murrun",
+            "Voldrim",
+            "Gormau"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Druvagar",
+            "Obron",
+            "Guldor",
+            "Varrum"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Ordom",
+            "Vumbarum",
+            "Broddem",
+            "Ghalum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "section": "Local names",
+      "title": "Echoed syllables",
+      "note": "A second sound answers the first. Some speakers repeat it exactly, others change the vowel.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Piri-Piri",
+            "Boro-Buru",
+            "Tam-Tim",
+            "Neli-Nela",
+            "Wum-Wum",
+            "Didi-Dai",
+            "Kolo-Ko",
+            "Ru-Rua",
+            "Zim-Zam",
+            "Mumu-Me",
+            "Tot-Tot",
+            "Gali-Gilu",
+            "Ba-Bao",
+            "Tipi-Tap",
+            "Coo-Cai",
+            "Dolo-Dol",
+            "Pum-Pam",
+            "Riri-Ro",
+            "Weki-Weki",
+            "Lul-Lal",
+            "Nono-Ni",
+            "Gub-Gub",
+            "Turu-Tara",
+            "Fa-Fai"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Pilu-Pila",
+            "Toma-Tome",
+            "Bunun-Bunun",
+            "Goya-Goye"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Oro-Ora",
+            "Bima-Boma",
+            "Tuvi-Tuvo",
+            "Emi-Em"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Wala-Walu",
+            "Gitu-Gita",
+            "Bor-Bir",
+            "Opa-Opu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sibilant",
+      "section": "Local names",
+      "title": "Hisses and whistles",
+      "note": "Sibilants carry most of the identity. A double s marks a sustained note.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Ssiin",
+            "Zhaev",
+            "Issil",
+            "Faesh",
+            "Suloz",
+            "Zeffi",
+            "Syss",
+            "Zaiu",
+            "Tsiress",
+            "Visse",
+            "Shivo",
+            "Ozzai",
+            "Xevi",
+            "Sassu",
+            "Zheil",
+            "Fissai",
+            "Ushel",
+            "Ssaor",
+            "Izza",
+            "Assev",
+            "Tsuvi",
+            "Feshel",
+            "Xola",
+            "Ezris"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Ssilith",
+            "Tsavess",
+            "Zhezu",
+            "Issafi"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Xessaro",
+            "Shuvaiz",
+            "Ezzil",
+            "Fithiss"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Eshessa",
+            "Zauvis",
+            "Ssenil",
+            "Tsirith"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "braided",
+      "section": "Local names",
+      "title": "Names in two voices",
+      "note": "Two speakers contribute one syllable each. Preserve the dot and the order, even in a short line of dialogue.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Av·Len",
+            "Mi·Dor",
+            "Su·Rav",
+            "En·Gai",
+            "Tu·Nas",
+            "Ul·Rek",
+            "Ir·Vo",
+            "Ba·Sui",
+            "Va·Tor",
+            "Or·Be",
+            "Ri·Za",
+            "Zo·Mel",
+            "Nur·Ti",
+            "Ow·Ari",
+            "El·Jun",
+            "Ai·Ru",
+            "Fa·Val",
+            "Nim·De",
+            "U·Soi",
+            "Wa·Ker",
+            "Ash·O",
+            "No·Fe",
+            "Iy·Lae",
+            "Ro·Pim"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Ora·Tem",
+            "Vila·Sov",
+            "Aum·Ere",
+            "Enu·Par"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Ulai·Ren",
+            "Ar·Elo",
+            "Sira·Uv",
+            "Toru·Mae"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Var·Ira",
+            "La·Eren",
+            "Ava·Ro",
+            "Lun·Ida"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nasal",
+      "section": "Local names",
+      "title": "Hummed endings",
+      "note": "Close the sound on m, n or ng. Long names can be sung on one breath.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Nemong",
+            "Imin",
+            "Ommin",
+            "Lamun",
+            "Wonim",
+            "Hoolan",
+            "Irum",
+            "Nomon",
+            "Angil",
+            "Monga",
+            "Emun",
+            "Nilum",
+            "Junan",
+            "Manun",
+            "Lomai",
+            "Nimang",
+            "Ongen",
+            "Yommu",
+            "Memin",
+            "Yunal",
+            "Umlen",
+            "Nyong",
+            "Minem",
+            "Wunai"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Mongili",
+            "Eunama",
+            "Yennum",
+            "Ollung"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Noluma",
+            "Mingun",
+            "Unnom",
+            "Ilamen"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Mumeno",
+            "Gannum",
+            "Honnai",
+            "Namulo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canopy",
+      "section": "Local names",
+      "title": "Flowing consonants",
+      "note": "L, r and v link the vowels. Save the longest forms for places so a report reads clearly aloud.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Lireva",
+            "Valen",
+            "Rilo",
+            "Lerai",
+            "Veril",
+            "Elaro",
+            "Sylve",
+            "Orelis",
+            "Yaven",
+            "Luvan",
+            "Revai",
+            "Varell",
+            "Lulae",
+            "Ivaru",
+            "Velori",
+            "Elyr",
+            "Ariol",
+            "Vali",
+            "Irivel",
+            "Navero",
+            "Urelvi",
+            "Vesalo",
+            "Olarin",
+            "Rilu"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Avareli",
+            "Luvren",
+            "Virelo",
+            "Ilyari"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Evarelon",
+            "Orivela",
+            "Luravale",
+            "Irenavo"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Viralei",
+            "Lavenor",
+            "Vellorin",
+            "Leruvia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edges",
+      "section": "Local names",
+      "title": "Consonants in threes",
+      "note": "Clusters open the name and a clean vowel ends it. The initial sound matters more than a shared ending.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Skra",
+            "Trelka",
+            "Vristi",
+            "Plona",
+            "Zdra",
+            "Klyo",
+            "Brezka",
+            "Frinzo",
+            "Stavi",
+            "Glira",
+            "Dzori",
+            "Prilka",
+            "Threl",
+            "Frastu",
+            "Skelu",
+            "Vrazo",
+            "Blika",
+            "Zlomu",
+            "Fneka",
+            "Kriev",
+            "Tsona",
+            "Shkava",
+            "Rhivo",
+            "Trusk"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Trenki",
+            "Skrelti",
+            "Vrizna",
+            "Drazhi"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Glouro",
+            "Frelosk",
+            "Skathra",
+            "Brivesk"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Skrema",
+            "Trelvo",
+            "Krizdo",
+            "Zlisti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thread",
+      "section": "Local names",
+      "title": "A shared opening",
+      "note": "Four recurring beginnings make related sounds easy to hear. Two contacts can share the first syllable. Keep the whole name on their cards.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Obeli",
+            "Obaru",
+            "Obis",
+            "Oboh",
+            "Obuun",
+            "Obari",
+            "Deyon",
+            "Deysa",
+            "Deyro",
+            "Deyim",
+            "Deyal",
+            "Deyve",
+            "Jalmir",
+            "Jalvek",
+            "Jalun",
+            "Jalos",
+            "Jalra",
+            "Jaltin",
+            "Viama",
+            "Viatu",
+            "Viaron",
+            "Viasi",
+            "Viamu",
+            "Vieth"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Obaruul",
+            "Deyari",
+            "Jaleme",
+            "Vianu"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Obatar",
+            "Deyune",
+            "Jalava",
+            "Viamor"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Obeve",
+            "Deyalun",
+            "Jaleth",
+            "Viarin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "measures",
+      "section": "Local names",
+      "title": "Long ceremonial forms",
+      "note": "Names fall into three or four measured beats. Give each speaker their full introduction before a short address is learned.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Ansovel",
+            "Korindel",
+            "Televarn",
+            "Umarenna",
+            "Seluvant",
+            "Darosem",
+            "Ilnevara",
+            "Oresthel",
+            "Velinori",
+            "Sutaren",
+            "Melithon",
+            "Avorosai",
+            "Haldiren",
+            "Perovash",
+            "Timarell",
+            "Boluvren",
+            "Irsaviom",
+            "Caluneth",
+            "Erenovar",
+            "Tholamir",
+            "Nuredain",
+            "Ravoriel",
+            "Delisara",
+            "Ambrisen"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Avarindai",
+            "Ymerolith",
+            "Nolerethi",
+            "Tadoremi"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Tinavelor",
+            "Aramendil",
+            "Selethira",
+            "Omeresin"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Maresendal",
+            "Theravone",
+            "Lurendai",
+            "Rostaviel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pulse",
+      "section": "Local names",
+      "title": "Marked pitch",
+      "note": "The accented vowel carries a pitch peak. The accent is part of the spelling. It is never the only difference between two candidates.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Póru",
+            "Dámi",
+            "Yuné",
+            "Téla",
+            "Búren",
+            "Aloí",
+            "Yédo",
+            "Hólim",
+            "Réli",
+            "Duán",
+            "Mávo",
+            "Tiésa",
+            "Lúnen",
+            "Sáro",
+            "Ímah",
+            "Óren",
+            "Nulí",
+            "Paré",
+            "Aúli",
+            "Xóma",
+            "Kéri",
+            "Liávo",
+            "Rúmo",
+            "Zoté"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Valúma",
+            "Edóvi",
+            "Tunáre",
+            "Ivésu"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Muréla",
+            "Lovéin",
+            "Odaní",
+            "Sáumo"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Béloi",
+            "Irúme",
+            "Telósa",
+            "Numári"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hush",
+      "section": "Local names",
+      "title": "Breath between vowels",
+      "note": "A soft h interrupts a vowel. The sound on either side can be quite different.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Ohua",
+            "Lehi",
+            "Iahen",
+            "Auhe",
+            "Yuhal",
+            "Sihou",
+            "Vahai",
+            "Ehoam",
+            "Uheva",
+            "Oheli",
+            "Iheo",
+            "Maho",
+            "Ahevi",
+            "Hoeli",
+            "Rehuo",
+            "Ihune",
+            "Lohei",
+            "Ehui",
+            "Sohal",
+            "Weha",
+            "Hoiya",
+            "Ilhea",
+            "Ehuai",
+            "Thaho"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Moheii",
+            "Uhaeli",
+            "Ehaiun",
+            "Oheya"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Ihario",
+            "Vahuna",
+            "Ahoire",
+            "Ehalu"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Huaina",
+            "Sheho",
+            "Ohalie",
+            "Mahue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "knots",
+      "section": "Local names",
+      "title": "Three consonants",
+      "note": "The Archive records the three audible contacts of a percussive name in capitals. Keep them together to distinguish a contact from a number.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "PRT",
+            "LMQ",
+            "BDK",
+            "RGV",
+            "TFT",
+            "JNL",
+            "VPK",
+            "GGM",
+            "XDR",
+            "HMB",
+            "WTK",
+            "MCL",
+            "ZFB",
+            "PNX",
+            "QRT",
+            "KBL",
+            "DLK",
+            "RRM",
+            "VTC",
+            "GZD",
+            "JPK",
+            "TMB",
+            "NXR",
+            "LSK"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "KTRK",
+            "BRMP",
+            "GLLV",
+            "PTNX"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "DMBKT",
+            "LRGLP",
+            "VRRXT",
+            "JPNDG"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "KBVK",
+            "RPLM",
+            "TGLK",
+            "BNPF"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "section": "Local names",
+      "title": "Soft everyday names",
+      "note": "Two short beats, light consonants and no ornaments. Useful for a visit with several people speaking at once.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Bimo",
+            "Teppi",
+            "Supi",
+            "Ponu",
+            "Dema",
+            "Wali",
+            "Jomi",
+            "Nulo",
+            "Teba",
+            "Lemu",
+            "Bemmi",
+            "Mipi",
+            "Rali",
+            "Loppi",
+            "Zumi",
+            "Vado",
+            "Inni",
+            "Pali",
+            "Jeto",
+            "Wemu",
+            "Obo",
+            "Rupi",
+            "Melo",
+            "Noka"
+          ]
+        },
+        {
+          "kind": "Names for a people",
+          "names": [
+            "Talim",
+            "Ponei",
+            "Dumali",
+            "Wabun"
+          ]
+        },
+        {
+          "kind": "Local world names",
+          "names": [
+            "Balea",
+            "Jomun",
+            "Ebalo",
+            "Nulei"
+          ]
+        },
+        {
+          "kind": "Settlements",
+          "names": [
+            "Wenin",
+            "Polu",
+            "Dapali",
+            "Obele"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "section": "Signals",
+      "title": "Light",
+      "note": "Use when the same pattern of light repeatedly identifies one speaker. Preserve the order of the colours and the gaps.",
+      "lists": [
+        {
+          "kind": "Signal names",
+          "names": [
+            "Blue After White",
+            "Three Pale Dots",
+            "Amber Once",
+            "Last Flicker",
+            "Two Greens",
+            "Gold Through Grey",
+            "Thin Red Line",
+            "Violet Fan",
+            "Slow Eclipse",
+            "Half a Halo",
+            "White Between",
+            "Briefly Blue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sound",
+      "section": "Signals",
+      "title": "Sound",
+      "note": "Use for a repeatable call. An echo recorded in an empty place can have a field label without becoming a person.",
+      "lists": [
+        {
+          "kind": "Signal names",
+          "names": [
+            "Low Then High",
+            "Little Rattle",
+            "Four Notes Falling",
+            "Whistle Twice",
+            "The Held Note",
+            "Two Short Trills",
+            "Hollow Knock",
+            "Rasp at the End",
+            "Rising Third",
+            "The Long Hush",
+            "Split Chord",
+            "Loudest Last"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vibration",
+      "section": "Signals",
+      "title": "Vibration",
+      "note": "These labels record a rhythm felt through a surface. A pause can matter as much as a strike.",
+      "lists": [
+        {
+          "kind": "Signal names",
+          "names": [
+            "Three Uneven Beats",
+            "Roll and Stop",
+            "The Missed Fourth",
+            "Two Underfoot",
+            "One Long Tremor",
+            "Quick Pair",
+            "Five Far Apart",
+            "Deep Tap",
+            "Ripple Back",
+            "Two Together",
+            "A Beat Late",
+            "Small Aftershock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scent",
+      "section": "Signals",
+      "title": "Scent",
+      "note": "A scent may arrive in stages. The Akhu use familiar comparisons for an unfamiliar substance.",
+      "lists": [
+        {
+          "kind": "Signal names",
+          "names": [
+            "Rain on Ash",
+            "Cut Stem",
+            "Bitter First",
+            "Warm Resin",
+            "Iron After Rain",
+            "Salt and Honey",
+            "Smoke in Sap",
+            "Dry Peel",
+            "Sweet at Dusk",
+            "Pepper Bloom",
+            "Wet Stone",
+            "A Trace of Wax"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "section": "Signals",
+      "title": "Warmth",
+      "note": "Use for a distinct, repeatable movement of heat. A warm object by itself is insufficient evidence of address.",
+      "lists": [
+        {
+          "kind": "Signal names",
+          "names": [
+            "Two Warm Circles",
+            "Heat at the Rim",
+            "Cool Centre",
+            "One Hot Point",
+            "The Slow Thaw",
+            "Fading Ember",
+            "Warmth Returning",
+            "A Cold Seam",
+            "Palm of Heat",
+            "Three Short Burns",
+            "Cold at the Edges",
+            "Last to Cool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iron",
+      "section": "Signals",
+      "title": "Iron",
+      "note": "Only use after an instrument or iron tool registers the pattern. Record what moves and in which direction.",
+      "lists": [
+        {
+          "kind": "Signal names",
+          "names": [
+            "Needle East",
+            "The Double Pull",
+            "Five Grains Rise",
+            "Ring of Filings",
+            "Loose Coil",
+            "One Link Turns",
+            "Still Needle",
+            "Iron Bow",
+            "Counterturn",
+            "A Line of Dust",
+            "Clasp Opens",
+            "Two Rings Part"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deeds",
+      "section": "Ways of naming",
+      "title": "Deeds remembered",
+      "note": "Use an established translation or a witnessed deed. The same title can pass to someone else. The underlying contact must stay distinct.",
+      "lists": [
+        {
+          "kind": "Personal epithets",
+          "names": [
+            "Kept the Wick",
+            "Carries the Small",
+            "Waited Outside",
+            "Found the Third Way",
+            "Mended the Sky",
+            "Spoke Underwater",
+            "Returned the Shell",
+            "Dared the Crossing",
+            "Slept Through Noon",
+            "Taught the Stones",
+            "Holds Both Ends",
+            "Left a Light"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "witness",
+      "section": "Ways of naming",
+      "title": "First impressions",
+      "note": "Temporary field names for a stranger before introductions. Retain the old label as an alias when the real name is learned.",
+      "lists": [
+        {
+          "kind": "Field names",
+          "names": [
+            "Bent Crest",
+            "One White Foot",
+            "Long Stride",
+            "Red Thread",
+            "Quiet Hands",
+            "Short Wing",
+            "Two Shadows",
+            "Notched Shell",
+            "Amber Eyes",
+            "Missing Bell",
+            "The One Above",
+            "Dust on Blue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "section": "Ways of naming",
+      "title": "Kin and households",
+      "note": "These two-word forms share a house or a line. Use the complete name until the person offers a shorter form.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Onna Varu",
+            "Pelo Varu",
+            "Mai Varu",
+            "Erua Kon",
+            "Tib Kon",
+            "Irri Kon",
+            "Sete Pellan",
+            "Uva Pellan",
+            "Fenn Pellan",
+            "Tali Omber",
+            "Ru Omber",
+            "Kolm Omber"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "placeborn",
+      "section": "Ways of naming",
+      "title": "Names from home",
+      "note": "Use once the place of origin is known. A person can carry the name of a settlement that no longer exists.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "Aven of Low Reach",
+            "Iss of the Steps",
+            "Rell of the Brink",
+            "Mio of Hollow Salt",
+            "Tor of Seven Pools",
+            "Ora of the Deep Gate",
+            "Henn of Halfday",
+            "Nim of the Red Bank",
+            "Sul of the Hanging Road",
+            "Bel of White Water",
+            "Daro of the Upper Fold",
+            "Iven of Far Glass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequence",
+      "section": "Ways of naming",
+      "title": "By order of arrival",
+      "note": "The number belongs to the introduction. Preserve it even if the group later loses a member.",
+      "lists": [
+        {
+          "kind": "Personal names",
+          "names": [
+            "First at Rain",
+            "Third of the Hollow",
+            "Sixth to Wake",
+            "Twin Before",
+            "Twin After",
+            "Last Under Blue",
+            "One of Eleven",
+            "Fourth at Low Water",
+            "Eighth in the Ring",
+            "Second of the Stair",
+            "Ninth in Shadow",
+            "Fifth Before Dusk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plural",
+      "section": "Ways of naming",
+      "title": "A single mind in many bodies",
+      "note": "The entire phrase addresses one persistent mind. Its bodies may separate or change. Learn how it refers to itself before using a pronoun.",
+      "lists": [
+        {
+          "kind": "Collective speakers",
+          "names": [
+            "All Who Lean",
+            "These Three",
+            "The Near Many",
+            "One Across Water",
+            "We Remember Rain",
+            "The Loose Knot",
+            "Both Banks",
+            "Seven in Accord",
+            "A Hundred Eyes",
+            "Each of Us Here",
+            "The Moving Choir",
+            "One in the Cracks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "section": "Ways of naming",
+      "title": "Built minds and serials",
+      "note": "Preserve leading zeroes, slashes and spaces. Confirm whether the label belongs to a speaking machine, a replaceable part or its station.",
+      "lists": [
+        {
+          "kind": "Machine identifiers",
+          "names": [
+            "IX/Orrel",
+            "Latch 08",
+            "MOT.4",
+            "Nacre 003",
+            "Unit Veil",
+            "A17 Sol",
+            "Knot 6B",
+            "03/Thren",
+            "Pale Relay",
+            "VOX 20",
+            "Tally Nine",
+            "Arc 71"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "section": "Ways of naming",
+      "title": "Speaking for an office",
+      "note": "A role may be the only form of address a community permits. Record the holder separately if one becomes known.",
+      "lists": [
+        {
+          "kind": "Forms of address",
+          "names": [
+            "Long Listener",
+            "Mouth of the Assembly",
+            "Keeper of Measures",
+            "Last Witness",
+            "Hand at the Gate",
+            "Tender of the Young",
+            "Steward of Silence",
+            "Caller Below",
+            "The Empty Seat",
+            "Voice of the Absent",
+            "First to Answer",
+            "Bearer of the Seal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tidal",
+      "section": "Worlds and finds",
+      "title": "Tidal reach",
+      "note": "Use the tide, a bank, submerged stones or beds of shells as anchors. An old crossing can be named before the people who built it are known.",
+      "lists": [
+        {
+          "kind": "World byname",
+          "names": [
+            "The Walking Sea",
+            "Shallow Hours",
+            "The Long Ebb",
+            "Nine Tides",
+            "The Drowned Horizon",
+            "A World in Pools"
+          ]
+        },
+        {
+          "kind": "Landmark",
+          "names": [
+            "Needle Shoal",
+            "The Low Step",
+            "Shellback Bank",
+            "Two Mouths",
+            "Floodcut",
+            "The Sinking Teeth"
+          ]
+        },
+        {
+          "kind": "Built site",
+          "names": [
+            "Bellwater",
+            "The Rope Quay",
+            "The High Post",
+            "Drowned Galleries",
+            "Siltmarket",
+            "The Empty Locks"
+          ]
+        },
+        {
+          "kind": "Animal",
+          "names": [
+            "Tide comb",
+            "Paddlejaw",
+            "Mire skipper",
+            "Lowwater fan",
+            "Spindlefin",
+            "Silt crawler"
+          ]
+        },
+        {
+          "kind": "Growth",
+          "names": [
+            "Knot reed",
+            "Cup kelp",
+            "Brine wick",
+            "Pearl mat",
+            "Tide bladder",
+            "Red lace"
+          ]
+        },
+        {
+          "kind": "Material",
+          "names": [
+            "Tide enamel",
+            "Salt silk",
+            "Reef wax",
+            "Blue grit",
+            "Shell lime",
+            "Drift pearl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basalt",
+      "section": "Worlds and finds",
+      "title": "Basalt vault",
+      "note": "A roof, a ledge, a vent or an iron vein can supply a place name. Anything described by colour needs a light source.",
+      "lists": [
+        {
+          "kind": "World byname",
+          "names": [
+            "Under the Weight",
+            "The Red Within",
+            "Close Under",
+            "Long Below",
+            "The Hollow Mountain",
+            "Deep Noon"
+          ]
+        },
+        {
+          "kind": "Landmark",
+          "names": [
+            "The Hot Seam",
+            "Iron Tongue",
+            "The Leaning Shelf",
+            "Split Chimney",
+            "Hollow Step",
+            "The Roof Well"
+          ]
+        },
+        {
+          "kind": "Built site",
+          "names": [
+            "Coaldoor",
+            "The Suspended Kilns",
+            "Third Vent",
+            "Topside Stairs",
+            "The Old Brace",
+            "The Slag Court"
+          ]
+        },
+        {
+          "kind": "Animal",
+          "names": [
+            "Anvil beetle",
+            "Soot glider",
+            "Ledge runner",
+            "Chimney coil",
+            "Flint tooth",
+            "Rootless climber"
+          ]
+        },
+        {
+          "kind": "Growth",
+          "names": [
+            "Ash fern",
+            "Heat cup",
+            "Cinder thread",
+            "Rust ear",
+            "Ember moss",
+            "Black fan"
+          ]
+        },
+        {
+          "kind": "Material",
+          "names": [
+            "Vent glass",
+            "Blackbone ore",
+            "Ash wool",
+            "Ringstone",
+            "Fire salt",
+            "Cinder lacquer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "section": "Worlds and finds",
+      "title": "Cloud shelf",
+      "note": "Choose a name from what is visible at the edge, what drifts below it or what can survive on the underside.",
+      "lists": [
+        {
+          "kind": "World byname",
+          "names": [
+            "Nothing Beneath",
+            "The Loose Sky",
+            "Day over Day",
+            "A Thousand Ledges",
+            "Cloudbreak",
+            "Far Above Blue"
+          ]
+        },
+        {
+          "kind": "Landmark",
+          "names": [
+            "The Unmoored Steps",
+            "Windward Lip",
+            "Day Hollow",
+            "The Slab Chain",
+            "The Long Underside",
+            "Drifting Crown"
+          ]
+        },
+        {
+          "kind": "Built site",
+          "names": [
+            "Highstay",
+            "The Wind Archive",
+            "Lower Balcony",
+            "Span of Birds",
+            "The Kite Houses",
+            "The Empty Mooring"
+          ]
+        },
+        {
+          "kind": "Animal",
+          "names": [
+            "Silk diver",
+            "Rudderwing",
+            "Folded kite",
+            "Sky bell",
+            "Downsail",
+            "Cliff glider"
+          ]
+        },
+        {
+          "kind": "Growth",
+          "names": [
+            "Cloud lotus",
+            "Sun cup",
+            "Wind comb",
+            "Hookroot",
+            "White sail",
+            "Ribbon bloom"
+          ]
+        },
+        {
+          "kind": "Material",
+          "names": [
+            "Liftstone",
+            "Cloud flax",
+            "Sunfoil",
+            "Feather shale",
+            "Sky amber",
+            "Pale resin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "section": "Worlds and finds",
+      "title": "Salt flat",
+      "note": "Choose a name from the crust, the ridges or the liquid underneath. Only use a sound name if a sound has actually been observed.",
+      "lists": [
+        {
+          "kind": "World byname",
+          "names": [
+            "White to the Edge",
+            "The Thin Floor",
+            "Brine Above Brine",
+            "Flatlight",
+            "The Ground That Speaks",
+            "Salt Without End"
+          ]
+        },
+        {
+          "kind": "Landmark",
+          "names": [
+            "Salt Eye",
+            "Hollow Crust",
+            "The Blind Ridge",
+            "The Pale Spine",
+            "The Glass Mouth",
+            "The Second Shore"
+          ]
+        },
+        {
+          "kind": "Built site",
+          "names": [
+            "The Spiral Well",
+            "Crustway",
+            "The Brine Steps",
+            "Long Shade",
+            "The Mirror Pits",
+            "The Low Reservoir"
+          ]
+        },
+        {
+          "kind": "Animal",
+          "names": [
+            "Crust skater",
+            "Brineburrow",
+            "Needlefoot",
+            "Chalk drifter",
+            "Mirrorback",
+            "Salt veil"
+          ]
+        },
+        {
+          "kind": "Growth",
+          "names": [
+            "Glass thorn",
+            "Crust lichen",
+            "Well fringe",
+            "Brine lace",
+            "White reed",
+            "Salt ruffle"
+          ]
+        },
+        {
+          "kind": "Material",
+          "names": [
+            "Salt glass",
+            "Bitter crystal",
+            "Pearl dust",
+            "Mirror salt",
+            "Brine gum",
+            "Clear chalk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ice",
+      "section": "Worlds and finds",
+      "title": "Ice basin",
+      "note": "Ground names in visible fractures, bridges, thin spots or anything caught beneath the ice.",
+      "lists": [
+        {
+          "kind": "World byname",
+          "names": [
+            "The Still Bowl",
+            "Winter Inside",
+            "Fathoms of Frost",
+            "The Closed Sea",
+            "The Blue Weight",
+            "An Age of Ice"
+          ]
+        },
+        {
+          "kind": "Landmark",
+          "names": [
+            "The Slow Crack",
+            "Thin Blue",
+            "The Half Bridge",
+            "The Warm Dimple",
+            "The Downward Lake",
+            "The Long Fracture"
+          ]
+        },
+        {
+          "kind": "Built site",
+          "names": [
+            "Frostgate",
+            "The Quiet Pumps",
+            "The Inverted Pier",
+            "Winter Rooms",
+            "The Thaw Wells",
+            "The Buried Landing"
+          ]
+        },
+        {
+          "kind": "Animal",
+          "names": [
+            "Rime borer",
+            "Skating coil",
+            "Ice widow",
+            "Clearfin",
+            "Blue bellows",
+            "Snowblind grazer"
+          ]
+        },
+        {
+          "kind": "Growth",
+          "names": [
+            "Thaw bud",
+            "Rime hair",
+            "Needle moss",
+            "Frost rosette",
+            "Hollow rush",
+            "Melt bloom"
+          ]
+        },
+        {
+          "kind": "Material",
+          "names": [
+            "Cold opal",
+            "Ice down",
+            "Rime oil",
+            "Frost iron",
+            "Blue marrow",
+            "Thin silver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fungal",
+      "section": "Worlds and finds",
+      "title": "Fungal forest",
+      "note": "Names may come from the weight a cap can bear, what grows under it or what collects in its folds.",
+      "lists": [
+        {
+          "kind": "World byname",
+          "names": [
+            "The Second Ceiling",
+            "Beneath the Bloom",
+            "The Soft Country",
+            "Sporefall",
+            "Under the Gills",
+            "A Roof of Gills"
+          ]
+        },
+        {
+          "kind": "Landmark",
+          "names": [
+            "Capstair",
+            "The Still Hollow",
+            "Yellow Folds",
+            "The Sponge Path",
+            "The Hanging Pool",
+            "Aisle of Stalks"
+          ]
+        },
+        {
+          "kind": "Built site",
+          "names": [
+            "The Spore Looms",
+            "Gillshade",
+            "The Root Hall",
+            "Canopy Stalls",
+            "The Shuttered Nursery",
+            "Underwalk"
+          ]
+        },
+        {
+          "kind": "Animal",
+          "names": [
+            "Cap grazer",
+            "Velvet jaw",
+            "Gillskipper",
+            "Stem hugger",
+            "Pollen drum",
+            "Lacewing coil"
+          ]
+        },
+        {
+          "kind": "Growth",
+          "names": [
+            "Thread cap",
+            "Milk shelf",
+            "Lantern puff",
+            "Veil fungus",
+            "Ink gill",
+            "Drinking frill"
+          ]
+        },
+        {
+          "kind": "Material",
+          "names": [
+            "Spore felt",
+            "Stem leather",
+            "Glow milk",
+            "Pith cord",
+            "Cap varnish",
+            "Amber mould"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "section": "Societies and traces",
+      "title": "Two sides",
+      "note": "Match the numbers across these two lists. Each pair names groups by their position, work or chosen symbol. The names give no hint about which side to help.",
+      "lists": [
+        {
+          "kind": "First side",
+          "names": [
+            "The Upper Pools",
+            "Keepers of the Lid",
+            "Those Who Turn",
+            "Nearbank",
+            "The Long Chains",
+            "Hands of Clay",
+            "The High Lamps",
+            "The First Shelter",
+            "The Inside Ring",
+            "The White Cords",
+            "The Open Palm",
+            "The Day Watch"
+          ]
+        },
+        {
+          "kind": "Second side",
+          "names": [
+            "The Lower Pools",
+            "Watchers of the Vent",
+            "Those Who Wait",
+            "Farbank",
+            "The Short Chains",
+            "Hands of Reed",
+            "The Low Lamps",
+            "The Later Shelter",
+            "The Outside Ring",
+            "The Blue Cords",
+            "The Folded Palm",
+            "The Night Watch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woven",
+      "section": "Societies and traces",
+      "title": "Communities and institutions",
+      "note": "Name a political body, crew or household only when the visitors have encountered that institution. A people may have several of each.",
+      "lists": [
+        {
+          "kind": "Polity",
+          "names": [
+            "Nine Shelves",
+            "The Joint Harbours",
+            "The Unwalled Cities",
+            "The Basin Accord",
+            "The Long Assembly",
+            "The Three Heights",
+            "The Open Circuit",
+            "The Union of Shallows",
+            "The Hollow Crown",
+            "The League of Roots",
+            "The Narrow Republic",
+            "The Sleeping Council"
+          ]
+        },
+        {
+          "kind": "Crew or association",
+          "names": [
+            "Pool Counters",
+            "The Third Haul",
+            "Lenders of Heat",
+            "The Upper Weavers",
+            "Underside Survey",
+            "The Seam Tenders",
+            "The Silent Runners",
+            "The Seven Crews",
+            "The Turnstone Guild",
+            "The Shell Exchange",
+            "Keepers of Small Fires",
+            "The Pattern Readers"
+          ]
+        },
+        {
+          "kind": "Household",
+          "names": [
+            "House of the Red Step",
+            "The Folded Wing",
+            "The Ochre Table",
+            "House of the Low Door",
+            "The Long Mat",
+            "The Joined Cups",
+            "The Inner Hearth",
+            "The Last Branch",
+            "The Crooked Span",
+            "House of Five Voices",
+            "The Blue Awning",
+            "The Seventh Bowl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rites",
+      "section": "Societies and traces",
+      "title": "Shared observances",
+      "note": "Use a translated name once its meaning is understood. Preserve uncertainty about what the practice means to each participant.",
+      "lists": [
+        {
+          "kind": "Custom",
+          "names": [
+            "Leaving a Place",
+            "The Borrowed Hand",
+            "Offering the First Drop",
+            "The Long Listening",
+            "Turning the Guest Stone",
+            "Sharing a Shadow",
+            "The Closed Mouth",
+            "Counting the Absent",
+            "The Third Refusal",
+            "Returning a Name",
+            "The Empty Measure",
+            "The Covered Flame"
+          ]
+        },
+        {
+          "kind": "Occasion",
+          "names": [
+            "The Day of Low Voices",
+            "First Melt",
+            "The Long Kinship",
+            "When the Caps Open",
+            "The Still Hour",
+            "The Small Return",
+            "The Joining of Lamps",
+            "Night of Loose Stones",
+            "The Feast Below",
+            "The Turning of the Ropes",
+            "The Day Without Footprints",
+            "The Arrival of Dust"
+          ]
+        },
+        {
+          "kind": "Sacred site",
+          "names": [
+            "The Bowl of Faces",
+            "The Guest Stair",
+            "Sanctuary of Unlit Things",
+            "The Shared Threshold",
+            "The Chamber of First Breath",
+            "The Sleeping Lens",
+            "The Hollow for Two",
+            "The Uncut Stem",
+            "The House Without Doors",
+            "The Common Shade",
+            "The Last Warm Step",
+            "The Hall of Shed Skins"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traded",
+      "section": "Societies and traces",
+      "title": "Objects people carry",
+      "note": "An inventory term describes a visible form or a known use. A rare material, a manufactured tool and a prepared food are separate finds.",
+      "lists": [
+        {
+          "kind": "Instrument",
+          "names": [
+            "Echo fork",
+            "Hush spindle",
+            "Sixth needle",
+            "Folding level",
+            "Pocket weir",
+            "Thread compass",
+            "Return lens",
+            "Weight vane",
+            "Soft hammer",
+            "Shade gauge",
+            "Tension harp",
+            "Memory comb"
+          ]
+        },
+        {
+          "kind": "Crafted object",
+          "names": [
+            "The Unfinished Key",
+            "Nested bowls",
+            "Blue knotwork",
+            "The Smallest Gate",
+            "Knuckle bell",
+            "A brass eyelid",
+            "The Long Clasp",
+            "Foldable crown",
+            "Laced mirror",
+            "The Quiet Rattle",
+            "Shell abacus",
+            "Singing pins"
+          ]
+        },
+        {
+          "kind": "Food or drink",
+          "names": [
+            "Tide cakes",
+            "Smoked pith",
+            "Fermented rain",
+            "Root broth",
+            "Shellbread",
+            "Crushed sunseed",
+            "Vent curd",
+            "Folded fruit",
+            "Spore tea",
+            "Blue rind",
+            "Cloud syrup",
+            "Ridge meal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "section": "Societies and traces",
+      "title": "Surviving traces",
+      "note": "A field label describes something the Akhu found. Only a translated inscription or an independent source can supply a former resident’s own name.",
+      "lists": [
+        {
+          "kind": "Ruin",
+          "names": [
+            "The Stair Without a Top",
+            "The Fallen Nursery",
+            "The Roofs Below",
+            "The Door in the Floor",
+            "The Split Observatory",
+            "The Glass Yard",
+            "The Sunken Wheel",
+            "The Open Tombs",
+            "The Buried Arcade",
+            "The Far Platform",
+            "The Empty Bellhouse",
+            "The Inward Wall"
+          ]
+        },
+        {
+          "kind": "Trace",
+          "names": [
+            "Small Prints in Dust",
+            "Dial Without Hands",
+            "Tracks Under Stone",
+            "A Circle of Warm Seats",
+            "Lines in Old Wax",
+            "Dust Around a Shape",
+            "The Frayed End",
+            "Three Sets of Grooves",
+            "A Path Across the Ceiling",
+            "Two Layers of Paint",
+            "A Ring of Clean Floor",
+            "The Last Knot"
+          ]
+        },
+        {
+          "kind": "Record",
+          "names": [
+            "The Cracked Register",
+            "A Census of Voices",
+            "The Basin Roll",
+            "The Copper Refrain",
+            "Ledger of the Lost",
+            "The First Map",
+            "The Long Silence",
+            "The Children’s Count",
+            "The Hollow Inscription",
+            "The Last Inventory",
+            "The Winter List",
+            "The Names Underneath"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "section": "Strange properties",
+      "title": "Sound",
+      "note": "Akhu field names for an observed change in sound. Each pair describes the same behaviour. Use one term consistently.",
+      "lists": [
+        {
+          "kind": "Stays behind",
+          "names": [
+            "Footfall hoard",
+            "Stored voices"
+          ]
+        },
+        {
+          "kind": "Arrives late",
+          "names": [
+            "Late thunder",
+            "The second call"
+          ]
+        },
+        {
+          "kind": "Passes by touch",
+          "names": [
+            "Borrowed cry",
+            "Passing whisper"
+          ]
+        },
+        {
+          "kind": "Gathers around iron",
+          "names": [
+            "Iron chorus",
+            "Singing nails"
+          ]
+        },
+        {
+          "kind": "Reverses direction",
+          "names": [
+            "Backwards bell",
+            "Returning roar"
+          ]
+        },
+        {
+          "kind": "Leaves still things",
+          "names": [
+            "The restless note",
+            "Walking song"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gleam",
+      "section": "Strange properties",
+      "title": "Light",
+      "note": "Akhu field names for an observed change in light. Each pair describes the same behaviour. Use one term consistently.",
+      "lists": [
+        {
+          "kind": "Stays behind",
+          "names": [
+            "Fixed dawn",
+            "Abandoned gleam"
+          ]
+        },
+        {
+          "kind": "Arrives late",
+          "names": [
+            "Late light",
+            "Day behind us"
+          ]
+        },
+        {
+          "kind": "Passes by touch",
+          "names": [
+            "The bright hand",
+            "Kindled skin"
+          ]
+        },
+        {
+          "kind": "Gathers around iron",
+          "names": [
+            "Iron dawn",
+            "The lantern vein"
+          ]
+        },
+        {
+          "kind": "Reverses direction",
+          "names": [
+            "Inward noon",
+            "Light running home"
+          ]
+        },
+        {
+          "kind": "Leaves still things",
+          "names": [
+            "The moving spark",
+            "Runner’s halo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mass",
+      "section": "Strange properties",
+      "title": "Weight",
+      "note": "Akhu field names for an observed change in weight. Choose one name for a given behaviour and keep it consistent.",
+      "lists": [
+        {
+          "kind": "Stays behind",
+          "names": [
+            "Burden marks",
+            "The heavy path"
+          ]
+        },
+        {
+          "kind": "Arrives late",
+          "names": [
+            "The second landing",
+            "Weight behind"
+          ]
+        },
+        {
+          "kind": "Passes by touch",
+          "names": [
+            "Load by contact",
+            "Borrowed weight"
+          ]
+        },
+        {
+          "kind": "Gathers around iron",
+          "names": [
+            "The iron sink",
+            "Grainfall"
+          ]
+        },
+        {
+          "kind": "Reverses direction",
+          "names": [
+            "Upward fall",
+            "The sky tide"
+          ]
+        },
+        {
+          "kind": "Leaves still things",
+          "names": [
+            "Stillness lifts",
+            "The weight of walking"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warmth",
+      "section": "Strange properties",
+      "title": "Warmth",
+      "note": "Akhu field names for an observed change in warmth. Each pair describes the same behaviour. Use one term consistently.",
+      "lists": [
+        {
+          "kind": "Stays behind",
+          "names": [
+            "Footprint embers",
+            "Kept heat"
+          ]
+        },
+        {
+          "kind": "Arrives late",
+          "names": [
+            "The late burn",
+            "Yesterday’s warmth"
+          ]
+        },
+        {
+          "kind": "Passes by touch",
+          "names": [
+            "Warm relay",
+            "Palmfire"
+          ]
+        },
+        {
+          "kind": "Gathers around iron",
+          "names": [
+            "The red seam",
+            "Heat in the filings"
+          ]
+        },
+        {
+          "kind": "Reverses direction",
+          "names": [
+            "The cold flame",
+            "Warmth upstream"
+          ]
+        },
+        {
+          "kind": "Leaves still things",
+          "names": [
+            "The running hearth",
+            "Cold at rest"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "section": "Strange properties",
+      "title": "Shadow",
+      "note": "Akhu field names for an observed change in shadow. Each pair describes the same behaviour. Use one term consistently.",
+      "lists": [
+        {
+          "kind": "Stays behind",
+          "names": [
+            "Held silhouettes",
+            "The dark stain"
+          ]
+        },
+        {
+          "kind": "Arrives late",
+          "names": [
+            "The late twin",
+            "The trailing dark"
+          ]
+        },
+        {
+          "kind": "Passes by touch",
+          "names": [
+            "Passed shade",
+            "The second skin"
+          ]
+        },
+        {
+          "kind": "Gathers around iron",
+          "names": [
+            "The black compass",
+            "Iron dusk"
+          ]
+        },
+        {
+          "kind": "Reverses direction",
+          "names": [
+            "The facing shade",
+            "Shadowrise"
+          ]
+        },
+        {
+          "kind": "Leaves still things",
+          "names": [
+            "Wandering dark",
+            "The restless twin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquid",
+      "section": "Strange properties",
+      "title": "Liquid",
+      "note": "Akhu field names for an observed change in liquid. Each pair describes the same behaviour. Use one term consistently.",
+      "lists": [
+        {
+          "kind": "Stays behind",
+          "names": [
+            "Hanging rain",
+            "The unemptied cup"
+          ]
+        },
+        {
+          "kind": "Arrives late",
+          "names": [
+            "The late wave",
+            "Rain behind"
+          ]
+        },
+        {
+          "kind": "Passes by touch",
+          "names": [
+            "The wet hand",
+            "Travelling dew"
+          ]
+        },
+        {
+          "kind": "Gathers around iron",
+          "names": [
+            "Iron dew",
+            "The gathering well"
+          ]
+        },
+        {
+          "kind": "Reverses direction",
+          "names": [
+            "Uphill rain",
+            "The rising river"
+          ]
+        },
+        {
+          "kind": "Leaves still things",
+          "names": [
+            "The walking tide",
+            "Dry at rest"
+          ]
+        }
+      ]
+    }
+  ]
+}

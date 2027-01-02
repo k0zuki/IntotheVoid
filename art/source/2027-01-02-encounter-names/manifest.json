@@ -1,0 +1,31 @@
+{
+  "job": "Direct request, 2027-01-02. Deliver the approved encounter names and explain how species generation and communication affect their selection.",
+  "items": [
+    {
+      "file": "Encounter-names.json",
+      "subject": "Approved encounter name catalogue",
+      "size": "1,200 entries in 47 sets",
+      "notes": "Canonical UTF-8 data. Preserve every entry as written."
+    },
+    {
+      "file": "Encounter-names.md",
+      "subject": "Readable list of all 1,200 entries",
+      "notes": "Includes three examples and all 12 matched pairs of sides."
+    },
+    {
+      "file": "Encounter-names.html",
+      "subject": "Offline browser for the name lists",
+      "notes": "Self-contained review tool. Its samples do not simulate the game."
+    },
+    {
+      "file": "README.md",
+      "subject": "Implementation handoff for Claude",
+      "notes": "Species, perception, naming, discovery and memory. The selection approach is guidance."
+    },
+    {
+      "file": "Naming-rules.json",
+      "subject": "Proposed links between generation facts and the name catalogue",
+      "notes": "All 47 set IDs, all 72 signal labels and all six observed behaviours. Use with the README."
+    }
+  ]
+}

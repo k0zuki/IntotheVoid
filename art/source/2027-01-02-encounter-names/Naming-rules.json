@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "catalogue": "Encounter-names.json",
+  "catalogue_version": 1,
+  "status": "Proposed integration guidance for the approved name pool",
+  "reference": "C-004 uses six senses. The species generator supplies the facts. These mappings never create a species feature or an event.",
+  "matching": [
+    "Use exact set IDs. A kind is local to a set. Read names as whole UTF-8 strings.",
+    "Look up the actual signal channel, then confirm who can produce and observe it. A channel never proves a name.",
+    "Use a signal label only if both its cue and its link to this identity have been established. A cue describes evidence to check, not an instruction to create it.",
+    "Style hints are unweighted examples. Require the relevant distinction in the source language. For a non-vocal channel also require a learned rendering into Akhu speech. When a distinction is unknown, keep a field label or a plain description.",
+    "Choose one compatible local style for a language community, store the choice, then reuse it. Other forms of address require their own evidence.",
+    "Use the relevant list only when the entity exists and the label fits the visible facts."
+  ],
+  "channels": {
+    "light": {
+      "sense": "Light",
+      "contact": "The sender can vary light and the receiver can resolve that pattern. Check visibility and interference. To notice the Akhu by their masks the Akhu must stand in light.",
+      "style_hints": [
+        "pulse",
+        "pairs",
+        "braided",
+        "drifting"
+      ],
+      "identity_cues": {
+        "Blue After White": "blue after white",
+        "Three Pale Dots": "three pale points",
+        "Amber Once": "one amber flash",
+        "Last Flicker": "a distinct final flicker",
+        "Two Greens": "two green flashes",
+        "Gold Through Grey": "gold through grey",
+        "Thin Red Line": "narrow red line",
+        "Violet Fan": "violet fan shape",
+        "Slow Eclipse": "slow occlusion",
+        "Half a Halo": "half ring",
+        "White Between": "white between two other signals",
+        "Briefly Blue": "short blue flash"
+      }
+    },
+    "sound": {
+      "sense": "Sound",
+      "contact": "The receiver hears the call where it arrives. Apply wind, delay, storage and reversal before treating it as present speech.",
+      "style_hints": [
+        "clipped",
+        "drifting",
+        "clicks",
+        "deep",
+        "pairs",
+        "sibilant",
+        "braided",
+        "nasal",
+        "canopy",
+        "edges",
+        "thread",
+        "measures",
+        "pulse",
+        "hush",
+        "knots",
+        "small"
+      ],
+      "identity_cues": {
+        "Low Then High": "low then high",
+        "Little Rattle": "short rattle",
+        "Four Notes Falling": "four descending notes",
+        "Whistle Twice": "two whistles",
+        "The Held Note": "sustained note",
+        "Two Short Trills": "two short trills",
+        "Hollow Knock": "resonant hollow knock",
+        "Rasp at the End": "final rasp",
+        "Rising Third": "rise by a third",
+        "The Long Hush": "distinct sustained pause",
+        "Split Chord": "chord separating",
+        "Loudest Last": "last note loudest"
+      }
+    },
+    "vibration": {
+      "sense": "Trembling",
+      "contact": "Check that both ends share a transmitting surface. Distinguish a deliberate contact from footsteps, a fracture or a repeated warning.",
+      "style_hints": [
+        "knots",
+        "clipped",
+        "deep",
+        "pairs",
+        "measures"
+      ],
+      "identity_cues": {
+        "Three Uneven Beats": "three uneven contacts",
+        "Roll and Stop": "rolling tremor then stop",
+        "The Missed Fourth": "a gap at the expected fourth contact",
+        "Two Underfoot": "two contacts below",
+        "One Long Tremor": "one sustained tremor",
+        "Quick Pair": "two close impacts",
+        "Five Far Apart": "five widely spaced contacts",
+        "Deep Tap": "one deep impulse",
+        "Ripple Back": "returning ripple",
+        "Two Together": "two simultaneous contacts",
+        "A Beat Late": "one beat delayed",
+        "Small Aftershock": "a smaller second tremor"
+      }
+    },
+    "scent": {
+      "sense": "Smell",
+      "contact": "The scent reaches the receiver. Wind or cold can prevent this. Establish that a new trace belongs to this sender, even after it has moved away.",
+      "style_hints": [
+        "drifting",
+        "thread",
+        "hush",
+        "measures"
+      ],
+      "identity_cues": {
+        "Rain on Ash": "rain and ash together",
+        "Cut Stem": "freshly cut stem",
+        "Bitter First": "bitter opening",
+        "Warm Resin": "warm resin scent",
+        "Iron After Rain": "iron after rain",
+        "Salt and Honey": "salt and honey together",
+        "Smoke in Sap": "smoky sap",
+        "Dry Peel": "dry peel",
+        "Sweet at Dusk": "sweet scent at dusk",
+        "Pepper Bloom": "peppery flower",
+        "Wet Stone": "wet stone scent",
+        "A Trace of Wax": "faint wax scent"
+      }
+    },
+    "heat": {
+      "sense": "Warmth",
+      "contact": "The receiver can distinguish the temperature pattern from hotter surroundings. Distinguish a deliberate change from residual heat.",
+      "style_hints": [
+        "drifting",
+        "pairs",
+        "pulse",
+        "small"
+      ],
+      "identity_cues": {
+        "Two Warm Circles": "two warm circles",
+        "Heat at the Rim": "warm rim",
+        "Cool Centre": "cool centre",
+        "One Hot Point": "single hot point",
+        "The Slow Thaw": "slow thaw",
+        "Fading Ember": "fading local heat",
+        "Warmth Returning": "heat returns",
+        "A Cold Seam": "line of cold",
+        "Palm of Heat": "palm shaped warmth",
+        "Three Short Burns": "three brief hot pulses",
+        "Cold at the Edges": "cool edges",
+        "Last to Cool": "last area to cool"
+      }
+    },
+    "iron": {
+      "sense": "Iron",
+      "contact": "A tool or iron responds in a way someone can register. Locate the sender. A discarded tool can still be noticed after its carrier is gone.",
+      "style_hints": [
+        "knots",
+        "edges",
+        "pairs",
+        "braided"
+      ],
+      "identity_cues": {
+        "Needle East": "needle points east on a known axis",
+        "The Double Pull": "two pulls",
+        "Five Grains Rise": "five grains lift",
+        "Ring of Filings": "filings form a ring",
+        "Loose Coil": "coil loosens",
+        "One Link Turns": "a single link turns",
+        "Still Needle": "needle stills in a response",
+        "Iron Bow": "iron curves",
+        "Counterturn": "rotation reverses",
+        "A Line of Dust": "iron dust aligns",
+        "Clasp Opens": "clasp releases",
+        "Two Rings Part": "two rings separate"
+      }
+    }
+  },
+  "local_styles": {
+    "clipped": {
+      "spoken": "short separated sounds",
+      "pattern": "bounded bursts",
+      "note": "Use when distinct short units survive transmission."
+    },
+    "drifting": {
+      "spoken": "linked open vowels",
+      "pattern": "smooth continuous changes",
+      "note": "Keep the full sequence and vowel order."
+    },
+    "clicks": {
+      "spoken": "separate click and vowel sounds",
+      "pattern": "discrete clicks",
+      "note": "Preserve the apostrophe. Distinguish the position of each click."
+    },
+    "deep": {
+      "spoken": "sustained low resonance",
+      "pattern": "low sustained oscillation",
+      "note": "Low pitch or resonance is a feature of transmission, independent of body size."
+    },
+    "pairs": {
+      "spoken": "audible repetition",
+      "pattern": "repeated pattern with a small change",
+      "note": "Keep the two parts together, including exact repetitions."
+    },
+    "sibilant": {
+      "spoken": "hisses or whistles",
+      "pattern": "fine changes in a narrow band",
+      "note": "Use only if those differences can be distinguished."
+    },
+    "braided": {
+      "spoken": "two coordinated voices",
+      "pattern": "two simultaneous, distinguishable streams",
+      "note": "Requires two contributors or streams and a known order. Keep the middle dot. One name may refer to a single collective."
+    },
+    "nasal": {
+      "spoken": "humming with resonant endings",
+      "pattern": "sustained signal with distinct endings",
+      "note": "Distinguish the end of the emission."
+    },
+    "canopy": {
+      "spoken": "connected speech with smooth transitions",
+      "pattern": "flowing transitions",
+      "note": "The list ID is historical. It implies no particular habitat."
+    },
+    "edges": {
+      "spoken": "recognisable consonant groups",
+      "pattern": "dense ordered clusters",
+      "note": "Several short changes at the start of a unit must survive."
+    },
+    "thread": {
+      "spoken": "shared initial syllable",
+      "pattern": "shared opening pattern",
+      "note": "Require a recurring initial marker in this community. A common beginning alone proves no kinship."
+    },
+    "measures": {
+      "spoken": "long measured phrases",
+      "pattern": "long ordered sequences",
+      "note": "Use if the community gives extended names and the whole sequence is available."
+    },
+    "pulse": {
+      "spoken": "contrasting pitch peaks",
+      "pattern": "peak position carries meaning",
+      "note": "Preserve the accent. An ordinary pulse alone is insufficient."
+    },
+    "hush": {
+      "spoken": "audible breath breaks",
+      "pattern": "contrasts between quiet gaps",
+      "note": "The position of a pause must survive."
+    },
+    "knots": {
+      "spoken": "three distinguishable percussive contacts",
+      "pattern": "three discrete contacts",
+      "note": "Three capitals identify a personal form. The other kinds in this list can be longer. Preserve their case."
+    },
+    "small": {
+      "spoken": "two soft beats",
+      "pattern": "short pairs of signals",
+      "note": "Everyday address. Select independently of age, stature or status."
+    }
+  },
+  "address": {
+    "deeds": "A translated epithet or a witnessed deed. Keep a field nickname distinct from a self-introduction.",
+    "witness": "A verified visible feature before an introduction. Retain the label as an alias when the person supplies a name.",
+    "descent": "The community actually names by household. Choose a matching household or leave it unknown. Name similarity is insufficient.",
+    "placeborn": "The origin is known and the place in the entry agrees with it. Never add a settlement to fit an entry.",
+    "sequence": "The community uses an established arrival or birth order. Confirm that the ordinal and circumstance match. Preserve the ordinal if the group changes.",
+    "plural": "Evidence of one continuing mind distributed across multiple bodies. A crowd or a duet alone is insufficient.",
+    "records": "An identified machine, component or station bears this identifier. Track each separately. Keep every leading zero and separator.",
+    "office": "The institution and role exist. Track office and holder separately. A successor can inherit an address without inheriting the predecessor's identity."
+  },
+  "environments": {
+    "tidal": "Tidal reach",
+    "basalt": "Basalt vault",
+    "cloud": "Cloud shelf",
+    "salt": "Salt flat",
+    "ice": "Ice basin",
+    "fungal": "Fungal forest"
+  },
+  "society": {
+    "sides": {
+      "when": "Two sides already exist and both labels fit the established distinction.",
+      "pair_by": "same zero-based index in First side and Second side",
+      "keep": "Keep the assignment to group IDs. Neither column implies a moral judgment."
+    },
+    "woven": {
+      "when": "A polity, association or household is known.",
+      "keep": "Only draw the kind established for this community."
+    },
+    "rites": {
+      "when": "A custom, occasion or sacred site is known and the meaning is understood.",
+      "keep": "Use an observation until a translation is justified."
+    },
+    "traded": {
+      "when": "A particular instrument, object or food exists.",
+      "keep": "A name must not add an unobserved use or effect."
+    },
+    "left": {
+      "when": "The world contains matching evidence of former occupation.",
+      "keep": "Distinguish a ruin, trace and record. A trace alone creates no living contact."
+    }
+  },
+  "properties": {
+    "echo": "Sound",
+    "gleam": "Light",
+    "mass": "Weight",
+    "warmth": "Warmth",
+    "shade": "Shadow",
+    "liquid": "Liquid"
+  },
+  "behaviours": {
+    "stays where it was left": "Stays behind",
+    "arrives late": "Arrives late",
+    "passes over by touch": "Passes by touch",
+    "gathers around iron": "Gathers around iron",
+    "turns round from time to time": "Reverses direction",
+    "leaves whatever stands still": "Leaves still things"
+  },
+  "scope_notes": [
+    "environment ID plus list kind routes a field name. Check individual words against the site and what the party knows.",
+    "property ID plus observed behaviour selects a list of two alternatives. Choose one and persist it.",
+    "The light, sound and heat signal keys differ from the gleam, echo and warmth phenomenon keys. A property has no personal identity."
+  ]
+}
