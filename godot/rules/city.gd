@@ -321,6 +321,7 @@ func _look_for_the_end() -> void:
 
 ## People move in where there is a way now.
 func _after_change() -> void:
+	layout.keep_walls()
 	var way := layout.with_way()
 	for b: Dictionary in layout.buildings:
 		if b.home == SHELL and way.has(b.id):

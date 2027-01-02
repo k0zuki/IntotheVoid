@@ -13,6 +13,7 @@ func _init() -> void:
 	review_of_the_base()
 	stairs_and_piers()
 	second_review()
+	masonry()
 	print("FAILED: %d" % bad if bad else "All checks passed.")
 	quit(1 if bad else 0)
 
@@ -462,3 +463,43 @@ func _scribble(file: String) -> void:
 	var f := FileAccess.open(file, FileAccess.WRITE)
 	f.store_string("not a city")
 	f.close()
+
+
+## Masonry comes with a building on an upper floor and stays when that building goes (109).
+func masonry() -> void:
+	var c := City.found(5)
+	c.iron = 20000
+	_build(c, [{"do": "pier", "c": 5, "a": 0, "b": 3}, {"do": "pier", "c": 9, "a": 0, "b": 3}])
+	ok("walls: none for piers", _walls(c).is_empty())
+	_build(c, [{"do": "floor", "from": 4, "to": 10, "l": 3}])
+	ok("walls: none for a bare floor", _walls(c).is_empty())
+	_build(c, [{"do": "building", "type": "archive", "c": 7, "l": 3}])
+	ok("walls: under the building only", _walls(c) == [7, 8, 9, 10], _walls(c))
+	var id: int = c.layout.buildings[-1].id
+	_build(c, [{"do": "move", "id": id, "c": 4, "l": 3}])
+	ok("walls: stay when it moves", _walls(c) == [4, 5, 6, 7, 8, 9, 10], _walls(c))
+	_build(c, [{"do": "take", "what": "building", "id": id}])
+	ok("walls: stay when it goes", _walls(c).size() == 7)
+	c = City.from_data(c.data())
+	ok("walls: stay after saving", _walls(c).size() == 7 and Saves.whole(c.data()))
+	_build(c, [{"do": "take", "what": "floor", "from": 4, "to": 10, "l": 3}, {"do": "floor", "from": 4, "to": 10, "l": 3}])
+	ok("walls: go with the floor", _walls(c).is_empty() and c.layout.floors.size() == 7, _walls(c))
+	# An older save knows only true. What stands there gets its walls.
+	c = City.from_data(Saves._read("res://tools/first-version.save").data)
+	ok("walls: an older city has them", _walls(c) == [27, 28, 29, 30], _walls(c))
+
+
+func _build(c: City, strokes: Array) -> void:
+	var p := Plan.open(c)
+	for s: Dictionary in strokes:
+		var wrong := p.draw(s)
+		ok("walls: %s %s" % [s.do, s.get("what", "")], wrong.is_empty(), wrong)
+	c.confirm(p)
+
+
+func _walls(c: City) -> Array:
+	var t := Trim.new()
+	t.read(c.layout, {}, {}, {})
+	var out := t.walls.keys().map(func(v: Vector2i) -> int: return v.x)
+	out.sort()
+	return out

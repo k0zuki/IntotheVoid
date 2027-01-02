@@ -17,11 +17,14 @@ const HEIGHT := 12
 ## is twice as wide, but one can see through its edges.
 const LIFT_HALF := 0.17
 const STAIR_HALF := 0.15
+## A floor cell on which a building stands or has stood. Masonry grows below it and stays (109).
+## It is only to be seen.
+const WALLED := 2
 
 var west := 0          ## stretches of new street
 var east := 0
 var piers: Array = []      ## {c, a, b} in column c from level a up to level b
-var floors := {}           ## cell -> true
+var floors := {}           ## cell -> true, or WALLED once a building has stood on it
 var bridges: Array = []    ## {c, w, l} covers columns c to c + w - 1
 var stairs: Array = []     ## {c, l, h, d} begins in column c and climbs h towards d.
                            ## With d = 0 it climbs to and fro above the same slot
@@ -55,6 +58,22 @@ static func from_data(d: Dictionary) -> Layout:
 	n.lifts = d.lifts.duplicate(true)
 	n.buildings = d.buildings.duplicate(true)
 	return n
+
+
+## Remembers where buildings stand, so that the masonry stays when they go.
+func keep_walls() -> void:
+	for cell in under_buildings():
+		floors[cell] = WALLED
+
+
+## The floor cells that carry a building or its side room.
+func under_buildings() -> Array[Vector2i]:
+	var out: Array[Vector2i] = []
+	for b: Dictionary in buildings:
+		for cell in cells_of(b) + room_cells(b):
+			if cell.y == b.l and floors.has(cell):
+				out.append(cell)
+	return out
 
 
 # --- Reading the grid ---
