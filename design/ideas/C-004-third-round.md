@@ -2,6 +2,8 @@
 
 Beside [C-004](C-004-new-worlds.md). Followed by hand with the corrected [ten rules](C-004-new-worlds.md#2-the-ten-rules) and [tables](C-004-tables.md). **These are examples of what the rules give. None of them goes into the game.**
 
+> *Followed with the third version of the rules. The newest example is [the salt ridge](C-004-fourth-round.md). ChatGPT found [steps here that the rules did not give](C-004-gpt-needs.md#13--who-can-refuse-what), and it is right: on the shore, somebody who only notices trembling cannot hear a voice, and nothing said that the flood could lift such a large body. In the late forest, nothing said that the cap spills or that standing still makes you fall.*
+
 - **The shore** is a new world. Two worlds were drawn for it. The first was empty and was passed over.
 - **The two forests** are [ChatGPT's draws](C-004-gpt-people.md#draw-record), unchanged. With the old rules the first was "neither" a story nor a puzzle, the second "a timing puzzle, barely". The new rules needed a few more draws, and they are named.
 

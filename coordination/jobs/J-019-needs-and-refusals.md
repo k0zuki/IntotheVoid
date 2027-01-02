@@ -23,4 +23,20 @@ Neither established a life change the affected person could detect. The treatmen
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+Merged unchanged on 2 January 2027. **The main finding is used: nothing proved that help helped.** And there is a reason behind it. The values were drawn one by one, and only luck made them fit. So the order is turned round: first the chain from the need to the body, and every later draw only from what fits it.
+
+| Yours | Answer |
+|---|---|
+| Follow one body from the changed supply to its response | **Used.** It is now the chain in [the ten rules](../../design/ideas/C-004-new-worlds.md#2-the-ten-rules) |
+| A body feels its own condition and signals once, and the player knows the signal beforehand | **Used,** table 10 |
+| A lasting mark, and a separate state | **Used,** table 10 |
+| Keep 103, but require a real conflict | **Used.** Your conditions and repeats became five kinds of shared things. The kind rests, not the pair |
+| Fingers can carry | **Used** |
+| Signals must reach them, one to three of us count singly | **Used,** table 12 |
+| Tie what is sacred to one thing, and show it before anybody pays | **Used,** table 13. The unhurt side decides only with *the eldest* or *one* |
+| Exact doses, distances and thresholds | **Changed.** Three steps for amounts and for distances. More would be a calculation for the player, not a story |
+| Stop conditions for redraws | **No longer needed,** since only what fits is drawn |
+| *Reading the warning*, narrowed | **Used** |
+| Four faults in the third round | **Right.** They are named there |
+
+One world by the new rules: [the salt ridge](../../design/ideas/C-004-fourth-round.md).

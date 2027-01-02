@@ -44,9 +44,17 @@ One is drawn. It gives every deed its price, also where nobody lives.
 | **Somebody came and took** | A part is missing | The gap has the shape of what is gone, and shows how they grip | Bringing it back, or something that takes its place |
 | **Something new has grown** | It covers or shuts a thing | Its rim is fresh | Cutting, opening, or taking away what it lives on |
 
-*It hit* the source: that is the **middle**. The way: the **way**. Somebody: **one of them is lying, waiting or stuck on the way,** and it is their bond with the middle that has suffered. How they got there, and what holds them, follows from the force and the ground: a flood carries off whoever is light or caught, and cold makes wet ground hard around whoever has sunk in.
+**Which cause can break which link** of [the chain](C-004-new-worlds.md#2-the-ten-rules):
 
-**With two sides,** one more draw says which side it hit. **If somebody took something and is close by, the taker is the other side,** and [table 11](#11-two-sides-why-they-cannot-share) says why. They have it with them: beyond if they can get there, otherwise on the way.
+| Link | Causes |
+|---|---|
+| **What they live on** | ran low · went away · took |
+| **How it reaches them** | broke · stronger · grown |
+| **One of the bodies** | broke · stronger · grown. This one is cut off and lies on the way, or beyond |
+
+After that there is **enough for half, or nothing.** How somebody got there, and what holds them, follows from the force and the ground: a flood carries off whoever it reaches, and cold makes wet ground hard around whoever has sunk in.
+
+**With two sides,** one more draw says whose chain it is. **If somebody took something and is close by, the taker is the other side.** They have it with them: beyond if they can get there, otherwise on the way.
 
 **Where they are now:** *close by* means beyond, if they can get there, otherwise on the way. *Dead* means that what is left of them lies there. *Far* means that only the sign is left. It is drawn only if somebody went away or took something.
 
@@ -96,9 +104,9 @@ First say **what exactly they would have to do**: from where, to what, and what 
 | **0 Leave** | *Warmth, liquid, light, iron:* for a short while | *Nearness:* never alone. *Stillness:* never while the force of this place is moving |
 | **1 Get there** | *Stilt legs:* low, under liquid. *Hooks:* anything with an overhead. *Wings:* far, high. *Coil:* narrow, low | *Stilt legs:* narrow, high. *Hooks:* anything open above. *Wings:* narrow, shut, under liquid. *Coil:* far, and any gap |
 | **2 Fit** | Not larger than the opening. A *shell* and *plates* do not bend | |
-| **3 Do it** | *Fingers:* pinch, pull, turn, tie. *Pincers:* hold, cut, break. *Tendrils:* pull lightly, reach far. *Pads:* press, close, hold. *Tail:* pull hard, one thing. *Nothing:* push | Whatever is not named |
+| **3 Do it** | *Fingers:* everything, with two things at once. *Pincers:* hold, carry, cut, break. *Tendrils:* pull lightly, reach far. *Pads:* press, close, hold. *Tail:* pull hard, one thing. *Nothing:* push | Whatever is not named |
 | **4 Lift it** | Up to its own size | More |
-| **5 Notice it** | Only what it notices | All else: **they do not know that it is there** |
+| **5 Notice it** | Only what it notices | All else: **they do not know that it is there.** Only its own body does everybody feel, whatever it notices |
 
 **They can always move where they live.** If their body could not, then there is exactly as much there as they need, and not one step more: for *hooks* something overhead, for *stilts* a level floor. Where it ends, their world ends.
 
@@ -138,7 +146,7 @@ For the Academy ([G-003](G-003-akhu-academy.md), 81). The first version made a l
 | **Spreading the load** | got a load across ground that carries little | Such ground carries one load more |
 | **Foreign weight** | carried something where the pull is not like at home | Loads there are as sure in the hand as at home. Nobody can carry more |
 | **Holding through** | kept hold through a shake, and finished | What was begun before a shake can be finished in it, if the thing itself holds |
-| **Reading the warning** | saw the warning of whatever moves there, and was out of its way in time | The warning shows one scene earlier |
+| **Reading the warning** | saw the warning, left the spot because of it, and the spot was hit | Once for each journey, the first warning shows one scene earlier, if there is an earlier scene. It names what comes, and nothing else |
 
 **The rules**
 
@@ -149,86 +157,86 @@ For the Academy ([G-003](G-003-akhu-academy.md), 81). The first version made a l
 5. **Each lesson is learned once,** and each costs more than the last.
 6. **What a lesson does at home** is decided with the buildings, in [T-004](T-004-functional-buildings.md).
 
-*ChatGPT's corrections are all in here. "Alone" is gone, because whoever did it alone only proves that one was enough. The last lesson is Claude's and has not been checked by ChatGPT. Eight lessons together would cost 440 lore, so a city learns a few. A new thing that stands in the way brings a new lesson.*
+*ChatGPT's corrections are all in here. "Alone" is gone, because whoever did it alone only proves that one was enough. The last lesson is Claude's. ChatGPT found it too easy to earn and too strong, and its [narrower version](C-004-gpt-needs.md#reading-the-warning) is used. Eight lessons together would cost 440 lore, so a city learns a few. A new thing that stands in the way brings a new lesson.*
 
-## 10. What they live on is in them
+## 10. The need, and the body
 
-So one can tell who belongs to which side, and who is starving, without a word.
+So one can tell who belongs to which side, and who is starving, without a word. **The mark** never changes and says which side it is. **The state** changes with the chain.
 
-| Lives on | If this place does not give it, the middle holds a small store | On a healthy body | On a starving one |
-|---|---|---|---|
-| **Warmth** | A stone that stays warm | Warm to the touch | Cold, slow |
-| **Liquid** | A skin full of liquid | Heavy, leaves wet marks | Cracked, light |
-| **Light** | A thing that shines | Shines faintly | Grey |
-| **Iron** | A lump of iron | Iron in its shell or skin, so everything that iron does, it does too | Pale, soft |
-| **Stillness** | A heavy thing that holds the rest quiet | Nothing around it stirs | It trembles |
-| **Nearness** | They themselves | One can hardly tell where one ends | It leans against whatever is there |
+| Lives on | If this place does not give it, the middle holds a small store | The mark | Well | Starving |
+|---|---|---|---|---|
+| **Warmth** | A stone that stays warm | A bare patch, as large as the one on the stone | Moves | Slow, then not at all |
+| **Liquid** | A skin full of liquid | Branching lines under the surface | The lines are full, and it leaves wet marks | The lines are empty |
+| **Light** | A thing that shines | A band around the body | The band shines by itself | The band is grey, also in light |
+| **Iron** | A lump of iron | A dark seam. What iron does, it does too | The seam is whole | The seam has gaps |
+| **Stillness** | A heavy thing that holds the rest quiet | A flat side, on which it rests | Lies quiet | Trembles, also when nothing shakes |
+| **Nearness** | They themselves | A side that fits the next one | Side against side | Leans against whatever is there, also against you |
 
 **The store is added to the middle. The middle stays what it is.**
 
+**The answer.** When its state changes, a body **calls once, in the way it notices things:** a sound, a light, a smell, a tremor. That is how you know that it worked. You meet this call once early on, when nothing depends on it, so that you know it later. Others of its kind only learn of it if the call reaches them.
+
 ## 11. Two sides: why they cannot share
 
-Drawn in half of the worlds with somebody in them (103). Both live on the same middle. What one needs troubles the other. So whoever helps one side changes something for the other, and both can be right.
+Drawn in half of the worlds with somebody in them (103). Both are right. ChatGPT showed that [needs alone do not collide](C-004-gpt-needs.md#11--all-fifteen-pairs): a warm stone can lie still. So what they share is **laid out as one of five things,** and it is there to be seen:
 
-| | |
-|---|---|
-| **Warmth · liquid** | Warmth drives the liquid away as mist |
-| **Warmth · light** | To let light in, one must open, and then the warmth leaves |
-| **Warmth · iron** | Iron carries the warmth away |
-| **Warmth · stillness** | What is warm stirs, and what lies still goes cold |
-| **Warmth · nearness** | The gathering fills the warm place, and nobody else fits |
-| **Liquid · light** | Deep liquid swallows the light |
-| **Liquid · iron** | Liquid eats iron |
-| **Liquid · stillness** | Liquid runs, and what must lie still must not run |
-| **Liquid · nearness** | Too many drink at one place |
-| **Light · iron** | Whoever bends over the iron stands in the light |
-| **Light · stillness** | What is lit grows, and what grows stirs |
-| **Light · nearness** | A gathering stands in its own light |
-| **Iron · stillness** | Breaking iron loose makes everything tremble |
-| **Iron · nearness** | The gathering lies on top of the iron |
-| **Stillness · nearness** | Many bodies are never still |
+| They share | What one does with it | Pairs |
+|---|---|---|
+| **One measure** | Used for one, it is gone for the other | Warmth · liquid *(it turns to mist)* |
+| **One lid** | Open for one, shut for the other | Warmth · light — liquid · light *(the full skin lies over the light)* |
+| **One motion** | It has to go on for one, and to stop for the other | Warmth · stillness *(warm only while it moves)* — liquid · stillness — iron · stillness *(it has to be hammered loose)* — light · stillness |
+| **One place** | Whoever lies there fills it | Warmth · nearness — light · nearness — liquid · nearness — stillness · nearness |
+| **One piece** | It holds something for one, and is food for the other | Warmth · iron *(it leads the warmth)* — light · iron *(it is the mirror)* — liquid · iron *(it is the wall of the basin)* — iron · nearness *(it is what they hold each other by)* |
+
+- **The check for 103:** if a single deed can help one side without taking anything from the other, the world does not count as one of the difficult half, and the shared thing or the strange rule is drawn again.
+- **The same kind rests for five worlds,** whichever pair it was. One remembers the decision, not what caused it.
+- In the other half there is one side, or two that can both be helped.
 
 ## 12. Us: what they notice, and what they do first
 
-| They notice | Of us |
-|---|---|
-| **Light** | Two shapes with pale faces. They take the mask for the face |
-| **Sound** | Voices and steps |
-| **Smell** | The growing things of home, in our clothes |
-| **Trembling** | Every step |
-| **Warmth** | Two warm places that come nearer |
-| **Iron** | The tools, not us |
+There are one to three of us. Each counts by itself.
+
+| They notice | Of us | Only if |
+|---|---|---|
+| **Light** | Pale faces. They take the mask for the face | we stand in light |
+| **Sound** | Voices and steps | the sound arrives |
+| **Smell** | The growing things of home, in our clothes | neither wind nor cold is there |
+| **Trembling** | Every step | we stand on the same ground |
+| **Warmth** | Warm places that come nearer | nothing warmer is beside us |
+| **Iron** | The tools, not us. Also one that we left behind | |
+
+If nothing of us reaches them, the meeting waits until something does. Until then you can watch them.
 
 | They meet us | They first |
 |---|---|
-| **Curious** | come close to whatever of us they notice |
+| **Curious** | come as close as they can to whatever of us they notice |
 | **Friendly** | show us the middle |
 | **Wary** | stay between us and the middle, and do nothing |
-| **Demanding** | want from us what would mend it, at once |
+| **Demanding** | want from us what would mend it, at once. They know that it is missing, not where it is |
 | **Hostile** | drive us back to the way. This is a risky choice like any other (55) |
 
 ## 13. Sacred, and who decides: why they refuse
 
-What is sacred can forbid even what would save them. It never explains itself in words. One sees what they do and what they refuse.
+What is sacred can forbid even what would save them. It never explains itself in words. One sees what they do and what they refuse. **It is tied to one thing or one deed here, and it is shown before anybody pays for it.** Everything else stays allowed.
 
-| Sacred | They refuse | What moves them |
-|---|---|---|
-| **What the dead left** | to use it, cut it or move it | Somebody who leaves it where it lies |
-| **Giving back** | to accept what they cannot answer | A gift. And whoever took something owes them |
-| **Knowing** | to do what they have not seen done | Showing it |
-| **Obeying** | whatever the one who decides has not said | That one alone |
-| **Being free** | to be led, held or shut in, also for their own good | An open way, and nobody who pushes |
-| **The guest** | to let us do anything dangerous | They do it for us, and may be hurt by it |
-| **Strength** | help, unless it comes from somebody who has proved it | A deed that they cannot do |
+| Sacred | Tied to | They refuse | What moves them |
+|---|---|---|---|
+| **What the dead left** | One of the three things | to set foot on it, use it or move it | It can be done beside it |
+| **Giving back** | Whatever changes hands | what they cannot answer | They may answer later. Whoever took something owes them |
+| **Knowing** | The deed that mends | to do what they have not noticed being done | Doing it once, so that they notice |
+| **Obeying** | The deed that mends | whatever the one who decides has not said | That one alone |
+| **Being free** | Their own bodies | to be led, held or shut in, also for their own good | An open way, and nobody who pushes |
+| **The guest** | Us | to let us do anything dangerous | They do it for us, and may be hurt by it |
+| **Strength** | The deed that mends | help from somebody who has not proved it | A deed that they cannot do, somewhere else here |
 
 | Decides | Before they act |
 |---|---|
 | **Nobody** | Each one has to be won alone |
 | **All** | All have to be there. If one is missing, nothing is decided |
-| **The eldest · one** | This one has to notice you |
-| **A machine** | The same deed always gets the same answer |
-| **The dead** | Only the custom counts. It can be fulfilled, but never talked over |
+| **The eldest · one** | This one has to notice you. With two sides, it belongs to the one that was not hit |
+| **A machine** | It answers to one single deed, always the same |
+| **The dead** | Only the custom counts. Do what it demands, and the way is free |
 
-**With two sides there is still only one who decides,** and this one belongs to the side that was not hit.
+Asked in this order: **can they? do they know? does something sacred forbid it? does the one who decides agree?** The first "no" is the one the player sees.
 
-**Tables 10 to 13 are Claude's, and ChatGPT checks them in [J-019](../../coordination/jobs/J-019-needs-and-refusals.md).*
+*Tables 10 to 13 are Claude's, corrected after ChatGPT's check in [J-019](../../coordination/jobs/J-019-needs-and-refusals.md).*

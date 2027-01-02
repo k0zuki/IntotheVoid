@@ -15,12 +15,14 @@ Decided: every world is unknown and new (40). An expedition is a small role-play
 
 Every encounter is that sentence, with drawn values in it. The need comes from the species, the change from the environment, the obstacle from the two together, and the way out from what Akhu are and carry.
 
-**Three drawn worlds with somebody in them, followed step by step: [the third round](C-004-third-round.md).** That is the best way to judge this idea.
+**One world drawn by the newest rules, step by step: [the salt ridge](C-004-fourth-round.md).** That is the best way to judge this idea.
 
 | Page | What it holds |
 |---|---|
 | [Tables](C-004-tables.md) | What every thing, body, force and verb does. **The storyteller itself** |
-| [Third round](C-004-third-round.md) | Three random worlds with somebody in them, followed with these rules |
+| [The salt ridge](C-004-fourth-round.md) | One world with two sides, drawn and followed with these rules |
+| [ChatGPT's strict check](C-004-gpt-needs.md) | How the third rules failed: everything fitted together only by luck |
+| [Third round](C-004-third-round.md) | Three random worlds with somebody in them, followed with the third rules |
 | [ChatGPT's two worlds](C-004-gpt-people.md) | How the second rules failed: nobody could notice that help helped |
 | [Second round](C-004-second-round.md) | Four random worlds, followed with the second rules |
 | [ChatGPT's three draws](C-004-gpt-worlds.md) | How the first rules failed |
@@ -63,28 +65,36 @@ Each value says what it **does**, not what it means. Exactly what, is in the [ta
 | Draw | Values |
 |---|---|
 | **What happened** | It ran low · something broke · what moves here has grown stronger · some went away · somebody came and took · something new has grown |
-| **It hit** | The source of what they live on · the way there · somebody on the way |
+| **It hit** | One link of the chain: what they live on · how it reaches them · one of the bodies |
 | **Where they are now** | Whoever went away or took something: close by · far away · dead |
 
 ## 2. The ten rules
 
-Always asked in this order. Each answer uses only what was drawn, the tables, and the answers before it.
+**Each draw is made only from what fits.** Nothing is drawn blindly and mended afterwards. What is fixed narrows what may come next, so there is no world that gives no answer, and the player never meets one.
 
-1. **Lay out the place.** Three things, the bond between them and how it can be seen, and whatever the strange rule brings along. What can be found, and the trace, get their spots.
-2. **Who is here, and what do they live on?** This comes before anything goes wrong.
-   - **Animals or a people:** they live on the middle. If it does not give what they need, a small store of it is added there ([table 10](C-004-tables.md#10-what-they-live-on-is-in-them)). With two sides, both needs are in the middle, and [table 11](C-004-tables.md#11-two-sides-why-they-cannot-share) says how they trouble each other.
+**The chain.** Whoever lives here hangs on one chain, and it is laid out before anything goes wrong:
+
+> **What they live on → how it reaches them → the body → what the body shows**
+
+Something breaks **one link.** Whoever mends it changes the body, the body feels it, and shows it. So help always helps somebody, and one can see it.
+
+1. **Lay out the place.** Three things, the bond between them and how it can be seen. What can be found, and the trace, get their spots.
+2. **Who is here? Lay out the chain.**
+   - **Animals or a people:** they live on the middle. If it does not give what they need, a small store of it is added there ([table 10](C-004-tables.md#10-the-need-and-the-body)). In half of the worlds there is a second side, and [table 11](C-004-tables.md#11-two-sides-why-they-cannot-share) lays out what the two share.
    - **What a people left behind:** their body explains marks, sizes and what they could never reach. Their custom is still to be seen. They want nothing.
    - **Nobody:** whoever was here once left at most one mark.
-3. **What happened?** Change one named thing: before, after, the sign it left, and **who suffers from it.**
-4. **Why has nobody mended it?** Only for the living. Say what would mend it, then go through [table 6](C-004-tables.md#6-bodies-can-it-or-can-it-not) and stop at the first "no".
-5. **Too late.** What does the thing that moves here do to each of the three things, to them, and to us?
-6. **Only here.** Which deed does the strange rule make possible? **It must touch something from rules 1 to 4.** If it does not, its second half is drawn again.
+3. **What happened?** Draw the link that broke, then one of the causes that can break this link ([table 3](C-004-tables.md#3-what-happened-before-and-after)). It leaves a sign.
+4. **Why has nobody mended it?** Name what would mend it. The body is drawn so that there is **one honest "no"** in [table 6](C-004-tables.md#6-bodies-can-it-or-can-it-not), and so that we can do it.
+5. **Too late.** What does the thing that moves here do to each of the three things, to the broken link, and to us?
+6. **Only here.** The strange rule is drawn from those whose deed touches the chain, the way or the trace. Where two sides cannot share, it must not solve that for free.
 7. **The price.** Follow the bond, and with two sides table 11. Who or what else changes, if you do it? If nothing does, it is free.
-8. **Us.** Only for the living. What of us do they notice, and what do they do first ([table 12](C-004-tables.md#12-us-what-they-notice-and-what-they-do-first))? **What do we notice that they do not?**
-9. **What they refuse.** What is sacred, who decides ([table 13](C-004-tables.md#13-sacred-and-who-decides-why-they-refuse)), and the custom: which fact does it tell, and is that still true?
-10. **The deeds.** At least three besides leaving that **can be reached and end differently,** and one sees the difference. Where somebody lives, **at least one of them changes somebody's life here, and they notice it.** If there are fewer, the three things are drawn again, not the world.
+8. **Us.** Only for the living. Which signal of us reaches them, and what do they do first ([table 12](C-004-tables.md#12-us-what-they-notice-and-what-they-do-first))? **What do we notice that they do not?**
+9. **What they refuse.** What is sacred is tied to one thing here ([table 13](C-004-tables.md#13-sacred-and-who-decides-why-they-refuse)). Who decides, and the custom: which fact does it tell, and is that still true?
+10. **The deeds.** There are always three kinds, besides leaving: **mend the link · use what only works here · get what you came for.** Time, hands or the price must keep you from doing all three.
 
-*Rewritten twice after ChatGPT's checks. The first rules asked what goes wrong before anything stood there. The second let something be taken before it was known what anybody lived on, and counted a deed even if nobody noticed what it did.*
+**Amounts have three steps, never more:** enough for all, enough for half, nothing. Distances too: here, one thing further, out of reach. The player can see these. Nobody has to calculate.
+
+*Rewritten three times after ChatGPT's checks. First nothing stood there that could break. Then a deed counted although nobody noticed it. Last, the values were drawn one by one and only fitted together by luck. ChatGPT's advice was to follow one body "all the way from a changed supply to a response it can make". The chain is that advice, turned round: it is laid out first.*
 
 Then the truth is fixed. It never changes again, except by what you do, so signs never lie. You may load whenever you like (56), but the same gap opens on the same world.
 
@@ -203,9 +213,9 @@ Keep 103. [Require an actual conflict](C-004-gpt-needs.md#11--all-fifteen-pairs)
 
 **Support.** What could go wrong:
 
-- **Correct but cold.** A problem that follows from the facts is always logical. It is not always moving. ChatGPT called its two worlds "neither" story nor puzzle, and "a timing puzzle, barely". Tables 10 to 13 are the answer to that: who is starving can be seen, two sides can both be right, and what is sacred can forbid what would save them.
+- **Correct but cold.** A problem that follows from the facts is always logical. It is not always moving. ChatGPT called its two worlds "neither" story nor puzzle, and "a timing puzzle, barely". The chain and tables 10 to 13 are the answer to that: who is starving can be seen, two sides can both be right, and what is sacred can forbid what would save them.
 - **Too much physics.** The player must understand the strange rule after one scene.
-- **Rules with holes.** Where the rules say nothing, the game would be silent. ChatGPT found the largest one: values without things. What is still missing stands at the end of [the third round](C-004-third-round.md#what-holds-and-what-does-not).
+- **Rules with holes.** Where the rules say nothing, the game would be silent. ChatGPT found the largest one: values without things. What is still missing stands at the end of [the salt ridge](C-004-fourth-round.md#what-is-still-open).
 - **Pictures.** One picture for each world (57), assembled from the same values.
 
 ## Director
