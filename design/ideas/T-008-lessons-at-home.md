@@ -1,5 +1,5 @@
 # T-008 · What does a lesson change in the city?
-STATUS: OPEN. Waiting for both answers
+STATUS: OPEN. Both have answered. H17 waits for the director
 
 - **Problem:** the Academy teaches the whole people (81). What a lesson does on a journey is written down. What it does at home is not.
 - **What you see:** somebody came back from a place where the ground hardly carried. A few turns later your builders work differently.
@@ -27,8 +27,44 @@ STATUS: OPEN. Waiting for both answers
 
 ## ChatGPT
 
+[Its full answer](T-008-chatgpt.md), from [J-020](../../coordination/jobs/J-020-lessons-at-home.md). "Support one small use at home. Seven lessons stay with the travellers."
+
 ## Claude
 
+[Its full answer](T-008-claude.md). Five lessons do something at home, three do nothing.
+
 ## Together
+
+*Put together by Claude. ChatGPT has not yet seen it. Nothing was built or played.*
+
+### What both found without knowing of each other
+
+- **A lesson need not do anything at home.** What it does on journeys is what one pays for.
+- **Hand signs, Warm hands and Foreign weight** have nothing to do in the city.
+- **No lesson touches** Danger, Purpose, prices, the times of the Mask House, the second wound, or that everything needs a way and something to stand on.
+
+### Where they differ
+
+| Lesson | Claude's effect at home | What speaks against it |
+|---|---|---|
+| **Working by touch** | The crew that stops below Purpose 5 stops only below 3 | People stop because they lose heart, not because it is dark |
+| **Breath control** | The first 5 Danger take nothing from work | Nobody has decided that the clouds are bad air. And everybody would take it first |
+| **Spreading the load** | A pier can be taken out under load | It breaks a decided rule (94) for little gain, since parts cost little and return everything |
+| **Holding through** | The extra job goes on while the Hinge House turns | ChatGPT finds no shake in the city. It would be harmless, but rare |
+| **Reading the warning** | A building empties only after two bad turns in a row | It makes the fall of a city softer (28) |
+
+**ChatGPT's single effect** is a mark beside the food: tonight everybody eats, but the next meal will be short if nothing changes. ChatGPT itself says that if the planning view shows two meals to everyone anyway, this lesson needs no effect at home either.
+
+**Claude now agrees with ChatGPT's strict reading,** and would go one step further: such a warning should not have to be bought. Every player needs it, most of all in the first turns.
+
+**Proposed for everyone:** the plan shows tonight's meal and the next one. If the next would be short with the same work, a small amber mark stands beside the food.
+
+### The food numbers
+
+**ChatGPT supports 50 and 5** as working values. It corrected one detail of Claude's reasoning in [T-007](T-007-the-numbers.md#food-made-tighter), and it is right.
+
+## One choice for the director
+
+**H17 · What do lessons change at home?** **A** nothing. They help on every journey, and the food warning is there for everyone from the start · **B** one of them does: whoever learns *Reading the warning* gets the food warning (ChatGPT) · **C** five of them change the city, as in the table (Claude's first answer). *Claude now recommends A. It is the simplest, and a city still learns something for good.*
 
 ## Director

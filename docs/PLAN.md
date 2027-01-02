@@ -12,7 +12,7 @@ There is one playable game, *Crossings*, in a browser: a city from 8,000 to 120,
 |---|---|---|
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-019."* It checks the newest rules with two new worlds | Whenever you like. Nothing is built by it |
-| 4 | Start ChatGPT with *"Do job J-020."* It says [what each lesson changes in the city](../design/ideas/T-008-lessons-at-home.md), the last open piece of the base | Yes. It can run before or after J-019 |
+| 3 | [H17](../design/ideas/T-008-lessons-at-home.md#one-choice-for-the-director): what do the lessons of the Academy change at home? | A, nothing. They help on journeys |
 
 Nothing is built or tested until the mechanics are complete (35) and the director says that building may begin (58).
 
