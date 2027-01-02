@@ -14,6 +14,7 @@ var layout: Layout
 var way := {}
 var busy := {}                 ## ids of the buildings that work
 var lived := {}                ## ids of those with people in them and a way
+var walls := {}                ## floor cells with masonry below them, down to the street
 var runs: Array = []           ## {l, a, b} floors that hang together, columns a to b
 var joins := {"west": [], "east": []}   ## {l, deck, pylon}, the lowest first
 
@@ -23,6 +24,7 @@ func read(of: Layout, with_way: Dictionary, working: Dictionary, with_people: Di
 	way = with_way
 	busy = working
 	lived = with_people
+	walls = _walls()
 	runs = []
 	var cells := layout.floors.keys()
 	cells.sort_custom(func(a: Vector2i, b: Vector2i) -> bool: return a.y < b.y or (a.y == b.y and a.x < b.x))
@@ -35,10 +37,36 @@ func read(of: Layout, with_way: Dictionary, working: Dictionary, with_people: Di
 	for r: Dictionary in runs:
 		r.lit = layout.buildings.any(func(b: Dictionary) -> bool:
 			return lived.has(b.id) and b.l == r.l and b.c >= r.a and b.c <= r.b)
-		if r.b >= Layout.WEST_LAST - 1 and r.b <= Layout.WEST_LAST:
+		if r.b >= Layout.WEST_LAST - 1 and _walled(r.b - 3, r.b, r.l) and r.b <= Layout.WEST_LAST:
 			joins.west.append({"l": r.l, "deck": CityView.at(r.b + 1, 0).x, "pylon": _pylon(r.l, true)})
-		if r.a <= Layout.EAST_FIRST + 1 and r.a >= Layout.EAST_FIRST:
+		if r.a <= Layout.EAST_FIRST + 1 and _walled(r.a, r.a + 3, r.l) and r.a >= Layout.EAST_FIRST:
 			joins.east.append({"l": r.l, "deck": CityView.at(r.a, 0).x, "pylon": _pylon(r.l, false)})
+
+
+## Masonry comes with a building on an upper floor, not with piers or a bare floor (109).
+## Where one has stood it stays, and it goes on through the floors below.
+func _walls() -> Dictionary:
+	var out := {}
+	for cell: Vector2i in layout.floors:
+		if layout.floors[cell] is int and layout.floors[cell] == Layout.WALLED:
+			out[cell] = true
+	for cell in layout.under_buildings():   # also while one only plans it
+		out[cell] = true
+	# From the top down, so that each floor knows what comes down from above.
+	for l in range(Layout.HEIGHT, 0, -1):
+		for cell: Vector2i in out.keys().filter(func(c: Vector2i) -> bool: return c.y == l):
+			var next := cell + Vector2i(1, 0)   # a slit too narrow for any building is closed
+			if layout.floors.has(next) and out.has(cell + Vector2i(2, 0)):
+				out[next] = true
+		for cell: Vector2i in out.keys().filter(func(c: Vector2i) -> bool: return c.y == l):
+			for y in range(1, l):
+				if layout.floors.has(Vector2i(cell.x, y)):
+					out[Vector2i(cell.x, y)] = true
+	return out
+
+
+func _walled(from: int, to: int, l: int) -> bool:
+	return range(from, to + 1).any(func(c: int) -> bool: return walls.has(Vector2i(c, l)))
 
 
 ## Where the sloping side of the gate stands at this level.
@@ -73,7 +101,7 @@ func arms(on: Painter) -> void:
 	for west: bool in [true, false]:
 		var top := 0
 		for r: Dictionary in runs:
-			if (r.a <= layout.first_column() + 4) if west else (r.b >= layout.last_column() - 4):
+			if _walled(r.a, r.b, r.l) and ((r.a <= layout.first_column() + 4) if west else (r.b >= layout.last_column() - 4)):
 				top = maxi(top, r.l)
 		if top < 9:
 			continue
@@ -124,17 +152,17 @@ func _leaning(on: Painter, origin: Vector2, degrees: float, box: Rect2, from_y: 
 
 
 ## Walls with galleries under each floor, arches between its piers, terraces before them.
-## They follow the floors alone. Whoever moves or takes out a building finds them unchanged.
+## Whoever moves or takes out a building finds them unchanged.
 ## Only their lamps go out when nobody lives on the floor (101).
 func behind(on: Painter, lit: bool) -> void:
 	for r: Dictionary in runs:
 		if r.lit != lit:
 			continue
-		for c in range(r.a, r.b + 1):
+		for c: int in range(r.a, r.b + 1).filter(func(k: int) -> bool: return walls.has(Vector2i(k, r.l))):
 			var h: float = (r.l - _floor_under(c, r.l)) * CELL
 			_cut(on, "gallery", Rect2(posmod(c + r.l, 4) * 192, 0, 192, minf(576, h * 4)), Rect2(CityView.at(c, r.l), Vector2(CELL, h)), BEHIND)
 		for c in range(r.a, r.b - 1):
-			if posmod(c + r.l, 5) == 0:   # by the column, so that they stay when the floor grows
+			if posmod(c + r.l, 5) == 0 and range(3).all(func(k: int) -> bool: return walls.has(Vector2i(c + k, r.l))):   # by the column, so that they stay when the floor grows
 				var deep: int = range(3).map(func(k: int) -> int: return r.l - _floor_under(c + k, r.l)).min()
 				if deep > 1:
 					_put(on, "terrace", CityView.at(c, 0).x, STREET - r.l * CELL + 2, 3 * CELL, minf(deep * CELL - 2, 108), posmod(c, 2) == 1)
@@ -144,6 +172,8 @@ func behind(on: Painter, lit: bool) -> void:
 				heads.append(p.c)
 		heads.sort()
 		for i in range(1, heads.size()):
+			if not range(heads[i - 1], heads[i] + 1).all(func(c: int) -> bool: return walls.has(Vector2i(c, r.l))):
+				continue
 			_cut(on, "side-arch", Rect2(0, 64, 384, 294),
 				Rect2(CityView.at(heads[i - 1], r.l) + Vector2(10, 1), Vector2((heads[i] - heads[i - 1]) * CELL + 28, 40)))
 	for b: Dictionary in layout.bridges if lit else []:

@@ -321,6 +321,7 @@ func _look_for_the_end() -> void:
 
 ## People move in where there is a way now.
 func _after_change() -> void:
+	layout.keep_walls()
 	var way := layout.with_way()
 	for b: Dictionary in layout.buildings:
 		if b.home == SHELL and way.has(b.id):
@@ -499,9 +500,9 @@ static func from_data(d: Dictionary) -> City:
 	c.layout = Layout.from_data(d.layout)
 	c.built = d.built.duplicate()
 	c.people = d.people.duplicate(true)
-	if d.has("waiting"):
+	if d.version > 1:
 		c.waiting = d.waiting.duplicate(true)
-	elif d.get("newcomer"):   # saved by the first version
+	elif d.newcomer:   # saved by the first version
 		c.waiting = [d.newcomer.duplicate(true)]
 	if d.version == 1:
 		for s: Dictionary in c.layout.stairs:

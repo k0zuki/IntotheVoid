@@ -52,7 +52,7 @@ python3 godot/tools/export.py <godot> <output folder>       # Windows program an
 - If the next meal is too small, the game says in red who would leave, before the shift ends and while a plan is drawn.
 - Somebody new whom the Mask House began by itself gives way if a plan makes the next meal too small. What the player ordered stays.
 - No two people wear the same mask. If all thirteen are taken, the finished work waits until one is free.
-- Which masonry, terraces, greenery and wheels appear where. They follow ChatGPT's drawn city of 21 buildings, but the game chooses the places, because every player's city is different. Walls follow the floors alone, without openings, so they stay when a building goes. Their lamps go out where nobody lives. They fade while one builds.
+- Which masonry, terraces, greenery and wheels appear where. They follow ChatGPT's drawn city of 21 buildings, but the game chooses the places, because every player's city is different. Walls come only with a building on an upper floor, below its slots and down to the street (109). Piers and bare floors stay open. Walls that have appeared stay while their floor stands, and the saved game remembers them. Their lamps go out where nobody lives. They fade while one builds.
 - A waterfall runs from a floor on level 4 or higher if a Glasshouse at work stands at its outer end, smoke rises from a Foundry at work with nothing above it, arms with weights stand out from a floor on level 9 or higher.
 - At most six new stretches of street on each side.
 - Added parts and side rooms give their iron back. A side room exists only for the Glasshouse and the Archive, because only those were drawn.

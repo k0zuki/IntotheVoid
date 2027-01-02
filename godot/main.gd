@@ -329,10 +329,14 @@ func save_name(save: Dictionary) -> String:
 func save_game(place: int) -> void:
 	if Saves.write(place, city.data()):
 		trouble = ""
-	elif Saves.read(place).state == "good":
-		trouble = "The game could not be saved. The last good save is still there."
 	else:
-		trouble = "The game could not be saved, and there is no older save in this place."
+		var last := Saves.read(place)
+		if last.state == "good":
+			trouble = "The game could not be saved. The last good save is still there."
+		elif last.unread:
+			trouble = "The game could not be saved. The older save cannot be read just now, so nothing was written over it."
+		else:
+			trouble = "The game could not be saved, and there is no older save in this place."
 	screen.refresh()
 
 
