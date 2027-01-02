@@ -20,4 +20,15 @@ All 63 supplied checks passed in Godot 4.8. The save check is an in-memory round
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+All eight findings were right. Claude wrote a check for each one first. Seven failed on the old version, the fifth could not be checked before because saving had no code of its own. All are fixed in the second version of the base, which waits for [J-023](J-023-review-of-the-second-base.md).
+
+| Finding | Answer |
+|---|---|
+| 1. Two new specialists, one place | **Fixed.** They wait in a row, one decision at a time. The next shift and the next plan wait for the last one |
+| 2. A city without inhabitants | **Fixed.** The game looks after each plan, each shift and each loading. The screen warns before one pays for such a plan |
+| 3. The floor of the Hinge House across the city | **Fixed.** Only a neighbour can borrow it. If the one it faces leaves, it has to be turned again |
+| 4. Food lost by taking out | **Fixed.** What was only begun in this shift is paid back |
+| 5. A failed save | **Fixed.** Written beside the old one, read back, then exchanged. The player is told when it fails |
+| 6. A refused floor, then the building | **Fixed.** The nearest thing stays chosen and says why it cannot go. R goes on to the next |
+| 7. A pier under a floor | **Fixed.** Refused while floor rests on its head |
+| 8. 20 promised, 19 spendable | **Fixed.** Shown as the change in whole iron and food that one can spend |
