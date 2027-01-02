@@ -52,14 +52,16 @@ func _walls() -> Dictionary:
 			out[cell] = true
 	for cell in layout.under_buildings():   # also while one only plans it
 		out[cell] = true
-	for cell: Vector2i in out.keys():   # a slit too narrow for any building is closed
-		var next := cell + Vector2i(1, 0)
-		if layout.floors.has(next) and not out.has(next) and out.has(cell + Vector2i(2, 0)):
-			out[next] = true
-	for cell: Vector2i in out.keys():
-		for y in range(1, cell.y):
-			if layout.floors.has(Vector2i(cell.x, y)):
-				out[Vector2i(cell.x, y)] = true
+	# From the top down, so that each floor knows what comes down from above.
+	for l in range(Layout.HEIGHT, 0, -1):
+		for cell: Vector2i in out.keys().filter(func(c: Vector2i) -> bool: return c.y == l):
+			var next := cell + Vector2i(1, 0)   # a slit too narrow for any building is closed
+			if layout.floors.has(next) and out.has(cell + Vector2i(2, 0)):
+				out[next] = true
+		for cell: Vector2i in out.keys().filter(func(c: Vector2i) -> bool: return c.y == l):
+			for y in range(1, l):
+				if layout.floors.has(Vector2i(cell.x, y)):
+					out[Vector2i(cell.x, y)] = true
 	return out
 
 

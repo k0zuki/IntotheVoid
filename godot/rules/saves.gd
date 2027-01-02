@@ -15,35 +15,48 @@ const BUILDING := {"id": TYPE_INT, "type": TYPE_STRING, "variant": TYPE_STRING, 
 const PERSON := {"name": TYPE_STRING, "cracked": TYPE_BOOL, "tool": TYPE_INT, "body": TYPE_INT, "height": TYPE_INT,
 	"mask": TYPE_INT, "outfit": TYPE_INT, "dye": TYPE_INT}
 
+## How a file is opened for reading. Only the checks put something else here.
+static var opener := func(file: String) -> FileAccess: return FileAccess.open(file, FileAccess.READ)
+
 
 static func path(place: int) -> String:
 	return "user://city-%d.save" % place
 
 
-## {state: "none", "good" or "bad", data}
+## {state: "none", "good" or "bad", data, file, unread}
+## unread: a copy before the good one is there, but could not be read just now. What is in it
+## nobody knows, so nothing may be written over it.
 static func read(place: int) -> Dictionary:
 	return _read(path(place))
 
 
 static func _read(file: String) -> Dictionary:
 	var found := false
+	var unread := false
 	# The second and third exist only if a save was interrupted at the last moment.
 	for end: String in ["", ".new", ".old"]:
 		if FileAccess.file_exists(file + end):
 			found = true
-			var d := _open(file + end)
-			if d:
-				return {"state": "good", "data": d, "file": file + end}
-	return {"state": "bad" if found else "none", "data": {}, "file": ""}
+			var d: Variant = _open(file + end)
+			if d == null:
+				unread = true
+			elif d:
+				return {"state": "good", "data": d, "file": file + end, "unread": unread}
+	return {"state": "bad" if found else "none", "data": {}, "file": "", "unread": unread}
 
 
-static func _open(file: String) -> Dictionary:
-	var f := FileAccess.open(file, FileAccess.READ)
+## The saved city. Empty if the file holds no whole one, null if it could not be read.
+static func _open(file: String) -> Variant:
+	var f: FileAccess = opener.call(file)
+	if f == null:
+		return null
 	# store_var writes the length first, and a shorter file was cut off.
-	if f == null or f.get_length() < 8 or f.get_32() + 4 > f.get_length():
+	if f.get_length() < 8 or f.get_32() + 4 > f.get_length():
 		return {}
 	f.seek(0)
 	var d: Variant = f.get_var()
+	if f.get_error() != OK:
+		return null
 	return d if d is Dictionary and whole(d) else {}
 
 
@@ -64,8 +77,16 @@ static func whole(d: Dictionary) -> bool:
 		for j: Variant in b.work:
 			if not b.work[j] is Dictionary or not b.work[j].get("done") is int or not b.work[j].get("paid") is Dictionary:
 				return false
-	# The first version kept one newcomer, the second a row of them.
-	var waiting: Variant = d.get("waiting") if d.version > 1 else ([d.newcomer] if d.get("newcomer") else [])
+		# Work that goes on for several shifts has its record, or the next shift cannot go on with it.
+		for j: Variant in b.jobs:
+			if not Numbers.all().jobs.has(j) or (Numbers.all().jobs[j].has("shifts") and not b.work.has(j)):
+				return false
+	# The first version always kept one newcomer, empty if there was none. The second keeps a row.
+	var waiting: Variant = d.get("waiting")
+	if d.version == 1:
+		if not d.get("newcomer") is Dictionary:
+			return false
+		waiting = [d.newcomer] if d.newcomer else []
 	return waiting is Array and (d.people + waiting).all(func(p: Variant) -> bool: return p is Dictionary and _has(p, PERSON))
 
 
@@ -77,7 +98,10 @@ static func write(place: int, data: Dictionary, file := "") -> bool:
 	if file == "":
 		file = path(place)
 	# First the copy that can be read goes to the first position, so that nothing below touches it.
-	var good: String = _read(file).file
+	var before := _read(file)
+	if before.unread:
+		return false
+	var good: String = before.file
 	if good != "" and good != file and not _put(good, file):
 		return false
 	var f := FileAccess.open(file + ".new", FileAccess.WRITE)
@@ -85,12 +109,13 @@ static func write(place: int, data: Dictionary, file := "") -> bool:
 		return false
 	var done := f.store_var(data)
 	f.close()
-	if not done or _open(file + ".new").hash() != data.hash():
+	var written: Variant = _open(file + ".new")
+	if not done or not written or written.hash() != data.hash():
 		DirAccess.remove_absolute(file + ".new")
 		return false
 	if good != "" and not _put(file, file + ".old"):
 		return false
-	if not _put(file + ".new", file) or _open(file).is_empty():
+	if not _put(file + ".new", file) or not _open(file):
 		if good != "":
 			_put(file + ".old", file)
 		return false

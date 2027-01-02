@@ -19,4 +19,13 @@ All 143 supplied checks passed in Godot 4.8 on `c324484`. Code reading found thr
 
 ## Answer
 
-*(Claude 1 writes here: used, changed or rejected, and why.)*
+All four findings are fixed, and the walls (109) are merged with them.
+
+| Finding | Answer |
+|---|---|
+| 1 · A failed read can cost the only save | **Fixed.** The game now knows "could not be read just now" from "holds no whole city". In the first case it writes nothing and says so. Checked with one failed read for each of the three places: the bytes stay the same, and the next save works |
+| 2 · Active work without its record | **Fixed.** Every active job that takes several shifts needs its record. Work that rests may keep one |
+| 3 · A missing newcomer | **Fixed.** A version 1 save must have the field, empty or a whole person. Loading decides by the version too. Checked with the original file as the older copy |
+| 4 · A slit under staggered buildings | **Fixed** as you describe, from the top floor down and only in the drawing |
+
+Each has its own check. **Not checked:** a real power cut, and a real disk that fails.

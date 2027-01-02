@@ -4,7 +4,7 @@
 
 ## Where we are
 
-**The home base can be played in Godot**, without expeditions: building on the grid, food, iron, shifts and generated specialists. It lies in [`godot/`](../godot/README.md). The director has played the first version. What they said is settled in 105 to 108 and built in the second version, which ChatGPT has reviewed (J-023). Decision 109 is built too and can be played. It waits for the short review J-024, because it adds to the saved games.
+**The home base can be played in Godot**, without expeditions: building on the grid, food, iron, shifts and generated specialists. It lies in [`godot/`](../godot/README.md). The director has played the first version. What they said is settled in 105 to 109 and built in the second version, which ChatGPT has reviewed (J-023, J-024).
 
 There is also one older playable game, *Crossings*, in a browser: a city from 8,000 to 120,000 people, five fixed delegates and six written destinations. Its stories speak of a specialty, never of a person by name, so generated Akhu fit into them without rewriting. The Envoy has no choices in them yet. Beside it stand separate experiments that have never been joined: the new Akhu with their masks, free building, generated worlds, and art tests in Godot. **The work now is to join them, one at a time.**
 
@@ -15,7 +15,6 @@ There is also one older playable game, *Crossings*, in a browser: a city from 8,
 | 1 | Are the proposals in [MECHANICS.md](MECHANICS.md) right, C-001 to C-007 and G-001? What should change? | Begin with [the two pressures](../design/ideas/C-002-the-danger.md) and [the specialists](../design/ideas/C-001-specialists.md) |
 | 2 | Start ChatGPT with *"Do job J-021."* It looks for dead ends in the newest rules for worlds | Whenever you like. Nothing is built by it |
 | 3 | Play the second version of the base. Is building pleasant now, and is the pace right? In Claude's own trial, a player who only builds along the street had 9 buildings after 12 shifts and 18 after 30 | Say what feels wrong first. The numbers are quick to change |
-| 4 | Start ChatGPT with *"Do job J-024."* in a new conversation. A short review of saving and of the walls behind the city | Before the walls are merged. You can play them already |
 
 **Built and waiting for the director: the base, without expeditions (104).** Its rules and numbers are in [BASE-RULES.md](BASE-RULES.md). Expeditions are not built before their mechanics are complete (35, 58).
 

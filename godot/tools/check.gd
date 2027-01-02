@@ -14,6 +14,7 @@ func _init() -> void:
 	stairs_and_piers()
 	second_review()
 	masonry()
+	third_review()
 	print("FAILED: %d" % bad if bad else "All checks passed.")
 	quit(1 if bad else 0)
 
@@ -371,7 +372,7 @@ func second_review() -> void:
 			ok("1 good copy in '%s', first one %s" % [where, "broken" if broken else "gone"], r.state == "good" and r.data.hash() == d.hash() and wrote == (where == ".new"), [wrote, r.state])
 			DirAccess.remove_absolute(file + ".new")
 	# 2. A file with pieces missing does not hide the whole one.
-	for lost: String in ["waiting", "floors", "work"]:
+	for lost: String in ["waiting", "floors", "work", "record"]:
 		_clear(file)
 		Saves.write(0, d, file)
 		DirAccess.rename_absolute(file, file + ".old")
@@ -380,6 +381,7 @@ func second_review() -> void:
 			"waiting": bad.erase("waiting")
 			"floors": bad.layout.erase("floors")
 			"work": bad.layout.buildings[1].work = {"new": {}}
+			"record": bad.layout.buildings[1].work = {}
 		var f := FileAccess.open(file, FileAccess.WRITE)
 		f.store_var(bad)
 		f.close()
@@ -503,3 +505,55 @@ func _walls(c: City) -> Array:
 	var out := t.walls.keys().map(func(v: Vector2i) -> int: return v.x)
 	out.sort()
 	return out
+
+
+## One check for each finding of the review J-024.
+func third_review() -> void:
+	# 1. A copy that cannot be read just now is not written over, wherever it lies.
+	var file := "user://review"
+	var c := City.found(8)
+	var d := c.data()
+	c.end_shift()
+	var usual := Saves.opener
+	for where: String in ["", ".new", ".old"]:
+		_clear(file)
+		Saves.write(0, d, file)
+		if where:
+			DirAccess.rename_absolute(file, file + where)
+		var before := FileAccess.get_file_as_bytes(file + where)
+		var failed := [0]
+		Saves.opener = func(f: String) -> FileAccess:
+			failed[0] += 1
+			return null if failed[0] == 1 else usual.call(f)
+		var wrote := Saves.write(0, c.data(), file)
+		Saves.opener = usual
+		ok("J-024 1 one failed read of '%s' changes nothing" % where, not wrote and before.size() > 0 and FileAccess.get_file_as_bytes(file + where) == before)
+		ok("J-024 1 and the next save works", Saves.write(0, c.data(), file) and Saves._read(file).data.hash() == c.data().hash())
+	# 2. Active work needs its record. Work that rests may keep one.
+	d = City.found(8).data()
+	ok("J-024 2 whole", Saves.whole(d) and "new" in d.layout.buildings[1].jobs)
+	d.layout.buildings[1].jobs = []
+	ok("J-024 2 work that rests is fine", Saves.whole(d))
+	# 3. The first version's save without its newcomer does not hide the whole one.
+	_clear(file)
+	DirAccess.copy_absolute(ProjectSettings.globalize_path("res://tools/first-version.save"), ProjectSettings.globalize_path(file + ".old"))
+	var bad: Dictionary = Saves._read(file).data
+	var who: String = bad.newcomer.name
+	bad.erase("newcomer")
+	var out := FileAccess.open(file, FileAccess.WRITE)
+	out.store_var(bad)
+	out.close()
+	var r := Saves._read(file)
+	ok("J-024 3 the older copy counts", r.file == file + ".old" and City.from_data(r.data).newcomer.name == who)
+	_clear(file)
+	# 4. No slit under buildings that stand one above the other, a little aside.
+	var l := Layout.new()
+	for x in range(0, 10):
+		l.floors[Vector2i(x, 3)] = true
+	for x in range(5, 9):
+		l.floors[Vector2i(x, 6)] = Layout.WALLED
+	for x in range(0, 4):
+		l.floors[Vector2i(x, 3)] = Layout.WALLED
+	var t := Trim.new()
+	t.read(l, {}, {}, {})
+	ok("J-024 4 the slit is closed", t.walls.has(Vector2i(4, 3)) and not t.walls.has(Vector2i(9, 3)) and l.floors[Vector2i(4, 3)] is bool)
